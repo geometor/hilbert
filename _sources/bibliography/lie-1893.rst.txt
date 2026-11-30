@@ -1,0 +1,19 @@
+:type: reference
+:author: Sophus Lie (bearbeitet von Friedrich Engel)
+:year: 1893
+:citation_key: lie_1893
+:description: Sophus Lie (bearbeitet von Friedrich Engel) — Theorie der Transformationsgruppen, Dritter und letzter Abschnitt Abtheilung V: Untersuchungen über die Grundlagen der Geometrie, pp. 393–543, B. G. Teubner…
+
+.. _cite-lie-1893:
+
+Theorie der Transformationsgruppen, Dritter und letzter Abschnitt
+=================================================================
+
+**Sophus Lie (bearbeitet von Friedrich Engel)** — *Theorie der Transformationsgruppen, Dritter und letzter Abschnitt*
+   Abtheilung V: Untersuchungen über die Grundlagen der Geometrie, pp. 393–543, B. G. Teubner, Leipzig, 1893.
+
+   Lie's analytic solution of the Riemann–Helmholtz problem cited by Hilbert in the Introduction and Appendix.
+
+.. citation-formats::
+
+.. backlinks::

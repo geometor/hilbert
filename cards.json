@@ -29,52 +29,822 @@
         "hilbert-about"
       ]
     },
-    "grundlagen/bibliography": {
-      "id": "grundlagen/bibliography",
-      "docname": "grundlagen/bibliography",
-      "type": "section",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/hilbert/grundlagen/bibliography.html",
+    "bibliography/aristotle-anal-post": {
+      "id": "bibliography/aristotle-anal-post",
+      "docname": "bibliography/aristotle-anal-post",
+      "type": "reference",
+      "title": "Analytica Posteriora (Posterior Analytics)",
+      "url": "https://geometor.github.io/hilbert/bibliography/aristotle-anal-post.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Milano, Briola, 1881.",
-      "description_source": "fallback",
+      "description": "Aristotle — Analytica Posteriora (Posterior Analytics) Book I, Chs. 1–10 (71a1–77a4), Classical Corpus Aristotelicum, c. 335 BCE. Classical theory of demonstrative science (episteme) contrasted by Hoenen (Caput V…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Analytica Posteriora (Posterior Analytics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-335",
+        "year_sort": -335,
+        "year_label": "ca. 335 BCE",
+        "year_display": "ca. 335 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_anal_post"
+      },
+      "labels": [
+        "cite-aristotle-anal-post"
+      ]
+    },
+    "bibliography/de-zolt-1881": {
+      "id": "bibliography/de-zolt-1881",
+      "docname": "bibliography/de-zolt-1881",
+      "type": "reference",
+      "title": "Principii della eguaglianza di poligoni",
+      "url": "https://geometor.github.io/hilbert/bibliography/de-zolt-1881.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Antonio De Zolt — Principii della eguaglianza di poligoni Milano, Briola, 1881. Formulates the polygonal area postulate (Euclid C.N. 5 for dissection) proved deductively by Hilbert as Theorem 30 in § 20.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Principii della eguaglianza di poligoni",
+      "facets": {
+        "author": "Antonio De Zolt",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881"
+      },
+      "bib": {
+        "citation_key": "de_zolt_1881"
+      },
+      "labels": [
+        "cite-de-zolt-1881"
+      ]
+    },
+    "bibliography/dehn-1900": {
+      "id": "bibliography/dehn-1900",
+      "docname": "bibliography/dehn-1900",
+      "type": "reference",
+      "title": "Über raumgleiche Polyeder",
+      "url": "https://geometor.github.io/hilbert/bibliography/dehn-1900.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Max Dehn — Über raumgleiche Polyeder Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 345–354 (and Math. Annalen, Bd. 55, 1901, pp. 465–478), Vandenhoeck &…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über raumgleiche Polyeder",
+      "facets": {
+        "author": "Max Dehn",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "dehn_1900"
+      },
+      "labels": [
+        "cite-dehn-1900"
+      ]
+    },
+    "bibliography/dehn-1900-legendre": {
+      "id": "bibliography/dehn-1900-legendre",
+      "docname": "bibliography/dehn-1900-legendre",
+      "type": "reference",
+      "title": "Die Legendre’schen Sätze über die Winkelsumme im Dreieck",
+      "url": "https://geometor.github.io/hilbert/bibliography/dehn-1900-legendre.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Max Dehn — Die Legendre’schen Sätze über die Winkelsumme im Dreieck Mathematische Annalen, Bd. 53, pp. 404–439, B. G. Teubner, Leipzig, 1900. Göttingen doctoral dissertation under Hilbert constructing…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Die Legendre’schen Sätze über die Winkelsumme im Dreieck",
+      "facets": {
+        "author": "Max Dehn",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "dehn_1900_legendre"
+      },
+      "labels": [
+        "cite-dehn-1900-legendre"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Stoicheia)",
+      "url": "https://geometor.github.io/hilbert/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Euclid of Alexandria — Elements (Stoicheia) Books I, V, VI, X, XI, Critical ed. J. L. Heiberg (Teubner, 1883–1888); English ed. T. L. Heath (Cambridge, 1908), c. 300 BCE. Foundational Greek treatise whose axioms…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Elements (Stoicheia)",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/frege-1903": {
+      "id": "bibliography/frege-1903",
+      "docname": "bibliography/frege-1903",
+      "type": "reference",
+      "title": "Über die Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/frege-1903.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Gottlob Frege — Über die Grundlagen der Geometrie Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 12, pp. 319–324, 368–375, B. G. Teubner, Leipzig, 1903. Public continuation of the 1899–1900…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über die Grundlagen der Geometrie",
+      "facets": {
+        "author": "Gottlob Frege",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "edition_year": "1903"
+      },
+      "bib": {
+        "citation_key": "frege_1903"
+      },
+      "labels": [
+        "cite-frege-1903"
+      ]
+    },
+    "bibliography/freudenthal-1957": {
+      "id": "bibliography/freudenthal-1957",
+      "docname": "bibliography/freudenthal-1957",
+      "type": "reference",
+      "title": "Zur Geschichte der Grundlagen der Geometrie (Zugleich eine Besprechung der 8. Aufl. von Hilberts ‘Grundlagen der Geometrie’)",
+      "url": "https://geometor.github.io/hilbert/bibliography/freudenthal-1957.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Hans Freudenthal — Zur Geschichte der Grundlagen der Geometrie (Zugleich eine Besprechung der 8. Aufl. von Hilberts ‘Grundlagen der Geometrie’) Nieuw Archief voor Wiskunde (3), Vol. 5, pp. 105–142, Noordhoff…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Zur Geschichte der Grundlagen der Geometrie (Zugleich eine Besprechung der 8. Aufl. von Hilberts ‘Grundlagen der Geometrie’)",
+      "facets": {
+        "author": "Hans Freudenthal",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "edition_year": "1957"
+      },
+      "bib": {
+        "citation_key": "freudenthal_1957"
+      },
+      "labels": [
+        "cite-freudenthal-1957"
+      ]
+    },
+    "bibliography/hardy-1929": {
+      "id": "bibliography/hardy-1929",
+      "docname": "bibliography/hardy-1929",
+      "type": "reference",
+      "title": "Mathematical Proof",
+      "url": "https://geometor.github.io/hilbert/bibliography/hardy-1929.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Godfrey Harold Hardy — Mathematical Proof Mind, New Series, Vol. 38, No. 149, pp. 1–25, Oxford University Press, 1929. Quoted by Hoenen (Caput V § 3.2.B, fn. 9) on the indispensable intuitive role of spatial…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Mathematical Proof",
+      "facets": {
+        "author": "Godfrey Harold Hardy",
+        "year": "1929",
+        "year_sort": 1929,
+        "year_display": "1929"
+      },
+      "bib": {
+        "citation_key": "hardy_1929"
+      },
+      "labels": [
+        "cite-hardy-1929"
+      ]
+    },
+    "bibliography/heath-1908": {
+      "id": "bibliography/heath-1908",
+      "docname": "bibliography/heath-1908",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "url": "https://geometor.github.io/hilbert/bibliography/heath-1908.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Sir Thomas Little Heath — The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary Vol. I: pp. 200, 228–230, 242, 249–250, 328, Cambridge University Press…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "heath_1908"
+      },
+      "labels": [
+        "cite-heath-1908"
+      ]
+    },
+    "bibliography/helmholtz-1868": {
+      "id": "bibliography/helmholtz-1868",
+      "docname": "bibliography/helmholtz-1868",
+      "type": "reference",
+      "title": "Über die Thatsachen, die der Geometrie zum Grunde liegen",
+      "url": "https://geometor.github.io/hilbert/bibliography/helmholtz-1868.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Hermann von Helmholtz — Über die Thatsachen, die der Geometrie zum Grunde liegen Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, pp. 193–221, Göttingen, 1868. Initiated the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über die Thatsachen, die der Geometrie zum Grunde liegen",
+      "facets": {
+        "author": "Hermann von Helmholtz",
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "helmholtz_1868"
+      },
+      "labels": [
+        "cite-helmholtz-1868"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "Grundlagen der Geometrie (Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil)",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Grundlagen der Geometrie (Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil) pp. 1–92, B. G. Teubner, Leipzig, 1899. First German edition digitized in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie (Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil)",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/hilbert-1900-french": {
+      "id": "bibliography/hilbert-1900-french",
+      "docname": "bibliography/hilbert-1900-french",
+      "type": "reference",
+      "title": "Les principes fondamentaux de la géométrie (traduit par L. Laugel)",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1900-french.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Les principes fondamentaux de la géométrie (traduit par L. Laugel) Annales scientifiques de l’École Normale Supérieure (3), Tome 17, pp. 103–209 (and separate monograph), Gauthier-Villars, Paris…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Les principes fondamentaux de la géométrie (traduit par L. Laugel)",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "hilbert_1900_french"
+      },
+      "labels": [
+        "cite-hilbert-1900-french"
+      ]
+    },
+    "bibliography/hilbert-1900-zahlbegriff": {
+      "id": "bibliography/hilbert-1900-zahlbegriff",
+      "docname": "bibliography/hilbert-1900-zahlbegriff",
+      "type": "reference",
+      "title": "Über den Zahlbegriff",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1900-zahlbegriff.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Über den Zahlbegriff Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 8, pp. 180–184, B. G. Teubner, Leipzig, 1900. Companion axiomatization of the real number continuum pairing…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über den Zahlbegriff",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "hilbert_1900_zahlbegriff"
+      },
+      "labels": [
+        "cite-hilbert-1900-zahlbegriff"
+      ]
+    },
+    "bibliography/hilbert-1902-en": {
+      "id": "bibliography/hilbert-1902-en",
+      "docname": "bibliography/hilbert-1902-en",
+      "type": "reference",
+      "title": "The Foundations of Geometry",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1902-en.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert (trans. E. J. Townsend) — The Foundations of Geometry pp. vii + 1–132, The Open Court Publishing Company, Chicago, 1902. Authorized English translation forming the verbatim English track of this…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "The Foundations of Geometry",
+      "facets": {
+        "author": "David Hilbert (trans. E. J. Townsend)",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "hilbert_1902_en"
+      },
+      "labels": [
+        "cite-hilbert-1902-en"
+      ]
+    },
+    "bibliography/hilbert-1902-lie": {
+      "id": "bibliography/hilbert-1902-lie",
+      "docname": "bibliography/hilbert-1902-lie",
+      "type": "reference",
+      "title": "Über die Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1902-lie.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Über die Grundlagen der Geometrie Mathematische Annalen, Bd. 56, pp. 381–422, B. G. Teubner, Leipzig, 1902. Topological characterization of the Euclidean and hyperbolic planes via Jordan curves…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über die Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "hilbert_1902_lie"
+      },
+      "labels": [
+        "cite-hilbert-1902-lie"
+      ]
+    },
+    "bibliography/hilbert-1930": {
+      "id": "bibliography/hilbert-1930",
+      "docname": "bibliography/hilbert-1930",
+      "type": "reference",
+      "title": "Grundlagen der Geometrie (Siebente umgearbeitete und vermehrte Auflage)",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1930.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Grundlagen der Geometrie (Siebente umgearbeitete und vermehrte Auflage) pp. vii + 326, B. G. Teubner, Leipzig & Berlin, 1930. Definitive lifetime revision by Hilbert, cited by Peter Hoenen in De…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie (Siebente umgearbeitete und vermehrte Auflage)",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1930",
+        "year_sort": 1930,
+        "year_display": "1930",
+        "edition_year": "1954"
+      },
+      "bib": {
+        "citation_key": "hilbert_1930"
+      },
+      "labels": [
+        "cite-hilbert-1930"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/hilbert/bibliography/",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Works cited and referenced inside the original treatises (through 1943).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-de-zolt-1881",
-        "cite-aristotle-anal-post",
-        "cite-russell-1903",
-        "cite-jordan-1893",
-        "cite-hilbert-1899",
-        "cite-hilbert-1900-french",
-        "cite-hilbert-1900-zahlbegriff",
-        "cite-hilbert-1902-lie",
-        "cite-hilbert-1930",
-        "cite-hilbert-1902-en",
-        "cite-moore-1902",
-        "cite-euclid-elements",
-        "cite-schur-1898",
-        "cite-peano-1891",
-        "cite-veronese-1894",
-        "cite-hardy-1929",
-        "cite-frege-1903",
-        "cite-freudenthal-1957",
-        "cite-poincare-1902",
-        "cite-helmholtz-1868",
-        "cite-wiener-1891",
-        "cite-kant-1781",
-        "cite-steiner-1833",
-        "cite-sommer-1900",
-        "cite-dehn-1900",
-        "cite-dehn-1900-legendre",
-        "cite-pasch-1882",
-        "cite-stolz-1894",
-        "cite-pappus-synagoge",
-        "cite-hoenen-1954",
-        "cite-heath-1908",
-        "cite-lie-1893",
+        "bibliography"
+      ]
+    },
+    "bibliography/jordan-1893": {
+      "id": "bibliography/jordan-1893",
+      "docname": "bibliography/jordan-1893",
+      "type": "reference",
+      "title": "Cours d’analyse de l’École Polytechnique (2e édition)",
+      "url": "https://geometor.github.io/hilbert/bibliography/jordan-1893.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Camille Jordan — Cours d’analyse de l’École Polytechnique (2e édition) Tome I, pp. 90–99, Gauthier-Villars, Paris, 1893. Locus classicus of the Jordan curve theorem cited in § 4 (polygon separation) and the 1902…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Cours d’analyse de l’École Polytechnique (2e édition)",
+      "facets": {
+        "author": "Camille Jordan",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "jordan_1893"
+      },
+      "labels": [
+        "cite-jordan-1893"
+      ]
+    },
+    "bibliography/kant-1781": {
+      "id": "bibliography/kant-1781",
+      "docname": "bibliography/kant-1781",
+      "type": "reference",
+      "title": "Kritik der reinen Vernunft (Critique of Pure Reason)",
+      "url": "https://geometor.github.io/hilbert/bibliography/kant-1781.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Immanuel Kant — Kritik der reinen Vernunft (Critique of Pure Reason) Transcendental Dialectic, A 702 / B 730, Johann Friedrich Hartknoch, Riga, 1781 / 1787. Source of Hilbert’s epigraph: ‘So fängt denn alle…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Kritik der reinen Vernunft (Critique of Pure Reason)",
+      "facets": {
+        "author": "Immanuel Kant",
+        "year": "1781",
+        "year_sort": 1781,
+        "year_display": "1781",
+        "edition_year": "1787"
+      },
+      "bib": {
+        "citation_key": "kant_1781"
+      },
+      "labels": [
+        "cite-kant-1781"
+      ]
+    },
+    "bibliography/killing-1893": {
+      "id": "bibliography/killing-1893",
+      "docname": "bibliography/killing-1893",
+      "type": "reference",
+      "title": "Einführung in die Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/killing-1893.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Wilhelm Killing — Einführung in die Grundlagen der Geometrie Bd. I (1893), Bd. II (1898), Ferdinand Schöningh, Paderborn, 1893–1898. Comprehensive treatise on space forms and non-Archimedean/group-theoretic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Einführung in die Grundlagen der Geometrie",
+      "facets": {
+        "author": "Wilhelm Killing",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893",
+        "edition_year": "1898"
+      },
+      "bib": {
+        "citation_key": "killing_1893"
+      },
+      "labels": [
         "cite-killing-1893"
+      ]
+    },
+    "bibliography/lie-1893": {
+      "id": "bibliography/lie-1893",
+      "docname": "bibliography/lie-1893",
+      "type": "reference",
+      "title": "Theorie der Transformationsgruppen, Dritter und letzter Abschnitt",
+      "url": "https://geometor.github.io/hilbert/bibliography/lie-1893.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Sophus Lie (bearbeitet von Friedrich Engel) — Theorie der Transformationsgruppen, Dritter und letzter Abschnitt Abtheilung V: Untersuchungen über die Grundlagen der Geometrie, pp. 393–543, B. G. Teubner…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Theorie der Transformationsgruppen, Dritter und letzter Abschnitt",
+      "facets": {
+        "author": "Sophus Lie (bearbeitet von Friedrich Engel)",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893"
+      },
+      "bib": {
+        "citation_key": "lie_1893"
+      },
+      "labels": [
+        "cite-lie-1893"
+      ]
+    },
+    "bibliography/moore-1902": {
+      "id": "bibliography/moore-1902",
+      "docname": "bibliography/moore-1902",
+      "type": "reference",
+      "title": "On the Projective Axioms of Geometry",
+      "url": "https://geometor.github.io/hilbert/bibliography/moore-1902.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Eliakim Hastings Moore — On the Projective Axioms of Geometry Transactions of the American Mathematical Society, Vol. 3, No. 1, pp. 142–158, American Mathematical Society, 1902. Proved that Hilbert’s 1899 linear…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "On the Projective Axioms of Geometry",
+      "facets": {
+        "author": "Eliakim Hastings Moore",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "moore_1902"
+      },
+      "labels": [
+        "cite-moore-1902"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection)",
+      "url": "https://geometor.github.io/hilbert/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Pappus of Alexandria — Synagoge (Mathematical Collection) Book VII, Propositions 138–139 (ed. F. Hultsch, Vol. II, 1877, pp. 882–886), Weidmann, Berlin (GEOMETOR pappus), c. 340 CE. Original Greek locus of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1877"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/pasch-1882": {
+      "id": "bibliography/pasch-1882",
+      "docname": "bibliography/pasch-1882",
+      "type": "reference",
+      "title": "Vorlesungen über neuere Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/pasch-1882.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Moritz Pasch — Vorlesungen über neuere Geometrie §§ 1–4, pp. 1–35, B. G. Teubner, Leipzig, 1882. First rigorous axiomatization of linear and planar order; source of Hilbert’s Axiom II 5 (‘Pasch’s Axiom’) in § 3.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Vorlesungen über neuere Geometrie",
+      "facets": {
+        "author": "Moritz Pasch",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "pasch_1882"
+      },
+      "labels": [
+        "cite-pasch-1882"
+      ]
+    },
+    "bibliography/peano-1891": {
+      "id": "bibliography/peano-1891",
+      "docname": "bibliography/peano-1891",
+      "type": "reference",
+      "title": "Die Grundzüge des geometrischen Calculs (trans. A. Schepp) & I principii di geometria logicamente esposti",
+      "url": "https://geometor.github.io/hilbert/bibliography/peano-1891.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Giuseppe Peano — Die Grundzüge des geometrischen Calculs (trans. A. Schepp) & I principii di geometria logicamente esposti Turin (1889) / Leipzig (1891), Fratelli Bocca / B. G. Teubner, 1889–1891. Symbolic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Die Grundzüge des geometrischen Calculs (trans. A. Schepp) & I principii di geometria logicamente esposti",
+      "facets": {
+        "author": "Giuseppe Peano",
+        "year": "1889",
+        "year_sort": 1889,
+        "year_display": "1889",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "peano_1891"
+      },
+      "labels": [
+        "cite-peano-1891"
+      ]
+    },
+    "bibliography/poincare-1902": {
+      "id": "bibliography/poincare-1902",
+      "docname": "bibliography/poincare-1902",
+      "type": "reference",
+      "title": "Les fondements de la géométrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/poincare-1902.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Henri Poincaré — Les fondements de la géométrie Bulletin des sciences mathématiques (2), Tome 26, pp. 249–272, Gauthier-Villars, Paris, 1902. Classic philosophical and mathematical review of Hilbert’s Grundlagen.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Les fondements de la géométrie",
+      "facets": {
+        "author": "Henri Poincaré",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "poincare_1902"
+      },
+      "labels": [
+        "cite-poincare-1902"
+      ]
+    },
+    "bibliography/russell-1903": {
+      "id": "bibliography/russell-1903",
+      "docname": "bibliography/russell-1903",
+      "type": "reference",
+      "title": "The Principles of Mathematics",
+      "url": "https://geometor.github.io/hilbert/bibliography/russell-1903.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Bertrand Russell — The Principles of Mathematics Part VI: Space, Ch. XLVI, p. 405, Cambridge University Press, 1903. Critique of Euclidean superposition quoted by Heath on Euclid I.4 alongside Hilbert’s Axiom IV 6.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "The Principles of Mathematics",
+      "facets": {
+        "author": "Bertrand Russell",
+        "year": "1903",
+        "year_sort": 1903,
+        "year_display": "1903"
+      },
+      "bib": {
+        "citation_key": "russell_1903"
+      },
+      "labels": [
+        "cite-russell-1903"
+      ]
+    },
+    "bibliography/schur-1898": {
+      "id": "bibliography/schur-1898",
+      "docname": "bibliography/schur-1898",
+      "type": "reference",
+      "title": "Über den Fundamentalsatz der projectiven Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/schur-1898.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Friedrich Schur — Über den Fundamentalsatz der projectiven Geometrie Mathematische Annalen, Bd. 51, pp. 401–409, B. G. Teubner, Leipzig, 1898. Spatial metric proof of Pascal’s/Pappus’s Theorem without…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über den Fundamentalsatz der projectiven Geometrie",
+      "facets": {
+        "author": "Friedrich Schur",
+        "year": "1898",
+        "year_sort": 1898,
+        "year_display": "1898"
+      },
+      "bib": {
+        "citation_key": "schur_1898"
+      },
+      "labels": [
+        "cite-schur-1898"
+      ]
+    },
+    "bibliography/sommer-1900": {
+      "id": "bibliography/sommer-1900",
+      "docname": "bibliography/sommer-1900",
+      "type": "reference",
+      "title": "Hilbert’s Foundations of Geometry",
+      "url": "https://geometor.github.io/hilbert/bibliography/sommer-1900.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Julius Sommer — Hilbert’s Foundations of Geometry Bulletin of the American Mathematical Society, Vol. 6, pp. 287–299, American Mathematical Society, 1900. Early Göttingen review of Hilbert’s Festschrift…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Hilbert’s Foundations of Geometry",
+      "facets": {
+        "author": "Julius Sommer",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "sommer_1900"
+      },
+      "labels": [
+        "cite-sommer-1900"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises",
+      "url": "https://geometor.github.io/hilbert/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Jakob Steiner — Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises Berlin, Ferdinand Dümmler, 1833. Poncelet–Steiner fixed-circle theorem generalized and refined by…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
+      ]
+    },
+    "bibliography/stolz-1894": {
+      "id": "bibliography/stolz-1894",
+      "docname": "bibliography/stolz-1894",
+      "type": "reference",
+      "title": "Die ebenen Vielecke und die Winkel mit Einschluss der Berührungswinkel als Systeme von absoluten Grössen",
+      "url": "https://geometor.github.io/hilbert/bibliography/stolz-1894.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Otto Stolz — Die ebenen Vielecke und die Winkel mit Einschluss der Berührungswinkel als Systeme von absoluten Grössen Monatshefte für Mathematik und Physik, Jahrg. 5, pp. 233–240, Wien, 1894. Cited by Hilbert in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Die ebenen Vielecke und die Winkel mit Einschluss der Berührungswinkel als Systeme von absoluten Grössen",
+      "facets": {
+        "author": "Otto Stolz",
+        "year": "1894",
+        "year_sort": 1894,
+        "year_display": "1894"
+      },
+      "bib": {
+        "citation_key": "stolz_1894"
+      },
+      "labels": [
+        "cite-stolz-1894"
+      ]
+    },
+    "bibliography/veronese-1894": {
+      "id": "bibliography/veronese-1894",
+      "docname": "bibliography/veronese-1894",
+      "type": "reference",
+      "title": "Grundzüge der Geometrie von mehreren Dimensionen und mehreren Arten gradliniger Einheiten in elementarer Form entwickelt",
+      "url": "https://geometor.github.io/hilbert/bibliography/veronese-1894.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Giuseppe Veronese — Grundzüge der Geometrie von mehreren Dimensionen und mehreren Arten gradliniger Einheiten in elementarer Form entwickelt (trans. A. Schepp) Leipzig (Italian original: Fondamenti di geometria…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Grundzüge der Geometrie von mehreren Dimensionen und mehreren Arten gradliniger Einheiten in elementarer Form entwickelt",
+      "facets": {
+        "author": "Giuseppe Veronese",
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891",
+        "edition_year": "1894"
+      },
+      "bib": {
+        "citation_key": "veronese_1894"
+      },
+      "labels": [
+        "cite-veronese-1894"
+      ]
+    },
+    "bibliography/wiener-1891": {
+      "id": "bibliography/wiener-1891",
+      "docname": "bibliography/wiener-1891",
+      "type": "reference",
+      "title": "Über Grundlagen und Aufbau der Geometrie / Weiteres über Grundlagen und Aufbau der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/wiener-1891.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Hermann Wiener — Über Grundlagen und Aufbau der Geometrie / Weiteres über Grundlagen und Aufbau der Geometrie Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 1 (1891), pp. 45–48; Bd. 3 (1893), pp.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Über Grundlagen und Aufbau der Geometrie / Weiteres über Grundlagen und Aufbau der Geometrie",
+      "facets": {
+        "author": "Hermann Wiener",
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "wiener_1891"
+      },
+      "labels": [
+        "cite-wiener-1891"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/hilbert/concordance.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following hilbert.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "hilbert-concordance",
+        "cite-hoenen-1954"
       ]
     },
     "grundlagen/chapter_01/index": {
@@ -5246,40 +6016,41 @@
     "about-index": "about/index",
     "about-hilbert": "about/index",
     "hilbert-about": "about/index",
-    "bibliography": "grundlagen/bibliography",
-    "cite-de-zolt-1881": "grundlagen/bibliography",
-    "cite-aristotle-anal-post": "grundlagen/bibliography",
-    "cite-russell-1903": "grundlagen/bibliography",
-    "cite-jordan-1893": "grundlagen/bibliography",
-    "cite-hilbert-1899": "grundlagen/bibliography",
-    "cite-hilbert-1900-french": "grundlagen/bibliography",
-    "cite-hilbert-1900-zahlbegriff": "grundlagen/bibliography",
-    "cite-hilbert-1902-lie": "grundlagen/bibliography",
-    "cite-hilbert-1930": "grundlagen/bibliography",
-    "cite-hilbert-1902-en": "grundlagen/bibliography",
-    "cite-moore-1902": "grundlagen/bibliography",
-    "cite-euclid-elements": "grundlagen/bibliography",
-    "cite-schur-1898": "grundlagen/bibliography",
-    "cite-peano-1891": "grundlagen/bibliography",
-    "cite-veronese-1894": "grundlagen/bibliography",
-    "cite-hardy-1929": "grundlagen/bibliography",
-    "cite-frege-1903": "grundlagen/bibliography",
-    "cite-freudenthal-1957": "grundlagen/bibliography",
-    "cite-poincare-1902": "grundlagen/bibliography",
-    "cite-helmholtz-1868": "grundlagen/bibliography",
-    "cite-wiener-1891": "grundlagen/bibliography",
-    "cite-kant-1781": "grundlagen/bibliography",
-    "cite-steiner-1833": "grundlagen/bibliography",
-    "cite-sommer-1900": "grundlagen/bibliography",
-    "cite-dehn-1900": "grundlagen/bibliography",
-    "cite-dehn-1900-legendre": "grundlagen/bibliography",
-    "cite-pasch-1882": "grundlagen/bibliography",
-    "cite-stolz-1894": "grundlagen/bibliography",
-    "cite-pappus-synagoge": "grundlagen/bibliography",
-    "cite-hoenen-1954": "grundlagen/bibliography",
-    "cite-heath-1908": "grundlagen/bibliography",
-    "cite-lie-1893": "grundlagen/bibliography",
-    "cite-killing-1893": "grundlagen/bibliography",
+    "cite-aristotle-anal-post": "bibliography/aristotle-anal-post",
+    "cite-de-zolt-1881": "bibliography/de-zolt-1881",
+    "cite-dehn-1900": "bibliography/dehn-1900",
+    "cite-dehn-1900-legendre": "bibliography/dehn-1900-legendre",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-frege-1903": "bibliography/frege-1903",
+    "cite-freudenthal-1957": "bibliography/freudenthal-1957",
+    "cite-hardy-1929": "bibliography/hardy-1929",
+    "cite-heath-1908": "bibliography/heath-1908",
+    "cite-helmholtz-1868": "bibliography/helmholtz-1868",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "cite-hilbert-1900-french": "bibliography/hilbert-1900-french",
+    "cite-hilbert-1900-zahlbegriff": "bibliography/hilbert-1900-zahlbegriff",
+    "cite-hilbert-1902-en": "bibliography/hilbert-1902-en",
+    "cite-hilbert-1902-lie": "bibliography/hilbert-1902-lie",
+    "cite-hilbert-1930": "bibliography/hilbert-1930",
+    "bibliography": "bibliography/index",
+    "cite-jordan-1893": "bibliography/jordan-1893",
+    "cite-kant-1781": "bibliography/kant-1781",
+    "cite-killing-1893": "bibliography/killing-1893",
+    "cite-lie-1893": "bibliography/lie-1893",
+    "cite-moore-1902": "bibliography/moore-1902",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-pasch-1882": "bibliography/pasch-1882",
+    "cite-peano-1891": "bibliography/peano-1891",
+    "cite-poincare-1902": "bibliography/poincare-1902",
+    "cite-russell-1903": "bibliography/russell-1903",
+    "cite-schur-1898": "bibliography/schur-1898",
+    "cite-sommer-1900": "bibliography/sommer-1900",
+    "cite-steiner-1833": "bibliography/steiner-1833",
+    "cite-stolz-1894": "bibliography/stolz-1894",
+    "cite-veronese-1894": "bibliography/veronese-1894",
+    "cite-wiener-1891": "bibliography/wiener-1891",
+    "hilbert-concordance": "concordance",
+    "cite-hoenen-1954": "concordance",
     "grundlagen-chapter-1": "grundlagen/chapter_01/index",
     "grundlagen-chapter-1-en": "grundlagen/chapter_01/index",
     "grundlagen-chapter-1-de": "grundlagen/chapter_01/index",
