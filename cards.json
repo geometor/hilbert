@@ -2744,9 +2744,12 @@
       "title": "Foundations of Geometry",
       "url": "https://geometor.github.io/hilbert/grundlagen/",
       "subtitle": "Grundlagen der Geometrie — David Hilbert (1899 / 1902)",
-      "description": "David Hilbert’s epoch-making axiomatic foundation of geometry, establishing the independence, consistency, and completeness of geometric axioms.",
+      "kicker": "Primary Edition · 1899 / 1902 · 7 Chapters · §§ 1–39 · 4 Tracks",
+      "hero_kicker": "Primary Edition · 1899 / 1902 · 7 Chapters · §§ 1–39 · 4 Tracks",
+      "description": "The complete Göttingen Festschrift and 1902 Open Court edition across 11 calibrated vector figures.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/_static/figures/fig_betweenness_pasch.svg",
       "image_alt": "Foundations of Geometry",
       "facets": {
         "author": "David Hilbert",

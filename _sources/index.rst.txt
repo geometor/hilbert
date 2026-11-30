@@ -19,26 +19,9 @@ David Hilbert
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_betweenness_pasch.svg
-         :alt: Axiom of Betweenness and Pasch's Theorem in Hilbert's Grundlagen der Geometrie
-         :target: grundlagen/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 1899 / 1902 · 7 Chapters · §§ 1–39 · 4 Tracks
-
-      **Foundations of Geometry (Grundlagen der Geometrie)** — The complete Göttingen *Festschrift* and 1902 Open Court edition across **11 calibrated vector figures** and **44 theorems**: incidence, order, congruence, parallels, continuity, the calculus of segments (*Streckenrechnung*), Desargues's and Pascal's theorems, and geometric constructions over countable Pythagorean fields.
-
-      .. container:: home-actions
-
-         * :doc:`Open Foundations of Geometry → <grundlagen/index>`
-         * :doc:`Introduction → <grundlagen/introduction/index>`
-         * :doc:`Ch. I: Five Groups of Axioms → <grundlagen/chapter_01/index>`
-         * :doc:`Ch. V: Desargues's Theorem → <grundlagen/chapter_05/index>`
+.. card:: grundlagen/index
+   :layout: hero
+   :highlights: Introduction <grundlagen/introduction/index>, Ch. I: Five Groups of Axioms <grundlagen/chapter_01/index>, Ch. V: Desargues's Theorem <grundlagen/chapter_05/index>
 
 Key Features
 ------------
