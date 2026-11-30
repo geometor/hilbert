@@ -11,6 +11,9 @@
 :year: 1899
 :tracks: English: index | German: title-de
 :excerpt: David Hilbert's epoch-making axiomatic foundation of geometry, establishing the independence, consistency, and completeness of geometric axioms.
+:kicker: Primary Edition · 1899 / 1902 · 7 Chapters · §§ 1–39 · 4 Tracks
+:description: The complete Göttingen Festschrift and 1902 Open Court edition across 11 calibrated vector figures.
+:card_image: _static/figures/fig_betweenness_pasch.svg
 
 .. _grundlagen-index:
 
