@@ -831,20 +831,45 @@
         "cite-wiener-1891"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hoenen-1954": {
+      "id": "concordance/hoenen-1954",
+      "docname": "concordance/hoenen-1954",
+      "type": "reference",
+      "title": "Hoenen 1954",
+      "url": "https://geometor.github.io/hilbert/concordance/hoenen-1954.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Petrus Hubertus Jacobus Hoenen, S.J. (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Petrus Hubertus Jacobus Hoenen, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis Analecta Gregoriana…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Hoenen 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/hilbert/concordance.html",
+      "url": "https://geometor.github.io/hilbert/concordance/",
       "kicker": "GEOMETOR • hilbert",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following hilbert.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "hilbert-concordance",
-        "cite-hoenen-1954"
+        "hilbert-concordance"
       ]
     },
     "grundlagen/chapter_01/index": {
@@ -5951,6 +5976,9 @@
           "German"
         ]
       },
+      "bib": {
+        "citation_key": "hilbert_1899_ia"
+      },
       "labels": [
         "source-hilbert-1899-ia"
       ]
@@ -5990,6 +6018,9 @@
         "languages": [
           "English"
         ]
+      },
+      "bib": {
+        "citation_key": "townsend_1902_pg17384"
       },
       "labels": [
         "source-townsend-1902-pg17384"
@@ -6049,8 +6080,8 @@
     "cite-stolz-1894": "bibliography/stolz-1894",
     "cite-veronese-1894": "bibliography/veronese-1894",
     "cite-wiener-1891": "bibliography/wiener-1891",
-    "hilbert-concordance": "concordance",
-    "cite-hoenen-1954": "concordance",
+    "cite-hoenen-1954": "concordance/hoenen-1954",
+    "hilbert-concordance": "concordance/index",
     "grundlagen-chapter-1": "grundlagen/chapter_01/index",
     "grundlagen-chapter-1-en": "grundlagen/chapter_01/index",
     "grundlagen-chapter-1-de": "grundlagen/chapter_01/index",
