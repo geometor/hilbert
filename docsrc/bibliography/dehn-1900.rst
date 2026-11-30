@@ -1,0 +1,20 @@
+:type: reference
+:author: Max Dehn
+:year: 1900
+:edition_year: 1902
+:citation_key: dehn_1900
+:description: Max Dehn — Über raumgleiche Polyeder Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 345–354 (and Math. Annalen, Bd. 55, 1901, pp. 465–478), Vandenhoeck &…
+
+.. _cite-dehn-1900:
+
+Über raumgleiche Polyeder
+=========================
+
+**Max Dehn** — *Über raumgleiche Polyeder*
+   Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 345–354 (and Math. Annalen, Bd. 55, 1901, pp. 465–478), Vandenhoeck & Ruprecht / B. G. Teubner, 1900.
+
+   Solves Hilbert's Third Problem, proving that tetrahedra of equal base and altitude need not be equidecomposable or equicomplementable—cited by Hilbert in the 1900/1902 Conclusion.
+
+.. citation-formats::
+
+.. backlinks::

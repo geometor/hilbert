@@ -1,0 +1,20 @@
+:type: reference
+:author: Immanuel Kant
+:year: 1781
+:edition_year: 1787
+:citation_key: kant_1781
+:description: Immanuel Kant — Kritik der reinen Vernunft (Critique of Pure Reason) Transcendental Dialectic, A 702 / B 730, Johann Friedrich Hartknoch, Riga, 1781 / 1787. Source of Hilbert's epigraph: 'So fängt denn alle…
+
+.. _cite-kant-1781:
+
+Kritik der reinen Vernunft (Critique of Pure Reason)
+====================================================
+
+**Immanuel Kant** — *Kritik der reinen Vernunft (Critique of Pure Reason)*
+   Transcendental Dialectic, A 702 / B 730, Johann Friedrich Hartknoch, Riga, 1781 / 1787.
+
+   Source of Hilbert's epigraph: 'So fängt denn alle menschliche Erkenntniss mit Anschauungen an, geht von da zu Begriffen und endigt mit Ideen.'
+
+.. citation-formats::
+
+.. backlinks::

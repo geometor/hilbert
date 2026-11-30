@@ -56,7 +56,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Master Concordance <grundlagen/concordance>` — Euclid–Hoenen–Hilbert–Pappus cross-corpus and 1899/1930 numbering map
-      * :doc:`People <grundlagen/people/index>` & :doc:`Bibliography <grundlagen/bibliography>` — Geometers, algebraists, and foundational editions
+      * :doc:`People <grundlagen/people/index>` & :doc:`Bibliography </bibliography/index>` — Geometers, algebraists, and foundational editions
       * :doc:`Glossary <grundlagen/glossary>` — German, English, Greek, and Latin metamathematical lexicon
 
    .. container:: home-col
@@ -73,8 +73,9 @@ Reference & Project
 
    grundlagen/index
    grundlagen/people/index
-   grundlagen/bibliography
+   bibliography/index
    about/index
    usage/index
    log/index
    modules/index
+   concordance
