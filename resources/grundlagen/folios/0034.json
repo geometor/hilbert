@@ -1,0 +1,25 @@
+{
+  "folio": "0034",
+  "printed_page": "28",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 16",
+      "caption": "Fig. 16",
+      "file": "0034.g1.png",
+      "png_file": "0034.g1.png",
+      "svg_file": "0034.g1.svg",
+      "bbox": [
+        286,
+        1651,
+        810,
+        533
+      ],
+      "white_point": 225,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

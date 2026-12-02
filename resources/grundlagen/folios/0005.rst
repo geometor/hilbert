@@ -1,0 +1,31 @@
+:folio: 0005
+:page: Title
+:unit: title-de
+:title: Grundlagen der Geometrie (Titelblatt)
+:language: de
+
+FESTSCHRIFT
+ZUR FEIER DER ENTHÜLLUNG DES GAUSS-WEBER-DENKMALS IN GÖTTINGEN.
+HERAUSGEGEBEN VON DEM FEST-COMITEE. I. THEIL.
+
+----
+
+GRUNDLAGEN DER GEOMETRIE
+========================
+
+VON
+
+**Dr. DAVID HILBERT,**
+O. PROFESSOR AN DER UNIVERSITÄT GÖTTINGEN.
+
+----
+
+MIT 50 IN DEN TEXT GEDRUCKTEN FIGUREN.
+
+.. picture:: 0005.g1.png
+   :alt: B. G. Teubner publisher monogram (BGT)
+   :class: archival-plate
+
+LEIPZIG,
+VERLAG VON B. G. TEUBNER.
+1899.

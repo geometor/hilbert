@@ -1,0 +1,10 @@
+:folio: 0031
+:page: 25
+:unit: chapter_02/sec_12
+:language: de
+:status: verified
+
+Folio 0031 (p. 25)
+==================
+
+.. rubric:: § 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)

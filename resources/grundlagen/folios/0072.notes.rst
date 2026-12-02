@@ -1,0 +1,25 @@
+Philological Notes — Folio 0072 (Printed Page 66)
+=================================================
+
+- **Printed page**: 66
+- **Running header**: ``66  Kap. V. Der Desarguessche Satz.  § 27, 28.``
+- **Sections**:
+  - Conclusion of § 27 (completing Satz 34, including the remark that right-side equations ``xa + yb + c = 0`` do not in general define lines in non-commutative segment arithmetic).
+  - **§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem.** (heading + opening sentence).
+- **Page boundaries (split cues)**:
+  - **Start**: ``ACP und A'C'P', dass`` (continues sentence from p. 65; confirms the hatched triangles in Fig. 47 are ``ACD`` and ``C'A'O'``).
+  - **End**: ``gründete Streckenrechnung die Sätze 1—6 in § 13 erfüllt sind.`` (complete sentence; § 28 continues on p. 67).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``schliesslich``, ``lässt``, ``aufgefasst``.
+  - Pre-1901 spellings: ``addirt``, ``Multiplikation``, ``Coordinaten``, ``im Allgemeinen`` (capital ``A``), ``complexes``.
+  - Spaced emphasis (*Sperrdruck*): ``rechtsseitig`` and ``nicht`` (in ``*rechtsseitig* von den Coordinaten x, y stehen, im Allgemeinen *nicht* eine Gerade darstellt.``).
+  - Displayed formulas verified visually:
+    - ``AC parallel A'C'``
+    - ``ex = y`` und ``x' = x + c``
+    - ``ex' = y + ec.``
+    - ``ex' + ny + nec = 0``
+    - ``ax + by + c = 0``
+    - ``ex + ny + nec = 0``
+    - ``xa + yb + c = 0,``
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none.

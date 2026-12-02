@@ -1,0 +1,25 @@
+Folio 0086 Notes (p. 80)
+========================
+
+- **Printed page**: 80 (running header: ``80  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 36, 37.``).
+- **Sections**: End of § 36 (*Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers*) and start of § 37 (*Analytische Darstellung der Coordinaten konstruirbarer Punkte*).
+- **Boundary cues**:
+  - **Start**: ``durch A gehenden Geraden die Punkte`` (§ 36 ends with ``Satz 40 vollständig bewiesen.``).
+  - **End**: ``Zahlen oder Funktionen von gewissen`` (sentence continues onto folio 0087, no trailing hyphen).
+- **Heading**:
+  - ``§ 37.`` centered above bold ``Analytische Darstellung der Coordinaten konstruirbarer Punkte.``.
+- **Figure (1 calibrated vector SVG)**:
+  1. **Fig. 50.** (``0086.g1.png`` / ``0086.g1.svg``, ``bbox: [353, 949, 635, 481]``, left-aligned beside proof of *Aufgabe 4*):
+     - Construction transferring angle ``\beta`` with vertex ``A`` onto line ``l`` (``AC``) using only parallels and perpendiculars: ``BD \perp AD``, ``BC \perp AC``, and ``AE \perp CD``, yielding ``\angle CAE = \beta`` via the concyclic configuration on diameter ``AB`` (citing § 14).
+     - Exact right-angle projection construction verified at **95.9%** overlap at ``r = 4 px`` (**98.5%** at ``r = 5 px``).
+     - Note: The 1899 Teubner figure prints italic ``c`` along segment ``AB`` (echoing § 14) and two ``\beta`` angle markers (``\angle DAB`` and ``\angle CAE``); line ``l`` from the prose is not explicitly lettered in the engraving.
+     - Interactive ``data-id`` / ``data-ref`` elements:
+       - Points: ``A``, ``B``, ``C``, ``D``, ``E``
+       - Lines/rays: ``[ A D ]``, ``[ A B ]``, ``[ A C ]``
+       - Segments: ``/ A D /``, ``/ A B /`` (also labeled ``c``), ``/ A C /``, ``/ A E /``, ``/ B C /``, ``/ B D /``, ``/ C D /``, ``/ C E /``, ``/ D E /``
+       - Angles: ``< D A B )``, ``< C A E )``
+       - Polygons: ``< A B C >``, ``< A B D >``, ``< A C E >``, ``< A C D >``
+- **1899 Teubner orthography & typography**:
+  - German crossed-arc angle glyph in ``\angle BDC``, ``\angle BEC``, and ``\angle CAE = \beta``.
+  - ``In der That``, ``Dreieckes``, ``mittelst``, ``Fusspunkte`` / ``Fusspunkt``, ``Ausser``, ``giebt``, ``grosse``, ``Coordinatensystem``, ``zu Grunde`` (two words), ``Coordinaten``, ``konstruirbarer``.
+  - No footnotes on this folio.

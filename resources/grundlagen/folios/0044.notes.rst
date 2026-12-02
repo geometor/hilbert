@@ -1,0 +1,45 @@
+:folio: 0044
+:page: 38
+:chapter: III
+:section: § 17
+:title: Die Gleichungen der Geraden und Ebenen
+:worker: HV2
+
+Folio 0044 (Printed p. 38) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``38   Kap. III. Die Lehre von den Proportionen. § 17.``
+- **Section**: Continuation of ``§ 17. Die Gleichungen der Geraden und Ebenen`` (linear equation :math:`bx - ay = 0` of a line through :math:`O`, parallel line :math:`l'` with :math:`bx - ay - bc = 0`, and transition to real-number coordinates using the Archimedean axiom).
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``Satz 22`` and ``Kapitel III``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 27.`` (``0044.g1.png``, ``0044.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``in den Endpunkten der Strecken x, y ...`` (continues mid-sentence from folio ``0043``, p. 37).
+- **Page end**: ``... reelle Zahlen zuordnen und zwar auf folgende Art.`` (clean sentence end before folio ``0045``, p. 39).
+
+Figure Inventory
+----------------
+
+- **``0044.g1`` (``Fig. 27.``)** — Coordinate axes :math:`OX, OY` in plane :math:`\alpha`, line :math:`l` through :math:`O`, :math:`C(a, b)`, and :math:`P(x, y)` with coordinate projections to :math:`a, x` on :math:`OX` and :math:`b, y` on :math:`OY`, and parallel line :math:`l'` cutting off :math:`c` on the :math:`x`-axis.
+  - Printed labels: ``X``, ``Y``, ``O``, ``a``, ``x``, ``c``, ``b``, ``y``, ``C``, ``P``, ``l``, ``l'``, caption ``Fig. 27.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory (clean alphanumeric ``l1`` for ``l'``):
+    - Points: ``O``, ``a``, ``x``, ``c``, ``b``, ``y``, ``C``, ``P``
+    - Axes & lines: ``OX``, ``OY``, ``l``, ``l1``
+    - Coordinate projections: ``/ C a /``, ``/ C b /``, ``/ P x /``, ``/ P y /``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``heissen``, ``Coordinaten`` (italicized on first defining occurrence, then roman), ``x-Axe`` (``x``), ``schliessen``, ``Coefficienten``.
+- **Displayed equations**:
+  - ``a : b = x : y``
+  - ``bx - ay = 0``
+  - ``bx - ay - bc = 0.``
+- **Inline symbols**: plane :math:`\alpha`, origin :math:`O`, points :math:`P, C`, coordinates :math:`x, y`, :math:`a, b`, parallel lines :math:`l, l'`, shift :math:`x - c`.

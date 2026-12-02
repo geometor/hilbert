@@ -1,222 +1,206 @@
 {
-  "Einleitung": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L90",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L319",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L90"
-  },
-  "Introduction": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L90",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L319",
-    "default": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L319"
-  },
-  "§ 1": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L123",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L346",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L123"
-  },
-  "§ 2": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L160",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L380",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L160"
-  },
-  "§ 3": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L226",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L460",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L226"
-  },
-  "§ 4": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L300",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L539",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L300"
-  },
-  "§ 5": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L436",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L682",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L436"
-  },
-  "§ 6": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L472",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L724",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L472"
-  },
-  "§ 7": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L602",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L878",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L602"
-  },
-  "§ 8": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L944",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1249",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L944"
-  },
-  "§ 9": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L983",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1323",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L983"
-  },
-  "§ 10": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1118",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1437",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1118"
-  },
-  "§ 11": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1184",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1512",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1184"
-  },
-  "§ 12": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1285",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1607",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1285"
-  },
-  "§ 13": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1379",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1699",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1379"
-  },
-  "§ 14": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1499",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L1833",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1499"
-  },
-  "§ 15": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1773",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2113",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1773"
-  },
-  "§ 16": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1944",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2272",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1944"
-  },
-  "§ 17": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2061",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2403",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2061"
-  },
-  "§ 18": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2203",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2540",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2203"
-  },
-  "§ 19": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2282",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2649",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2282"
-  },
-  "§ 20": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2375",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2766",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2375"
-  },
-  "§ 21": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2537",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L2951",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2537"
-  },
-  "§ 22": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2685",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3100",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2685"
-  },
-  "§ 23": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2783",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3211",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2783"
-  },
-  "§ 24": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2955",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3391",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2955"
-  },
-  "§ 25": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3034",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3480",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3034"
-  },
-  "§ 26": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3116",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3546",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3116"
-  },
-  "§ 27": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3352",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3796",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3352"
-  },
-  "§ 28": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3500",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L3969",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3500"
-  },
-  "§ 29": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3552",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4023",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3552"
-  },
-  "§ 30": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3692",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4157",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3692"
-  },
-  "§ 31": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3743",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4207",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3743"
-  },
-  "§ 32": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3784",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4256",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3784"
-  },
-  "§ 33": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3875",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4355",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3875"
-  },
-  "§ 34": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3996",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4486",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L3996"
-  },
-  "§ 35": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4040",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4530",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4040"
-  },
-  "§ 36": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4117",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4608",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4117"
-  },
-  "§ 37": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4245",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4749",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4245"
-  },
-  "§ 38": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4340",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L4848",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4340"
-  },
-  "§ 39": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4536",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5025",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4536"
-  },
-  "Schlusswort": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4709",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5201",
-    "default": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4709"
-  },
-  "Conclusion": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4709",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5201",
-    "default": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5201"
-  },
-  "Appendix": {
-    "de": "resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L4709",
-    "en": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5447",
-    "default": "resources/grundlagen/sources/gutenberg_17384_townsend_1902.tex#L5447"
-  }
+  "0001": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0001.png",
+  "grundlagen:0001": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0001.png",
+  "0002": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0002.png",
+  "grundlagen:0002": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0002.png",
+  "0003": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0003.png",
+  "grundlagen:0003": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0003.png",
+  "0004": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0004.png",
+  "grundlagen:0004": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0004.png",
+  "0005": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0005.png",
+  "grundlagen:0005": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0005.png",
+  "0006": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0006.png",
+  "grundlagen:0006": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0006.png",
+  "0007": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0007.png",
+  "grundlagen:0007": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0007.png",
+  "0008": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0008.png",
+  "grundlagen:0008": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0008.png",
+  "0009": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0009.png",
+  "grundlagen:0009": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0009.png",
+  "0010": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.png",
+  "grundlagen:0010": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.png",
+  "0011": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0011.png",
+  "grundlagen:0011": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0011.png",
+  "0012": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0012.png",
+  "grundlagen:0012": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0012.png",
+  "0013": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0013.png",
+  "grundlagen:0013": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0013.png",
+  "0014": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0014.png",
+  "grundlagen:0014": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0014.png",
+  "0015": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0015.png",
+  "grundlagen:0015": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0015.png",
+  "0016": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.png",
+  "grundlagen:0016": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.png",
+  "0017": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0017.png",
+  "grundlagen:0017": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0017.png",
+  "0018": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0018.png",
+  "grundlagen:0018": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0018.png",
+  "0019": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0019.png",
+  "grundlagen:0019": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0019.png",
+  "0020": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0020.png",
+  "grundlagen:0020": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0020.png",
+  "0021": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0021.png",
+  "grundlagen:0021": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0021.png",
+  "0022": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0022.png",
+  "grundlagen:0022": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0022.png",
+  "0023": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0023.png",
+  "grundlagen:0023": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0023.png",
+  "0024": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0024.png",
+  "grundlagen:0024": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0024.png",
+  "0025": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0025.png",
+  "grundlagen:0025": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0025.png",
+  "0026": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0026.png",
+  "grundlagen:0026": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0026.png",
+  "0027": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0027.png",
+  "grundlagen:0027": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0027.png",
+  "0028": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0028.png",
+  "grundlagen:0028": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0028.png",
+  "0029": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.png",
+  "grundlagen:0029": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.png",
+  "0030": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.png",
+  "grundlagen:0030": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.png",
+  "0031": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.png",
+  "grundlagen:0031": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.png",
+  "0032": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.png",
+  "grundlagen:0032": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.png",
+  "0033": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0033.png",
+  "grundlagen:0033": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0033.png",
+  "0034": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0034.png",
+  "grundlagen:0034": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0034.png",
+  "0035": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0035.png",
+  "grundlagen:0035": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0035.png",
+  "0036": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0036.png",
+  "grundlagen:0036": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0036.png",
+  "0037": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0037.png",
+  "grundlagen:0037": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0037.png",
+  "0038": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.png",
+  "grundlagen:0038": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.png",
+  "0039": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.png",
+  "grundlagen:0039": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.png",
+  "0040": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.png",
+  "grundlagen:0040": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.png",
+  "0041": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.png",
+  "grundlagen:0041": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.png",
+  "0042": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0042.png",
+  "grundlagen:0042": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0042.png",
+  "0043": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0043.png",
+  "grundlagen:0043": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0043.png",
+  "0044": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0044.png",
+  "grundlagen:0044": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0044.png",
+  "0045": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0045.png",
+  "grundlagen:0045": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0045.png",
+  "0046": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0046.png",
+  "grundlagen:0046": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0046.png",
+  "0047": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0047.png",
+  "grundlagen:0047": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0047.png",
+  "0048": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0048.png",
+  "grundlagen:0048": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0048.png",
+  "0049": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.png",
+  "grundlagen:0049": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.png",
+  "0050": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.png",
+  "grundlagen:0050": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.png",
+  "0051": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.png",
+  "grundlagen:0051": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.png",
+  "0052": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.png",
+  "grundlagen:0052": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.png",
+  "0053": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0053.png",
+  "grundlagen:0053": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0053.png",
+  "0054": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0054.png",
+  "grundlagen:0054": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0054.png",
+  "0055": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0055.png",
+  "grundlagen:0055": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0055.png",
+  "0056": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0056.png",
+  "grundlagen:0056": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0056.png",
+  "0057": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.png",
+  "grundlagen:0057": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.png",
+  "0058": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.png",
+  "grundlagen:0058": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.png",
+  "0059": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.png",
+  "grundlagen:0059": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.png",
+  "0060": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.png",
+  "grundlagen:0060": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.png",
+  "0061": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.png",
+  "grundlagen:0061": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.png",
+  "0062": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0062.png",
+  "grundlagen:0062": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0062.png",
+  "0063": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0063.png",
+  "grundlagen:0063": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0063.png",
+  "0064": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0064.png",
+  "grundlagen:0064": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0064.png",
+  "0065": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0065.png",
+  "grundlagen:0065": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0065.png",
+  "0066": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0066.png",
+  "grundlagen:0066": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0066.png",
+  "0067": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0067.png",
+  "grundlagen:0067": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0067.png",
+  "0068": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0068.png",
+  "grundlagen:0068": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0068.png",
+  "0069": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0069.png",
+  "grundlagen:0069": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0069.png",
+  "0070": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0070.png",
+  "grundlagen:0070": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0070.png",
+  "0071": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0071.png",
+  "grundlagen:0071": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0071.png",
+  "0072": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.png",
+  "grundlagen:0072": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.png",
+  "0073": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.png",
+  "grundlagen:0073": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.png",
+  "0074": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.png",
+  "grundlagen:0074": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.png",
+  "0075": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.png",
+  "grundlagen:0075": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.png",
+  "0076": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.png",
+  "grundlagen:0076": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.png",
+  "0077": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0077.png",
+  "grundlagen:0077": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0077.png",
+  "0078": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0078.png",
+  "grundlagen:0078": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0078.png",
+  "0079": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0079.png",
+  "grundlagen:0079": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0079.png",
+  "0080": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0080.png",
+  "grundlagen:0080": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0080.png",
+  "0081": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0081.png",
+  "grundlagen:0081": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0081.png",
+  "0082": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0082.png",
+  "grundlagen:0082": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0082.png",
+  "0083": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0083.png",
+  "grundlagen:0083": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0083.png",
+  "0084": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.png",
+  "grundlagen:0084": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.png",
+  "0085": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.png",
+  "grundlagen:0085": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.png",
+  "0086": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.png",
+  "grundlagen:0086": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.png",
+  "0087": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.png",
+  "grundlagen:0087": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.png",
+  "0088": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.png",
+  "grundlagen:0088": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.png",
+  "0089": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0089.png",
+  "grundlagen:0089": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0089.png",
+  "0090": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0090.png",
+  "grundlagen:0090": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0090.png",
+  "0091": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.png",
+  "grundlagen:0091": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.png",
+  "0092": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0092.png",
+  "grundlagen:0092": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0092.png",
+  "0093": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0093.png",
+  "grundlagen:0093": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0093.png",
+  "0094": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0094.png",
+  "grundlagen:0094": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0094.png",
+  "0095": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0095.png",
+  "grundlagen:0095": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0095.png",
+  "0096": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0096.png",
+  "grundlagen:0096": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0096.png",
+  "0097": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0097.png",
+  "grundlagen:0097": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0097.png",
+  "0098": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0098.png",
+  "grundlagen:0098": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0098.png",
+  "0099": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0099.png",
+  "grundlagen:0099": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0099.png",
+  "0100": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0100.png",
+  "grundlagen:0100": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0100.png",
+  "0101": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0101.png",
+  "grundlagen:0101": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0101.png",
+  "0102": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0102.png",
+  "grundlagen:0102": "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0102.png"
 }

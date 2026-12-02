@@ -1,0 +1,14 @@
+:folio: 0030
+:page: 24
+:unit: chapter_02/sec_12
+:language: de
+:status: verified
+
+Folio 0030 (p. 24)
+==================
+
+.. rubric:: § 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
+
+.. picture:: 0030.g1.svg
+   :alt: Fig. 15 — Fig. 15
+   :caption: **Fig. 15.** Fig. 15

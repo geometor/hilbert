@@ -1,0 +1,21 @@
+Philological Notes — Folio 0064 (Printed Page 58)
+=================================================
+
+- **Printed page**: 58
+- **Running header**: ``58  Kap. V. Der Desarguessche Satz.  § 25.``
+- **Sections**: Continuation and conclusion of § 25 (proofs of the commutative and associative laws of addition using Desargues's Theorem).
+- **Page boundaries (split cues)**:
+  - **Start**: ``Wir bezeichnen den Schnittpunkt von AB'' und A'A'' mit F und den`` (continues § 25 from p. 57).
+  - **End**: ``der Figur 41 genau übereinstimmt.`` (completes § 25 cleanly at bottom of page).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``schliessen``, ``dass``, ``muss``.
+  - Pre-1901 spellings: ``Mittelst``, ``Desarguesschen``, ``In Folge`` (two words), ``associativen``, ``commutativen``, ``schraffirte``, ``Figur 42``, ``Figur 41``.
+  - Spaced emphasis (*Sperrdruck*): ``associativen`` (in ``des *associativen* Gesetzes``).
+  - Displayed equation: ``a + (b + c) = (a + b) + c``.
+  - Legend equations printed directly above captions: ``a + b = b + a`` (above ``Fig. 41.``) and ``a + (b + c) = (a + b) + c`` (above ``Fig. 42.``).
+  - Footnotes: none. Euclid citations: none.
+- **Figures (2)**:
+  1. ``Fig. 41.`` (``0064.g1.png`` / ``0064.g1.svg``, ``bbox = [342, 296, 594, 456]``) — Desarguesian proof of commutativity :math:`a + b = b + a`: triangles :math:`AA'F` and :math:`BB'D` with parallel sides yield collinearity of :math:`O, F, D` (dashed diagonal) and thence :math:`B''A'' \parallel AA'`.
+     - ``data-id`` elements: axes ``[ O A ]``, ``[ O A1 ]``, dashed diagonal ``[ O D ]``; points ``O``, ``A``, ``B``, ``C``, ``A1``, ``B1``, ``C1``, ``F``, ``A2`` (A″), ``B2`` (B″), ``D``; segments ``/ A A1 /``, ``/ B B1 /``, ``/ C C1 /``, ``/ A1 A2 /``, ``/ B1 B2 /``, ``/ A B2 /``, ``/ B A2 /``, ``/ B2 D /``, ``/ A2 D /``, ``/ B2 A2 /``; triangles ``< A A1 F >``, ``< B B1 D >``, ``< O A A1 >``, ``< D B2 A2 >``.
+  2. ``Fig. 42.`` (``0064.g2.png`` / ``0064.g2.svg``, ``bbox = [606, 1502, 770, 474]``) — proof of associativity :math:`a + (b + c) = (a + b) + c`: the diagonally hatched upper triangle (``T_hatch``, shifted along the slanted axis by :math:`b`) is an exact copy of Fig. 41 for :math:`a` and :math:`c`, showing :math:`A''B''` parallel to the unit line.
+     - ``data-id`` elements: hatched region ``T_hatch``; points ``O``, ``a``, ``c``, ``ab``, ``bc``, ``b``, ``Qab``, ``Qbc``, ``Qabc``, ``A2`` (A″), ``B2`` (B″); segments ``/ A2 B2 /``, ``/ Pabc Qabc /``, ``/ Pab Qab /``, ``/ Pbc Qbc /``, ``h_b``, ``h_ab``, ``h_bc``, ``/ Pa B2 /``, ``/ Pc D2 /``.

@@ -1,0 +1,21 @@
+Philological Notes — Folio 0062 (Printed Page 56)
+=================================================
+
+- **Printed page**: 56
+- **Running header**: ``56  Kap. V. Der Desarguessche Satz.  § 24.``
+- **Sections**: Continuation of § 24 (zero segment ``OO = 0``, unit line *Einheitsgerade* ``EE'``, segment equality ``OA = OA'``, definition of segment addition ``c = a + b``, and opening of segment multiplication).
+- **Page boundaries (split cues)**:
+  - **Start**: ``den Punkt O allein bezeichnen wir als Strecke und nennen ihn`` (continues sentence from p. 55).
+  - **End**: ``Punkt A', sodass AA' parallel der Einheitsgeraden EE' wird, ver-`` (**trailing word hyphen** ``ver-`` healed with ``binde`` on p. 57).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``heisse``, ``dass``, ``sodass``.
+  - Pre-1901 spellings: ``definiren``, ``construire``, ``bez.``; notable orthographic mix ``construire`` (``c``) alongside ``Konstruktion`` (``K``) on the same page.
+  - Italicized defined term: ``*Summe*``.
+  - Displayed equations verified visually:
+    - ``OO = 0`` oder ``0 = OO.``
+    - ``OE = OE' = 1`` oder ``1 = OE = OE'.``
+    - ``OA = OA'`` oder ``OA' = OA.``
+    - ``c = a + b`` oder ``a + b = c.``
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 39.`` (``0062.g1.png`` / ``0062.g1.svg``, ``bbox = [616, 1345, 790, 462]``) — affine Desarguesian segment addition :math:`c = a + b` along two intersecting rays :math:`OE` and :math:`OE'`, with parallels :math:`AA' \parallel EE' \parallel CC'`, horizontal :math:`A'A'' \parallel OE`, and slanted :math:`BA'' \parallel OE'`. Exact affine vector construction verified to sub-pixel accuracy against scan ink.
+  - ``data-id`` elements: axes ``[ O E ]``, ``[ O E1 ]``; points ``O``, ``A``, ``E``, ``B``, ``C``, ``A1`` (A′), ``E1`` (E′), ``C1`` (C′), ``A2`` (A″); segments ``/ A A1 /``, ``/ E E1 /``, ``/ C C1 /``, ``/ A1 A2 /``, ``/ B A2 /``, ``/ O A /`` (``a``), ``/ O E /`` (``1``), ``/ O B /`` (``b``), ``/ O C /`` (``c`` / ``a+b``).

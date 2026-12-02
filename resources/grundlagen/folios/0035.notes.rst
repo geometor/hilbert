@@ -1,0 +1,57 @@
+:folio: 0035
+:page: 29
+:chapter: III
+:section: § 14
+:title: Beweis des Pascalschen Satzes
+:worker: HV2
+
+Folio 0035 (Printed p. 29) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 14.   29``
+- **Section**: Continuation of ``§ 14. Beweis des Pascalschen Satzes`` (segment-angle operator :math:`a = \alpha c` and proof of commutativity :math:`\alpha\beta c \equiv \beta\alpha c`).
+- **Theorems (Sätze)**: None formally numbered on this page (proves the commutativity lemma :math:`\alpha\beta c \equiv \beta\alpha c`).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 17.`` (``0035.g1.png``, ``0035.g1.svg``) and ``Fig. 18.`` (``0035.g2.png``, ``0035.g2.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``zunächst folgende Bezeichnungsweise ein.`` (continues mid-sentence from folio ``0034``, p. 28).
+- **Page end**: ``\alpha\beta c \equiv \alpha(AD) \equiv AE | \beta\alpha c \equiv \beta(AC) \equiv AE,`` (continues mid-sentence onto folio ``0036``, p. 30).
+
+Figure Inventory
+----------------
+
+- **``0035.g1`` (``Fig. 17.``)** — Right triangle defining the operator :math:`a = \alpha c` (hypotenuse :math:`c`, adjacent leg :math:`a`, acute base angle :math:`\alpha`).
+  - Printed labels: ``\alpha``, ``a``, ``c`` (no printed vertex letters).
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Segments: ``a``, ``c``, ``/ B C /``
+    - Polygon: ``< A B C >``
+    - Angles: ``alpha``, ``< A B C )``
+- **``0035.g2`` (``Fig. 18.``)** — Cyclic-quadrilateral right-triangle construction proving :math:`\alpha\beta c \equiv \beta\alpha c`: segment :math:`c = AB`, angles :math:`\alpha, \beta` laid off at :math:`A` on both sides of :math:`AB`, perpendiculars :math:`BC \perp AC`, :math:`BD \perp AD`, chord :math:`CD`, and altitude :math:`AE \perp CD`.
+  - Printed labels: ``A``, ``B``, ``C``, ``D``, ``E``, ``c``, ``\alpha``, ``\beta`` (twice: :math:`\angle BAD` and :math:`\angle CAE`).
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``A``, ``B``, ``C``, ``D``, ``E``
+    - Lines: ``[ A C ]``, ``[ A B ]``, ``[ A D ]``
+    - Segments: ``/ A B /``, ``/ B C /``, ``/ B D /``, ``/ C D /``, ``/ A E /``, ``/ A C /``, ``/ A D /``
+    - Polygons: ``< A B C >``, ``< A B D >``, ``< A C E >``, ``< A D E >``
+    - Angles: ``< B A C )``, ``< B A D )``, ``< C A E )``, ``< D A E )``, ``< A C B )``, ``< A D B )``, ``< A C D )``, ``< A B D )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``sodass``, ``Streckencongruenz``, ``Streckencongruenzen``, ``mit einander``, ``schliesslich``, ``congruent``, ``d. h.``.
+- **Symbols**: Angle symbol printed as crossed-arc ``\measuredangle`` (``∡``); congruence printed as triple bar ``\equiv`` (``≡``); Greek ``\alpha, \beta`` set bold upright/slanted in formulas.
+- **Displayed equations**:
+  - ``a = \alpha c,``
+  - ``\alpha\beta c \equiv \beta\alpha c``
+  - ``\measuredangle CAE \equiv \beta,``
+  - ``\measuredangle DAE \equiv \alpha.``
+  - Two-column display with vertical bar separator ``|``:
+    ``\beta c \equiv AD \mid \alpha c \equiv AC``
+    ``\alpha\beta c \equiv \alpha(AD) \equiv AE \mid \beta\alpha c \equiv \beta(AC) \equiv AE,``

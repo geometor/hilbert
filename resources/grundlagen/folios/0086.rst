@@ -1,0 +1,14 @@
+:folio: 0086
+:page: 80
+:unit: chapter_07/sec_37
+:language: de
+:status: verified
+
+Folio 0086 (p. 80)
+==================
+
+.. rubric:: § 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte
+
+.. picture:: 0086.g1.svg
+   :alt: Fig. 50 — Fig. 50.
+   :caption: **Fig. 50.** Fig. 50.

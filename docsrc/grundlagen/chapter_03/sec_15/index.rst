@@ -2,100 +2,112 @@
 :canonical_id: § 15
 :breadcrumb_title: § 15
 :order: 15
-:folio: § 15
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0038, 0039, 0040, 0041
+:page: 32–35
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws directly from Pascal's Theorem and congruence.
+:card_image: 0039.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s15:
 
-.. folio:: § 15
-   :page: 46
+§ 15: The Calculus of Segments Based upon Pascal's Theorem
+==========================================================
 
-§ 15: An Algebra of Segments, Based Upon Pascal's Theorem
-=========================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+:term:`Pascal's Theorem <pascalscher-satz>`, proved in the preceding section, puts us in a position to introduce into geometry a :term:`calculus of segments <streckenrechnung>` in which all the rules of calculation for real numbers remain valid without alteration.
 
-Pascal's theorem, which was demonstrated in the last section, puts us in a position to introduce into geometry a method of calculating with segments, in which all of the rules for calculating with real numbers remain valid without any modification.
+Instead of the word “congruent” and the sign :math:`\equiv`, we make use in the calculus of segments of the word “equal” and the sign :math:`=`.
 
-Instead of the word “congruent” and the sign :math:`\equiv`, we make use, in the algebra of segments, of the word “equal” and the sign :math:`=`.
-
-If :math:`A, B, C` are three points of a straight line and if :math:`B` lies between :math:`A` and :math:`C`, then we say that :math:`c = AC` is the *sum* of the two segments :math:`a=AB` and :math:`b=BC`. We indicate this by writing
+If :math:`A, B, C` are three points of a straight line and :math:`B` lies :term:`between <zwischen>` :math:`A` and :math:`C`, then we designate :g:`c <0039.g1:c>` (:math:`= AC`) as the *sum* of the two :term:`segments <strecke>` :g:`a <0039.g1:a>` (:math:`= AB`) and :g:`b <0039.g1:b>` (:math:`= BC`) and set
 
 .. math::
 
-   c=a+b.
+   c = a + b.
 
-The segments :math:`a` and :math:`b` are said to be smaller than c, which fact we indicate by writing
+.. picture:: 0039.g1.svg
+   :alt: Unnumbered figure — Collinear segment addition c = a + b
+   :caption: Collinear segment addition :g:`a <0039.g1:a>` + :g:`b <0039.g1:b>` = :g:`c <0039.g1:c>`.
 
-.. math::
-
-   a<c,\ b<c.
-
-On the other hand, :math:`c` is said to be larger than :math:`a` and :math:`b`, and we indicate this by writing
+The segments :g:`a <0039.g1:a>` and :g:`b <0039.g1:b>` are called *smaller* than :g:`c <0039.g1:c>`, in symbols:
 
 .. math::
 
-   c>a,\ c>b.
+   a < c, \quad b < c,
 
-From the linear axioms of congruence (axioms IV, 1–3), we easily see that, for the above definition of addition of segments, the associative law
-
-.. math::
-
-   a+(b+c)=(a+b)+c,
-
-as well as the commutative law
+and :g:`c <0039.g1:c>` is called *greater* than :g:`a <0039.g1:a>` and :g:`b <0039.g1:b>`, in symbols:
 
 .. math::
 
-   a+b = b+a
+   c > a, \quad c > b.
+
+From the linear :term:`axioms of congruence <congruenz>` IV 1–3 we easily gather that for the addition of segments just defined, the *associative* law
+
+.. math::
+
+   a + (b + c) = (a + b) + c
+
+as well as the *commutative* law
+
+.. math::
+
+   a + b = b + a
 
 is valid.
 
-In order to define geometrically the product of two segments :math:`a` and :math:`b`, we shall make use of the following construction. Select any convenient segment, which, having been selected, shall remain constant throughout the discussion, and denote the same by :math:`1`. Upon the one side of a right angle, lay off from the vertex :math:`O` the segment :math:`1` and also the segment :math:`b`. Then, from :math:`O` lay off upon the other side of the right angle the segment :math:`a`. Join the extremities of the segments :math:`1` and :math:`a` by a straight line, and from the extremity of :math:`b` draw a line parallel to this straight line. This parallel will cut off from the other side of the right angle a segment :math:`c`. We call this segment :math:`c` the *product* of the segments :math:`a` and :math:`b`, and indicate this relation by writing
+In order to define geometrically the product of a segment :g:`a <0039.g2:a>` by a segment :g:`b <0039.g2:b>`, we employ the following construction. We first choose an arbitrary segment, which remains the same throughout the entire discussion, and denote it by :g:`1 <0039.g2:1>`. Next, upon the one side :g:`Ob <0039.g2:[ O b ]>` of a :g:`right angle <0039.g2:< b O ab )>` from the vertex :g:`O <0039.g2:O>`, we lay off the segment :g:`1 <0039.g2:1>` and also from the vertex :g:`O <0039.g2:O>` the segment :g:`b <0039.g2:b>`; then upon the other side :g:`O(ab) <0039.g2:[ O ab ]>` we lay off the segment :g:`a <0039.g2:a>`. We join the endpoints of the segments :g:`1 <0039.g2:1>` and :g:`a <0039.g2:a>` by a :g:`straight line <0039.g2:/ 1 a />` and draw a :g:`parallel <0039.g2:/ b ab />` to this straight line through the endpoint of the segment :g:`b <0039.g2:b>`; let this parallel cut off upon the other side a segment :math:`c` (:g:`ab <0039.g2:ab>`): we then call this segment :math:`c` the *product* of the segment :math:`a` by the segment :math:`b` and denote it by
 
 .. math::
 
-   c=ab.
+   c = ab.
 
-% required for correct placement of Figure 23
+.. picture:: 0039.g2.svg
+   :alt: Fig. 21 — Geometric definition of segment product c = ab via parallel lines across a right angle at O
+   :caption: **Fig. 21.** Geometric construction of the segment product :g:`ab <0039.g2:ab>` from unit segment :g:`1 <0039.g2:1>`, :g:`a <0039.g2:a>`, and :g:`b <0039.g2:b>`.
 
-We shall now demonstrate that, for this definition of the multiplication of segments, the *commutative* law
-
-.. math::
-
-   ab=ba
-
-holds. For this purpose, we construct in the above manner the product :math:`ab`. Furthermore, lay off from :math:`0` upon the first side (I) of the right angle the segment :math:`a` and upon the other side (II) the segment :math:`b`. Connect by a straight line the extremity of the segment :math:`1` with the extremity of :math:`b`, situated on II, and draw through the endpoint of :math:`a`, on I, a line parallel to this straight line. This parallel will determine, by its intersection with the side II, the segment :math:`ba`. But, because the two dotted lines are, by Pascal's theorem, parallel, the segment :math:`ba` just found coincides with the segment :math:`ab` previously constructed, and our proposition is established. In order to show that the *associative* law
+We wish above all to prove that for the multiplication of segments just defined, the *commutative* law
 
 .. math::
 
-   a(bc)=(ab)c
+   ab = ba
 
-holds for the multiplication of segments, we construct first of all the segment :math:`d=be`, then :math:`da`, after that the segment :math:`e=ba`, and finally :math:`ec`. By virtue of Pascal's theorem, the extremities of the segments :math:`da` and :math:`ec` coincide, as may be clearly seen from figure 24.
+is valid. For this purpose we first construct the segment :g:`ab <0040.g1:ab>` in the manner stipulated above. Further, we lay off upon the first side :g:`Ob <0040.g1:[ O b ]>` of the :g:`right angle <0040.g1:< b O bv )>` the segment :g:`a <0040.g1:a>` and upon the other side :g:`Ob′ <0040.g1:[ O bv ]>` the segment :g:`b <0040.g1:bv>`, join the endpoint of the segment :g:`1 <0040.g1:1>` with the endpoint of :g:`b <0040.g1:bv>` on the other side by a :g:`straight line <0040.g1:/ 1 bv />`, and draw through the endpoint of :g:`a <0040.g1:a>` on the first side a :g:`parallel <0040.g1:/ a ab />` to this straight line: it cuts off upon the other side the segment :math:`ba`; indeed, as Figure 22 shows, because of the parallelism of the dotted auxiliary lines :g:`(a, a) <0040.g1:/ a av />` and :g:`(b, b) <0040.g1:/ b bv />`, this segment :math:`ba` coincides by :term:`Pascal's Theorem <pascalscher-satz>` (Theorem 21) with the segment :g:`ab <0040.g1:ab>` previously constructed.
 
-If now we apply the commutative law which we have just demonstrated, we obtain the above formula, which expresses the associative law for the multiplication of two segments.
+.. picture:: 0040.g1.svg
+   :alt: Fig. 22 — Proof of commutativity ab = ba by Pascal's Theorem using right-angle legs bearing a, 1, b and a, ab, b with dotted 45-degree auxiliary parallels
+   :caption: **Fig. 22.** Proof of the commutative law :math:`ab = ba` via Pascal's Theorem.
 
-Finally, *the distributive* law
+In order to prove for our multiplication of segments the *associative* law
 
 .. math::
 
-   a(b+c) = ab+ac
+   a(bc) = (ab)c,
 
-also holds for our algebra of segments. In order to demonstrate this, we construct the segments, :math:`ab`, :math:`ac`,
+we first construct the segment :g:`d = bc <0040.g2:d>`, then :g:`da <0040.g2:da>`, next the segment :g:`e = ba <0040.g2:e>`, and then :math:`ec`. That the endpoints of :g:`da <0040.g2:da>` and :math:`ec` coincide is again immediately evident from Figure 23 on the basis of Pascal's Theorem (with :g:`(1, b) <0040.g2:/ 1 b />` :math:`\parallel` :g:`(c, d) <0040.g2:/ c d />` :math:`\parallel` :g:`(a, e) <0040.g2:/ a e />`, :g:`(1, d) <0040.g2:/ 1 d />` :math:`\parallel` :g:`(a, da) <0040.g2:/ a da />`, and :g:`(1, e) <0040.g2:/ 1 e />` :math:`\parallel` :g:`(c, da) <0040.g2:/ c da />`), and by employing the commutative law already proved, the above formula for the associative law of segment multiplication follows immediately.
 
-and :math:`a(b+c)`, and draw through the extremity of the segment :math:`c` (Fig. 25) a straight line parallel to the other side of the right angle. From the congruence of the two right-angled triangles which are shaded in the figure and the application of the theorem relating to the equality of the opposite sides of a parallelogram, the desired result follows. If :math:`b` and :math:`c` are any two arbitrary segments, there is always a segment :math:`a` to be found such that :math:`c=ab`. This segment :math:`a` is denoted by :math:`\frac{c}{b}` and is called the *quotient* of :math:`c` by :math:`b`.
+.. picture:: 0040.g2.svg
+   :alt: Fig. 23 — Proof of associativity a(bc) = (ab)c by Pascal's Theorem using d = bc, e = ba, and da = (bc)a
+   :caption: **Fig. 23.** Proof of the associative law :math:`a(bc) = (ab)c` via Pascal's Theorem.
 
-.. picture:: /_static/figures/fig_segment_multiplication.svg
-   :alt: Geometric product c = ab on orthogonal rays and proof of ab = ba via Pappus/Pascal parallels.
-   :caption: **Hilbert's Segment Multiplication c = ab and Commutativity ab = ba (§ 15).** Geometric product c = ab on orthogonal rays and proof of ab = ba via Pappus/Pascal parallels.
+Finally, the *distributive* law
 
-.. picture:: /_static/figures/fig_segment_distributive.svg
-   :alt: Distributivity a(b + c) = ab + ac established via congruent right triangles and parallelogram translation.
-   :caption: **Geometric Proof of the Distributive Law a(b + c) = ab + ac (§ 15).** Distributivity a(b + c) = ab + ac established via congruent right triangles and parallelogram translation.
+.. math::
+
+   a(b + c) = ab + ac
+
+also holds in our calculus of segments. To prove it, we construct the segments :g:`ab <0041.g1:ab>`, :g:`ac <0041.g1:ac>`, and :g:`a(b + c) <0041.g1:abc>`, and then draw through the endpoint of the segment :g:`c <0041.g1:c>` (see Figure 24) a :g:`parallel <0041.g1:/ c Q />` to the other side of the :g:`right angle <0041.g1:< bc O abc )>`. The congruence of the two right-angled triangles shaded in Figure 24 (:g:`first triangle <0041.g1:T1>` and :g:`second triangle <0041.g1:T2>`) and the application of the theorem on the equality of opposite sides in a :g:`parallelogram <0041.g1:< ac a(b+c) Q c >>` then furnish the desired proof.
+
+.. picture:: 0041.g1.svg
+   :alt: Fig. 24 — Proof of distributivity a(b + c) = ab + ac using four parallel sloped lines, two congruent shaded right triangles, and a parallelogram
+   :caption: **Fig. 24.** Proof of the distributive law :math:`a(b + c) = ab + ac`.
+
+If :math:`b` and :math:`c` are any two arbitrary segments, there always exists a segment :math:`a` such that :math:`c = ab`; this segment :math:`a` is denoted by :math:`\frac{c}{b}` and is called the *quotient* of :math:`c` by :math:`b`.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

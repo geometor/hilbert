@@ -1,0 +1,22 @@
+Folio 0091 Notes (p. 85)
+========================
+
+- **Printed page**: 85 (running header: ``Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 38, 39.  85``).
+- **Sections**: End of § 38 (*Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten*) and start of § 39 (*Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers*).
+- **Boundary cues**:
+  - **Start**: ``hierin bedeuten a_1, a_2, ..., a_m`` (§ 38 ends with ``reelle Coefficienten zulässig sind`` + footnote 1).
+  - **End**: ``welches unmittelbar aus der analy-`` (hyphenated continuation into folio 0092 ``tischen``; footnote sits below bottom rule).
+- **Heading**:
+  - ``§ 39.`` centered above bold two-line title ``Kriterium für die Ausführbarkeit geometrischer Konstruktionen / mittelst Lineals und Streckenübertragers.``.
+- **Footnote** (recommended folio label ``[#f0091_1]_``, anchored after ``zulässig sind`` at end of § 38):
+  - ``1) Ueber ternäre definite Formen, Acta Mathematica Bd. 17.``
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``a_1, a_2, \dots, a_m, \dots, d_1, d_2, \dots, d_m``
+  - ``\varphi(\vartheta), \psi(\vartheta), \chi(\vartheta), \varrho(\vartheta)``, ``(m - 1)``-ten Grade in ``\vartheta``
+  - Display 1: ``1 + \{\varphi(\vartheta)\}^2 + \{\psi(\vartheta)\}^2 + \{\chi(\vartheta)\}^2 + \{\varrho(\vartheta)\}^2 = 0,``
+  - Inline ``f(x) = 0``
+  - Display 2: ``F(x) = 1 + \{\varphi(x)\}^2 + \{\psi(x)\}^2 + \{\chi(x)\}^2 + \{\varrho(x)\}^2`` (no trailing punctuation)
+  - ``(2m - 2)``-ten, ``(m - 2)``-ten, and inline fractions ``\frac{F(x)}{f(x)}`` (twice).
+- **1899 Teubner orthography & typography**:
+  - ``Zahlencoefficienten``, ``Irreducibilität``, ``Coefficienten`` (twice), ``lässt``, ``muss``, ``Thatsachen``, ``blos`` (single ``s``: ``nicht blos rationale``), ``mittelst``, ``Zirkels``, ``Ueber`` (footnote).

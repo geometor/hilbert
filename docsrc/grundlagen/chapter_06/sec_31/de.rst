@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 31
 :breadcrumb_title: § 31
 :order: 31
-:folio: § 31
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0077
+:page: 71
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s31:
-
-.. folio:: § 31
-   :page: 71
 
 § 31: Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes
 ==============================================================

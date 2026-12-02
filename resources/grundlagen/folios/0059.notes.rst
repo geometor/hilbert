@@ -1,0 +1,16 @@
+Philological Notes — Folio 0059 (Printed Page 53)
+=================================================
+
+- **Printed page**: 53
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 23.   53``
+- **Sections**: Continuation of § 23 proof of Satz 33 (definition of lines, segment congruence, and angle congruence in the 1899 non-Desarguesian ellipse plane).
+- **Page boundaries (split cues)**:
+  - **Start**: ``von P und Q ausgehenden unendlichen Stücken der Geraden g und`` (continues sentence from p. 52).
+  - **End**: ``Im anderen Falle treffen wir folgende Festsetzung. Es`` (continues on p. 54; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``aufgefasst``, ``dass``.
+  - Pre-1901 spellings: ``construirten``, ``construirt``, ``congruent``, ``Congruenz``, ``XY-Ebene``.
+  - Formulas/labels: ``P``, ``Q``, ``g``, ``PQ``, ``I 1—2``, ``III``, ``II``, ``AB``, ``A'B'``, ``A``, ``B``, ``A'``, ``B'``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 36.`` (``0059.g1.png`` / ``0059.g1.svg``, ``bbox = [69, 570, 1411, 1135]``) — Hilbert's 1899 ellipse-refraction non-Desarguesian plane: fixed ellipse :math:`x^2 + 4y^2 = 1` centered at :math:`O` with semi-axes :math:`(1, 0)` and :math:`(0, \tfrac{1}{2})`, distinguished point :math:`F = (\tfrac{3}{2}, 0)` on the positive :math:`X`-axis, an unrefracted exterior line below the ellipse, an unrefracted upper-left tangent line, and three secant lines refracted inside the ellipse along exact circumcircles through their ellipse intersections and :math:`F` (including :math:`g` through :math:`P, Q` and a steep descending secant, both with dashed exterior continuations passing through :math:`F`). Analytic circumcircle arcs verified 39/39 against scan ink.
+  - ``data-id`` elements: axes ``X``, ``Y``; ellipse ``E``; points ``O``, ``P``, ``Q``, ``F``, ``A10`` (1, 0), ``B05`` (0, 1/2); refracted line ``g`` and arc ``/ P Q /``, auxiliary refracted lines ``g2``, ``g3``, dashed circles ``c_PQ``, ``c_R``, unrefracted lines ``g_ext``, ``g_tan``.

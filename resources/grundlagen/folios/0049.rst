@@ -1,0 +1,14 @@
+:folio: 0049
+:page: 43
+:unit: chapter_04/sec_20
+:language: de
+:status: verified
+
+Folio 0049 (p. 43)
+==================
+
+.. rubric:: § 20. Das Flächenmass von Dreiecken und Polygonen
+
+.. picture:: 0049.g1.svg
+   :alt: Fig. 31 — Fig. 31
+   :caption: **Fig. 31.** Fig. 31

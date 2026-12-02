@@ -1,0 +1,14 @@
+:folio: 0071
+:page: 65
+:unit: chapter_05/sec_27
+:language: de
+:status: verified
+
+Folio 0071 (p. 65)
+==================
+
+.. rubric:: § 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
+
+.. picture:: 0071.g1.svg
+   :alt: Fig. 47 — Fig. 47.
+   :caption: **Fig. 47.** Fig. 47.

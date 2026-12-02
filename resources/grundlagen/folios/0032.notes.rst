@@ -1,0 +1,43 @@
+:folio: 0032
+:page: 26
+:chapter: II, III
+:section: § 12, § 13
+:title: Ende § 12; Kapitel III. Die Lehre von den Proportionen — § 13. Complexe Zahlensysteme
+:worker: HV2
+
+Folio 0032 (Printed p. 26) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``26   Kap. III. Die Lehre von den Proportionen. § 13.``
+- **Sections**:
+  - Conclusion of ``§ 12`` (Chapter II, lines 1–9).
+  - Chapter heading: ``Kapitel III.`` / ``Die Lehre von den Proportionen.``
+  - Section heading: ``§ 13.`` / ``Complexe Zahlensysteme.``
+- **Subheading**: ``Sätze der Verknüpfung (1—12):`` (spaced/gesperrt), followed by numbered laws ``1.``–``4.`` (law ``4.`` breaks across page end).
+- **Theorems (Sätze)**: Numbered algebraic laws ``1.``–``4.`` of ``Sätze der Verknüpfung (1—12)`` (cites ``§ 9``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``setzungen über die Anordnung ...`` (completes hyphenated ``Fest-|setzungen`` from folio ``0031``, p. 25).
+- **Chapter / Section break**: ``Kapitel III. Die Lehre von den Proportionen.`` / ``§ 13. Complexe Zahlensysteme.``
+- **Page end**: ``... eine bestimmte Zahl c, in`` (mid-sentence break in law ``4.``, continuing onto folio ``0033``, p. 27).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``complexen``, ``complexe``, ``sämtliche``, ``In der That``, ``hinter einander``, ``Gesamtheit`` (single ``m`` here, contrasting with ``Gesammtheit`` on p. 25), ``giebt``, ``heisse``, ``so dass`` (two words), ``existirt``, ``bez.``, ``Multiplikation``.
+- **Emphasis**:
+  - Italics: ``„Nicht-Archimedische“ Geometrie``
+  - Spaced (*gesperrt*): ``Sätze der Verknüpfung``, ``„Addition“``, ``„Multiplikation“``
+- **Displayed equations**:
+  - Law 1: ``a + b = c`` oder ``c = a + b.``
+  - Law 2: ``a + 0 = a`` und ``0 + a = a``
+  - Law 3: ``a + x = b`` bez. ``y + a = b``
+- **Inline symbols**: :math:`\Omega(t)` (bold italic Greek), :math:`1`, :math:`t`, :math:`a`, :math:`b`, :math:`c`, :math:`0`, :math:`x`, :math:`y`.

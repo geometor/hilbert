@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 36
 :breadcrumb_title: § 36
 :order: 36
-:folio: § 36
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0084, 0085, 0086
+:page: 78–80
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s36:
-
-.. folio:: § 36
-   :page: 78
 
 § 36: Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers
 ===============================================================================
@@ -45,16 +45,24 @@ Zur Ausführung der Aufgabe 1 bedürfen wir des Lineals. Ein Instrument , welche
 
 **Satz 40.** Diejenigen geometrischen Konstruktionsaufgaben , die unter ausschliesslicher Benutzung der Axiome I — V lösbar sind, lassen sich notwendig mittelst Lineals und Streckenübertragers ausführen.
 
-**Beweis.** Um die Aufgabe 2 auf die Aufgaben 1 und 3 zurückzuführen, verbinden wir den gegebenen Punkt P mit irgend einem Punkte A der gegebenen Geraden und verlängern PA über A hinaus um sich selbst bis C. Sodann verbinden wir C mit irgend einem andern Punkte B der gegebenen Geraden und verlängern CB über B hinaus um sich selbst bis Q ; die Gerade PQ ist die gesuchte Parallele.
+**Beweis.** Um die Aufgabe 2 auf die Aufgaben 1 und 3 zurückzuführen, verbinden wir den gegebenen Punkt :g:`P <0085.g1:P>` mit irgend einem Punkte :g:`A <0085.g1:A>` der gegebenen Geraden :g:`AB <0085.g1:[ A B ]>` und verlängern :g:`PA <0085.g1:/ P A />` über :g:`A <0085.g1:A>` hinaus um sich selbst bis :g:`C <0085.g1:C>`. Sodann verbinden wir :g:`C <0085.g1:C>` mit irgend einem andern Punkte :g:`B <0085.g1:B>` der gegebenen Geraden und verlängern :g:`CB <0085.g1:/ B C />` über :g:`B <0085.g1:B>` hinaus um sich selbst bis :g:`Q <0085.g1:Q>`; die Gerade :g:`PQ <0085.g1:[ P Q ]>` ist die gesuchte Parallele.
 
-Die Aufgabe 5 lösen wir auf folgende Weise. Es sei A ein beliebiger Punkt der gegebenen Geraden; dann tragen wir von A aus auf dieser Geraden nach beiden Seiten hin zwei gleiche Strecken AB und AG ab und bestimmen dann auf zwei beliebigen anderen
+.. picture:: 0085.g1.svg
+   :alt: Fig. 48 — Parallelenkonstruktion mittelst Lineals und Streckenübertragers (PA = AC, CB = BQ, PQ parallel AB)
+   :caption: **Fig. 48.** Parallelenkonstruktion (Aufgabe 2): :g:`PQ <0085.g1:[ P Q ]>` parallel zu :g:`AB <0085.g1:[ A B ]>`.
 
-durch A gehenden Geraden die Punkte E und D, so dass auch die Strecken AD und AE den Strecken AB und AC gleich werden. Die Geraden BD und CE mögen sich in F, die Geraden BE und :math:`CD` in :math:`H` schneiden: dann ist :math:`FH` die gesuchte Senkrechte. In der That: die Winkel :math:`\angle BDC` und :math:`\angle BEC` sind als Winkel im Halbkreise über :math:`BC` Rechte und daher steht nach dem Satze vom
+Die Aufgabe 5 lösen wir auf folgende Weise. Es sei :g:`A <0085.g2:A>` ein beliebiger Punkt der gegebenen Geraden; dann tragen wir von :g:`A <0085.g2:A>` aus auf dieser Geraden nach beiden Seiten hin zwei gleiche Strecken :g:`AB <0085.g2:/ A B />` und :g:`AC <0085.g2:/ A C />` ab und bestimmen dann auf zwei beliebigen anderen durch :g:`A <0085.g2:A>` gehenden Geraden die Punkte :g:`E <0085.g2:E>` und :g:`D <0085.g2:D>`, so dass auch die Strecken :g:`AD <0085.g2:/ A D />` und :g:`AE <0085.g2:/ A E />` den Strecken :g:`AB <0085.g2:/ A B />` und :g:`AC <0085.g2:/ A C />` gleich werden.
 
-wandt, auch FH auf BC senkrecht.
+.. picture:: 0085.g2.svg
+   :alt: Fig. 49 — Konstruktion der Senkrechten FH auf BC mittelst Lineals und Streckenübertragers über den Höhenschnittpunkt H des Dreiecks BCF
+   :caption: **Fig. 49.** Konstruktion der Senkrechten (Aufgabe 5): :g:`FH <0085.g2:[ F H ]>` senkrecht auf :g:`BC <0085.g2:[ B C ]>`.
 
-Wir können nunmehr leicht auch die Aufgabe 4 allein mittelst Ziehens von Geraden und Abtragens von Strecken lösen; wir schlagen etwa folgendes Verfahren ein, welches nur das Ziehen von Parallelen und Fällen von Loten erfordert. Es sei :math:`\beta` der abzutragende Winkel und :math:`A` der Scheitel dieses Winkels. Wir ziehen die Gerade :math:`l` durch :math:`A` parallel zu der gegebenen Geraden, an welche der gegebene Winkel :math:`\beta` angetragen werden soll. Von einem beliebigen Punkte :math:`B` eines Schenkels von :math:`\beta` fällen wir Lote auf den anderen Schenkel des Winkels :math:`\beta` und auf :math:`l`. Die Fusspunkte dieser Lote seien :math:`D` und :math:`C`. Das Fällen von Loten geschieht vermöge der Aufgaben 2 und 5. Sodann fällen wir von :math:`A` eine Senkrechte auf :math:`CD`, ihr Fusspunkt sei :math:`E`. Nach dem in § 14 ausgeführten Beweise ist :math:`\angle CAE \equiv \beta`; die Aufgabe 4 ist somit ebenfalls auf die Aufgaben 1 und 3 zurückgeführt und damit der Satz 40 vollständig bewiesen.
+Die Geraden :g:`BD <0085.g2:/ B D />` und :g:`CE <0085.g2:/ C E />` mögen sich in :g:`F <0085.g2:F>`, die Geraden :g:`BE <0085.g2:/ B E />` und :g:`CD <0085.g2:/ C D />` in :g:`H <0085.g2:H>` schneiden: dann ist :g:`FH <0085.g2:[ F H ]>` die gesuchte Senkrechte. In der That: die Winkel :g:`∠BDC <0085.g2:< B D C >>` und :g:`∠BEC <0085.g2:< B E C >>` sind als :ref:`Winkel im Halbkreise <euclid:iii.31>` über :g:`BC <0085.g2:/ B C />` Rechte und daher steht nach dem Satze vom Höhenschnittpunkt eines Dreieckes, auf das Dreieck :g:`BCF <0085.g2:< B C F >>` angewandt, auch :g:`FH <0085.g2:[ F H ]>` auf :g:`BC <0085.g2:[ B C ]>` senkrecht.
 
-.. picture:: /_static/figures/fig_gauge_constructions.svg
-   :alt: Dropping a perpendicular from P to line AB using only a straightedge and Streckenübertrager (Eichmass) via Thales's semicircle right angles at C and D and orthocenter H.
-   :caption: **Orthocenter Perpendicular Construction with Straightedge and Segment-Transferer (§ 36).** Dropping a perpendicular from P to line AB using only a straightedge and Streckenübertrager (Eichmass) via Thales's semicircle right angles at C and D and orthocenter H.
+Wir können nunmehr leicht auch die Aufgabe 4 allein mittelst Ziehens von Geraden und Abtragens von Strecken lösen; wir schlagen etwa folgendes Verfahren ein, welches nur das Ziehen von Parallelen und Fällen von Loten erfordert. Es sei :g:`β <0086.g1:< D A B )>` der abzutragende Winkel und :g:`A <0086.g1:A>` der Scheitel dieses Winkels. Wir ziehen die Gerade :g:`l <0086.g1:[ A C ]>` durch :g:`A <0086.g1:A>` parallel zu der gegebenen Geraden, an welche der gegebene Winkel :g:`β <0086.g1:< D A B )>` angetragen werden soll. Von einem beliebigen Punkte :g:`B <0086.g1:B>` eines Schenkels von :g:`β <0086.g1:< D A B )>` fällen wir Lote auf den anderen Schenkel des Winkels :g:`β <0086.g1:< D A B )>` und auf :g:`l <0086.g1:[ A C ]>`. Die Fusspunkte dieser Lote seien :g:`D <0086.g1:D>` und :g:`C <0086.g1:C>`. Das Fällen von Loten geschieht vermöge der Aufgaben 2 und 5. Sodann fällen wir von :g:`A <0086.g1:A>` eine Senkrechte auf :g:`CD <0086.g1:/ C D />`, ihr Fusspunkt sei :g:`E <0086.g1:E>`.
+
+.. picture:: 0086.g1.svg
+   :alt: Fig. 50 — Antragen des Winkels β an die Gerade l mittelst Parallelen und Loten (BD ⊥ AD, BC ⊥ AC, AE ⊥ CD)
+   :caption: **Fig. 50.** Antragen eines Winkels (Aufgabe 4): :g:`∠CAE <0086.g1:< C A E )>` :math:`=` :g:`β <0086.g1:< D A B )>`.
+
+Nach dem in § 14 ausgeführten Beweise ist :g:`∠CAE <0086.g1:< C A E )>` :math:`=` :g:`β <0086.g1:< D A B )>`; die Aufgabe 4 ist somit ebenfalls auf die Aufgaben 1 und 3 zurückgeführt und damit der Satz 40 vollständig bewiesen.

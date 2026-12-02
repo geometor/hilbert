@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 20
 :breadcrumb_title: § 20
 :order: 20
-:folio: § 20
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0049, 0050, 0051, 0052
+:page: 43–46
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s20:
-
-.. folio:: § 20
-   :page: 43
 
 § 20: Das Flächenmass von Dreiecken und Polygonen
 =================================================
@@ -21,6 +21,10 @@
 
    a : h_b = b : h_a, \quad \text{d. h.} \quad ah_a = bh_b;
 
+.. picture:: 0049.g1.svg
+   :alt: Fig. 31 — Dreieck ABC mit den Höhen ha = AD und hb = BE
+   :caption: **Fig. 31.**
+
 mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks :math:`\Delta` heisse das *Flächenmass* des Dreiecks :math:`\Delta` und werde mit :math:`F(\Delta)` bezeichnet.
 
 **Erklärung.** Eine Strecke, welche eine Ecke eines Dreiecks mit einem Punkte der gegenüberliegenden Seite verbindet, heisst *Transversale*; dieselbe zerlegt das Dreieck in zwei Dreiecke mit gemeinsamer Höhe, deren Grundlinien in dieselbe Gerade fallen; eine solche Zerlegung heisse eine *transversale Zerlegung* des Dreiecks.
@@ -31,7 +35,15 @@ mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr geh
 
 **Beweis.** Aus dem distributiven Gesetze in unserer Streckenrechnung folgt unmittelbar, dass das Flächenmass eines beliebigen Dreiecks gleich der Summe der Flächenmasse zweier solcher Dreiecke ist, die durch irgendwelche transversale Zerlegung aus jenem Dreieck hervorgehen. Die wiederholte Anwendung dieser Thatsache zeigt, dass das Flächenmass eines beliebigen Dreiecks auch gleich der Summe der Flächenmasse der sämtlichen Dreiecke ist, die aus dem vorgelegten Dreiecke entstehen, wenn man nach einander beliebig viele transversale Zerlegungen ausführt.
 
+.. picture:: 0050.g1.svg
+   :alt: Fig. 32 — Folge transversaler Zerlegungen eines Dreiecks
+   :caption: **Fig. 32.**
+
 Um nun den entsprechenden Nachweis für die beliebige Zerlegung des Dreiecks :math:`\Delta` in Dreiecke :math:`\Delta_k` zu erbringen, ziehen wir von der einen Ecke :math:`A` des Dreieckes :math:`\Delta` durch jeden Teilpunkt der Zerlegung, d. h. durch jeden Eckpunkt der Dreiecke :math:`\Delta_k` eine Transversale; durch diese Transversalen zerfällt das Dreieck :math:`\Delta` in gewisse Dreiecke :math:`\Delta_t`. Jedes dieser Dreiecke :math:`\Delta_t` zerfällt durch die Teilstrecken der gegebenen Zerlegung in gewisse Dreiecke und Vierecke. Wenn wir in den Vierecken noch je eine Diagonale construiren, so zerfällt jedes Dreieck :math:`\Delta_t` in gewisse Dreiecke :math:`\Delta_{ts}`. Wir wollen nun zeigen, dass die Zerlegung in Dreiecke :math:`\Delta_{ts}` sowohl für die Dreiecke :math:`\Delta_t` als auch für die Dreiecke :math:`\Delta_k` nichts anderes als eine Kette von transversalen Zerlegungen bedeutet.
+
+.. picture:: 0050.g2.svg
+   :alt: Fig. 33 — Transversalenbüschel von Ecke A aus über eine beliebige Dreieckszerlegung
+   :caption: **Fig. 33.**
 
 In der That, zunächst ist klar, dass jede Zerlegung eines Dreiecks in Teildreiecke stets durch eine Reihe von transversalen Zerlegungen bewirkt werden kann, wenn bei der Zerlegung im Inneren des Dreiecks keine Teilpunkte liegen und überdies wenigstens eine Seite des Dreiecks von Teilpunkten frei bleibt.
 

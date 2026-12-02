@@ -1,0 +1,26 @@
+Folio 0021 — Philological Notes
+===============================
+
+- **Printed page**: ``15`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7.``
+- **Section / Unit**: ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Continuation & completion of ``Beweis.`` of ``Satz 12.`` (with vertical angles corollary *Congruenz der Scheitelwinkel*, cf. ``:ref:`euclid:i.15```)
+  - ``Satz 13.`` (existence of corresponding interior ray ``l'`` inside congruent angle ``(h', k')``, illustrated by ``Fig. 11.``)
+  - ``Beweis.`` of ``Satz 13.`` (opens at bottom, continues onto p. ``16``, folio ``0022``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``A'B' \equiv AB, C'B' \equiv CB, D'B' \equiv DB`` (displayed line continuing ``derart, dass`` from folio ``0020``)
+  - **End cue**: ``OA \equiv O'A' und OB \equiv O'B'`` (displayed line continuing to ``erfüllt sind.`` on p. ``16``, folio ``0022``)
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Displayed formulas verified:
+    - ``A'B' \equiv AB, C'B' \equiv CB, D'B' \equiv DB``
+    - ``AC \equiv A'C'`` und ``\sphericalangle BAC \equiv \sphericalangle B'A'C'.``
+    - ``CD \equiv C'D'`` und ``\sphericalangle ADC \equiv \sphericalangle A'D'C'``
+    - ``\sphericalangle(h, l) \equiv \sphericalangle(h', l')`` und ``\sphericalangle(k, l) \equiv \sphericalangle(k', l')``
+    - ``OA \equiv O'A'`` und ``OB \equiv O'B'``
+  - Minor typesetting quirk: ``des Winkels`` at line-end before ``Fig. 11.`` drops the final ``s`` slightly below baseline due to tight margin justification.
+  - Pre-1901 spellings verified: ``bez.``, ``congruent``, ``Congruenz``, ``giebt``.
+- **Figures**:
+  - **``Fig. 11.``** (``0021.g1.png`` / ``0021.g1.svg``, ``bbox=[32, 1538, 1430, 339]``): Side-by-side obtuse angles ``(h, k)`` at ``O`` and ``(h', k')`` at ``O'``, transversals ``AB`` / ``A'B'``, and interior rays ``l`` (cutting ``AB`` at ``C``) and ``l'`` (cutting ``A'B'`` at ``C'``) illustrating ``Satz 13.``.
+    - ``data-id`` / ``data-ref`` elements: ``O``, ``A``, ``B``, ``C``, ``h``, ``k``, ``l``, ``O1``, ``A1``, ``B1``, ``C1``, ``h1``, ``k1``, ``l1``, ``/ A B /``, ``/ A1 B1 /``, ``/ O A /``, ``/ O B /``, ``/ O C /``, ``/ A C /``, ``/ B C /``, ``/ O1 A1 /``, ``/ O1 B1 /``, ``/ O1 C1 /``, ``/ A1 C1 /``, ``/ B1 C1 /``, ``< O A B >``, ``< O1 A1 B1 >``, ``< A O B )``, ``< A O C )``, ``< C O B )``, ``< A1 O1 B1 )``, ``< A1 O1 C1 )``, ``< C1 O1 B1 )``.

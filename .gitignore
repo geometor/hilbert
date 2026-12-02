@@ -12,3 +12,4 @@ build/
 .ruff_cache/
 .coverage
 docsrc/_static/social/*.png.sha
+resources/pdfs/

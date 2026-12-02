@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 6
 :breadcrumb_title: § 6
 :order: 6
-:folio: § 6
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0016, 0017, 0018
+:page: 10–12
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s6:
-
-.. folio:: § 6
-   :page: 10
 
 § 6: Die Axiomgruppe IV: Axiome der Congruenz
 =============================================
@@ -39,7 +39,11 @@ Punkte in eindeutig bestimmter Weise abgetragen werden kann.
 
 **IV 3.** Es seien :math:`AB` und :math:`BC` zwei Strecken ohne gemeinsame Punkte auf der Geraden :math:`a` und ferner :math:`A'B'` und :math:`B'C'` zwei Strecken auf derselben oder einer anderen Geraden :math:`a'` ebenfalls ohne gemeinsame Punkte; wenn dann :math:`AB \equiv A'B'` und :math:`BC \equiv B'C'` ist, so ist auch stets :math:`AC \equiv A'C'`.
 
-**Definition.** Es sei :math:`\alpha` eine beliebige Ebene und :math:`h, k` seien irgend zwei verschiedene von einem Punkte :math:`O` ausgehende Halbstrahlen in :math:`\alpha`, die verschiedenen Geraden angehören. Das System dieser beiden Halbstrahlen :math:`h, k` nennen wir einen *Winkel* und bezeichnen denselben mit :math:`\angle(h, k)` oder :math:`\angle(k, h)`. Aus den Axiomen II 1–5 kann leicht geschlossen werden, dass die Halbstrahlen :math:`h` und :math:`k`, zusammengenommen mit dem Punkt :math:`O` die übrigen Punkte der Ebene :math:`\alpha` in zwei Gebiete von folgender Beschaffenheit teilen: Ist A ein Punkt des einen und B ein Punkt des anderen Gebietes, so geht jeder Streckenzug, der A mit B verbindet, entweder durch 0 oder hat mit h oder k wenigstens einen Punkt gemein ; sind dagegen A, A' Punkte desselben Gebietes , so giebt es stets einen Streckenzug, der A mit A' verbindet und weder durch 0, noch durch einen Punkt der Halbstrahlen h, k hindurchläuft. Eines dieser beiden Gebiete ist vor dem anderen ausgezeichnet, indem jede Strecke, die irgend zwei Punkte dieses ausgezeichneten Gebietes verbindet , stets ganz in demselben liegt ; dieses ausgezeichnete Gebiet heisse das Innere des Winkels (h, k) zum Unterschiede von dem anderen Gebiete, welches das Aeitssere des Winkels (h, k) genannt werden möge. Die Halbstrahlen h, k heissen Schenkel des Winkels und der Punkt 0 heisst der Scheitel des Winkels.
+.. picture:: 0017.g1.svg
+   :alt: Fig. 8 — Zwei Geraden a und a' mit congruenten Strecken AB, BC und A'B', B'C' (Axiom IV 3).
+   :caption: **Fig. 8.**
+
+**Definition.** Es sei :math:`\alpha` eine beliebige Ebene und :math:`h, k` seien irgend zwei verschiedene von einem Punkte :math:`O` ausgehende Halbstrahlen in :math:`\alpha`, die verschiedenen Geraden angehören. Das System dieser beiden Halbstrahlen :math:`h, k` nennen wir einen *Winkel* und bezeichnen denselben mit :math:`\angle(h, k)` oder :math:`\angle(k, h)`. Aus den Axiomen II 1–5 kann leicht geschlossen werden, dass die Halbstrahlen :math:`h` und :math:`k`, zusammengenommen mit dem Punkt :math:`O` die übrigen Punkte der Ebene :math:`\alpha` in zwei Gebiete von folgender Beschaffenheit teilen: Ist :math:`A` ein Punkt des einen und :math:`B` ein Punkt des anderen Gebietes, so geht jeder Streckenzug, der :math:`A` mit :math:`B` verbindet, entweder durch :math:`O` oder hat mit :math:`h` oder :math:`k` wenigstens einen Punkt gemein; sind dagegen :math:`A, A'` Punkte desselben Gebietes, so giebt es stets einen Streckenzug, der :math:`A` mit :math:`A'` verbindet und weder durch :math:`O`, noch durch einen Punkt der Halbstrahlen :math:`h, k` hindurchläuft. Eines dieser beiden Gebiete ist vor dem anderen ausgezeichnet, indem jede Strecke, die irgend zwei Punkte dieses ausgezeichneten Gebietes verbindet, stets ganz in demselben liegt; dieses ausgezeichnete Gebiet heisse das *Innere* des Winkels :math:`(h, k)` zum Unterschiede von dem anderen Gebiete, welches das *Aeussere* des Winkels :math:`(h, k)` genannt werden möge. Die Halbstrahlen :math:`h, k` heissen *Schenkel* des Winkels und der Punkt :math:`O` heisst der *Scheitel* des Winkels.
 
 **IV 4.** Es sei ein Winkel :math:`\angle(h, k)` in einer Ebene :math:`\alpha` und eine Gerade :math:`a'` in einer Ebene :math:`\alpha'`, sowie eine bestimmte Seite von :math:`a'` auf :math:`\alpha'` gegeben. Es bedeute :math:`h'` einen Halbstrahl der Geraden :math:`a'`, der vom Punkte :math:`O'` ausgeht: dann giebt es in der Ebene :math:`\alpha'` einen und nur einen Halbstrahl :math:`k'`, so dass der Winkel :math:`(h, k)` (oder :math:`(k, h)`) congruent dem Winkel :math:`(h', k')` ist und zugleich alle inneren Punkte des Winkels :math:`(h', k')` auf der gegebenen Seite von :math:`a'` liegen, in Zeichen:
 

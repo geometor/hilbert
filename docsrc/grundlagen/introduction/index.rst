@@ -2,73 +2,41 @@
 :canonical_id: Introduction
 :breadcrumb_title: Introduction
 :order: 1
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0009
+:page: 3
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Hilbert opens his axiomatic reconstruction of geometry with Kant's epistemic triad and states his program: to establish a simple, complete, and mutually independent system of geometric axioms and trace the deductive reach of each axiom group.
+:card_image: chapter_01/sec_03/0013.g1.svg
+:media_style: vector
 
-.. _grundlagen-introduction-en:
+.. _grundlagen-en-introduction:
+.. _grundlagen-en-s0:
 
-Preface & Introduction
-======================
+Introduction
+============
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
-
-.. contents:: In This Unit
-   :local:
-   :depth: 2
-   :backlinks: none
-
-.. _grundlagen-en-preface:
-
-Translator's Preface (1902)
----------------------------
-
-The material contained in the following translation was given in substance by Professor Hilbert as a course of lectures on euclidean geometry at the University of Göttingen during the winter semester of 1898–1899. The results of his investigation were re-arranged and put into the form in which they appear here as a memorial address published in connection with the celebration at the unveiling of the Gauss-Weber monument at Göttingen, in June, 1899. In the French edition, which appeared soon after, Professor Hilbert made some additions, particularly in the concluding remarks, where he gave an account of the results of a recent investigation made by Dr. Dehn. These additions have been incorporated in the following translation.
-
-As a basis for the analysis of our intuition of space, Professor Hilbert commences his discussion by considering three systems of things which he calls points, straight lines, and planes, and sets up a system of axioms connecting these elements in their mutual relations. The purpose of his investigations is to discuss systematically the relations of these axioms to one another and also the bearing of each upon the logical development of euclidean geometry. Among the important results obtained, the following are worthy of special mention:
-
-1. The mutual independence and also the compatibility of the given system of axioms is fully discussed by the aid of various new systems of geometry which are introduced.
-
-2. The most important propositions of euclidean geometry are demonstrated in such a manner as to show precisely what axioms underlie and make possible the demonstration.
-
-3. The axioms of congruence are introduced and made the basis of the definition of geometric displacement.
-
-4. The significance of several of the most important axioms and theorems in the development of the euclidean geometry is clearly shown; for example, it is shown that the whole of the euclidean geometry may be developed without the use of the axiom of continuity; the significance of Desargues's theorem, as a condition that a given plane geometry may be regarded as a part of a geometry of space, is made apparent, etc.
-
-5. A variety of algebras of segments are introduced in accordance with the laws of arithmetic.
-
-This development and discussion of the foundation principles of geometry is not only of mathematical but of pedagogical importance. Hoping that through an English edition these important results of Professor Hilbert's investigation may be made more accessible to English speaking students and teachers of geometry, I have undertaken, with his permission, this translation. In its preparation, I have had the assistance of many valuable suggestions from Professor Osgood of Harvard, Professor Moore of Chicago, and Professor Halsted of Texas. I am also under obligations to Mr. Henry Coar and Mr. Arthur Bell for reading the proof.
-
-| **E. J. Townsend**
-| *University of Illinois.*
-
-----
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
 .. epigraph::
 
-   “All human knowledge begins with intuitions, thence passes to concepts and ends with ideas.”
+   “Thus all human cognition begins with intuitions, proceeds thence to concepts, and ends with ideas.”
 
-   — Kant, *Kritik der reinen Vernunft*, *Elementariehre*, Part 2, Sec. 2.
+   — :person:`Kant <kant>`, :cite:`*Critique of Pure Reason* <kant:1781>`, *Doctrine of Elements*, Part 2, Section 2
 
-.. _grundlagen-en-s0:
+Geometry—just like arithmetic—requires for its rigorous construction only a few simple fundamental facts. These fundamental facts are called the *axioms of geometry*. The formulation of the axioms of geometry and the investigation of their mutual relations is a problem that, since the time of :person:`Euclid <euclid>`, has been treated in numerous admirable memoirs of the mathematical literature.\ [#fn_en_intro_1]_ This problem amounts to the logical analysis of our :term:`spatial intuition <anschauung>`.
 
-.. folio:: Introduction
-   :page: 1
-
-Introduction
-------------
-
-Geometry, like arithmetic, requires for its logical development only a small number of simple, fundamental principles. These fundamental principles are called the axioms of geometry. The choice of the axioms and the investigation of their relations to one another is a problem which, since the time of Euclid, has been discussed in numerous excellent memoirs to be found in the mathematical literature. [#fn1]_ This problem is tantamount to the logical analysis of our intuition of space.
-
-The following investigation is a new attempt to choose for geometry a *simple* and *complete* set of *independent* axioms and to deduce from these the most important geometrical theorems in such a manner as to bring out as clearly as possible the significance of the different groups of axioms and the scope of the conclusions to be derived from the individual axioms.
+The present investigation is a new attempt to set forth for geometry a *simple* and *complete* system of :term:`mutually independent <unabhaengigkeit>` axioms, and to deduce from them the most important geometric theorems in such a way that the significance of the several axiom groups and the scope of the consequences to be drawn from the individual axioms emerge as clearly as possible.
 
 ----
 
 .. rubric:: Footnotes
 
-.. [#fn1] Compare the comprehensive and explanatory report of G. Veronese, *Grundzüge der Geometrie*, German translation by A. Schepp, Leipzig, 1894 (Appendix). See also F. Klein, “Zur ersten Verteilung des Lobatschefskiy-Preises,” *Math. Ann.*, Vol. 50.
+.. [#fn_en_intro_1] Compare the comprehensive and expository reports of :person:`G. Veronese <veronese>`, :cite:`*Grundzüge der Geometrie* <veronese:1894>`, translated into German by A. Schepp, Leipzig 1894 (Appendix), and :person:`F. Klein <klein>`, “Zur ersten Verteilung des :person:`Lobachevsky <lobachevsky>`-Preises,” *Mathematische Annalen*, Vol. 50. For the classical axiomatic starting point to which Hilbert responds, see :ref:`Euclid's Elements, Book I <euclid:book-i>` (:ref:`Definitions <euclid:i.def>`, :ref:`Postulates <euclid:i.post>`, and :ref:`Common Notions <euclid:i.cn>`).
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

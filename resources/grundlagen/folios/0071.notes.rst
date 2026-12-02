@@ -1,0 +1,22 @@
+Philological Notes — Folio 0071 (Printed Page 65)
+=================================================
+
+- **Printed page**: 65
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 27.   65``
+- **Quire signature (footer, omitted from text)**: ``Hilbert, Grundlagen der Geometrie.   5``
+- **Sections**: Continuation of § 27 proof of Satz 34 (equation ``ex = y`` for line through ``O``; translation ``x' = x + c`` for arbitrary line ``l' || l`` via Hans von Schaper's Fig. 47).
+- **Page boundaries (split cues)**:
+  - **Start**: ``ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt`` (continues sentence from p. 64).
+  - **End**: ``sein muss; auf gleiche Weise lehrt die Betrachtung der Dreiecke`` (continues on p. 66; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``muss``.
+  - Pre-1901 spellings: ``Desarguesschen``, ``Coordinaten``, ``X-Axe``, ``Y-Axe``, ``construiren``, ``mittelst``.
+  - Minor ink wear on ``P'`` in line 11 (``durch P und P' zur``); unmistakably ``P'``.
+  - Displayed formulas verified visually:
+    - ``ex = y.``
+    - ``x' = x + c``
+    - ``A'D parallel O'C``
+    - ``CP parallel C'P'``
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 47.`` (``0071.g1.png`` / ``0071.g1.svg``, ``bbox = [251, 1152, 1109, 576]``) — Hans von Schaper's Desarguesian translation proof of :math:`x' = x + c` for a general line :math:`l' \parallel l`: axes :math:`X, Y`, parallel lines :math:`l` (through :math:`O, P`) and :math:`l'` (through :math:`O', P'`), horizontally hatched triangles :math:`ACD` and :math:`O'A'C'`, and auxiliary dashed segments showing :math:`A'D \parallel O'C`.
+  - ``data-id`` elements: axes ``X``, ``Y``; lines ``l``, ``l1`` (l′); points ``O``, ``A`` (x), ``O1`` (O′, c), ``A1`` (A′, x′), ``B`` (y), ``C`` (c), ``P``, ``P1`` (P′), ``D``, ``C1`` (C′), ``D1`` (D′); segments ``/ B P1 /``, ``/ C D /``, ``/ D D1 /``, ``/ A D /``, ``/ A1 D1 /``, ``/ O1 C1 /``, ``/ O1 C /``, ``/ A1 D /``, ``/ A C /``, ``/ A1 C1 /``, ``/ C P /``, ``/ C1 P1 /``; triangles ``< A C D >``, ``< O1 A1 C1 >``, ``< O C P >``, ``< O1 C1 P1 >``.

@@ -1,0 +1,17 @@
+Folio 0084 Notes (p. 78)
+========================
+
+- **Printed page**: 78 (running header: ``78  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 36.``).
+- **Chapter & Section**: Start of *Kapitel VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V.* and § 36 (*Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers*).
+- **Boundary cues**:
+  - **Start**: ``Kapitel VII.`` / ``Es sei eine räumliche Geometrie``
+  - **End**: ``Geraden eine Senkrechte zu ziehen.`` (concludes ``Aufgabe 5.`` cleanly at page bottom).
+- **Headings & Problems**:
+  - ``Kapitel VII.`` centered above bold ``Die geometrischen Konstruktionen auf Grund der Axiome I—V.``
+  - ``§ 36.`` centered above bold ``Die geometrischen Konstruktionen mittelst Lineals und / Streckenübertragers.``
+  - Five numbered construction tasks: ``Aufgabe 1.`` (Axioms I), ``Aufgabe 2.`` (Axiom III), ``Aufgabe 3.`` and ``Aufgabe 4.`` (Congruence Axioms IV), and ``Aufgabe 5.`` (perpendicular to a given line). In all five, the word ``Aufgabe`` is set in *Sperrdruck* (letter-spaced).
+- **Figures**: None on this folio.
+- **1899 Teubner orthography & typography**:
+  - ``Konstruktionen``, ``Konstruktionsaufgaben``, ``konstruiren`` (``k`` + ``-iren``), ``mittelst``, ``sämtlichen``, ``Congruenzaxiome``, ``ausschliesslicher``.
+  - En-dashes / em-dashes in ranges: ``Axiome I—V``, ``Aufgaben 1—4``.
+  - No footnotes on this folio.

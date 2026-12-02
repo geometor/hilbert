@@ -1,0 +1,44 @@
+{
+  "folio": "0042",
+  "printed_page": "36",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 25",
+      "caption": "Fig. 25",
+      "file": "0042.g1.png",
+      "png_file": "0042.g1.png",
+      "svg_file": "0042.g1.svg",
+      "bbox": [
+        304,
+        575,
+        625,
+        460
+      ],
+      "white_point": 228,
+      "publish_png": false,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 26",
+      "caption": "Fig. 26",
+      "file": "0042.g2.png",
+      "png_file": "0042.g2.png",
+      "svg_file": "0042.g2.svg",
+      "bbox": [
+        305,
+        1624,
+        615,
+        460
+      ],
+      "white_point": 226,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

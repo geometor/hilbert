@@ -1,8 +1,10 @@
 :layout: book
+:type: summary
 :canonical_id: § 15 (Summary)
 :breadcrumb_title: Summary
 :order: 15
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0038, 0039, 0040, 0041
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-summary-s15:
 

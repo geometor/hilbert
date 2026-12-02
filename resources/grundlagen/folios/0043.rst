@@ -1,0 +1,10 @@
+:folio: 0043
+:page: 37
+:unit: chapter_03/sec_17
+:language: de
+:status: verified
+
+Folio 0043 (p. 37)
+==================
+
+.. rubric:: § 17. Die Gleichungen der Geraden und Ebenen

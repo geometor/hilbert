@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 39
 :breadcrumb_title: § 39
 :order: 39
-:folio: § 39
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0091, 0092, 0093, 0094
+:page: 85–88
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s39:
-
-.. folio:: § 39
-   :page: 85
 
 § 39: Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers
 ============================================================================================================
@@ -75,10 +75,6 @@ Die Fortsetzung dieser Schlussweise führt zum Beweise des Satzes 44 in dem betr
 
 Die allgemeine Richtigkeit des Satzes 44 hängt davon ab, ob der Satz 43 in entsprechender Weise sich auf den Fall mehrerer Veränderlicher verallgemeinern lässt.
 
-Als Beispiel für die Anwendung des Satzes 44 mögen die regulären mittelst Zirkels construirbaren Polygone dienen ; in diesem Falle kommt ein willkürlicher Parameter p nicht vor, sondern die zu construirenden Ausdrücke stellen sämtlich algebraische Zahlen dar. Man sieht leicht, dass das Kriterium des Satzes 44 erfüllt ist, und somit ergiebt sich, dass man jene regulären Polygone auch allein mittelst Ziehens von Geraden und Abtragens von Strecken construiren kann — ein Resultat, welches sich auch aus der Theorie der Kreisteilung direkt entnehmen lässt.
+Als Beispiel für die Anwendung des Satzes 44 mögen die regulären mittelst Zirkels construirbaren Polygone dienen; in diesem Falle kommt ein willkürlicher Parameter :math:`p` nicht vor, sondern die zu construirenden Ausdrücke stellen sämtlich algebraische Zahlen dar. Man sieht leicht, dass das Kriterium des Satzes 44 erfüllt ist, und somit ergiebt sich, dass man jene regulären Polygone auch allein mittelst Ziehens von Geraden und Abtragens von Strecken construiren kann — ein Resultat, welches sich auch aus der Theorie der Kreisteilung direkt entnehmen lässt.
 
 Was weitere aus der Elementargeometrie bekannte Konstruktionsaufgaben anbetrifft, so sei hier nur erwähnt, dass das Malfattische Problem, nicht aber die Apollonische Berührungsaufgabe allein mittelst Lineals und Streckenübertragers gelöst werden kann.
-
-----
-
-.. rubric:: Fussnoten

@@ -1,0 +1,44 @@
+{
+  "folio": "0039",
+  "printed_page": "33",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Streckenaddition (c = a + b)",
+      "caption": "Streckenaddition (c = a + b)",
+      "file": "0039.g1.png",
+      "png_file": "0039.g1.png",
+      "svg_file": "0039.g1.svg",
+      "bbox": [
+        844,
+        422,
+        590,
+        155
+      ],
+      "white_point": 232,
+      "publish_png": false,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig 21.",
+      "caption": "Fig 21.",
+      "file": "0039.g2.png",
+      "png_file": "0039.g2.png",
+      "svg_file": "0039.g2.svg",
+      "bbox": [
+        754,
+        1722,
+        666,
+        386
+      ],
+      "white_point": 227,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

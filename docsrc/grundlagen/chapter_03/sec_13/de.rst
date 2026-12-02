@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 13
 :breadcrumb_title: § 13
 :order: 13
-:folio: § 13
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0032, 0033, 0034
+:page: 26–28
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s13:
-
-.. folio:: § 13
-   :page: 26
 
 § 13: Complexe Zahlensysteme
 ============================

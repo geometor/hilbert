@@ -1,0 +1,20 @@
+Folio 0094 Notes (p. 88)
+========================
+
+- **Printed page**: 88 (running header: ``88  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 39.``).
+- **Section**: End of § 39 (*Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers*) and conclusion of *Kapitel VII* (closed by a short centered horizontal rule).
+- **Boundary cues**:
+  - **Start**: ``Argumenten p, \sqrt{f_1}, \sqrt{f_2} in rationaler``
+  - **End**: ``Lineals und Streckenübertragers gelöst werden kann.`` (concludes § 39 and Chapter VII cleanly).
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``p, \sqrt{f_1}, \sqrt{f_2}``, ``f_3`` (twice)
+  - Display 1: ``f_3^2 - \varphi_2(p, \sqrt{f_1}) f_3 + \psi_2(p, \sqrt{f_1}) = 0``
+  - Display 2: ``f_3 = \frac{f_3^2 + \psi_2(p, \sqrt{f_1})}{\varphi_2(p, \sqrt{f_1})}`` (no trailing punctuation)
+  - Inline ``\varphi_2``, ``\psi_2``, ``\sqrt{f_3}``, ``p``, ``Satzes 44``, ``Satz 43``.
+- **1899 Teubner orthography, typography & mathematical references**:
+  - Printed *Sperrdruck* on ``an dritter Stelle`` and ``eines`` (``Falle eines Parameters p``).
+  - Mixed C/K spelling: ``Coordinaten``, ``construirbarer``, ``construirbar``, ``construirbaren``, ``construirenden``, ``construiren`` alongside ``Konstruktionsaufgaben`` in the closing paragraph.
+  - Also ``schliessen``, ``muss``, ``mittelst``, ``Schlussweise``, ``lässt``, ``sämtlich``, ``ergiebt``, ``Zirkels``.
+  - Closing examples cite regular polygons (*Theorie der Kreisteilung*), the *Malfattische Problem*, and the *Apollonische Berührungsaufgabe*.
+  - No footnotes on this folio.

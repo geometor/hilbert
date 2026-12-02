@@ -1,0 +1,19 @@
+{
+  "folio": "0056",
+  "graphics": [
+    {
+      "id": "g1",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 35a (unnumbered)",
+      "caption": "Desarguessche Konfiguration (unnummerierte Figur in Satz 32).",
+      "file": "0056.g1.png",
+      "png_file": "0056.g1.png",
+      "svg_file": "0056.g1.svg",
+      "bbox": [578, 305, 800, 470],
+      "white_point": 223,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

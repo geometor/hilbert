@@ -1,0 +1,19 @@
+Philological Notes — Folio 0069 (Printed Page 63)
+=================================================
+
+- **Printed page**: 63
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 26, 27.   63``
+- **Sections**:
+  - Conclusion of § 26 (completion of Hans von Schaper's proof of the right distributive law ``(a+b)c = ac + bc`` via Fig. 45).
+  - **§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung.**
+- **Page boundaries (split cues)**:
+  - **Start**: ``endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien FJ und F'J'.`` (completes sentence from p. 62).
+  - **End**: ``butiven Gesetze gültig sind. Wir wollen in diesem Paragraphen`` (continues on p. 64; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``.
+  - Pre-1901 spellings: ``punktirten``, ``Hülfslinien``, ``Desarguesschen``, ``mittelst``, ``commutative``, ``associativen``, ``Multiplikation``.
+  - Proof triangles & collinearities verified visually: ``ABC / A'B'C'`` (``O, C, C'``), ``CDF / C'D'F'`` (``O, F, F'``), ``FGH / F'G'H'`` (``O, H, H'``), ``FHJ / F'H'J'`` (``FJ || F'J'``), ``DFJ / D'F'J'`` (``DJ || D'J'``); explicit capital **``J``** throughout.
+  - Legend above ``Fig. 45.``: ``(a + b)c = ac + bc``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 45.`` (``0069.g1.png`` / ``0069.g1.svg``, ``bbox = [163, 392, 1298, 668]``) — Hans von Schaper's homothetic proof of the right distributive law :math:`(a + b)c = ac + bc`: outer primed configuration scaled by exact factor :math:`c` from :math:`O`, with dashed auxiliary lines :math:`FJ \parallel F'J'` yielding :math:`DJ \parallel D'J'`.
+  - ``data-id`` elements: axes ``[ O A ]``, ``[ O B ]``; points ``O``, ``A`` (a), ``D`` (1), ``A1`` (A′, ac), ``D1`` (D′, c), ``B`` (a), ``G`` (b), ``J`` (a+b), ``B1`` (B′, ac), ``G1`` (G′, bc), ``J1`` (J′), ``C``, ``F``, ``H``, ``C1``, ``F1``, ``H1``; segments ``/ A B /``, ``/ B D /``, ``/ G D /``, ``/ A H /``, ``/ G H /``, ``/ H J /``, ``/ D J /``, ``/ A1 B1 /``, ``/ B1 D1 /``, ``/ G1 D1 /``, ``/ A1 H1 /``, ``/ G1 H1 /``, ``/ H1 J1 /``, ``/ D1 J1 /``, dashed ``/ F J /``, ``/ F1 J1 /``; triangles ``< D F J >``, ``< D1 F1 J1 >``.

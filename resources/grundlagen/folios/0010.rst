@@ -1,0 +1,10 @@
+:folio: 0010
+:page: 4
+:unit: chapter_01/sec_01
+:language: de
+:status: verified
+
+Folio 0010 (p. 4)
+=================
+
+.. rubric:: § 1. Die Elemente der Geometrie und die fünf Axiomgruppen

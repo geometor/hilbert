@@ -1,0 +1,22 @@
+Philological Notes — Folio 0063 (Printed Page 57)
+=================================================
+
+- **Printed page**: 57
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 24, 25.   57``
+- **Sections**:
+  - Conclusion of § 24 (completion of segment multiplication definition ``c = ab``).
+  - **§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung.**
+- **Page boundaries (split cues)**:
+  - **Start**: ``binde E mit A' und ziehe durch B eine Parallele zu EA'; trifft`` (heals ``ver-binde`` from p. 56).
+  - **End**: ``wir auf Grund des Desarguesschen Satzes (Satz 32) wie folgt.`` (complete sentence; p. 58 continues with Fig. 41).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``heisst``, ``dass``.
+  - Pre-1901 spellings: ``commutative``, ``associative``, ``zu Grunde``, ``Desarguessche``, ``Desarguesschen``, ``Vor Allem`` (capital ``A``), ``definirte``, ``construiren``.
+  - Spaced emphasis (*Sperrdruck*): ``commutative`` (in ``das *commutative* Gesetz``).
+  - Displayed equations verified visually:
+    - ``c = ab`` oder ``ab = c.``
+    - ``a + b = b + a``
+    - ``a = OA = OA',`` / ``b = OB = OB',``
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 40.`` (``0063.g1.png`` / ``0063.g1.svg``, ``bbox = [310, 350, 961, 488]``) — affine Desarguesian segment multiplication :math:`c = ab` along intersecting rays :math:`OE` and :math:`OE'`, with :math:`AA' \parallel EE'` and :math:`BC' \parallel EA'`. Exact affine construction verified against scan ink.
+  - ``data-id`` elements: axes ``[ O E ]``, ``[ O E1 ]``; points ``O``, ``A``, ``E``, ``B``, ``A1`` (A′), ``E1`` (E′), ``C1`` (C′); segments ``/ A A1 /``, ``/ E E1 /``, ``/ E A1 /``, ``/ B C1 /``, ``/ O A /`` (``a``), ``/ O E /`` (``1``), ``/ O B /`` (``b``), ``/ O C1 /`` (``ab``).

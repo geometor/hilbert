@@ -1,0 +1,23 @@
+Folio 0017 — Philological Notes
+===============================
+
+- **Printed page**: ``11`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 6.``
+- **Section / Unit**: ``chapter_01/sec_06`` (*§ 6. Die Axiomgruppe IV: Axiome der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Axiom ``IV 2.`` (transitivity of segment congruence: ``AB \equiv A'B'`` and ``AB \equiv A''B''`` => ``A'B' \equiv A''B''``)
+  - Axiom ``IV 3.`` (addition of collinear congruent segments, illustrated by ``Fig. 8.``)
+  - ``Definition.`` (definition of *Winkel* ``\sphericalangle(h, k)`` or ``\sphericalangle(k, h)``, *Innere*, *Aeussere*, *Schenkel*, *Scheitel*)
+  - Axiom ``IV 4.`` (begins at bottom of page, continues onto p. ``12``, folio ``0018``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``IV 2. Wenn eine Strecke AB``
+  - **End cue**: ``der Winkel (h, k) (oder (k, h)) congruent`` (mid-sentence continuation onto top of p. ``12``, folio ``0018``; no hyphen)
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Angle notation uses spherical angle glyph ``\sphericalangle`` (``∢``): ``\sphericalangle(h, k)``, ``\sphericalangle(k, h)``.
+  - Congruence notation consistently uses ``\equiv`` (``≡``), with double primes ``A''B''`` in ``IV 2.``.
+  - Pre-1901 spellings verified: ``congruent``, ``giebt``, ``Aeussere``, ``heisse`` / ``heissen`` / ``heisst``, ``II 1—5``.
+  - Italicized technical terms: *Winkel*, *Innere*, *Aeussere*, *Schenkel*, *Scheitel*.
+- **Figures**:
+  - **``Fig. 8.``** (``0017.g1.png`` / ``0017.g1.svg``, ``bbox=[284, 576, 912, 228]``): Two parallel horizontal lines ``a`` and ``a'`` carrying congruently spaced ticked points ``A, B, C`` and ``A', B', C'`` illustrating Axiom ``IV 3.``.
+    - ``data-id`` / ``data-ref`` elements: ``a``, ``a1`` (display ``a'``), ``A``, ``B``, ``C``, ``A1`` (display ``A'``), ``B1`` (display ``B'``), ``C1`` (display ``C'``), ``/ A B /``, ``/ B C /``, ``/ A C /``, ``/ A1 B1 /``, ``/ B1 C1 /``, ``/ A1 C1 /``.

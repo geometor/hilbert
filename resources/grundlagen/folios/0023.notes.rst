@@ -1,0 +1,23 @@
+Folio 0023 — Philological Notes
+===============================
+
+- **Printed page**: ``17`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7.``
+- **Quire signature**: Bottom-left ``Hilbert, Grundlagen der Geometrie.``, bottom-right signature ``2`` (opening of second gathering; omitted from body text).
+- **Section / Unit**: ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Completion of ``Beweis`` of ``Satz 15.`` (continuing ``Fig. 12.`` argument with ``AD''``, ``AD'''``)
+  - Definitions of *spitzer Winkel* and *stumpfer Winkel*
+  - Base angles of isosceles triangle *pons asinorum* via ``IV 6`` on ``ABC`` and ``BAC`` (cf. ``:ref:`euclid:i.5```)
+  - ``Satz 16 (Dritter Congruenzsatz für Dreiecke).`` (SSS triangle congruence, cf. ``:ref:`euclid:i.8```; parenthetical title in ``Sperrdruck``)
+  - ``Erklärung.`` (*Figur*, *ebene Figur*, *congruent* figures)
+  - Concluding transition introducing ``Satz 17.`` on p. ``18``
+- **Page Boundary Cues**:
+  - **Start cue**: ``fällt; es treffe etwa die`` (continues ``des Winkels CAD`` from folio ``0022``)
+  - **End cue**: ``drückt sich, wie folgt, aus:`` (colon introducing ``Satz 17.`` at top of p. ``18``, folio ``0024``)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Triple-prime labels verified in ``Satz 15`` proof: ``AD'''``, ``\sphericalangle CAD'''``, ``\sphericalangle DAD'''``.
+  - Pre-1901 spellings verified: ``Congruenz``, ``congruent``, ``muss``, ``müsste``, ``Hülfe`` (``ü``), ``Thatsache``, ``Congruenzsatz``, ``Irgend eine`` (two words), ``heisst``, ``heissen``, ``in Bezug auf``, ``das Gleiche``.
+  - Italicized technical terms: *spitzer Winkel*, *stumpfer Winkel*, *Figur*, *ebene Figur*, *congruent*.

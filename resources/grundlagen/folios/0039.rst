@@ -1,0 +1,18 @@
+:folio: 0039
+:page: 33
+:unit: chapter_03/sec_15
+:language: de
+:status: verified
+
+Folio 0039 (p. 33)
+==================
+
+.. rubric:: § 15. Die Streckenrechnung auf Grund des Pascalschen Satzes
+
+.. picture:: 0039.g1.svg
+   :alt: Streckenaddition (c = a + b) — Streckenaddition (c = a + b)
+   :caption: **Streckenaddition (c = a + b).** Streckenaddition (c = a + b)
+
+.. picture:: 0039.g2.svg
+   :alt: Fig 21. — Fig 21.
+   :caption: **Fig 21..** Fig 21.

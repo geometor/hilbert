@@ -1,0 +1,24 @@
+Folio 0013 — Philological Notes
+===============================
+
+- **Printed page**: ``7`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 3, 4.``
+- **Section / Unit**: End of ``chapter_01/sec_03`` (continuation of ``Definition.``, Axiom ``II 5.``, linear vs. planar order classification) and opening of ``chapter_01/sec_04`` (*§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung.*).
+- **Headings & Structural Blocks**:
+  - Axiom ``II 5.`` (Pasch's Axiom, italicized)
+  - ``§ 4.`` / ``Folgerungen aus den Axiomen der Verknüpfung und der Anordnung.``
+  - ``Satz 3.``, ``Satz 4.``, ``Satz 5.`` (begins near bottom)
+- **Page Boundary Cues**:
+  - **Start cue**: ``legen; alle übrigen Punkte der`` (heals ``ge-`` from folio ``0012`` -> ``gelegen;``)
+  - **Unit split cue** (``sec_03`` -> ``sec_04``): ``ebene Axiom der Gruppe II.`` / ``§ 4.``
+  - **End cue**: ``in zwei Gebiete, von folgender`` (mid-sentence continuation onto top of p. ``8``, folio ``0014``; no trailing hyphen)
+- **Footnotes**: None.
+- **1899 Orthography & Typography**:
+  - Pre-1901 forms verified: ``heissen``, ``ausserhalb`` (italic), ``Endpunkte`` (italic), ``giebt``, ``sodass`` (one word in ``Satz 4``), ``Ausser`` (``ss``).
+  - Italicized terms: *ausserhalb*, *Endpunkte*, *linearen Axiome der Gruppe II*, *ebene Axiom der Gruppe II*.
+  - Dash range: ``II 1—4``.
+- **Figures**:
+  - **``Fig. 3.``** (``0013.g1.png`` / ``0013.g1.svg``, ``bbox=[892, 392, 550, 452]``): Triangle ``ABC`` intersected by line ``a`` through sides ``AB`` and ``BC`` (Pasch's Axiom ``II 5.``).
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``a``, ``/ A B /``, ``/ B C /``, ``/ A C /``, ``< A B C >``.
+  - **``Fig. 4.``** (``0013.g2.png`` / ``0013.g2.svg``, ``bbox=[252, 1824, 1056, 100]``): Horizontal line with six ticked points ``A``, ``B``, ``C``, ``D``, ``E``, ``K`` (with wider gap between ``E`` and ``K``) illustrating ``Satz 4.``.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``D``, ``E``, ``K``, ``[ A K ]`` (aliases ``a``, ``[ A B ]``, ``[ A C ]``, ``[ A E ]``), ``/ A B /``, ``/ B C /``, ``/ C D /``, ``/ D E /``, ``/ E K /``, ``/ A K /``.

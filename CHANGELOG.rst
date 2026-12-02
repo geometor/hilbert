@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.0 (2026-12-01)
+------------------
+
+- **1899 Archival Scan Witness & 52 Calibrated Vector Diagrams**: Ingested all 102 300-DPI paper scans (92 content + 10 non-content leaves) of David Hilbert's June 1899 B. G. Teubner *Festschrift* (*editio princeps*, Wellesley College copy of Helen A. Merrill, Göttingen, May 1902), audited every content folio visually into ``<NNNN>.notes.rst``, calibrated all 52 original 1899 geometric figures (Figs. 1–50 plus 2 unnumbered diagrams) as interactive 5-layer ``.euclid-graphic`` vector SVGs, and inverted the 1899 B. G. Teubner publisher monogram (``0005.g1.png``) on ``title-de.rst``.
+- **GEOMETOR Semantic English Primary Track + Townsend (1902) Companion Track**: Authored a fresh GEOMETOR semantic English translation directly from the 1899 German witness across all 42 treatise units (Introduction, ``§§ 1–39``, Conclusion, and authentic 1899 printed *Inhalt*) with 1,209 verified ``:g:`` figure bindings and 416+ validated ``geometor/euclid`` InterSphinx links, while preserving E. J. Townsend's 1902 Open Court translation (including his Preface, 1900 completeness remark, Dehn's theorems, and 1902 Lie-group Appendix) on the companion ``townsend.rst`` track.
+- **Deterministic Source-First Codex & Collection Assembly**: Implemented ``geometor.hilbert.assemble`` compiling 100% of ``docsrc/grundlagen/``—including all 8 declarative ``.. collection::`` container pages (Book Root + Chapters I–VII), 5 synchronized tracks, footer-only ``:folios:`` badges, calibrated SVGs, and GitHub archival provenance tables—straight from ``resources/grundlagen/`` via ``publish assemble``.
+
 0.1.5 (2026-11-15)
 ------------------
 

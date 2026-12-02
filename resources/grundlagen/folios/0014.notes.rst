@@ -1,0 +1,23 @@
+Folio 0014 — Philological Notes
+===============================
+
+- **Printed page**: ``8`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 4.``
+- **Section / Unit**: ``chapter_01/sec_04`` (*§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung.*).
+- **Headings & Structural Blocks**:
+  - Continuation of ``Satz 5.`` (plane separation by line ``a``)
+  - ``Erklärung.`` (sides of a point ``O`` on a line ``a``, *Halbstrahl*, sides of a line ``a`` in a plane ``\alpha``)
+  - ``Definition.`` (*Streckenzug*, *Polygon*, *Seiten des Polygons*, *Ecken des Polygons*, *Dreiecke*, *Vierecke*, *n-Ecke*, *einfach*)
+- **Page Boundary Cues**:
+  - **Start cue**: ``Beschaffenheit: ein jeder Punkt A`` (continues ``von folgender`` from folio ``0013``)
+  - **End cue**: ``so heisst das Polygon einfach.`` (complete paragraph, no cross-page break)
+- **Footnotes**: None.
+- **1899 Orthography & Typographic Notes**:
+  - Minor printer quirk in ``Definition.``: ``Strecken AB, BC, CD, .. KL,`` printed with two dots ``..`` instead of three ``...``.
+  - Pre-1901 / variant spellings verified: ``heissen``, ``heisst``, ``bez.`` (= beziehungsweise), ``von einander`` (two words), ``miteinander`` (one word in line 21) vs. ``mit einander`` (two words near bottom).
+  - Italicized technical definitions: *in der Geraden a auf ein und derselben Seite vom Punkte O*, *in der Geraden a auf verschiedenen Seiten vom Punkte O*, *Halbstrahl*, *in der Ebene \alpha auf ein und derselben Seite von der Geraden a*, *in der Ebene \alpha auf verschiedenen Seiten von der Geraden a*, *Streckenzug*, *Punkte des Streckenzuges*, *Polygon*, *Seiten des Polygons*, *Ecken des Polygons*, *Dreiecke*, *Vierecke*, *n-Ecke*, *einfach*.
+- **Figures**:
+  - **``Fig. 5.``** (``0014.g1.png`` / ``0014.g1.svg``, ``bbox=[248, 245, 842, 427]``): Horizontal line ``a`` separating plane into two half-planes; ``A`` and ``A'`` on the same side (segment ``AA'`` disjoint from ``a``), ``B`` on opposite side (segment ``AB`` intersecting ``a``).
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``A1`` (display ``A'``), ``B``, ``a``, ``/ A A1 /``, ``/ A B /``.
+  - **``Fig. 6.``** (``0014.g2.png`` / ``0014.g2.svg``, ``bbox=[238, 1012, 854, 94]``): Horizontal line with four ticked points ``A``, ``A'``, ``O``, ``B`` illustrating rays / sides of point ``O``.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``A1`` (display ``A'``), ``O``, ``B``, ``[ A B ]`` (aliases ``a``, ``[ A O ]``, ``[ O B ]``), ``/ A A1 /``, ``/ A O /``, ``/ O B /``, ``/ A B /``.

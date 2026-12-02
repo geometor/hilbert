@@ -1,0 +1,21 @@
+Folio 0011 — Philological Notes
+===============================
+
+- **Printed page**: ``5`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 2.`` (omitted from body transcription).
+- **Section / Unit**: ``chapter_01/sec_02`` (*§ 2. Die Axiomgruppe I: Axiome der Verknüpfung.*).
+- **Headings & Structural Blocks**:
+  - ``§ 2.``
+  - ``Die Axiomgruppe I: Axiome der Verknüpfung.``
+  - Axioms ``I 1.`` through ``I 7.`` (upright roman labels, statements set in italic).
+- **Page Boundary Cues**:
+  - **Start cue**: ``§ 2.`` / ``Die Axiome dieser Gruppe stellen``
+  - **End cue**: ``erwähne ich nur diese beiden:`` (ends with colon leading directly into ``Satz 1.`` at the top of p. ``6``, folio ``0012``; no cross-page hyphen)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Pre-1901 spellings verified on scan: ``von einander`` (two words in ``I 1.`` and ``I 2.``), ``ausserdem`` (``ss``), ``giebt`` (twice in ``I 7.``), ``heissen`` (``ss``).
+  - Mathematical expressions verified: ``AB = a``, ``BA = a`` (``I 1.``); ``AB = a``, ``AC = a``, ``B \neq C`` (printed with a vertical cancellation stroke through ``=``), ``BC = a`` (``I 2.``); ``ABC = \alpha`` (``I 3.``).
+  - Dash ranges printed as em-dashes: ``I 1—2``, ``I 3—7``, ``I 1—7``.
+  - Quoted wording alternatives use German low-high quotes (``„bestimmen“``, ``„liegt auf“``, ``„ist ein Punkt von“``, etc.).
+  - Italicized terms in upright prose: *Verknüpfung*, *ebenen Axiome der Gruppe I*, *räumlichen Axiome*.

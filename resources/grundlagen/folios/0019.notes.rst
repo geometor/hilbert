@@ -1,0 +1,24 @@
+Folio 0019 — Philological Notes
+===============================
+
+- **Printed page**: ``13`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7.``
+- **Section / Unit**: ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Continuation of ``Erklärung.`` (symmetry of segment congruence)
+  - ``Erklärung.`` (congruent point-rows *unter einander congruent*, *entsprechenden Punkte*)
+  - ``Satz 9.`` (order preservation between congruent point-rows)
+  - ``Erklärung.`` (symmetry of angle congruence)
+  - ``Definition.`` (*Nebenwinkel*, *Scheitelwinkel*, *rechter Winkel*)
+  - ``Erklärung.`` (congruence of triangles ``ABC`` and ``A'B'C'`` via all six displayed congruences)
+  - ``Satz 10 (Erster Congruenzsatz für Dreiecke).`` (SAS triangle congruence; cf. ``:ref:`euclid:i.4```)
+- **Page Boundary Cues**:
+  - **Start cue**: ``ist, so folgt aus Axiom`` (continues ``congruent AB`` from folio ``0018``)
+  - **End cue**: ``sind die beiden Dreiecke einander congruent.`` (complete theorem statement; proof opens p. ``14``, folio ``0020``)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Displayed triangle congruence formulas verified: ``AB \equiv A'B', AC \equiv A'C', BC \equiv B'C'`` and ``\sphericalangle A \equiv \sphericalangle A', \sphericalangle B \equiv \sphericalangle B', \sphericalangle C \equiv \sphericalangle C'``.
+  - ``Satz 10`` displayed hypotheses: ``AB \equiv A'B', AC \equiv A'C', \sphericalangle A \equiv \sphericalangle A'``.
+  - Pre-1901 spellings verified: ``unter einander`` (two words), ``congruent``, ``bez.``, ``heissen``, ``heisst``, ``schliessen``, ``Congruenzen``, ``Congruenzsatz``.
+  - Italicized terms: *unter einander congruent*, *entsprechenden Punkte*, *Nebenwinkel*, *Scheitelwinkel*, *rechter Winkel*, *congruent*.

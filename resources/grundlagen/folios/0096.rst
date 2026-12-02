@@ -1,0 +1,10 @@
+:folio: 0096
+:page: 90
+:unit: conclusion
+:language: de
+:status: verified
+
+Folio 0096 (p. 90)
+==================
+
+.. rubric:: Schlusswort (Conclusion & Acknowledgments)

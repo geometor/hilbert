@@ -1,0 +1,32 @@
+Folio 0098 Notes (p. 92 — Inhalt, Part 2)
+=========================================
+
+- **Printed page**: 92 (page number ``92`` top-left, no running header; right-aligned column header ``Seite``).
+- **Section**: Authentic 1899 printed Table of Contents (*Inhalt.*, concluded on p. 92 with a centered closing horizontal rule).
+- **Boundary cues**:
+  - **Start**: ``§ 25. Das commutative und associative Gesetz``
+  - **End**: ``Schlusswort ... 89`` (closes with centered horizontal rule; end of the 1899 printed book).
+- **Figures**: None on this folio.
+- **Complete 1899 Printed *Inhalt* Inventory (p. 92)**:
+
+  - *(Continuation of **Kapitel V. Der Desarguessche Satz.**)*
+    - ``§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung`` — p. 57
+    - ``§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung`` — p. 59
+    - ``§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung`` — p. 63
+    - ``§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem.`` — p. 66 *(printed trailing period)*
+    - ``§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems`` — p. 67
+    - ``§ 30. Die Bedeutung des Desarguesschen Satzes`` — p. 70
+  - **Kapitel VI. Der Pascalsche Satz.**
+    - ``§ 31. Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes`` — p. 71
+    - ``§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem.`` — p. 72 *(printed trailing period)*
+    - ``§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem`` — p. 73
+    - ``§ 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)`` — p. 75
+    - ``§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes`` — p. 76
+  - **Kapitel VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V.**
+    - ``§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers`` — p. 78
+    - ``§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte.`` — p. 80 *(printed trailing period)*
+    - ``§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten.`` — p. 82 *(printed trailing period)*
+    - ``§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers`` — p. 85
+  - ``Schlusswort`` — p. 89
+
+- **1899 Teubner orthography**: ``commutative``, ``associative``, ``Multiplikation``, ``aufgefasst``, ``complexes``, ``Hülfe``, ``mittelst``, ``Konstruktionen``, ``Coordinaten``, ``konstruirbarer``, ``Schlusswort``.

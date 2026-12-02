@@ -1,0 +1,47 @@
+:folio: 0047
+:page: 41
+:chapter: IV
+:section: § 18, § 19
+:title: Ende § 18; § 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe
+:worker: HV2
+
+Folio 0047 (Printed p. 41) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. IV. Die Lehre von den Flächeninhalten in der Ebene. § 18.   41``
+- **Sections**:
+  - Continuation and end of ``§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen`` (``Satz 24.``, ``Beweis.``, ``Fig. 28.``, definitions of *Rechteck*, *Grundlinie*, *Höhe*).
+  - New section heading: ``§ 19.`` / ``Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe.``
+- **Theorems (Sätze)**: ``Satz 24.`` (spaced/*gesperrt*, roman body — transitivity of equidecomposability *flächengleich* and equicomplementability *inhaltsgleich* across polygons :math:`P_1, P_2, P_3`).
+- **Euclid reference**: Mentions ``Schlussweise Euklids`` (*Elements* Book I, Propositions 35–38: ``euclid:i.35``, ``euclid:i.36``, ``euclid:i.37``, ``euclid:i.38``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 28.`` (``0047.g1.png``, ``0047.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Ferner gelten folgende Sätze:`` / ``Satz 24. Sind zwei Polygone P_1 und P_2 ...``
+- **Section break**: ``§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe.``
+- **Page end**: ``... illustrirte Schlussweise Euklids liefert den Satz:`` (continues directly into ``Satz 25.`` on folio ``0048``, p. 42).
+
+Figure Inventory
+----------------
+
+- **``0047.g1`` (``Fig. 28.``)** — Common-refinement equidecomposability dissection illustrating ``Satz 24``: three polygons :math:`P_1`, :math:`P_2`, and :math:`P_3`, each partitioned into **16 pairwise congruent numbered triangles** (``1``–``16``) obtained by superposing the 4 solid-line triangulation pieces of :math:`P_1` and the 4 dashed-line triangulation pieces of :math:`P_2` inside :math:`P_3` and splitting the three resulting intersection quadrilaterals (``{4,5}``, ``{8,9}``, ``{10,11}``) with dotted diagonals.
+  - Printed labels: ``P_1``, ``P_2``, ``P_3``, and triangle indices ``1`` through ``16`` inside each of the three polygons; caption ``Fig. 28.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Polygons: ``P1``, ``P2``, ``P3``
+    - Congruent numbered triangles (linked across all three polygons): ``t1``, ``t2``, ``t3``, ``t4``, ``t5``, ``t6``, ``t7``, ``t8``, ``t9``, ``t10``, ``t11``, ``t12``, ``t13``, ``t14``, ``t15``, ``t16``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``unter einander``, ``so dass``, ``congruente``, ``im Allgemeinen`` (capital ``A`` here, contrasting with lowercase on p. 39), ``ergiebt``, ``definiren``, ``illustrirte``.
+- **Emphasis**:
+  - Italics: *Rechteck*, *Grundlinie*, *Höhe eines Parallelogrammes*, *Grundlinie*, *Höhe eines Dreiecks*, *Euklids*.
+  - Spaced (*gesperrt*): ``Satz 24.``, ``Beweis.``.
+- **Inline symbols**: polygons :math:`P_1`, :math:`P_2`, :math:`P_3`.

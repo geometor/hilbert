@@ -1,0 +1,19 @@
+Philological Notes — Folio 0061 (Printed Page 55)
+=================================================
+
+- **Printed page**: 55
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 23, 24.   55``
+- **Sections**:
+  - Conclusion of § 23 (two paragraphs completing the proof of Satz 33).
+  - **§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes.**
+- **Page boundaries (split cues)**:
+  - **Start**: ``zeigt und wie man leicht durch Rechnung bestätigt, nicht in`` (continues sentence from p. 54).
+  - **End**: ``Endpunkte auf einer dieser beiden festen Geraden liegen. Auch`` (continues on p. 56; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``gewiss``, ``lässt``.
+  - Pre-1901 spellings: ``Desarguessche``, ``construirten``, ``Hülfe``, ``Congruenzaxiome``, ``Congruenzaxiomen``, ``Desarguesschen``, ``zu Grunde`` (two words), ``im Folgenden``.
+  - Spaced emphasis (*Sperrdruck*): ``nicht`` (``dennoch *nicht* als Teil``), ``unabhängig`` (``*unabhängig* von den Congruenzaxiomen``).
+  - Axiom ranges: ``I 1—2, II—III, IV 1—5, V`` and ``I 1—2, II—III``; origin ``O``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 38.`` (``0061.g1.png`` / ``0061.g1.svg``, ``bbox = [132, 315, 1328, 892]``) — exact counterexample to Desargues's Theorem in Hilbert's 1899 ellipse plane :math:`x^2 + 4y^2 = 1` with :math:`F = (\tfrac{3}{2}, 0)`: the three Euclidean lines through :math:`O` — the :math:`X`-axis (unrefracted), the :math:`Y`-axis (refracted along the exact circle centered at :math:`(\tfrac{2}{3}, 0)`, radius :math:`\tfrac{5}{6}`, crossing the :math:`X`-axis at :math:`x = -\tfrac{1}{6}`), and the diagonal through :math:`(\pm\tfrac{3}{5}, \pm\tfrac{2}{5})` (refracted along the exact circle centered at :math:`(\tfrac{173}{300}, -\tfrac{173}{200})`, crossing the :math:`X`-axis at :math:`x = -\tfrac{26}{75}`) — fail to be concurrent.
+  - ``data-id`` elements: ellipse ``E``; axes/lines ``X``, ``Y``, ``Y_eucl``, ``gD``, ``gD_eucl``; auxiliary circles ``cY``, ``cD``; points ``O``, ``F``, ``A10`` (1, 0), ``Am10`` (-1, 0), ``B05`` (0, 1/2), ``Bm05`` (0, -1/2), ``Q`` (3/5, 2/5), ``P`` (-3/5, -2/5).

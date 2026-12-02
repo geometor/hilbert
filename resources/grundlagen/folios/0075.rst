@@ -1,0 +1,73 @@
+:folio: 0075
+:page: 69
+:section: § 29
+:unit: chapter_05/sec_29
+:language: de
+
+notwendig eine der beiden Doppelungleichungen (2) und ebenso
+dass entweder :math:`z_1 = z_2 = z_3` oder eine der Doppelungleichungen (3)
+gelten muss. In der That, aus den Gleichungen
+
+.. math::
+
+   \begin{aligned}
+   u' x_i + v' y_i + w' z_i + r' &= 0, \\
+   u'' x_i + v'' y_i + w'' z_i + r'' &= 0,
+   \end{aligned}
+   \qquad (i = 1, 2, 3)
+
+leiten wir durch linksseitige Multiplikation derselben mit geeigneten
+Zahlen aus :math:`D` und durch nachherige Addition der entstehenden
+Gleichungen ein Gleichungssystem von der Gestalt
+
+.. math::
+   :label: eq-0075-4
+
+   u''' x_i + v''' y_i + r''' = 0 \qquad (i = 1, 2, 3) \tag{4}
+
+ab. Hierin ist der Coefficient :math:`v'''` sicher nicht :math:`0`, da sonst die
+Gleichheit der drei Zahlen :math:`x_1, x_2, x_3` folgen würde. Aus
+
+.. math::
+
+   x_1 \lessgtr x_2 \lessgtr x_3
+
+schliessen wir
+
+.. math::
+
+   u''' x_1 \lesseqqgtr u''' x_2 \lesseqqgtr u''' x_3
+
+und mithin wegen (4)
+
+.. math::
+
+   v''' y_1 + r''' \lesseqqgtr v''' y_2 + r''' \lesseqqgtr v''' y_3 + r'''
+
+und daher
+
+.. math::
+
+   v''' y_1 \lesseqqgtr v''' y_2 \lesseqqgtr v''' y_3,
+
+und da :math:`v'''` nicht :math:`0` ist, so haben wir
+
+.. math::
+
+   y_1 \lesseqqgtr y_2 \lesseqqgtr y_3;
+
+in jeder dieser Doppelungleichungen soll stets entweder durchweg
+das obere oder durchweg das mittlere oder durchweg das untere
+Zeichen gelten.
+
+Die angestellten Ueberlegungen lassen erkennen, dass in unserer
+Geometrie die linearen Axiome II 1—4 der Anordnung zutreffen.
+Es bleibt noch zu zeigen übrig, dass in unserer Geometrie
+auch das ebene Axiom II 5 gültig ist.
+
+Zu dem Zwecke sei eine Ebene :math:`(u : v : w : r)` und in ihr eine
+Gerade :math:`[(u : v : w : r), (u' : v' : w' : r')]` gegeben. Wir setzen fest, dass
+alle in der Ebene :math:`(u : v : w : r)` gelegenen Punkte :math:`(x, y, z)`, für die der
+Ausdruck :math:`u' x + v' y + w' z + r'` kleiner oder grösser als :math:`0` ausfällt,
+auf der einen bez. auf der anderen Seite von jener Geraden gelegen
+sein sollen, und haben dann zu beweisen, dass diese Fest-

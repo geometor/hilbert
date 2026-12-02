@@ -1,0 +1,15 @@
+Folio 0076 Notes (p. 70)
+========================
+
+- **Printed page**: 70 (running header: ``70  Kap. V. Der Desarguessche Satz. § 29, 30.``).
+- **Sections**: End of § 29 (*Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems*) and start of § 30 (*Die Bedeutung des Desarguesschen Satzes*).
+- **Boundary cues**:
+  - **Start**: ``setzung sich mit der vorigen`` (completing ``Fest-`` from folio 0075; § 29 ends with ``in § 28 gelangt sind.``).
+  - **End**: ``Dimensionen“ auffassen lässt; dabei ist`` (continues onto folio 0077, no trailing hyphen).
+- **Theorem**: ``Satz 35.`` (italicized enunciation with upright Roman axiom labels ``I 1—2, II, III``).
+- **Figures**: None on this folio.
+- **1899 Teubner orthography & typography**:
+  - Continuation from folio 0075 (``Fest-`` + ``setzung``).
+  - Preserved ``Uebereinstimmung``, ``sämtlichen``, ``Thatsache``, ``complexes``, ``Entwickelungen``, ``muss``, ``Teil``, ``gewissermassen``, ``lässt``, and German quotation marks ``„Geometrie von beliebig vielen Dimensionen“``.
+  - Printed heading splits ``§ 30.`` centered above bold ``Die Bedeutung des Desarguesschen Satzes.``; combined into RST section heading for assembly.
+  - Ends cleanly at ``dabei ist`` (sentence continues onto p. 71, folio 0077).

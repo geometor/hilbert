@@ -1,0 +1,9 @@
+Folio 0007 — Philological Notes
+===============================
+
+- **Printed page**: Unnumbered half-title page counting as p. ``1`` of the treatise pagination (confirmed by p. ``3`` on folio ``0009``).
+- **Section / Unit**: ``title-de`` (Half-title / *Schmutztitel* opening the first gathering).
+- **Figures**: None.
+- **Typography & Signature**:
+  - Bottom-left direction line (``Norm``): ``Hilbert, Grundlagen der Geometrie.``; bottom-right quire signature: ``1`` (omitted from transcription body, recorded in ``:signature: 1``).
+  - ``Dr.`` again set in bold ``D`` + small-capital ``R.``.

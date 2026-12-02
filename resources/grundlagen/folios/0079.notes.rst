@@ -1,0 +1,24 @@
+Folio 0079 Notes (p. 73)
+========================
+
+- **Printed page**: 73 (running header: ``Kap. VI. Der Pascalsche Satz. § 32, 33.  73``).
+- **Sections**: End of § 32 (*Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem*) and start of § 33 (*Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem*).
+- **Boundary cues**:
+  - **Start**: ``Zahlen \geqq 0, für die`` (§ 32 ends with ``für den Satz 38 erbracht.``).
+  - **End**: ``S irgend ein Ausdruck mit einer`` (sentence continues onto folio 0080, no trailing hyphen).
+- **Heading & Theorem**:
+  - ``§ 33.`` centered above bold ``Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem.``
+  - ``Satz 39.`` (italicized enunciation with nested *Sperrdruck* on ``nicht`` in both ``Multiplikation nicht eine notwendige`` and ``in welchem nicht das commutative Gesetz``; upright Roman ``§ 13``, ``13—16``, ``§ 28``, ``(12)``), followed by ``Beweis.``.
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``md < a \leqq (m + 1) d`` and ``nd < b \leqq (n + 1) d`` (Teubner double-bar ``\leqq`` / ``\geqq``)
+  - ``ab \leqq mnd^2 + (m + n + 1) d^2,`` and ``ba > mnd^2,``
+  - ``ab - ba \leqq (m + n + 1) d^2.``
+  - ``md < a,\ nd < b,\ d < 1``
+  - ``(m + n + 1) d < a + b + 1,``
+  - ``ab - ba < (a + b + 1) d`` and ``ab - ba < (a + b + 1) c.``
+  - In § 33: ``T = r_0 t^n + r_1 t^{n+1} + r_2 t^{n+2} + r_3 t^{n+3} + \cdots;``
+  - Inline ``r_0 (\neq 0), r_1, r_2, \dots`` and ``n`` as ``ganze rationale Zahl \gtreqqless 0`` (stacked ``>``, ``=``, ``<``).
+- **1899 Teubner orthography & typography**:
+  - ``bez.``, ``Multiplikation``, ``Subtraktion``, ``commutative``, ``giebt``, ``irgend ein`` (two words).
+  - No footnotes on this folio.

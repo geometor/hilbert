@@ -1,0 +1,41 @@
+:folio: 0029
+:page: 23
+:chapter: II
+:section: § 11
+:title: Die Unabhängigkeit der Congruenzaxiome
+:worker: HV2
+
+Folio 0029 (Printed p. 23) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 11.   23``
+- **Section heading**: ``§ 11.`` / ``Die Unabhängigkeit der Congruenzaxiome.``
+- **Theorems (Sätze)**: None stated on this page (cites ``Axiom IV 6``, ``Satz 10``, ``Axiome I, II, III, IV 1—5, V``, ``Axiome I, II, III, IV 1—2, 4—5, V``, ``Axiom IV 3``, and ``§ 9``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``§ 11. Die Unabhängigkeit der Congruenzaxiome.`` / body begins ``Wir werden die Unabhängigkeit ...``
+- **Page end**: ``... der Strecken A_1 A_2 und`` (mid-sentence break; continues on folio ``0030``, p. 24).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Congruenzaxiome``, ``Congruenzsatz``, ``congruent``, ``heissen`` (``ss``, not ``ß``), ``definiren``, ``Coordinaten``, ``Constante``, ``sodass``, ``bez.``, ``d. i.``.
+- **Displayed length metric**:
+  ``\sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}``
+- **Parametric equations of line** :math:`a`:
+  ``x = \lambda t + \lambda'``, ``y = \mu t + \mu'``, ``z = \nu t + \nu'`` (trailing commas on first two lines; Greek constants printed upright bold).
+- **Parameters & ordering**: :math:`t_1, t_2 (< t_1), t_3 (< t_2)`.
+- **Three displayed length expressions** for :math:`A_1 A_2`, :math:`A_2 A_3`, :math:`A_1 A_3`:
+  ``(t_1 - t_2) |\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|,``
+  ``(t_2 - t_3) |\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|,``
+  ``(t_1 - t_3) |\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|``
+  (note explicit vertical absolute-value bars around the radical in 1899 print).
+- **Primes & subscripts**: :math:`A_1, A_2`, :math:`A'_1 A'_2`, :math:`A_1, A_2, A_3`.

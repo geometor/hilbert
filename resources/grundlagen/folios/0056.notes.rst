@@ -1,0 +1,18 @@
+Philological Notes — Folio 0056 (Printed Page 50)
+=================================================
+
+- **Printed page**: 50
+- **Running header**: ``50  Kap. V. Der Desarguessche Satz.  § 22.``
+- **Sections & theorems**: Conclusion of **Satz 32** (Desargues's Theorem) and continuation of § 22.
+- **Page boundaries (split cues)**:
+  - **Start**: ``laufen oder einander parallel sind, und wenn ferner zwei Paare`` (continues Satz 32 from p. 49).
+  - **End**: ``Was endlich die Anordnung der Punkte auf einer Geraden oder`` (continues on p. 51; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``gemäss``, ``dass``, ``lässt``.
+  - Pre-1901 spellings: ``Thatsache``, ``Desarguesschen``, ``construiren``, ``definirt``, ``mittelst``, ``bez.``
+  - Spaced emphasis (*Sperrdruck*): ``notwendige`` (``eine *notwendige* Bedingung``), ``ebene`` (``eine *ebene* Geometrie``).
+  - Bold upright Greek Omega: ``\mathbf{\Omega}`` and ``\mathbf{\Omega}(t)``.
+  - Formulas verified visually: ``(x, y)``, ``(u : v : w)``, ``ux + vy + w = 0``, ``(x, y, z)``, ``(u : v : w : r)``, ``ux + vy + wz + r = 0``; axiom ranges with em-dashes ``I—III``, ``I 1—2``, ``II—IV``, ``1—16``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: Unnumbered, unlabelled Desargues configuration inside Satz 32 (``0056.g1.png`` / ``0056.g1.svg``, ``bbox = [578, 305, 800, 470]``) — two homothetic triangles in perspective from a bottom-left center along three concurrent rays, with all three pairs of corresponding sides strictly parallel (homothety factor :math:`k \approx 1.91`). No printed caption or vertex labels in the 1899 Teubner witness; ``<g id="labels">`` is intentionally empty to match the original print.
+  - ``data-id`` elements: perspectivity center ``O``; rays ``[ O A ]``, ``[ O B ]``, ``[ O C ]``; inner triangle ``< A B C >`` with vertices ``A``, ``B``, ``C`` and sides ``/ A B /``, ``/ B C /``, ``/ C A /``; outer triangle ``< A1 B1 C1 >`` with vertices ``A1``, ``B1``, ``C1`` and sides ``/ A1 B1 /``, ``/ B1 C1 /``, ``/ C1 A1 /``.

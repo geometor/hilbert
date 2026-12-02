@@ -1,0 +1,22 @@
+Folio 0089 Notes (p. 83)
+========================
+
+- **Printed page**: 83 (running header: ``Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 38.  83``).
+- **Section**: § 38 (*Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten*), continued from p. 82 (folio 0088) and continuing onto p. 84 (folio 0090).
+- **Boundary cues**:
+  - **Start**: ``Körper selbst reell; es seien diese``
+  - **End**: ``Wir nehmen nun an, der Satz sei`` (sentence continues onto folio 0090, no trailing hyphen; footnote sits below bottom rule).
+- **Theorems**:
+  - ``Satz 42.`` — italicized enunciation (``Jede total positive Zahl in k ...``).
+  - ``Satz 43.`` — **printed in upright Roman type** (like ``Satz 41.``), followed by ``Beweis.``.
+- **Footnote** (recommended folio label ``[#f0089_1]_``, anchored after ``mehreren Arbeiten``):
+  - ``1) Ueber die Theorie der relativquadratischen Zahlkörper, Jahresber. d. Deutschen Math.-Vereinigung Bd. 6, 1899 und Math. Ann. Bd. 51; ferner: Ueber die Theorie der relativ-Abelschen Zahlkörper, Nachr. d. K. Ges. d. Wiss. zu Göttingen 1898.``
+- **Figures**: None on this folio.
+- **Formulas & printer's error verified visually**:
+  - Line 1: ``k, k', \dots k^{(s-1)}`` (no comma after ``\dots``), vs. line 3 ``k, k', \dots, k^{(s-1)}`` and line 5 ``k, k', \dots, k^{(m-1)}`` (with comma).
+  - **1899 Teubner printer's typo in display equation**: Literally printed as ``\alpha \xi^2 + \beta \eta^2 + \gamma \xi^2 = 0`` (double-loop ``\xi`` mistakenly set for the third variable instead of ``\zeta``), whereas the prose two lines below correctly prints ``\xi, \eta, \zeta`` with a distinct single-loop ``\zeta``. Emend to ``\alpha \xi^2 + \beta \eta^2 + \gamma \zeta^2 = 0`` in mathematical display and record the witness reading in notes.
+  - In ``Satz 43.`` and ``Beweis.``: ``f(x)``, ``x``, ``m``, ``m = 0``.
+- **1899 Teubner orthography & OCR-trap audit**:
+  - Italicized terms: *total positiv in k* and *total positiv*.
+  - ``heisst``, ``konjugirten``, ``bez.``, ``sämtlich``, ``sämtlichen``, ``lässt``, ``relativquadratischen``, ``angiebt``, ``Coefficienten``, ``Zahlencoefficienten``, ``muss``, ``Ueber`` (footnote), ``relativ-Abelschen``.
+  - **Letterpress ``c``/``e`` OCR-trap warning**: Several words on this leaf show inked/closed ``c`` glyphs that OCR frequently misreads as ``e`` — visually verified as correct German ``c`` in ``auch``, ``entwickelt``, ``Diophantischen``, ``ich``, ``nächsten``, ``solche``, ``Zahlencoefficienten``, ``Coefficienten``, ``bezeichnen``, ``Richtigkeit``.

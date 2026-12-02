@@ -1,0 +1,24 @@
+Folio 0024 — Philological Notes
+===============================
+
+- **Printed page**: ``18`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7, 8.`` (note: header anticipates ``§ 8``, though ``§ 8`` actually opens at the top of p. ``19``, folio ``0025``).
+- **Section / Unit**: ``chapter_01/sec_07`` (conclusion of *§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - ``Satz 17.`` (congruence extension for planar figures)
+  - ``Satz 18.`` (congruence extension for spatial figures; followed by remark that spatial congruence needs no Parallel Axiom)
+  - ``Satz 19.`` (corresponding & alternate angles of parallels; cf. ``:ref:`euclid:i.27```, ``:ref:`euclid:i.29```)
+  - ``Satz 20.`` (sum of triangle angles equals two right angles; cf. ``:ref:`euclid:i.32```)
+  - ``Definition.`` (*Kreis*, *Mittelpunkt des Kreises*; cf. ``:ref:`euclid:i.def.15```)
+  - Concluding remark on circle theorems (circle through 3 non-collinear points, inscribed angles on same chord, cyclic quadrilateral angles; cf. ``:ref:`euclid:iii.21```, ``:ref:`euclid:iii.22```, ``:ref:`euclid:iv.5```)
+- **Page Boundary Cues**:
+  - **Start cue**: ``Satz 17. Wenn (A, B, C, ...)``
+  - **End cue**: ``von den Winkeln im Kreisviereck.`` (clean end of ``§ 7`` at bottom of page, no cross-page break)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Typographic Notes**:
+  - Inconsistent ``C``/``K`` spelling preserved verbatim from scan: ``Construction`` (with ``C`` in ``Satz 17`` and ``Satz 18``) vs. ``Konstruktion`` (with ``K`` in the final paragraph).
+  - Typographic details: ``Satz 18`` omits the comma before the ellipsis in ``Figur (A, B, C...)``; concluding paragraph prints ``Axiomgruppen III—IV`` verbatim on scan.
+  - Pre-1901 spellings verified: ``congruente``, ``lässt``, ``Thatsachen``, ``Congruenz``, ``Congruenzaxiomen``, ``heisst``, ``Gesamtheit``, ``Hülfe``.
+  - Spaced emphasis (``Sperrdruck``) on *eine* (twice), *räumlichen*, *linearen*, *ebenen*, *nicht notwendig*.
+  - Italicized terms: *Kreis*, *Mittelpunkt des Kreises*.

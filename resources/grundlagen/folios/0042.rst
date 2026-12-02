@@ -1,0 +1,18 @@
+:folio: 0042
+:page: 36
+:unit: chapter_03/sec_16
+:language: de
+:status: verified
+
+Folio 0042 (p. 36)
+==================
+
+.. rubric:: § 16. Die Proportionen und die Aehnlichkeitssätze
+
+.. picture:: 0042.g1.svg
+   :alt: Fig. 25 — Fig. 25
+   :caption: **Fig. 25.** Fig. 25
+
+.. picture:: 0042.g2.svg
+   :alt: Fig. 26 — Fig. 26
+   :caption: **Fig. 26.** Fig. 26

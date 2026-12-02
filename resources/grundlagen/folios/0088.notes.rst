@@ -1,0 +1,24 @@
+Folio 0088 Notes (p. 82)
+========================
+
+- **Printed page**: 82 (running header: ``82  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 37, 38.``).
+- **Sections**: End of § 37 (*Analytische Darstellung der Coordinaten konstruirbarer Punkte*) and start of § 38 (*Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten*).
+- **Boundary cues**:
+  - **Start**: ``legen wir diejenige Geometrie zu Grunde`` (§ 37 ends with ``mittelst des Zirkels sofort ausführbar ist.``).
+  - **End**: ``Zahlen gebildet sind, so nennen wir diese`` (sentence continues onto folio 0089, no trailing hyphen).
+- **Heading & Definition**:
+  - ``§ 38.`` centered above bold two-line heading ``Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen / als Summe von Quadraten.``.
+  - ``Definition.`` (upright Roman) opens the final paragraph defining real conjugate number fields.
+- **Figures**: None on this folio.
+- **Formulas verified visually (critical OCR-trap checks)**:
+  - ``\Omega`` (4 occurrences in § 37), ``\omega`` (twice), ``§ 9``.
+  - **Absolute-value radical notation** (explicit positive root bars in 1899 Teubner):
+    - ``|\sqrt{2}| - 1``
+    - ``\sqrt{2|\sqrt{2}| - 2}``
+    - ``\sqrt{-2|\sqrt{2}| - 2}``
+  - In § 38 ``Definition.``: ``k``, ``m``, ``m - 1``, ``k', k'', \dots, k^{(m-1)}``, and ``k, k', \dots, k^{(m-1)}``.
+- **1899 Teubner orthography & typography**:
+  - Notable in-page spelling variation: ``conjugirte`` / ``Conjugirte`` (paragraph 2) vs. ``konjugirte`` (paragraph 3) and ``konjugirten`` (§ 38).
+  - ``mit Hilfe`` (with ``i``, contrasting with ``Hülfe`` in Chapters V–VI), ``zu Grunde`` (twice), ``giebt``, ``mittelst``, ``konstruirbar``, ``konstruiren``, ``muss``, ``sämtlich``, ``Zirkels``, ``heisse``.
+  - Person name *Fermat* is italicized (``Nach *Fermat*``), while the adjective ``Fermatsche`` is set Roman.
+  - No footnotes on this folio.

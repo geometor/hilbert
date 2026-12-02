@@ -1,0 +1,19 @@
+Folio 0096 Notes (p. 90)
+========================
+
+- **Printed page**: 90 (page number ``90`` top-left, no running header).
+- **Section**: End of *Schlusswort* and 1899 *Festschrift* Acknowledgments (concludes the main treatise text completely on p. 90; p. 91 / folio 0097 begins *Inhalt*).
+- **Boundary cues**:
+  - **Start**: ``metrischen Wahrheit nötig sind, und`` (completing ``elementar-geo-`` from folio 0095; main *Schlusswort* ends with ``Standpunkte aus zu bevorzugen ist.``).
+  - **End**: ``Unterstützung beim Lesen der Correctur.`` (closes with a centered horizontal rule).
+- **Structure & Acknowledgments**:
+  - Two short centered horizontal rules: the first separates the closing sentence of *Schlusswort* from the acknowledgments paragraph; the second closes the treatise.
+  - Acknowledgments thank three collaborators (all names italicized in 1899 Teubner, with Roman ``Herrn Dr.``):
+    - Dr. *Hans von Schaper* (drafting the figures — ``Anfertigung der Figuren`` — and proof-reading ``Correcturbogen``),
+    - *Hermann Minkowski* (``meinem Freunde``),
+    - Dr. *Julius Sommer* (``Lesen der Correctur``).
+  - **Edition variant note**: The 1899 *editio princeps* concludes here without the later 1900/1902 *Schlusswort* addendum on Max Dehn's area/volume theorems (which appears in Townsend's 1902 English translation).
+- **Figures**: None on this folio.
+- **1899 Teubner orthography**:
+  - ``anheim gestellt`` (two words), ``Correcturbogen``, ``Hülfe`` (with ``ü``), ``Correctur``.
+  - No footnotes on this folio.

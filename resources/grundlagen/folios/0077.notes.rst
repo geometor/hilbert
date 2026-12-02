@@ -1,0 +1,14 @@
+Folio 0077 Notes (p. 71)
+========================
+
+- **Printed page**: 71 (running header: ``Kap. VI. Der Pascalsche Satz. § 31.  71``).
+- **Sections**: End of § 30 (*Die Bedeutung des Desarguesschen Satzes*); start of *Kapitel VI. Der Pascalsche Satz.* and § 31 (*Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes*).
+- **Boundary cues**:
+  - **Start**: ``unter einer Geometrie von beliebig`` (§ 30 ends with ``Parallelenaxiom erfüllt sind.``).
+  - **End**: ``Sätze können nach dem allge-`` (hyphenated continuation into folio 0078 ``meinen``).
+- **Theorems**: ``Satz 36.`` and ``Satz 37.`` (italicized enunciations with upright Roman ``(Satz 21)`` and axiom group numbers ``I, II, III, V`` / ``I, II, III``).
+- **Figures**: None on this folio.
+- **1899 Teubner orthography & typography**:
+  - Preserved ``Gesamtheit``, ``lässt``, ``Congruenzaxiome``, ``Ausschluss``, ``Ausschliessung``, ``Zuhülfenahme``.
+  - Rendered printed *Sperrdruck* (letter-spaced emphasis) on *Hinzuziehung der Congruenzaxiome* and *Zulassung oder Ausschliessung des Archimedischen Axioms* as italics, and nested *Sperrdruck* on **nicht** inside italicized ``Satz 37.`` as bold.
+  - Preserved end-of-page word hyphen ``allge-`` for cross-folio healing into folio 0078 (``meinen``).

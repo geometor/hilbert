@@ -1,0 +1,20 @@
+Folio 0093 Notes (p. 87)
+========================
+
+- **Printed page**: 87 (running header: ``Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 39.  87``).
+- **Section**: § 39 (*Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers*), continued from p. 86 (folio 0092) and continuing onto p. 88 (folio 0094).
+- **Boundary cues**:
+  - **Start**: ``wiederholtes Ziehen der Quadratwurzel aus``
+  - **End**: ``ein solcher Ausdruck, der von den drei`` (sentence continues onto folio 0094, no trailing hyphen).
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``\sqrt{f_1(p)}`` (slight letterpress gap in vinculum bar over ``f_1(p)``)
+  - ``n``, ``f_2(p, \sqrt{f_1})``, ``p``, ``f_2``, ``\sqrt{f_1}``, ``2^n``
+  - Display 1: ``f_2^2 - \varphi_1(p) f_2 + \psi_1(p) = 0``
+  - Display 2: ``f_2 = \frac{f_2^2 + \psi_1(p)}{\varphi_1(p)}.``
+  - ``\varphi_1(p)``, ``\psi_1(p)``, ``\sqrt{f_2}``, ``\varphi_2(p, \sqrt{f_1})``, ``\varphi_2``, and at page bottom ``f_3(p, \sqrt{f_1}, \sqrt{f_2})``.
+- **1899 Teubner orthography & typography**:
+  - Printed *Sperrdruck* on ``an zweiter Stelle`` (``an zweiter Stelle zu ziehen ist``).
+  - Spelling switches back to ``c`` throughout this leaf: ``construirt``, ``construirbar``, ``construirbarer``, ``construiren``, ``Coordinaten``, ``Coefficienten``.
+  - Also ``gewiss``, ``mittelst``, ``müsste``, ``muss``, ``lässt``, ``Schlussverfahren``.
+  - No footnotes on this folio.

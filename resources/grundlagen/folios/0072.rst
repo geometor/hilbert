@@ -1,0 +1,10 @@
+:folio: 0072
+:page: 66
+:unit: chapter_05/sec_28
+:language: de
+:status: verified
+
+Folio 0072 (p. 66)
+==================
+
+.. rubric:: § 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem

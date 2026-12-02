@@ -1,0 +1,21 @@
+Folio 0081 Notes (p. 75)
+========================
+
+- **Printed page**: 75 (running header: ``Kap. VI. Der Pascalsche Satz. § 33, 34.  75``).
+- **Sections**: End of § 33 (*Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem*) and start of § 34 (*Beweis der beiden Sätze über den Pascalschen Satz. (Nicht-Pascalsche Geometrie.)*).
+- **Boundary cues**:
+  - **Start**: ``tenzen von s auf beiden`` (completing ``Po-`` from folio 0080; § 33 ends with ``abzählbare Menge von Zahlen enthält.``).
+  - **End**: ``in unserer Geometrie voraus, so gilt`` (continues onto folio 0082, no trailing hyphen).
+- **Heading**:
+  - ``§ 34.`` centered above bold two-line heading ``Beweis der beiden Sätze über den Pascalschen Satz. / (Nicht-Pascalsche Geometrie.)``.
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - Equation ``(2)`` (left-flushed): ``S' S'' = S'''``
+  - ``T''_0, T''_1, T''_2, \dots``
+  - ``S'' = s^{m''} T''_0 + s^{m''+1} T''_1 + s^{m''+2} T''_2 + \cdots``
+  - Inline ``\Omega(s, t)``, ``< oder > 0``, ``r_0`` of ``T_0``, ``a < b`` bez. ``a > b``, ``a - b < 0 oder > 0``, ``\Omega`` and ``\Omega(t)``.
+- **1899 Teubner orthography & typography**:
+  - ``heisse``, ``jenachdem`` (printed twice as one word), ``Coefficient``, ``complexen`` / ``complexes``, ``bez.``, ``In Uebereinstimmung``, ``sämtlichen``.
+  - Printed *Sperrdruck* on ``nicht`` in ``Zahlensystem \Omega(s, t) nicht erfüllt``.
+  - Note: Last paragraph of § 33 states the countability of ``\Omega(s, t)``, ``\Omega``, and ``\Omega(t)`` (1899 remark).
+  - No footnotes on this folio.

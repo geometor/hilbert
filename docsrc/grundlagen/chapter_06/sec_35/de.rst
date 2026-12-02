@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 35
 :breadcrumb_title: § 35
 :order: 35
-:folio: § 35
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0082, 0083
+:page: 76–77
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s35:
-
-.. folio:: § 35
-   :page: 76
 
 § 35: Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes
 =======================================================================================================
@@ -31,6 +31,4 @@ Da in der vorgelegten Geometrie nach § 22 der Desarguessche Satz gilt, so könn
 
 Indem wir die Axen des bisher benutzten Axenkreuzes auch als Axen dieser neuen Streckenrechnung gewählt und die Einheitspunkte :math:`E` und :math:`E'` geeignet festgesetzt denken, erkennen wir die Uebereinstimmung der neuen Streckenrechnung mit der früheren Coordinatenrechnung.
 
-Um in der neuen Streckenrechnung das identische Verschwinden des Ausdruckes :math:`A(p_1, \dots, p_r)` nachzuweisen, genügt die Anwendung des Desarguesschen und Pascalschen Satzes und damit erkennen
-
-wir, dass jeder in der vorgelegten Geometrie geltende Schnittpunktsatz durch Konstruktion geeigneter Hülfspunkte und Hülfsgeraden sich stets als eine Kombination des Desarguesschen und Pascalschen Satzes herausstellen muss. Zum Nachweise der Richtigkeit des Schnittpunktsatzes brauchen wir also nicht auf die Congruenzsätze zurückzugreifen.
+Um in der neuen Streckenrechnung das identische Verschwinden des Ausdruckes :math:`A(p_1, \dots, p_r)` nachzuweisen, genügt die Anwendung des Desarguesschen und Pascalschen Satzes und damit erkennen wir, dass jeder in der vorgelegten Geometrie geltende Schnittpunktsatz durch Konstruktion geeigneter Hülfspunkte und Hülfsgeraden sich stets als eine Kombination des Desarguesschen und Pascalschen Satzes herausstellen muss. Zum Nachweise der Richtigkeit des Schnittpunktsatzes brauchen wir also *nicht* auf die Congruenzsätze zurückzugreifen.

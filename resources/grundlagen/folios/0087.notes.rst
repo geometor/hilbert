@@ -1,0 +1,18 @@
+Folio 0087 Notes (p. 81)
+========================
+
+- **Printed page**: 81 (running header: ``Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 37.  81``; bottom quire signature: ``Hilbert, Grundlagen der Geometrie.  6`` — omitted from body text).
+- **Section**: § 37 (*Analytische Darstellung der Coordinaten konstruirbarer Punkte*), continued from p. 80 (folio 0086) and continuing onto p. 82 (folio 0088).
+- **Boundary cues**:
+  - **Start**: ``willkürlichen Parametern. Um die Frage``
+  - **End**: ``gelöst werden kann. Zu dem Zwecke`` (continues onto folio 0088, no trailing hyphen; omit bottom signature ``Hilbert, Grundlagen der Geometrie.  6``).
+- **Theorem**:
+  - ``Satz 41.`` — **notably printed in upright Roman type** (unlike the italicized statements of Sätze 35–40 in this 1899 edition).
+- **Figures**: None on this folio.
+- **Formulas & cross-references verified visually**:
+  - ``R``, ``p``, ``\Omega(R)`` (twice), ``§ 17``, ``§ 9``.
+  - References the Pythagorean theorem (``Pythagoräischen Lehrsatzes``, cf. Euclid I.47).
+- **1899 Teubner orthography & typography**:
+  - ``Gesamtheit``, ``konstruirbaren``, ``konstruirbar``, ``konstruirt``, ``konstruiren``, ``Coordinaten``, ``heisse``, ``Multiplikation``, ``Subtraktion``, ``zulässt``, ``Zirkels``.
+  - Mixed preposition spelling on the same page: ``mittels Lineals`` inside ``Satz 41.``, immediately followed by ``mittelst Zirkels`` and ``mittelst Lineals`` in the final paragraph.
+  - No footnotes on this folio.

@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 38
 :breadcrumb_title: § 38
 :order: 38
-:folio: § 38
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0088, 0089, 0090, 0091
+:page: 82–85
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s38:
-
-.. folio:: § 38
-   :page: 82
 
 § 38: Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
 ===================================================================================================

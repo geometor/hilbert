@@ -1,0 +1,19 @@
+{
+  "folio": "0069",
+  "graphics": [
+    {
+      "id": "g1",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 45",
+      "caption": "Fig. 45. (a + b)c = ac + bc",
+      "file": "0069.g1.png",
+      "png_file": "0069.g1.png",
+      "svg_file": "0069.g1.svg",
+      "bbox": [163, 392, 1298, 668],
+      "white_point": 224,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

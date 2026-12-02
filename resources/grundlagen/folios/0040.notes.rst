@@ -1,0 +1,52 @@
+:folio: 0040
+:page: 34
+:chapter: III
+:section: § 15
+:title: Die Streckenrechnung auf Grund des Pascalschen Satzes
+:worker: HV2
+
+Folio 0040 (Printed p. 34) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``34   Kap. III. Die Lehre von den Proportionen. § 15.``
+- **Section**: Continuation of ``§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes`` (geometric proofs of commutativity :math:`ab = ba` and associativity :math:`a(bc) = (ab)c` of segment multiplication using Pascal's Theorem).
+- **Theorems (Sätze)**: None newly numbered (cites ``Satz 21`` — Pascal's Theorem).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 22.`` (``0040.g1.png``, ``0040.g1.svg``) and ``Fig. 23.`` (``0040.g2.png``, ``0040.g2.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Wir wollen vor Allem beweisen, ...`` (new paragraph opening page).
+- **Page end**: ``... wiederum auf Grund des Pascalschen`` + ``Fig. 23.`` (mid-sentence break; continues onto folio ``0041``, p. 35 with ``Satzes ...``).
+
+Figure Inventory
+----------------
+
+- **``0040.g1`` (``Fig. 22.``)** — Proof of commutativity :math:`ab = ba` by Pascal's Theorem: right-angle legs bearing :math:`a, 1, b` horizontally and :math:`a, ab, b` vertically, solid parallel pairs :math:`(1, a_v) \parallel (b, ab)` and :math:`(1, b_v) \parallel (a, ab)`, and dashed :math:`45^\circ` parallel auxiliary lines :math:`(a, a_v) \parallel (b, b_v)`.
+  - Printed labels: ``O``, ``a``, ``1``, ``b`` (horizontal), ``a``, ``ab``, ``b`` (vertical), formula ``ab = ba`` above caption ``Fig. 22.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``O``, ``a``, ``1``, ``b``, ``av``, ``ab``, ``bv``
+    - Lines: ``[ O b ]``, ``[ O bv ]``
+    - Solid segments: ``/ 1 av /``, ``/ b ab /``, ``/ 1 bv /``, ``/ a ab /``
+    - Dashed segments: ``/ a av /``, ``/ b bv /``
+    - Angle: ``< b O bv )``
+- **``0040.g2`` (``Fig. 23.``)** — Proof of associativity :math:`a(bc) = (ab)c` by Pascal's Theorem: right-angle legs bearing :math:`1, c, a` horizontally and :math:`b, d = bc, e = ba, da = (bc)a` vertically, with three parallel chord families :math:`(1, b) \parallel (c, d) \parallel (a, e)`, :math:`(1, d) \parallel (a, da)`, and :math:`(1, e) \parallel (c, da)`.
+  - Printed labels: ``O``, ``1``, ``c``, ``a`` (horizontal), ``b``, ``d = bc``, ``e = ba``, ``da = (bc)a`` (vertical), formula ``a(bc) = (ab)c`` above caption ``Fig. 23.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``O``, ``1``, ``c``, ``a``, ``b``, ``d``, ``e``, ``da``
+    - Lines: ``[ O a ]``, ``[ O da ]``
+    - Segments: ``/ 1 b /``, ``/ c d /``, ``/ a e /``, ``/ 1 d /``, ``/ a da /``, ``/ 1 e /``, ``/ c da /``
+    - Angle: ``< a O da )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``vor Allem``, ``definirte``, ``Multiplikation``, ``construiren``, ``construirten``, ``in der That``, ``punktirten``, ``Hülfslinien`` (``ü``).
+- **Spaced emphasis (*gesperrt*)**: ``commutative``, ``associative``.
+- **Displayed equations**: ``ab = ba`` and ``a(bc) = (ab)c``.
+- **Inline equations**: :math:`d = bc`, :math:`e = ba`, :math:`da`, :math:`ec`.

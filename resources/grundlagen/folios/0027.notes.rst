@@ -1,0 +1,27 @@
+Folio 0027 — Philological Notes
+===============================
+
+- **Printed page**: ``21`` (top right).
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 9, 10.``
+- **Section / Unit**: End of ``chapter_02/sec_09`` (rotation formulas in ``\Omega``, ``Fig. 14.``, countability of ``\Omega``) and opening of ``chapter_02/sec_10`` (*§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie).*).
+- **Headings & Structural Blocks**:
+  - Continuation & completion of ``§ 9.`` (displayed rotation equations, ``\sqrt{a^2 + b^2} = a\sqrt{1 + (b/a)^2}``, ``Fig. 14.``, remark on spatial geometry and real-number vs. countable ``\Omega`` model)
+  - ``§ 10.`` / ``Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie).``
+- **Page Boundary Cues**:
+  - **Start cue**: ``ist, aus dem beliebigen Punkte`` (continues ``der feste Drehpunkt`` from folio ``0026``)
+  - **Unit split cue** (``sec_09`` -> ``sec_10``): ``abzählbare Menge von Elementen enthält.`` / ``§ 10.``
+  - **End cue (body)**: ``je unter sich unabhängig sind¹).`` (complete paragraph; ``§ 10`` continues on p. ``22``, folio ``0028``)
+  - **End cue (footnote)**: ``meine Zuhörer autographirt worden ist.``
+- **Footnotes**:
+  - ``1)`` Anchored after ``unabhängig sind``: ``Vergl. meine Vorlesung über Euklidische Geometrie (Wintersemester 1898/99), die nach einer Ausarbeitung des Herrn Dr. von Schaper für meine Zuhörer autographirt worden ist.``
+- **1899 Orthography & Notation Audit**:
+  - Displayed equations verified:
+    - ``x' = \frac{a}{\sqrt{a^2 + b^2}} x - \frac{b}{\sqrt{a^2 + b^2}} y,``
+    - ``y' = \frac{b}{\sqrt{a^2 + b^2}} x + \frac{a}{\sqrt{a^2 + b^2}} y``
+    - ``\sqrt{a^2 + b^2} = a\sqrt{1 + \left(\frac{b}{a}\right)^2}``
+  - Note 1899 axiom group references: ``Congruenzaxiome IV``, ``Archimedische Axiom V``, ``I—V``, and ``Gruppen I, II und IV`` (since Group III is the Parallel Axiom in 1899).
+  - Pre-1901 spellings verified: ``schliessen``, ``müsste``, ``Zuhülfenahme``, ``von einander`` (two words), ``In der That``, ``Vergl.``, ``autographirt`` (no ``e``).
+  - Spaced emphasis (``Sperrdruck``) on *unabhängig*, *keines*, *unter sich*.
+- **Figures**:
+  - **``Fig. 14.``** (``0027.g1.png`` / ``0027.g1.svg``, ``bbox=[735, 540, 681, 537]``): First-quadrant orthogonal axes with origin ``O(0, 0)``, unit tick ``E(1, 0)``, rays to ``(x, y)``, ``C(a, b)``, and rotated point ``(x', y')``, plus inner angle arc for ``\sphericalangle COE`` and outer congruent rotation arc between ``(x, y)`` and ``(x', y')``.
+    - ``data-id`` / ``data-ref`` elements: ``O``, ``E``, ``C``, ``P`` (display ``(x, y)``), ``P1`` (display ``(x', y')``), ``xAxis``, ``yAxis``, ``/ O E /``, ``/ O C /``, ``/ O P /``, ``/ O P1 /``, ``< E O C )`` (alias ``< C O E )``), ``< P O P1 )``.

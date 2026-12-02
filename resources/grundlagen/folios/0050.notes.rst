@@ -1,0 +1,53 @@
+:folio: 0050
+:page: 44
+:chapter: IV
+:section: § 20
+:title: Das Flächenmass von Dreiecken und Polygonen
+:worker: HV2
+
+Folio 0050 (Printed p. 44) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``44   Kap. IV. Die Lehre von den Flächeninhalten in der Ebene. § 20.``
+- **Section**: Continuation of ``§ 20. Das Flächenmass von Dreiecken und Polygonen``.
+- **Definitions**: ``Erklärung.`` (spaced/*gesperrt*) defining *Transversale* and *transversale Zerlegung des Dreiecks*.
+- **Theorems (Sätze)**: ``Satz 29.`` (spaced/*gesperrt*, roman body — finite additivity of triangle area measure :math:`F(\Delta) = \sum F(\Delta_k)` over any finite triangulation into triangles :math:`\Delta_k`), followed by ``Beweis.``.
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 32.`` (``0050.g1.png``, ``0050.g1.svg``) and ``Fig. 33.`` (``0050.g2.png``, ``0050.g2.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Erklärung. Eine Strecke, welche eine Ecke eines Dreiecks ...``
+- **Page end**: ``... stets durch eine Reihe von transversalen`` (mid-sentence break continuing onto folio ``0051``, p. 45 with ``Zerlegungen ...``).
+
+Figure Inventory
+----------------
+
+- **``0050.g1`` (``Fig. 32.``)** — Chain of 7 iterated transversal subdivisions of a triangle into 8 subtriangles illustrating repeated application of the distributive law in ``Satz 29``.
+  - Printed labels: None (caption ``Fig. 32.`` only).
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Outer edges: ``/ V0 V1 /``, ``/ V1 V2 /``, ``/ V2 V0 /``
+    - Transversals: ``/ V0 T1 /``, ``/ V0 T2 /``, ``/ V2 T3 /``, ``/ T2 T4 /``, ``/ T4 T5 /``, ``/ T1 T6 /``, ``/ T1 T7 /``
+    - Subtriangles: ``D1``–``D8``
+- **``0050.g2`` (``Fig. 33.``)** — Common refinement of an arbitrary triangulation :math:`\{\Delta_k\}` (solid) of triangle :math:`\Delta` via dashed transversal fan rays from vertex :math:`A` (producing :math:`\Delta_t`) and dotted quadrilateral diagonals (producing :math:`\Delta_{ts}`).
+  - Printed labels: ``A`` (bottom-left vertex), caption ``Fig. 33.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Vertex: ``A``
+    - Outer triangle & fan slices: ``Delta``, ``Dt1``–``Dt5``
+    - Solid triangulation chords: ``/ A B /``, ``/ B C /``, ``/ C A /``, ``/ B I1 /``, ``/ I1 I2 /``, ``/ I1 R1 /``, ``/ L1 I1 /``, ``/ I1 R2 /``, ``/ I1 I3 /``, ``/ L1 R2 /``, ``/ I3 C /``, ``/ I3 B1 /``, ``/ L1 B1 /``
+    - Dashed fan rays from ``A``: ``ray1``, ``ray2``, ``ray3``, ``ray4``
+    - Dotted diagonals: ``diag1``–``diag6``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``heisst``, ``heisse``, ``Flächenmass``, ``Flächenmasse``, ``sämtlichen``, ``Thatsache``, ``nach einander``, ``d. h.``, ``construiren``, ``In der That``.
+- **Emphasis**:
+  - Italics: *Transversale*, *transversale Zerlegung des Dreiecks*.
+  - Spaced (*gesperrt*): ``Erklärung.``, ``Satz 29.``, ``Beweis.``.
+- **Inline symbols**: :math:`\Delta`, :math:`\Delta_k`, :math:`A`, :math:`\Delta_t`, :math:`\Delta_{ts}` (italic Greek :math:`\Delta` with italic subscripts).

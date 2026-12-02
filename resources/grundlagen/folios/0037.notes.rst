@@ -1,0 +1,53 @@
+:folio: 0037
+:page: 31
+:chapter: III
+:section: § 14
+:title: Beweis des Pascalschen Satzes
+:worker: HV2
+
+Folio 0037 (Printed p. 31) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 14.   31``
+- **Section**: Continuation of ``§ 14. Beweis des Pascalschen Satzes`` (completes Hilbert's first proof via congruence ``(6)``, then introduces the second cyclic-quadrilateral proof communicated to Hilbert).
+- **Theorems (Sätze)**: Concludes proof of ``Satz 21`` (Pascal's Theorem) and begins alternate cyclic-quadrilateral proof with ``(1*)``.
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 20.`` (``0037.g1.png``, ``0037.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``oder`` / ``\nu\mu'\lambda' c \equiv \nu'\lambda\mu c'.`` (continues from folio ``0036``, p. 30).
+- **Page end**: ``(1*)  \measuredangle OCA' \equiv \measuredangle OD'B`` + ``Fig. 20.`` (continues mid-sentence onto folio ``0038``, p. 32 with ``gilt; dann ist ...``).
+
+Figure Inventory
+----------------
+
+- **``0037.g1`` (``Fig. 20.``)** — Cyclic-quadrilateral proof of Pascal's Theorem: two intersecting rays from :math:`O` bearing :math:`C, B, A` and :math:`A', B', C', D'`, the six solid Pascal chords, the dashed circumcircle through :math:`A', C, B, D'`, dashed auxiliary chords :math:`D'C, D'B, D'A`, and three equal-angle arc families (1, 2, and 3 concentric arcs) corresponding to congruences ``(1*)``–``(6*)``.
+  - Printed labels: ``O``, ``C``, ``B``, ``A``, ``A'``, ``B'``, ``C'``, ``D'``.
+  - Interactive ``data-id`` / ``data-ref`` inventory (clean alphanumeric IDs ``A1``, ``B1``, ``C1``, ``D1`` for ``A'``, ``B'``, ``C'``, ``D'``):
+    - Points: ``O``, ``C``, ``B``, ``A``, ``A1``, ``B1``, ``C1``, ``D1``
+    - Lines: ``[ O A ]``, ``[ O D1 ]``
+    - Circle: ``( A1 C B )`` (alias ``( C B D1 A1 )``)
+    - Solid segments: ``/ C A1 /``, ``/ C B1 /``, ``/ B A1 /``, ``/ B C1 /``, ``/ A B1 /``, ``/ A C1 /``
+    - Dashed segments: ``/ D1 C /``, ``/ D1 B /``, ``/ D1 A /``
+    - Angles (1-arc): ``< O C A1 )``, ``< O D1 B )``, ``< O A C1 )``
+    - Angles (2-arc): ``< O A D1 )``, ``< O C1 B )``, ``< O B1 C )``
+    - Angles (3-arc): ``< O B A1 )``, ``< O D1 C )``, ``< O A B1 )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Congruenz``, ``schliessen``, ``in's Auge`` (with apostrophe), ``Fusspunkte``, ``ausserhalb``, ``Mittheilung`` (``th``), ``so dass``.
+- **Displayed equations**:
+  - ``\nu\mu'\lambda' c \equiv \nu'\lambda\mu c'.``
+  - ``\nu\mu'\lambda b' \equiv \nu'\lambda\mu' a``
+  - ``\lambda\mu'\nu b' \equiv \lambda\mu'\nu' a.``
+  - ``\mu'\nu b' \equiv \mu'\nu' a``
+  - ``(6)  \nu b' \equiv \nu' a.``
+  - ``(1*)  \measuredangle OCA' \equiv \measuredangle OD'B``
+- **Inline symbols**: ``n^* = AB'``, angle symbol ``\measuredangle``.

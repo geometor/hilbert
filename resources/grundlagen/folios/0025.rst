@@ -1,0 +1,14 @@
+:folio: 0025
+:page: 19
+:unit: chapter_01/sec_08
+:language: de
+:status: verified
+
+Folio 0025 (p. 19)
+==================
+
+.. rubric:: § 8. Axiomgruppe V (Fig. 13) & opening of Kapitel II / § 9
+
+.. picture:: 0025.g1.svg
+   :alt: Fig. 13 — Fig. 13.
+   :caption: **Fig. 13.** Fig. 13.

@@ -1,0 +1,10 @@
+:folio: 0079
+:page: 73
+:unit: chapter_06/sec_33
+:language: de
+:status: verified
+
+Folio 0079 (p. 73)
+==================
+
+.. rubric:: § 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem

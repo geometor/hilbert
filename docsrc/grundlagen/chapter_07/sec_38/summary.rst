@@ -1,8 +1,10 @@
 :layout: book
+:type: summary
 :canonical_id: § 38 (Summary)
 :breadcrumb_title: Summary
 :order: 38
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0088, 0089, 0090, 0091
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-summary-s38:
 

@@ -1,0 +1,10 @@
+:folio: 0055
+:page: 49
+:unit: chapter_05/sec_22
+:language: de
+:status: verified
+
+Folio 0055 (p. 49)
+==================
+
+.. rubric:: § 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome

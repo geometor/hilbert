@@ -1,0 +1,17 @@
+Philological Notes — Folio 0052 (Printed Page 46)
+=================================================
+
+- **Printed page**: 46
+- **Running header**: ``46  Kap. IV. Die Lehre von den Flächeninhalten in der Ebene.  § 20, 21.``
+- **Sections**: Conclusion of § 20; opening of **§ 21. Die Inhaltsgleichheit und das Flächenmass.**
+- **Page boundaries (split cues)**:
+  - **Start**: ``dem aus Q und Q' zusammengesetzten Polygon`` (continues sentence from p. 45).
+  - **End**: displayed equations ``F(ABC) = 1/2 AB · AC,`` / ``F(AB'C') = 1/2 AB' · AC'`` (sentence continues on p. 47 with ``aus.``).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``schliessen``, ``Flächenmass``, ``dass``, ``lässt``, ``Flächenmasse``.
+  - Pre-1901 spelling: ``Thatsache``.
+  - Spaced emphasis (*Sperrdruck*): ``inhaltsgleiche Polygone haben gleiches Flächenmass.``
+  - Formulas verified visually: ``F(P+P') = F(Q+Q')``, ``F(P') = F(Q')``, ``F(P) = F(Q)``, ``(1/2)gh = (1/2)gh'``, ``h = h'`` (proof of Satz 28), and ``F(ABC) = (1/2) AB · AC``, ``F(AB'C') = (1/2) AB' · AC'``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 34.`` (``0052.g1.png`` / ``0052.g1.svg``, ``bbox = [345, 1752, 710, 475]``) — right triangles :math:`ABC` and :math:`AB'C'` sharing the right angle at :math:`A`, with :math:`BC' \parallel CB'`.
+  - ``data-id`` elements: points ``A``, ``B``, ``B1`` (B′), ``C``, ``C1`` (C′); axes ``[ A B ]``, ``[ A C ]``; segments ``/ A B /``, ``/ A B1 /``, ``/ A C /``, ``/ A C1 /``, ``/ B C /``, ``/ C B1 /``, ``/ B C1 /``, ``/ B1 C1 /``; triangles ``< A B C >``, ``< A B C1 >``, ``< A B1 C1 >``, ``< B C1 C >``, ``< B C1 B1 >``, ``< C B B1 >``, ``< C C1 B1 >``.

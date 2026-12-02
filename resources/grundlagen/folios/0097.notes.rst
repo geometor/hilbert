@@ -1,0 +1,43 @@
+Folio 0097 Notes (p. 91 — Inhalt, Part 1)
+=========================================
+
+- **Printed page**: 91 (page number ``91`` top-right, no running header).
+- **Section**: Authentic 1899 printed Table of Contents (*Inhalt.*, pp. 91–92; note: *Schlusswort* ended on p. 90 / folio 0096, so folio 0097 belongs exclusively to ``contents``).
+- **Boundary cues**:
+  - **Start**: ``Inhalt.`` / ``Seite`` / ``Einleitung ... 3``
+  - **End**: ``§ 24. Einführung einer Streckenrechnung ... 55`` (continues with § 25 on p. 92 / folio 0098).
+- **Figures**: None on this folio.
+- **Complete 1899 Printed *Inhalt* Inventory (p. 91)**:
+
+  - ``Einleitung`` — p. 3
+  - **Kapitel I. Die fünf Axiomgruppen.**
+    - ``§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen`` — p. 4
+    - ``§ 2. Die Axiomgruppe I: Axiome der Verknüpfung`` — p. 5
+    - ``§ 3. Die Axiomgruppe II: Axiome der Anordnung`` — p. 6
+    - ``§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung`` — p. 7
+    - ``§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom).`` — p. 9 *(note printed period after closing parenthesis)*
+    - ``§ 6. Die Axiomgruppe IV: Axiome der Congruenz`` — p. 10
+    - ``§ 7. Folgerungen aus den Axiomen der Congruenz`` — p. 12
+    - ``§ 8. Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)`` — p. 19
+  - **Kapitel II. Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.**
+    - ``§ 9. Die Widerspruchslosigkeit der Axiome`` — p. 19
+    - ``§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)`` — p. 21
+    - ``§ 11. Die Unabhängigkeit der Congruenzaxiome`` — p. 23
+    - ``§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)`` — p. 24
+  - **Kapitel III. Die Lehre von den Proportionen.**
+    - ``§ 13. Complexe Zahlensysteme`` — p. 26
+    - ``§ 14. Beweis des Pascalschen Satzes`` — p. 28
+    - ``§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes`` — p. 32
+    - ``§ 16. Die Proportionen und die Aehnlichkeitssätze`` — p. 35
+    - ``§ 17. Die Gleichungen der Geraden und Ebenen`` — p. 37
+  - **Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene.**
+    - ``§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen`` — p. 40
+    - ``§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe`` — p. 41
+    - ``§ 20. Das Flächenmass von Dreiecken und Polygonen`` — p. 43
+    - ``§ 21. Die Inhaltsgleichheit und das Flächenmass`` — p. 46
+  - **Kapitel V. Der Desarguessche Satz.**
+    - ``§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome`` — p. 49
+    - ``§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome`` — p. 51
+    - ``§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes`` — p. 55
+
+- **1899 Teubner orthography**: ``Congruenz``, ``Congruenzaxiome``, ``Complexe``, ``Aehnlichkeitssätze``, ``Flächenmass``, ``Hülfe``.

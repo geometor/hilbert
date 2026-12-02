@@ -1,8 +1,8 @@
-"""GEOMETOR • hilbert — Bilingual Book Codex of David Hilbert's *Grundlagen der Geometrie* (1899 / 1902).
+"""GEOMETOR • hilbert — Digital Scriptorium Book Codex of David Hilbert's *Grundlagen der Geometrie* (1899 / 1902).
 
 Provides structured concordance queries, primary-source verification utilities, and
-deterministic compilation of the synchronized four-track Book Codex (`English`,
-`Deutsch`, `Summary`, `Notes`) across Euclid, Hoenen, Hilbert, and Pappus.
+deterministic source-first assembly of the synchronized five-track Book Codex (`English`,
+`German (1899)`, `Townsend (1902)`, `Summary`, `Notes`) across Euclid, Hoenen, Hilbert, and Pappus.
 """
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ from geometor.hilbert.concordance import (
     verify_sources_manifest,
 )
 
-__version__ = "0.1.5"
+__version__ = "0.2.0"
 
 __all__ = [
     "ConcordanceEntry",

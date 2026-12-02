@@ -1,0 +1,10 @@
+:folio: 0046
+:page: 40
+:unit: chapter_04/sec_18
+:language: de
+:status: verified
+
+Folio 0046 (p. 40)
+==================
+
+.. rubric:: § 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen

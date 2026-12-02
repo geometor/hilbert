@@ -1,0 +1,10 @@
+:folio: 0038
+:page: 32
+:unit: chapter_03/sec_15
+:language: de
+:status: verified
+
+Folio 0038 (p. 32)
+==================
+
+.. rubric:: § 15. Die Streckenrechnung auf Grund des Pascalschen Satzes

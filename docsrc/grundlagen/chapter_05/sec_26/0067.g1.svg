@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 311" width="551" height="311" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0067.g1" data-folio="0067" data-graphic="g1">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      background-color: var(--geom-bg);
+    }
+    .geom-line {
+      stroke: var(--geom-fg);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed {
+      stroke: var(--geom-fg);
+      stroke-width: 1.25;
+      stroke-dasharray: 4.0, 3.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-hatch {
+      stroke: var(--geom-fg);
+      stroke-width: 0.75;
+      stroke-opacity: 0.42;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.03;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 9.5px;
+      font-style: italic;
+      font-weight: 700;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    [data-ref]:hover, [data-id]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text[data-id]:hover, text.highlight, text.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    circle.geom-point:hover, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon id="el-tri-OA1F2" data-id="&lt; O A1 F2 &gt;" data-ref="&lt; O A1 F2 &gt;" data-type="polygon" points="32.85,270.00 144.22,270.00 150.68,75.17" class="geom-polygon" />
+    <polygon id="el-tri-JH2F1" data-id="&lt; J H2 F1 &gt;" data-ref="&lt; J H2 F1 &gt;" data-type="polygon" points="518.78,75.17 407.41,75.17 400.95,270.00" class="geom-polygon" />
+    <polygon id="el-tri-OA2F1" data-id="&lt; O A2 F1 &gt;" data-ref="&lt; O A2 F1 &gt;" data-type="polygon" points="32.85,270.00 68.50,211.05 400.95,270.00" class="geom-polygon" />
+    <polygon id="el-tri-JH1F2" data-id="&lt; J H1 F2 &gt;" data-ref="&lt; J H1 F2 &gt;" data-type="polygon" points="518.78,75.17 483.13,134.12 150.68,75.17" class="geom-polygon" />
+    <line x1="38.21" y1="261.14" x2="144.52" y2="261.14" class="geom-hatch" />
+    <line x1="401.24" y1="261.14" x2="406.31" y2="261.14" class="geom-hatch" />
+    <line x1="43.56" y1="252.29" x2="144.81" y2="252.29" class="geom-hatch" />
+    <line x1="401.54" y1="252.29" x2="411.66" y2="252.29" class="geom-hatch" />
+    <line x1="48.92" y1="243.43" x2="145.11" y2="243.43" class="geom-hatch" />
+    <line x1="401.83" y1="243.43" x2="417.02" y2="243.43" class="geom-hatch" />
+    <line x1="54.27" y1="234.58" x2="145.40" y2="234.58" class="geom-hatch" />
+    <line x1="402.12" y1="234.58" x2="422.37" y2="234.58" class="geom-hatch" />
+    <line x1="59.63" y1="225.72" x2="145.69" y2="225.72" class="geom-hatch" />
+    <line x1="402.42" y1="225.72" x2="427.73" y2="225.72" class="geom-hatch" />
+    <line x1="64.99" y1="216.86" x2="145.99" y2="216.86" class="geom-hatch" />
+    <line x1="402.71" y1="216.86" x2="433.09" y2="216.86" class="geom-hatch" />
+    <line x1="70.34" y1="208.01" x2="146.28" y2="208.01" class="geom-hatch" />
+    <line x1="403.01" y1="208.01" x2="438.44" y2="208.01" class="geom-hatch" />
+    <line x1="75.70" y1="199.15" x2="146.57" y2="199.15" class="geom-hatch" />
+    <line x1="403.30" y1="199.15" x2="443.80" y2="199.15" class="geom-hatch" />
+    <line x1="81.06" y1="190.30" x2="146.87" y2="190.30" class="geom-hatch" />
+    <line x1="403.59" y1="190.30" x2="449.16" y2="190.30" class="geom-hatch" />
+    <line x1="86.41" y1="181.44" x2="147.16" y2="181.44" class="geom-hatch" />
+    <line x1="403.89" y1="181.44" x2="454.51" y2="181.44" class="geom-hatch" />
+    <line x1="91.77" y1="172.58" x2="147.45" y2="172.58" class="geom-hatch" />
+    <line x1="404.18" y1="172.58" x2="459.87" y2="172.58" class="geom-hatch" />
+    <line x1="97.12" y1="163.73" x2="147.75" y2="163.73" class="geom-hatch" />
+    <line x1="404.47" y1="163.73" x2="465.22" y2="163.73" class="geom-hatch" />
+    <line x1="102.48" y1="154.87" x2="148.04" y2="154.87" class="geom-hatch" />
+    <line x1="404.77" y1="154.87" x2="470.58" y2="154.87" class="geom-hatch" />
+    <line x1="107.84" y1="146.02" x2="148.34" y2="146.02" class="geom-hatch" />
+    <line x1="405.06" y1="146.02" x2="475.94" y2="146.02" class="geom-hatch" />
+    <line x1="113.19" y1="137.16" x2="148.63" y2="137.16" class="geom-hatch" />
+    <line x1="405.35" y1="137.16" x2="481.29" y2="137.16" class="geom-hatch" />
+    <line x1="118.55" y1="128.30" x2="148.92" y2="128.30" class="geom-hatch" />
+    <line x1="405.65" y1="128.30" x2="486.65" y2="128.30" class="geom-hatch" />
+    <line x1="123.90" y1="119.45" x2="149.22" y2="119.45" class="geom-hatch" />
+    <line x1="405.94" y1="119.45" x2="492.00" y2="119.45" class="geom-hatch" />
+    <line x1="129.26" y1="110.59" x2="149.51" y2="110.59" class="geom-hatch" />
+    <line x1="406.24" y1="110.59" x2="497.36" y2="110.59" class="geom-hatch" />
+    <line x1="134.62" y1="101.74" x2="149.80" y2="101.74" class="geom-hatch" />
+    <line x1="406.53" y1="101.74" x2="502.72" y2="101.74" class="geom-hatch" />
+    <line x1="139.97" y1="92.88" x2="150.10" y2="92.88" class="geom-hatch" />
+    <line x1="406.82" y1="92.88" x2="508.07" y2="92.88" class="geom-hatch" />
+    <line x1="145.33" y1="84.02" x2="150.39" y2="84.02" class="geom-hatch" />
+    <line x1="407.12" y1="84.02" x2="513.43" y2="84.02" class="geom-hatch" />
+    <line x1="43.08" y1="270.00" x2="77.74" y2="212.69" class="geom-hatch" />
+    <line x1="159.92" y1="76.80" x2="160.91" y2="75.17" class="geom-hatch" />
+    <line x1="53.30" y1="270.00" x2="86.97" y2="214.32" class="geom-hatch" />
+    <line x1="169.15" y1="78.44" x2="171.13" y2="75.17" class="geom-hatch" />
+    <line x1="63.53" y1="270.00" x2="96.21" y2="215.96" class="geom-hatch" />
+    <line x1="178.39" y1="80.08" x2="181.36" y2="75.17" class="geom-hatch" />
+    <line x1="73.75" y1="270.00" x2="105.44" y2="217.60" class="geom-hatch" />
+    <line x1="187.62" y1="81.72" x2="191.58" y2="75.17" class="geom-hatch" />
+    <line x1="83.98" y1="270.00" x2="114.68" y2="219.24" class="geom-hatch" />
+    <line x1="196.86" y1="83.35" x2="201.81" y2="75.17" class="geom-hatch" />
+    <line x1="94.20" y1="270.00" x2="123.91" y2="220.88" class="geom-hatch" />
+    <line x1="206.09" y1="84.99" x2="212.03" y2="75.17" class="geom-hatch" />
+    <line x1="104.42" y1="270.00" x2="133.15" y2="222.51" class="geom-hatch" />
+    <line x1="215.33" y1="86.63" x2="222.26" y2="75.17" class="geom-hatch" />
+    <line x1="114.65" y1="270.00" x2="142.38" y2="224.15" class="geom-hatch" />
+    <line x1="224.56" y1="88.27" x2="232.48" y2="75.17" class="geom-hatch" />
+    <line x1="124.88" y1="270.00" x2="151.61" y2="225.79" class="geom-hatch" />
+    <line x1="233.80" y1="89.90" x2="242.71" y2="75.17" class="geom-hatch" />
+    <line x1="135.10" y1="270.00" x2="160.85" y2="227.42" class="geom-hatch" />
+    <line x1="243.03" y1="91.54" x2="252.93" y2="75.17" class="geom-hatch" />
+    <line x1="145.33" y1="270.00" x2="170.08" y2="229.06" class="geom-hatch" />
+    <line x1="252.27" y1="93.18" x2="263.16" y2="75.17" class="geom-hatch" />
+    <line x1="155.55" y1="270.00" x2="179.32" y2="230.70" class="geom-hatch" />
+    <line x1="261.50" y1="94.82" x2="273.38" y2="75.17" class="geom-hatch" />
+    <line x1="165.78" y1="270.00" x2="188.55" y2="232.34" class="geom-hatch" />
+    <line x1="270.74" y1="96.45" x2="283.61" y2="75.17" class="geom-hatch" />
+    <line x1="176.00" y1="270.00" x2="197.79" y2="233.98" class="geom-hatch" />
+    <line x1="279.97" y1="98.09" x2="293.83" y2="75.17" class="geom-hatch" />
+    <line x1="186.22" y1="270.00" x2="207.02" y2="235.61" class="geom-hatch" />
+    <line x1="289.20" y1="99.73" x2="304.06" y2="75.17" class="geom-hatch" />
+    <line x1="196.45" y1="270.00" x2="216.26" y2="237.25" class="geom-hatch" />
+    <line x1="298.44" y1="101.37" x2="314.28" y2="75.17" class="geom-hatch" />
+    <line x1="206.68" y1="270.00" x2="225.49" y2="238.89" class="geom-hatch" />
+    <line x1="307.67" y1="103.00" x2="324.51" y2="75.17" class="geom-hatch" />
+    <line x1="216.90" y1="270.00" x2="234.73" y2="240.53" class="geom-hatch" />
+    <line x1="316.91" y1="104.64" x2="334.73" y2="75.17" class="geom-hatch" />
+    <line x1="227.12" y1="270.00" x2="243.96" y2="242.16" class="geom-hatch" />
+    <line x1="326.14" y1="106.28" x2="344.96" y2="75.17" class="geom-hatch" />
+    <line x1="237.35" y1="270.00" x2="253.20" y2="243.80" class="geom-hatch" />
+    <line x1="335.38" y1="107.92" x2="355.18" y2="75.17" class="geom-hatch" />
+    <line x1="247.58" y1="270.00" x2="262.43" y2="245.44" class="geom-hatch" />
+    <line x1="344.61" y1="109.55" x2="365.41" y2="75.17" class="geom-hatch" />
+    <line x1="257.80" y1="270.00" x2="271.67" y2="247.07" class="geom-hatch" />
+    <line x1="353.85" y1="111.19" x2="375.63" y2="75.17" class="geom-hatch" />
+    <line x1="268.02" y1="270.00" x2="280.90" y2="248.71" class="geom-hatch" />
+    <line x1="363.08" y1="112.83" x2="385.86" y2="75.17" class="geom-hatch" />
+    <line x1="278.25" y1="270.00" x2="290.13" y2="250.35" class="geom-hatch" />
+    <line x1="372.32" y1="114.47" x2="396.08" y2="75.17" class="geom-hatch" />
+    <line x1="288.48" y1="270.00" x2="299.37" y2="251.99" class="geom-hatch" />
+    <line x1="381.55" y1="116.10" x2="406.31" y2="75.17" class="geom-hatch" />
+    <line x1="298.70" y1="270.00" x2="308.60" y2="253.62" class="geom-hatch" />
+    <line x1="390.79" y1="117.74" x2="416.53" y2="75.17" class="geom-hatch" />
+    <line x1="308.93" y1="270.00" x2="317.84" y2="255.26" class="geom-hatch" />
+    <line x1="400.02" y1="119.38" x2="426.76" y2="75.17" class="geom-hatch" />
+    <line x1="319.15" y1="270.00" x2="327.07" y2="256.90" class="geom-hatch" />
+    <line x1="409.25" y1="121.02" x2="436.98" y2="75.17" class="geom-hatch" />
+    <line x1="329.38" y1="270.00" x2="336.31" y2="258.54" class="geom-hatch" />
+    <line x1="418.49" y1="122.65" x2="447.21" y2="75.17" class="geom-hatch" />
+    <line x1="339.60" y1="270.00" x2="345.54" y2="260.18" class="geom-hatch" />
+    <line x1="427.72" y1="124.29" x2="457.43" y2="75.17" class="geom-hatch" />
+    <line x1="349.83" y1="270.00" x2="354.78" y2="261.81" class="geom-hatch" />
+    <line x1="436.96" y1="125.93" x2="467.66" y2="75.17" class="geom-hatch" />
+    <line x1="360.05" y1="270.00" x2="364.01" y2="263.45" class="geom-hatch" />
+    <line x1="446.19" y1="127.57" x2="477.88" y2="75.17" class="geom-hatch" />
+    <line x1="370.28" y1="270.00" x2="373.25" y2="265.09" class="geom-hatch" />
+    <line x1="455.43" y1="129.20" x2="488.11" y2="75.17" class="geom-hatch" />
+    <line x1="380.50" y1="270.00" x2="382.48" y2="266.72" class="geom-hatch" />
+    <line x1="464.66" y1="130.84" x2="498.33" y2="75.17" class="geom-hatch" />
+    <line x1="390.73" y1="270.00" x2="391.72" y2="268.36" class="geom-hatch" />
+    <line x1="473.90" y1="132.48" x2="508.56" y2="75.17" class="geom-hatch" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon id="hl-tri-OA1F2" data-id="&lt; O A1 F2 &gt;" data-ref="&lt; O A1 F2 &gt;" points="32.85,270.00 144.22,270.00 150.68,75.17" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-JH2F1" data-id="&lt; J H2 F1 &gt;" data-ref="&lt; J H2 F1 &gt;" points="518.78,75.17 407.41,75.17 400.95,270.00" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-OA2F1" data-id="&lt; O A2 F1 &gt;" data-ref="&lt; O A2 F1 &gt;" points="32.85,270.00 68.50,211.05 400.95,270.00" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-JH1F2" data-id="&lt; J H1 F2 &gt;" data-ref="&lt; J H1 F2 &gt;" points="518.78,75.17 483.13,134.12 150.68,75.17" class="geom-polygon geom-overlay" />
+    <path id="hl-F1F2" data-id="/ F1 F2 /" data-ref="/ F1 F2 /" class="geom-line geom-overlay" d="M 400.95 270.00 L 275.82 172.58 L 150.68 75.17" />
+    <path id="hl-A1A2" data-id="/ A1 A2 /" data-ref="/ A1 A2 /" class="geom-line geom-overlay" d="M 144.22 270.00 L 106.36 240.53 L 68.50 211.05" />
+    <path id="hl-C1C2" data-id="/ C1 C2 /" data-ref="/ C1 C2 /" class="geom-line geom-overlay" d="M 289.57 270.00 L 202.30 202.06 L 115.03 134.12" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <!-- Fixed axes -->
+    <path id="el-axis-OA1" data-id="[ O A1 ]" data-ref="[ O A1 ]" data-type="line" class="geom-line" d="M 32.85 270.00 L 284.85 270.00 L 536.85 270.00" />
+    <path id="el-axis-OA2" data-id="[ O A2 ]" data-ref="[ O A2 ]" data-type="line" class="geom-line" d="M 32.85 270.00 L 112.82 137.78 L 192.78 5.56" />
+    <!-- Primary solid construction lines -->
+    <path id="el-seg-A1B2" data-id="/ A1 B2 /" data-ref="/ A1 B2 /" data-type="segment" class="geom-line" d="M 144.22 270.00 L 102.28 247.28 L 60.34 224.55" />
+    <path id="el-seg-B1A2" data-id="/ B1 A2 /" data-ref="/ B1 A2 /" data-type="segment" class="geom-line" d="M 177.31 270.00 L 122.90 240.53 L 68.50 211.05" />
+    <path id="el-seg-A1A2" data-id="/ A1 A2 /" data-ref="/ A1 A2 /" data-type="segment" class="geom-line" d="M 144.22 270.00 L 106.36 240.53 L 68.50 211.05" />
+    <path id="el-seg-C1C2" data-id="/ C1 C2 /" data-ref="/ C1 C2 /" data-type="segment" class="geom-line" d="M 289.57 270.00 L 202.30 202.06 L 115.03 134.12" />
+    <path id="el-seg-B2D2" data-id="/ B2 D2 /" data-ref="/ B2 D2 /" data-type="segment" class="geom-line" d="M 60.34 224.55 L 188.70 224.55 L 317.06 224.55" />
+    <path id="el-seg-C1D2" data-id="/ C1 D2 /" data-ref="/ C1 D2 /" data-type="segment" class="geom-line" d="M 289.57 270.00 L 303.32 247.28 L 317.06 224.55" />
+    <path id="el-seg-C2D1" data-id="/ C2 D1 /" data-ref="/ C2 D1 /" data-type="segment" class="geom-line" d="M 115.03 134.12 L 187.26 134.12 L 259.49 134.12" />
+    <path id="el-seg-B1D1" data-id="/ B1 D1 /" data-ref="/ B1 D1 /" data-type="segment" class="geom-line" d="M 177.31 270.00 L 218.40 202.06 L 259.49 134.12" />
+    <path id="el-seg-F2D1" data-id="/ F2 D1 /" data-ref="/ F2 D1 /" data-type="segment" class="geom-line" d="M 150.68 75.17 L 223.96 114.87 L 297.24 154.57" />
+    <path id="el-seg-F1D2" data-id="/ F1 D2 /" data-ref="/ F1 D2 /" data-type="segment" class="geom-line" d="M 400.95 270.00 L 344.33 239.32 L 287.70 208.64" />
+    <path id="el-seg-F1F2" data-id="/ F1 F2 /" data-ref="/ F1 F2 /" data-type="segment" class="geom-line" d="M 400.95 270.00 L 275.82 172.58 L 150.68 75.17" />
+    <!-- Dashed auxiliary lines (Hülfslinien) -->
+    <path id="el-aux-F2J" data-id="/ F2 J /" data-ref="/ F2 J /" data-type="segment" class="geom-dashed" d="M 150.68 75.17 L 334.73 75.17 L 518.78 75.17" />
+    <path id="el-aux-F1J" data-id="/ F1 J /" data-ref="/ F1 J /" data-type="segment" class="geom-dashed" d="M 400.95 270.00 L 459.87 172.58 L 518.78 75.17" />
+    <path id="el-aux-D1H1" data-id="/ D1 H1 /" data-ref="/ D1 H1 /" data-type="segment" class="geom-dashed" d="M 259.49 134.12 L 371.31 134.12 L 483.13 134.12" />
+    <path id="el-aux-D2H2" data-id="/ D2 H2 /" data-ref="/ D2 H2 /" data-type="segment" class="geom-dashed" d="M 317.06 224.55 L 362.24 149.86 L 407.41 75.17" />
+    <path id="el-aux-A1F2" data-id="/ A1 F2 /" data-ref="/ A1 F2 /" data-type="segment" class="geom-dashed" d="M 144.22 270.00 L 147.45 172.58 L 150.68 75.17" />
+    <path id="el-aux-F1H2" data-id="/ F1 H2 /" data-ref="/ F1 H2 /" data-type="segment" class="geom-dashed" d="M 400.95 270.00 L 404.18 172.58 L 407.41 75.17" />
+    <path id="el-aux-A2F1" data-id="/ A2 F1 /" data-ref="/ A2 F1 /" data-type="segment" class="geom-dashed" d="M 68.50 211.05 L 234.73 240.53 L 400.95 270.00" />
+    <path id="el-aux-F2H1" data-id="/ F2 H1 /" data-ref="/ F2 H1 /" data-type="segment" class="geom-dashed" d="M 150.68 75.17 L 316.91 104.64 L 483.13 134.12" />
+    <path id="el-aux-F1G" data-id="/ F1 G /" data-ref="/ F1 G /" data-type="segment" class="geom-dashed" d="M 400.95 270.00 L 386.35 202.06 L 371.76 134.12" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle id="el-pt-O" data-id="O" data-ref="O" data-type="point" cx="32.85" cy="270.00" r="2.1" class="geom-point" />
+    <circle id="el-pt-A1" data-id="A1" data-ref="A1" data-type="point" cx="144.22" cy="270.00" r="2.1" class="geom-point" />
+    <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="177.31" cy="270.00" r="2.1" class="geom-point" />
+    <circle id="el-pt-C1" data-id="C1" data-ref="C1" data-type="point" cx="289.57" cy="270.00" r="2.1" class="geom-point" />
+    <circle id="el-pt-F1" data-id="F1" data-ref="F1" data-type="point" cx="400.95" cy="270.00" r="2.1" class="geom-point" />
+    <circle id="el-pt-B2" data-id="B2" data-ref="B2" data-type="point" cx="60.34" cy="224.55" r="2.1" class="geom-point" />
+    <circle id="el-pt-A2" data-id="A2" data-ref="A2" data-type="point" cx="68.50" cy="211.05" r="2.1" class="geom-point" />
+    <circle id="el-pt-C2" data-id="C2" data-ref="C2" data-type="point" cx="115.03" cy="134.12" r="2.1" class="geom-point" />
+    <circle id="el-pt-F2" data-id="F2" data-ref="F2" data-type="point" cx="150.68" cy="75.17" r="2.1" class="geom-point" />
+    <circle id="el-pt-D1" data-id="D1" data-ref="D1" data-type="point" cx="259.49" cy="134.12" r="2.2" class="geom-point" />
+    <circle id="el-pt-D2" data-id="D2" data-ref="D2" data-type="point" cx="317.06" cy="224.55" r="2.2" class="geom-point" />
+    <circle id="el-pt-G" data-id="G" data-ref="G" data-type="point" cx="371.76" cy="134.12" r="2.2" class="geom-point" />
+    <circle id="el-pt-H1" data-id="H1" data-ref="H1" data-type="point" cx="483.13" cy="134.12" r="2.2" class="geom-point" />
+    <circle id="el-pt-H2" data-id="H2" data-ref="H2" data-type="point" cx="407.41" cy="75.17" r="2.2" class="geom-point" />
+    <circle id="el-pt-J" data-id="J" data-ref="J" data-type="point" cx="518.78" cy="75.17" r="2.2" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text id="lbl-O" data-id="O" data-ref="O" x="22.85" y="286.00" text-anchor="middle" class="geom-label">O</text>
+    <text id="lbl-A1" data-id="A1" data-ref="A1" x="142.22" y="286.00" text-anchor="middle" class="geom-label">A&#x2032;</text>
+    <text id="lbl-b" data-id="b" data-ref="/ O A1 /" x="142.22" y="301.00" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-B1" data-id="B1" data-ref="B1" x="181.31" y="286.00" text-anchor="middle" class="geom-label">B&#x2032;</text>
+    <text id="lbl-ab" data-id="ab" data-ref="/ O B1 /" x="181.31" y="301.00" text-anchor="middle" class="geom-label">ab</text>
+    <text id="lbl-C1" data-id="C1" data-ref="C1" x="289.57" y="286.00" text-anchor="middle" class="geom-label">C&#x2032;</text>
+    <text id="lbl-c" data-id="c" data-ref="/ O C1 /" x="289.57" y="301.00" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-F1" data-id="F1" data-ref="F1" x="400.95" y="286.00" text-anchor="middle" class="geom-label">F&#x2032;</text>
+    <text id="lbl-bc" data-id="bc" data-ref="/ O F1 /" x="400.95" y="301.00" text-anchor="middle" class="geom-label">b+c</text>
+    <text id="lbl-B2" data-id="B2" data-ref="B2" x="38.34" y="229.55" text-anchor="middle" class="geom-label">b, B&#x2033;</text>
+    <text id="lbl-A2" data-id="A2" data-ref="A2" x="42.50" y="209.05" text-anchor="middle" class="geom-label">ab, A&#x2033;</text>
+    <text id="lbl-C2" data-id="C2" data-ref="C2" x="87.03" y="136.12" text-anchor="middle" class="geom-label">ac, C&#x2033;</text>
+    <text id="lbl-F2" data-id="F2" data-ref="F2" x="114.68" y="77.17" text-anchor="middle" class="geom-label">ab+ac, F&#x2033;</text>
+    <text id="lbl-D1" data-id="D1" data-ref="D1" x="273.49" y="129.12" text-anchor="middle" class="geom-label">D<tspan dy="3" class="geom-label-sub">1</tspan></text>
+    <text id="lbl-D2" data-id="D2" data-ref="D2" x="329.06" y="238.55" text-anchor="middle" class="geom-label">D<tspan dy="3" class="geom-label-sub">2</tspan></text>
+    <text id="lbl-G" data-id="G" data-ref="G" x="377.76" y="148.12" text-anchor="middle" class="geom-label">G</text>
+    <text id="lbl-H1" data-id="H1" data-ref="H1" x="499.13" y="138.12" text-anchor="middle" class="geom-label">H<tspan dy="3" class="geom-label-sub">1</tspan></text>
+    <text id="lbl-H2" data-id="H2" data-ref="H2" x="403.41" y="69.17" text-anchor="middle" class="geom-label">H<tspan dy="3" class="geom-label-sub">2</tspan></text>
+    <text id="lbl-J" data-id="J" data-ref="J" x="532.78" y="79.17" text-anchor="middle" class="geom-label">J</text>
+  </g>
+</svg>

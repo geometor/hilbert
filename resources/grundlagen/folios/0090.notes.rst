@@ -1,0 +1,22 @@
+Folio 0090 Notes (p. 84)
+========================
+
+- **Printed page**: 84 (running header: ``84  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 38.``).
+- **Section**: § 38 (*Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten*), continued from p. 83 (folio 0089) and continuing onto p. 85 (folio 0091).
+- **Boundary cues**:
+  - **Start**: ``bereits für die Funktionen vom Grade``
+  - **End**: 4-line display system ending with ``\delta = d_1 \vartheta^{m-1} + d_2 \vartheta^{m-2} + \cdots + d_m = \varrho(\vartheta);`` (followed by continuation prose on folio 0091).
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``2, 4, 6, \dots, m - 2``, superscript ``m^{\text{ten}}`` Grades (line 3) vs. hyphenated ``m``-ten Grade (paragraph 3).
+  - Inline fractions with explicit curly braces: ``\frac{f(x)}{\{p(x)\}^2}`` (twice) and ``\frac{f(x)}{p(x)}`` (twice); ``Grad < m``.
+  - ``f(\vartheta) = 0`` and ``k(\vartheta)`` (explicit curly ``\vartheta`` throughout).
+  - Equation ``(1)`` (left-flushed): ``-1 = \alpha^2 + \beta^2 + \gamma^2 + \delta^2,``
+  - Bottom 4-line aligned system using ``\varphi(\vartheta)``, ``\psi(\vartheta)``, ``\chi(\vartheta)``, ``\varrho(\vartheta)`` (ending with semicolon ``;``):
+    - ``\alpha = a_1 \vartheta^{m-1} + a_2 \vartheta^{m-2} + \cdots + a_m = \varphi(\vartheta),``
+    - ``\beta  = b_1 \vartheta^{m-1} + b_2 \vartheta^{m-2} + \cdots + b_m = \psi(\vartheta),``
+    - ``\gamma = c_1 \vartheta^{m-1} + c_2 \vartheta^{m-2} + \cdots + c_m = \chi(\vartheta),``
+    - ``\delta = d_1 \vartheta^{m-1} + d_2 \vartheta^{m-2} + \cdots + d_m = \varrho(\vartheta);``
+- **1899 Teubner orthography & typography**:
+  - ``Coefficienten``, ``muss``, ``Werthe`` (with ``th``, contrasting with ``Werte`` on p. 83), ``definirt``, ``sämtlichen``, ``conjugirten`` (with ``c``, contrasting with ``konjugirten`` on p. 83), ``giebt``, numeral ``4 Quadraten``.
+  - No footnotes on this folio.

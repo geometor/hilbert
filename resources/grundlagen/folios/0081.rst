@@ -1,0 +1,10 @@
+:folio: 0081
+:page: 75
+:unit: chapter_06/sec_34
+:language: de
+:status: verified
+
+Folio 0081 (p. 75)
+==================
+
+.. rubric:: § 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)

@@ -1,0 +1,20 @@
+Philological Notes — Folio 0054 (Printed Page 48)
+=================================================
+
+- **Printed page**: 48
+- **Running header**: ``48  Kap. IV. Die Lehre von den Flächeninhalten in der Ebene.  § 21.``
+- **Sections & theorems**: Continuation of § 21 (*Die Inhaltsgleichheit und das Flächenmass*); **Satz 30** (italicized enunciation in two parts separated by roman ``und umgekehrt:``); **Satz 31** (printed in roman type).
+- **Page boundaries (split cues)**:
+  - **Start**: ``gleichen Flächenmasse besitzen, wie die Dreiecke AA_1C, A_1A_2C,`` (continues sentence from p. 47).
+  - **End**: ``Ferner erkennen wir leicht,`` (sentence continues on p. 49; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``Flächenmasse``, ``Flächenmass``, ``lässt``, ``dass``, ``inhaltsgrösser``, ``grösser``, ``ausschliessen``.
+  - Pre-1901 spellings: ``Hülfe``, ``Thatsachen``, ``im Wesentlichen``, ``im Vorstehenden``, ``nach dem Vorstehenden``.
+  - Italicized personal names: ``*F. Schur*``, ``*W. Killing*``, ``*O. Stolz*``; italicized defined terms: ``*inhaltskleiner*``, ``*inhaltsgrösser*``.
+  - Formulas verified visually: ``AA_1C, A_1A_2C, ..., A_{n-2}A_{n-1}C, A_{n-1}BC``, ``h = 1``, ``F(P)``, ``F(Q)``.
+- **Footnotes (3)**:
+  - ``[#f0054_1]`` (on *F. Schur*): ``Sitzungsberichte der Dorpater Naturf. Ges. 1892.``
+  - ``[#f0054_2]`` (on *W. Killing*): ``Grundlagen der Geometrie, Bd. 2, Absch. 5, § 5, 1898.``
+  - ``[#f0054_3]`` (on *O. Stolz*): ``Monatshefte für Math. und Phys., Jahrgang 5, 1894.``
+- **Euclid reference**: Mentions *"des Euklidischen Satzes von der Gleichheit der Höhen in inhaltsgleichen Dreiecken auf gleicher Grundlinie (Satz 28)"* — validated InterSphinx targets in ``euclid/docs/objects.inv``: ``:ref:`euclid:i.39``` and ``:ref:`euclid:i.40```.
+- **Figures**: none.

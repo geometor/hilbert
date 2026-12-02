@@ -1,0 +1,36 @@
+:folio: 0051
+:page: 45
+:chapter: IV
+:section: § 20
+:title: Das Flächenmass von Dreiecken und Polygonen
+:worker: HV2
+
+Folio 0051 (Printed p. 45) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. IV. Die Lehre von den Flächeninhalten in der Ebene. § 20.   45``
+- **Section**: Continuation of ``§ 20. Das Flächenmass von Dreiecken und Polygonen`` (completes proof of ``Satz 29`` and introduces ``Definition.`` of the area measure :math:`F(P)` of a general polygon :math:`P`).
+- **Theorems (Sätze)**: Concludes proof of ``Satz 29`` (cites ``Satz 24`` and ``§ 18``).
+- **Definitions**: ``Definition.`` (spaced/*gesperrt*) defining :math:`F(P)` as the sum of the area measures of any triangulation of polygon :math:`P`.
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None (continues referencing ``Fig. 33.`` on folio ``0050``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Zerlegungen bewirkt werden kann, ...`` (continues mid-sentence from folio ``0050``, p. 44).
+- **Page end**: ``... aus P und P' zusammengesetzte Polygon mit`` (mid-sentence break continuing onto folio ``0052``, p. 46).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Flächenmass``, ``Flächenmasse``, ``Definiren``, ``vermittels`` (without final ``t``), ``Thatsache``, ``so dass``.
+- **Spaced emphasis (*gesperrt*)**: ``Definition.``.
+- **Inline mathematical symbols**:
+  - Triangle partition notation: :math:`\Delta`, :math:`\Delta_t`, :math:`\Delta_k`, :math:`\Delta_{ts}` (italic Greek :math:`\Delta` with italic subscripts :math:`t, k, ts`).
+  - Area measure functions: :math:`F(\Delta)`, :math:`F(\Delta_t)`, :math:`F(\Delta_{ts})`, :math:`F(\Delta_k)`, :math:`F(P)`.
+  - Polygons: :math:`P`, :math:`Q`, :math:`P'`, :math:`Q'`; vertex :math:`A`.

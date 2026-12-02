@@ -1,0 +1,10 @@
+:folio: 0009
+:page: 3
+:unit: introduction
+:language: de
+:status: verified
+
+Folio 0009 (p. 3)
+=================
+
+.. rubric:: Einleitung (Introduction)

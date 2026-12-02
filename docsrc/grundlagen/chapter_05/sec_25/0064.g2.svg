@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 261" width="424" height="261" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0064.g2" data-folio="0064" data-graphic="g2">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      background-color: var(--geom-bg);
+    }
+    .geom-line {
+      stroke: var(--geom-fg);
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed {
+      stroke: var(--geom-fg);
+      stroke-width: 1.3;
+      stroke-dasharray: 4.0, 3.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-hatch {
+      stroke: var(--geom-fg);
+      stroke-width: 0.9;
+      stroke-opacity: 0.45;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    [data-ref]:hover, [data-id]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text[data-id]:hover, text.highlight, text.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    circle.geom-point:hover, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon id="el-hatched-tri" data-id="T_hatch" data-ref="T_hatch" data-type="polygon" points="70.78,156.13 332.03,156.13 165.33,21.06" class="geom-polygon" />
+    <line x1="83.98" y1="156.13" x2="173.75" y2="27.88" class="geom-hatch" />
+    <line x1="97.18" y1="156.13" x2="182.17" y2="34.71" class="geom-hatch" />
+    <line x1="110.38" y1="156.13" x2="190.60" y2="41.53" class="geom-hatch" />
+    <line x1="123.58" y1="156.13" x2="199.02" y2="48.36" class="geom-hatch" />
+    <line x1="136.78" y1="156.13" x2="207.44" y2="55.18" class="geom-hatch" />
+    <line x1="149.98" y1="156.13" x2="215.87" y2="62.01" class="geom-hatch" />
+    <line x1="163.18" y1="156.13" x2="224.29" y2="68.83" class="geom-hatch" />
+    <line x1="176.38" y1="156.13" x2="232.71" y2="75.65" class="geom-hatch" />
+    <line x1="189.58" y1="156.13" x2="241.13" y2="82.48" class="geom-hatch" />
+    <line x1="202.78" y1="156.13" x2="249.56" y2="89.30" class="geom-hatch" />
+    <line x1="215.98" y1="156.13" x2="257.98" y2="96.13" class="geom-hatch" />
+    <line x1="229.18" y1="156.13" x2="266.40" y2="102.95" class="geom-hatch" />
+    <line x1="242.38" y1="156.13" x2="274.83" y2="109.78" class="geom-hatch" />
+    <line x1="255.58" y1="156.13" x2="283.25" y2="116.60" class="geom-hatch" />
+    <line x1="268.78" y1="156.13" x2="291.67" y2="123.43" class="geom-hatch" />
+    <line x1="281.98" y1="156.13" x2="300.09" y2="130.25" class="geom-hatch" />
+    <line x1="295.18" y1="156.13" x2="308.52" y2="137.07" class="geom-hatch" />
+    <line x1="308.38" y1="156.13" x2="316.94" y2="143.90" class="geom-hatch" />
+    <line x1="321.58" y1="156.13" x2="325.36" y2="150.72" class="geom-hatch" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon id="hl-hatched-tri" data-id="T_hatch" data-ref="T_hatch" points="70.78,156.13 332.03,156.13 165.33,21.06" class="geom-polygon geom-overlay" />
+    <path id="hl-A2B2" data-id="/ A2 B2 /" data-ref="/ A2 B2 /" class="geom-line geom-overlay" d="M 265.53 102.24 L 248.68 88.59 L 231.83 74.94" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <!-- Outer axes and outer hypotenuse u+v = a+b+c -->
+    <path id="el-axis-u" data-id="[ O a ]" data-ref="[ O a ]" data-type="line" class="geom-line" d="M 25.30 221.10 L 218.76 221.10 L 412.23 221.10" />
+    <path id="el-axis-v" data-id="[ O b ]" data-ref="[ O b ]" data-type="line" class="geom-line" d="M 25.30 221.10 L 95.31 121.08 L 165.33 21.06" />
+    <path id="el-hyp-abc" data-id="/ Pabc Qabc /" data-ref="/ Pabc Qabc /" data-type="segment" class="geom-line" d="M 412.23 221.10 L 288.78 121.08 L 165.33 21.06" />
+    <!-- Parallel unit-direction diagonals a+b and b+c -->
+    <path id="el-diag-ab" data-id="/ Pab Qab /" data-ref="/ Pab Qab /" data-type="segment" class="geom-line" d="M 255.20 221.10 L 181.85 161.67 L 108.50 102.24" />
+    <path id="el-diag-bc" data-id="/ Pbc Qbc /" data-ref="/ Pbc Qbc /" data-type="segment" class="geom-line" d="M 308.00 221.10 L 217.80 148.02 L 127.61 74.94" />
+    <!-- Horizontal parallels v=b, v=a+b, v=b+c -->
+    <path id="el-hor-b" data-id="h_b" data-ref="h_b" data-type="segment" class="geom-line" d="M 70.78 156.13 L 201.41 156.13 L 332.03 156.13" />
+    <path id="el-hor-ab" data-id="h_ab" data-ref="h_ab" data-type="segment" class="geom-line" d="M 108.50 102.24 L 187.01 102.24 L 265.53 102.24" />
+    <path id="el-hor-bc" data-id="h_bc" data-ref="h_bc" data-type="segment" class="geom-line" d="M 127.61 74.94 L 206.12 74.94 L 284.63 74.94" />
+    <!-- Slanted parallels u=a (up to B'') and u=c (up to D2 through A'') -->
+    <path id="el-sl-a" data-id="/ Pa B2 /" data-ref="/ Pa B2 /" data-type="segment" class="geom-line" d="M 129.53 221.10 L 180.68 148.02 L 231.83 74.94" />
+    <path id="el-sl-c" data-id="/ Pc D2 /" data-ref="/ Pc D2 /" data-type="segment" class="geom-line" d="M 182.33 221.10 L 233.48 148.02 L 284.63 74.94" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle id="el-pt-O" data-id="O" data-ref="O" data-type="point" cx="25.30" cy="221.10" r="2.2" class="geom-point" />
+    <circle id="el-pt-a" data-id="a" data-ref="a" data-type="point" cx="129.53" cy="221.10" r="2.1" class="geom-point" />
+    <circle id="el-pt-c" data-id="c" data-ref="c" data-type="point" cx="182.33" cy="221.10" r="2.1" class="geom-point" />
+    <circle id="el-pt-ab" data-id="ab" data-ref="ab" data-type="point" cx="255.20" cy="221.10" r="2.1" class="geom-point" />
+    <circle id="el-pt-bc" data-id="bc" data-ref="bc" data-type="point" cx="308.00" cy="221.10" r="2.1" class="geom-point" />
+    <circle id="el-pt-Qb" data-id="b" data-ref="b" data-type="point" cx="70.78" cy="156.13" r="2.1" class="geom-point" />
+    <circle id="el-pt-Qab" data-id="Qab" data-ref="Qab" data-type="point" cx="108.50" cy="102.24" r="2.1" class="geom-point" />
+    <circle id="el-pt-Qbc" data-id="Qbc" data-ref="Qbc" data-type="point" cx="127.61" cy="74.94" r="2.1" class="geom-point" />
+    <circle id="el-pt-Qabc" data-id="Qabc" data-ref="Qabc" data-type="point" cx="165.33" cy="21.06" r="2.1" class="geom-point" />
+    <circle id="el-pt-B2" data-id="B2" data-ref="B2" data-type="point" cx="231.83" cy="74.94" r="2.4" class="geom-point" />
+    <circle id="el-pt-A2" data-id="A2" data-ref="A2" data-type="point" cx="265.53" cy="102.24" r="2.4" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text id="lbl-O" data-id="O" data-ref="O" x="19.30" y="240.10" text-anchor="middle" class="geom-label">O</text>
+    <text id="lbl-a" data-id="a" data-ref="a" x="127.53" y="240.10" text-anchor="middle" class="geom-label">a</text>
+    <text id="lbl-c" data-id="c" data-ref="c" x="180.33" y="240.10" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-ab" data-id="ab" data-ref="ab" x="253.20" y="240.10" text-anchor="middle" class="geom-label">a+b</text>
+    <text id="lbl-bc" data-id="bc" data-ref="bc" x="322.00" y="240.10" text-anchor="middle" class="geom-label">b+c</text>
+    <text id="lbl-Qb" data-id="b" data-ref="b" x="54.78" y="158.13" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-Qab" data-id="Qab" data-ref="Qab" x="84.50" y="104.24" text-anchor="middle" class="geom-label">a+b</text>
+    <text id="lbl-Qbc" data-id="Qbc" data-ref="Qbc" x="103.61" y="76.94" text-anchor="middle" class="geom-label">b+c</text>
+    <text id="lbl-Qabc" data-id="Qabc" data-ref="Qabc" x="135.33" y="24.06" text-anchor="middle" class="geom-label">a+b+c</text>
+    <text id="lbl-B2" data-id="B2" data-ref="B2" x="245.83" y="69.94" text-anchor="middle" class="geom-label">B&#x2033;</text>
+    <text id="lbl-A2" data-id="A2" data-ref="A2" x="287.53" y="104.24" text-anchor="middle" class="geom-label">A&#x2033;</text>
+  </g>
+</svg>

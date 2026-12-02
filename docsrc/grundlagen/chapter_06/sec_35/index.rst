@@ -2,42 +2,42 @@
 :canonical_id: § 35
 :breadcrumb_title: § 35
 :order: 35
-:folio: § 35
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0082, 0083
+:page: 76–77
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Demonstrates that every planar incidence theorem valid under Axioms I 1–2 and II–V reduces via coordinates over the algebraic domain Omega and the segment calculus to a combination of Desargues's and Pascal's theorems without invoking congruence.
+:card_image: ../../chapter_03/sec_14/0037.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s35:
 
-.. folio:: § 35
-   :page: 112
+§ 35. Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
+==================================================================================
 
-§ 35: The Demonstration, by Means of the Theorems of Pascal and Desargues, of Any Theorem Relating to Points of Intersection
-============================================================================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+Every planar incidence theorem necessarily has the following form: one first selects a system of points and straight lines arbitrarily, or subject to the condition that united position is prescribed for certain of these points and straight lines; if one then constructs joining lines and points of intersection in the familiar manner, one arrives finally at a definite system of three straight lines of which the theorem asserts that they pass through one and the same point.
 
-Every proposition relating to points of intersection in a plane has necessarily The form: Select, first of all, an arbitrary system of points and straight lines satisfying respectively the condition that certain ones of these points are situated on certain ones of the straight lines. If, in some known manner, we construct the straight lines joining the given points and determine the points of intersection of the given lines, we shall obtain finally a definite system of three straight lines, of which our proposition asserts that they all pass through the same point.
-
-Suppose we now have a plane geometry in which all of the axioms I 1–2, II ..., V are valid. According to § 17, pp. 53–56, we may now find, by making use of a rectangular pair of axes, for each point a corresponding pair of numbers :math:`(x,y)` and for each straight line a ratio of three definite numbers :math:`(u:v:w)`. Here, the numbers :math:`x,\ y,\ u,\ v,\ w` are all *real* numbers, of which :math:`u,\ v` cannot both be zero. The condition showing that the given point is situated upon the given straight line, viz.:
+Suppose now that a planar geometry is given in which all of Axioms I 1–2, II–V are valid; by Chapter III, § 17 we can then, by means of a rectangular pair of axes, assign to every point a pair of numbers :math:`(x, y)` and to every straight line a ratio of three numbers :math:`(u : v : w)`. Here :math:`x, y, u, v, w` are in any case real numbers, of which :math:`u, v` do not both vanish, and the condition for united position of point and straight line,
 
 .. math::
 
-   ux+vy+w=0
+   ux + vy + w = 0,
 
-is an equation in the ordinary sense of the word. Conversely, in case :math:`x,\ y,\ u,\ v,\ w` are numbers of the algebraic domain :math:`\Omega` of § 9, and :math:`u,\ v` are not both zero, we may certainly assume that each pair of numbers :math:`(x,y)` gives a point and that each ratio of three numbers :math:`(u:v:w)` gives a straight line in the geometry in question.
+signifies an equation in the ordinary sense. Conversely, whenever :math:`x, y, u, v, w` are numbers of the algebraic domain :math:`\Omega` constructed in § 9 and :math:`u, v` do not both vanish, we may certainly assume that the number pair :math:`(x, y)` and the number triple :math:`(u : v : w)` yield a point and a straight line respectively in the given geometry.
 
-If, for all the points and straight lines which occur in connection with any theorem relating to intersections in a plane, we introduce the corresponding pairs and triples of numbers, then such a theorem asserts that a definite expression :math:`A(p_1,p_2,\ldots,p_r)` with real coefficients and depending rationally upon certain parameters :math:`p_1,p_2,\ldots,p_r` always vanishes as soon as we put for each of these parameters a number of the main :math:`\Omega` considered in § 9. We conclude from this that the expression :math:`A(p_1,p_2,\dots,p_r)` must also vanish identically in accordance with the laws 7–12 of § 13.
+If we introduce the corresponding number pairs and number triples for all points and straight lines occurring in an arbitrary planar incidence theorem, then that incidence theorem asserts that a definite expression :math:`A(p_1, \dots, p_r)` with real coefficients, depending rationally upon certain parameters :math:`p_1, \dots, p_r`, always vanishes as soon as we substitute for those parameters any numbers whatsoever from the domain :math:`\Omega` considered in § 9. From this we conclude that the expression :math:`A(p_1, \dots, p_r)` must also vanish identically on the basis of the laws of calculation 7–12 in § 13.
 
-Since, according to § 32, Desargues's theorem holds for the geometry in question, it follows that we certainly can make use of the algebra of segments introduced in § 24, and because Pascal's theorem is equally valid in this case, the commutative law of multiplication is also. Hence, for this algebra of segments, all of the laws 7–12 of § 13 are valid.
+Since :term:`Desargues's theorem <desarguesscher-satz>` holds in the given geometry by § 22, we can certainly also employ the :term:`segment calculus <streckenrechnung>` introduced in § 24, and owing to the validity of :term:`Pascal's theorem <pascalscher-satz>` the commutative law of multiplication also holds for this segment calculus, so that all the laws of calculation 7–12 in § 13 are valid in it.
 
-If we take as our axes in this new algebra of segments the co-ordinate axes already used and consider the unit points :math:`E`, :math:`E'` as suitably established, we see that the new algebra of segments is nothing else than the system of co-ordinates previously employed.
+By conceiving the axes of the previously used coordinate frame as chosen also for the axes of this new segment calculus, and the unit points :math:`E` and :math:`E'` as suitably fixed, we recognize the agreement of the new segment calculus with the earlier coordinate calculus.
 
-In order to show that, for the new algebra of segments, the expression :math:`A(p_1,\ p_2,\ \ldots,\ p_r)` vanishes identically, it is sufficient to apply the theorems of Pascal and Desargues. Consequently we see that:
-
-*Every proposition relative to points of intersection in the geometry in question must always, by the aid of suitably constructed auxiliary points and straight lines, turn out to be a combination of the theorems of Pascal and Desargues. Hence for the proof of the validity of a theorem relating to points of intersection, we need not have resource to the theorems of congruence.*
+In order to prove in the new segment calculus the identical vanishing of the expression :math:`A(p_1, \dots, p_r)`, the application of Desargues's and Pascal's theorems suffices; and thereby we recognize that every incidence theorem valid in the given geometry must always, by the construction of suitable auxiliary points and auxiliary straight lines, exhibit itself as a combination of Desargues's and Pascal's theorems. To prove the validity of the incidence theorem we therefore do *not* need to fall back upon the :term:`congruence theorems <congruenz>`.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

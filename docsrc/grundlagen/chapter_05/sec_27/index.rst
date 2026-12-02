@@ -2,120 +2,130 @@
 :canonical_id: § 27
 :breadcrumb_title: § 27
 :order: 27
-:folio: § 27
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0069, 0070, 0071, 0072
+:page: 63–66
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines.
+:card_image: 0070.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s27:
 
-.. folio:: § 27
-   :page: 90
+§ 27. The Equation of the Straight Line Based on the New Segment Calculus
+=========================================================================
 
-§ 27: Equation of the Straight Line, Based Upon the New Algebra of Segments
-===========================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that :term:`Desargues's theorem <desarguesscher-satz>` holds in the plane, we have introduced a :term:`segment calculus <streckenrechnung>` in which the commutative law of addition, the associative laws of addition and multiplication, and both distributive laws are valid. In the present section we shall show in what manner an analytic representation of the points and straight lines in the plane is possible on the basis of this segment calculus.
 
-In §§ 24–26, we have introduced into the plane geometry an algebra of segments in which the commutative law of addition and that of multiplication, as well as the two distributive laws, hold. This was done upon the assumption that the axioms cited in § 24, as also the theorem of Desargues, were valid. In this section, we shall show how an analytical representation of the point and straight line in the plane is possible upon the basis of this algebra of segments.
-
-**Definition.** Take the two given fixed straight lines lying in the plane and intersecting in :math:`O` as the axis of :math:`x` and of :math:`y`, respectively. Let us suppose any point :math:`P` of the plane determined by the two segments :math:`x`, :math:`y` which we obtain upon the :math:`x`-axis and :math:`y`-axis, respectively, by drawing through :math:`P` parallels to these axes. These segments are called the *co-ordinates* of the point :math:`P`. Upon the basis of this new algebra of segments and by aid of Desargues's theorem, we shall deduce the following proposition.
+**Definition.** We designate the two adopted fixed straight lines through the point :g:`O <0070.g1:O>` in the plane as the :g:`X <0070.g1:X>`- and :g:`Y <0070.g1:Y>`-axes, and imagine any point :g:`P <0070.g1:P>` of the plane determined by the segments :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` obtained on the :g:`X <0070.g1:X>`- and :g:`Y <0070.g1:Y>`-axes, respectively, when one draws :g:`parallels <0070.g1:/ x P /; 0070.g1:/ y P />` through :g:`P <0070.g1:P>` to these axes. These segments :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` are called the *coordinates* of the point :g:`P <0070.g1:P>`. On the basis of the new segment calculus and with the aid of Desargues's theorem, we arrive at the following fact:
 
 .. _grundlagen-en-thm-34:
 
-**Theorem 34.** The co-ordinates :math:`x`, :math:`y` of a point on an arbitrary straight line always satisfy an equation in these segments of the form
+**Theorem 34.** *The coordinates* :math:`x, y` *of the points on an arbitrary straight line always satisfy a segment equation of the form:*
 
 .. math::
 
-   ax+by+c = 0.
+   ax + by + c = 0;
 
-In this equation, the segments :math:`a` and :math:`b` stand necessarily to the left of the co-ordinates :math:`x` and :math:`y`. The segments :math:`a` and :math:`b` are never both zero and :math:`c` is an arbitrary segment.
+*in this equation the segments* :math:`a, b` *stand necessarily* **on the left** *of the coordinates* :math:`x, y`; *the segments* :math:`a, b` *are never both zero, and* :math:`c` *is an arbitrary segment.*
 
-Conversely, every equation in these segments and of this form represents always a straight line in the plane geometry under consideration.
+*Conversely: every segment equation of the kind described always represents a straight line in the underlying planar geometry.*
 
-**Proof.** Suppose that the straight line :math:`l` passes through the origin :math:`O`. Furthermore, let :math:`C` be a definite point upon :math:`l` different from :math:`O`, and :math:`P` any arbitrary point of :math:`l`. Let :math:`OA` and :math:`OB` be the co-ordinates of :math:`C` and :math:`x`, :math:`y` be the co-ordinates of :math:`P`. We will denote the straight line joining the extremities of the segments :math:`x`, :math:`y` by :math:`g`. Finally, through the extremity of the segment :math:`1`, laid off on the :math:`x`-axis, draw a straight line :math:`h` parallel to :math:`AB`. This parallel cuts off upon the :math:`y`-axis the segment :math:`e`. From the second part of
+**Proof.** We assume first that the straight line :g:`l <0070.g1:l>` passes through :g:`O <0070.g1:O>`. Further, let :g:`C <0070.g1:C>` be a definite point on :g:`l <0070.g1:l>` distinct from :g:`O <0070.g1:O>`, and let :g:`P <0070.g1:P>` be an arbitrary point on :g:`l <0070.g1:l>`; let :g:`C <0070.g1:C>` have coordinates :math:`OA, OB` (with endpoints :g:`A <0070.g1:A>`, :g:`B <0070.g1:B>`) and let :g:`P <0070.g1:P>` have coordinates :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; we denote the straight line joining the endpoints of :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` by :g:`g <0070.g1:g>`. Finally, through the endpoint of the segment :g:`1 <0070.g1:1>` on the :g:`X <0070.g1:X>`-axis we draw a parallel :g:`h <0070.g1:h>` to :g:`AB <0070.g1:/ A B />`; let this parallel cut off the segment :g:`e <0070.g1:e>` on the :g:`Y <0070.g1:Y>`-axis.
 
-Desargues's theorem, it follows that the straight line :math:`g` is also always parallel to :math:`AB`. Since :math:`g` is always parallel to :math:`h`, it follows that the co-ordinates :math:`x`, :math:`y` of the point :math:`P` must satisfy the equation
+.. picture:: 0070.g1.svg
+   :alt: Fig. 46 — Equation ex = y of a straight line l through O in affine coordinates (X, Y) with points C = (OA, OB), P = (x, y), and parallels h ∥ AB ∥ g
+   :caption: **Fig. 46.** Line :g:`l <0070.g1:l>` through :g:`O <0070.g1:O>` in affine coordinates :g:`X <0070.g1:X>`, :g:`Y <0070.g1:Y>`: :g:`g <0070.g1:g>` :math:`\parallel` :g:`AB <0070.g1:/ A B />` :math:`\parallel` :g:`h <0070.g1:h>` yields :math:`ex = y`.
 
-.. math::
-
-   ex=g.
-
-Moreover, in figure 49 let :math:`l'` be any arbitrary straight line in our plane. This straight line will cut off on the :math:`x`-axis the segment :math:`c=OO'`. Now, in the same figure, draw through :math:`O` the straight line :math:`l` parallel to :math:`l'`. Let :math:`P'` be an arbitrary point on the line :math:`l'`. The straight line through :math:`P'`, parallel to the :math:`x`-axis, intersects the straight line :math:`l` in :math:`P` and cuts off upon the :math:`y`-axis the segment :math:`y = OB`. Finally, through :math:`P` and :math:`P'` let parallels to the :math:`y`-axis cut off on the :math:`x`-axis the segments :math:`x=OA` and :math:`x'= OA'`.
-
-We shall now undertake to show that the equation
+From the second statement of Desargues's theorem it follows easily that the straight line :g:`g <0070.g1:g>` always runs parallel to :g:`AB <0070.g1:/ A B />`. Since thus :g:`g <0070.g1:g>` is also always parallel to :g:`h <0070.g1:h>`, there follows for the coordinates :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` of the arbitrary point :g:`P <0070.g1:P>` on :g:`l <0070.g1:l>` the segment equation
 
 .. math::
 
-   x'=x+c
+   ex = y.
 
-is fulfilled by the segments in question. For this purpose, draw :math:`O'C` parallel to the unit-line and likewise :math:`CD` parallel to the :math:`x`-axis and :math:`AD` parallel to the :math:`y`-axis.
+Now let :g:`l′ <0071.g1:l1>` be an arbitrary straight line in our plane; let it cut off on the :g:`X <0071.g1:X>`-axis the segment :math:`c =` :g:`OO′ <0071.g1:/ O O1 />`. We further draw the straight line :g:`l <0071.g1:l>` through :g:`O <0071.g1:O>` parallel to :g:`l′ <0071.g1:l1>`. Let :g:`P′ <0071.g1:P1>` be an arbitrary point on :g:`l′ <0071.g1:l1>`; let the :g:`parallel <0071.g1:/ B P1 />` through :g:`P′ <0071.g1:P1>` to the :g:`X <0071.g1:X>`-axis meet the straight line :g:`l <0071.g1:l>` at :g:`P <0071.g1:P>` and cut off on the :g:`Y <0071.g1:Y>`-axis the segment :math:`y = OB` (endpoint :g:`B <0071.g1:B>`); further, let the parallels through :g:`P <0071.g1:P>` and :g:`P′ <0071.g1:P1>` to the :g:`Y <0071.g1:Y>`-axis cut off on the :g:`X <0071.g1:X>`-axis the segments :math:`x =` :g:`OA <0071.g1:/ O A />` and :math:`x' =` :g:`OA′ <0071.g1:/ O A1 />`.
 
-Then, to prove our proposition amounts to showing that we must have necessarily
-
-.. math::
-
-   A'D \; \text{parallel to} \; O'C.
-
-Let :math:`D'` be the point of intersection of the straight lines :math:`CD` and :math:`A'P'` and draw :math:`O'C'` parallel to the :math:`y`-axis.
-
-Since, in the triangles :math:`OCP` and :math:`O'C'P'`, the straight lines joining the homologous vertices are parallel, it follows, by virtue of the second part of Desargues's theorem, that we must have
+We now wish to prove that the segment equation
 
 .. math::
 
-   CP \; \text{parallel to} \; C'P'.
+   x' = x + c
 
-In a similar way, a consideration of the triangles :math:`ACP` and :math:`A'C'P'` shows that we must have
+holds. To this end we draw :g:`O′C <0071.g1:/ O1 C />` parallel to the unit line, further :g:`CD <0071.g1:/ C D />` parallel to the :g:`X <0071.g1:X>`-axis and :g:`AD <0071.g1:/ A D />` parallel to the :g:`Y <0071.g1:Y>`-axis; then our assertion amounts to saying that
 
 .. math::
 
-   AC \; \text{parallel to} \; A'C'.
+   A'D \;\text{must be parallel to}\; O'C.
 
-Since, in the triangles :math:`ACD` and :math:`C'A'O'`, the homologous sides are parallel to each other, it follows that the straight lines :math:`AC'`, :math:`CA'` and :math:`DO'` intersect in a common point. A consideration of the triangles :math:`C'A'D` and :math:`ACO'` then shows that :math:`A'D` and :math:`CO'` are parallel to each other. From the two equations already obtained, viz.:
+.. picture:: 0071.g1.svg
+   :alt: Fig. 47 — Hans von Schaper's proof of translation x′ = x + c for a general line l′ ∥ l with hatched triangles ACD and C′A′O′
+   :caption: **Fig. 47.** Translation :math:`x' = x + c` for an arbitrary line :g:`l′ <0071.g1:l1>` :math:`\parallel` :g:`l <0071.g1:l>`: triangles :g:`OCP <0071.g1:< O C P >>`, :g:`O′C′P′ <0071.g1:< O1 C1 P1 >>` and hatched triangles :g:`ACD <0071.g1:< A C D >>`, :g:`C′A′O′ <0071.g1:< O1 A1 C1 >>` yield :g:`A′D <0071.g1:/ A1 D />` :math:`\parallel` :g:`O′C <0071.g1:/ O1 C />`.
+
+We also construct :g:`D′ <0071.g1:D1>` as the intersection point of the straight lines :g:`CD <0071.g1:/ C D />` and :g:`A′P′ <0071.g1:/ A1 D1 />`, and draw :g:`O′C′ <0071.g1:/ O1 C1 />` parallel to the :g:`Y <0071.g1:Y>`-axis.
+
+Since in the triangles :g:`OCP <0071.g1:< O C P >>` and :g:`O′C′P′ <0071.g1:< O1 C1 P1 >>` the straight lines joining corresponding vertices run parallel, it follows by means of the second statement of Desargues's theorem that
+
+.. math::
+
+   CP \;\text{must be parallel to}\; C'P';
+
+in the same way, consideration of the triangles :math:`ACP` and :math:`A'C'P'` teaches that
+
+.. math::
+
+   AC \;\text{is parallel to}\; A'C'.
+
+Since thus in the triangles :g:`ACD <0071.g1:< A C D >>` and :g:`C′A′O′ <0071.g1:< O1 A1 C1 >>` the corresponding sides run parallel to one another, the straight lines :math:`AC'`, :math:`CA'`, :math:`DO'` meet in a single point, and consideration of the two triangles :math:`C'A'D` and :math:`ACO'` then shows that :g:`A′D <0071.g1:/ A1 D />` and :g:`CO′ <0071.g1:/ O1 C />` are parallel to one another.
+
+From the two segment equations found thus far,
 
 .. math::
 
    ex = y \quad \text{and} \quad x' = x + c,
 
-follows at once the equation
+there follows immediately the further equation
 
 .. math::
 
    ex' = y + ec.
 
-If we denote, finally, by :math:`n` the segment which added to the segment 1 gives the segment 0, then, from this last equation, we may easily deduce the following
+Finally, if we denote by :math:`n` the segment which, added to the segment :math:`1`, yields the segment :math:`0`, then as one easily proves, there follows from the last equation
 
 .. math::
 
    ex' + ny + nec = 0,
 
-and this equation is of the form required by theorem 34.
+and this equation is of the form asserted by Theorem 34.
 
-We can now show that the second part of the theorem is equally true; for, every linear equation
+We now recognize the second statement of Theorem 34 without difficulty as true; for every given segment equation
 
 .. math::
 
    ax + by + c = 0
 
-may evidently be brought into the required form
+can evidently be brought into the form found above,
 
 .. math::
 
-   ex + ny + nec = 0
+   ex + ny + nec = 0,
 
-by a left-sided multiplication by a properly chosen segment.
+by left-sided multiplication by a suitable segment.
 
-It must be expressly stated, however, that, by our hypothesis, an equation of segments of the form
+Let it also be expressly noted that under our assumptions a segment equation of the form
 
 .. math::
 
    xa + yb + c = 0,
 
-where the segments :math:`a`, :math:`b` stand to the right of the co-ordinates :math:`x`, :math:`y` does not, in general, represent a straight line.
+in which the segments :math:`a, b` stand *on the right* of the coordinates :math:`x, y`, does *not* in general represent a straight line.
 
-In Section 30, we shall make an important application of theorem 34.
+In § 30 we shall make an important application of Theorem 34.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

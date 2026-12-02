@@ -1,0 +1,23 @@
+Folio 0015 — Philological Notes
+===============================
+
+- **Printed page**: ``9`` (top right).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 4, 5.``
+- **Section / Unit**: End of ``chapter_01/sec_04`` (``Satz 6.``, ``Satz 7.``, ``Erklärung.``) and opening of ``chapter_01/sec_05`` (*§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom).*).
+- **Headings & Structural Blocks**:
+  - ``Satz 6.`` (Jordan polygon separation theorem: interior vs. exterior)
+  - ``Satz 7.`` (Spatial separation by a plane ``\alpha``)
+  - ``Erklärung.`` (Same side / opposite sides of plane ``\alpha``)
+  - ``§ 5.`` / ``Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom).``
+- **Page Boundary Cues**:
+  - **Start cue**: ``Mit Zuhülfenahme des Satzes 5``
+  - **Unit split cue** (``sec_04`` -> ``sec_05``): ``keines neuen räumlichen Axioms.`` / ``§ 5.``
+  - **End cue**: ``wir sprechen dasselbe wie folgt aus:`` (colon introducing Axiom ``III`` at top of p. ``10``, folio ``0016``)
+- **Footnotes**: None.
+- **1899 Orthography, Notation & Cross-References**:
+  - Pre-1901 spellings verified: ``Zuhülfenahme`` (``ü``), ``Aeusseres`` / ``Aeusseren`` (``Ae``, ``ss``), ``giebt``, ``andern``, ``Thatsachen``, ``Masse`` (``ss`` for *Maße*).
+  - Italicized phrases: *auf ein und derselben Seite von der Ebene \alpha*, *auf verschiedenen Seiten von der Ebene \alpha*.
+  - Euclid citation: ``(Euklidisches Axiom)`` corresponds to ``:ref:`euclid:i.post.5```.
+- **Figures**:
+  - **``Fig. 7.``** (``0015.g1.png`` / ``0015.g1.svg``, ``bbox=[713, 505, 687, 568]``): Non-convex simple 6-vertex polygon separating interior points ``A, A'`` (connected by an interior 2-segment polygonal path) from exterior points ``B, B'`` (connected by an exterior 3-segment polygonal path), with segment ``BA`` crossing the polygon boundary.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``A1`` (display ``A'``), ``B``, ``B1`` (display ``B'``), ``< P1 P2 P3 P4 P5 P6 >`` (alias ``P``), ``/ A A1 /``, ``/ B B1 /``, ``/ B A /``.

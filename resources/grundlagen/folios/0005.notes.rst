@@ -1,0 +1,11 @@
+Folio 0005 — Philological Notes
+===============================
+
+- **Printed page**: Unnumbered main title page (``Title``); verso (`0006`) is blank with Wellesley College Library accession annotations.
+- **Section / Unit**: ``title-de`` (1899 *editio princeps* main title page of the Gauss–Weber *Festschrift*, Part I).
+- **Figures / Graphics**: ``0005.g1.png`` — B. G. Teubner interlaced publisher monogram (``BGT``), captured as an archival ornament plate (``publish_png: true``, ``invert_png: true``, no SVG trace).
+- **1899 Orthography & Typography**:
+  - ``FEST-COMITEE.`` (pre-1901 German spelling with ``C`` and ``-ee``) and ``I. THEIL.`` (pre-1901 ``th``).
+  - Double horizontal rule beneath the *Festschrift* series header; short single rule above ``MIT 50 IN DEN TEXT GEDRUCKTEN FIGUREN.``.
+  - ``Dr.`` is set in bold capital ``D`` + small-capital ``R.`` followed by bold capitals ``DAVID HILBERT,``.
+  - Confirms exactly 50 in-text figures in the 1899 *Festschrift* first printing.
