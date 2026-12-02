@@ -1,0 +1,44 @@
+:folio: 0043
+:page: 37
+:chapter: III
+:section: § 16, § 17
+:title: Ende § 16; § 17. Die Gleichungen der Geraden und Ebenen
+:worker: HV2
+
+Folio 0043 (Printed p. 37) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 16, 17.   37``
+- **Sections**:
+  - Conclusion of ``§ 16. Die Proportionen und die Aehnlichkeitssätze`` (concludes proof of ``Satz 22``; states ``Satz 23``, the Fundamental Theorem of Proportions).
+  - New section heading: ``§ 17.`` / ``Die Gleichungen der Geraden und Ebenen.``
+- **Theorems (Sätze)**: ``Satz 23.`` (roman label, two-paragraph italic statement including displayed proportion :math:`a : b = a' : b'.`; cites ``Satze 22`` and ``§ 13``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``aus diesen schliessen wir mittelst ...`` (continues mid-sentence from folio ``0042``, p. 36).
+- **Section break**: ``§ 17. Die Gleichungen der Geraden und Ebenen.``
+- **Page end**: ``... sodann errichten wir die Lote`` (mid-sentence break continuing onto folio ``0044``, p. 38).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``schliessen``, ``commutative``, ``Multiplikation``, ``Fundamentalsatz``, ``bez.``, ``sämtliche``, ``specielle`` (``c``, contrasting with ``spezielle`` on p. 36), ``Thatsachen``, ``zu einander``, ``Axenkreuz`` (``x``), ``jenachdem`` (one word).
+- **Emphasis**:
+  - Italics: full body of ``Satz 23.``, ``„negative“``, ``„positiven“``.
+- **Displayed proportions**:
+  - ``a : r = a' : r', \quad b : r = b' : r'``
+  - ``a : b = a' : b'.``
+  - ``a : b = a' : b'.`` (within ``Satz 23``)
+- **Three indented algebraic laws** in ``§ 17``:
+  - ``a \cdot 1 = 1 \cdot a = a.``
+  - ``ab = 0 \implies a = 0`` oder ``b = 0.``
+  - ``a > b`` und ``c > 0 \implies ac > bc.``
+- **Inline symbols**: plane :math:`\alpha`, origin :math:`O`, coordinates :math:`x, y`, zero segment :math:`0`.

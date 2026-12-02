@@ -1,0 +1,18 @@
+:folio: 0020
+:page: 14
+:unit: chapter_01/sec_07
+:language: de
+:status: verified
+
+Folio 0020 (p. 14)
+==================
+
+.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+
+.. picture:: 0020.g1.svg
+   :alt: Fig. 9 — Fig. 9.
+   :caption: **Fig. 9.** Fig. 9.
+
+.. picture:: 0020.g2.svg
+   :alt: Fig. 10 — Fig. 10.
+   :caption: **Fig. 10.** Fig. 10.

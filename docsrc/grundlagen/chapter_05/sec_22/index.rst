@@ -2,58 +2,58 @@
 :canonical_id: § 22
 :breadcrumb_title: § 22
 :order: 22
-:folio: § 22
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0055, 0056, 0057
+:page: 49–51
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Formulates affine Desargues's theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence.
+:card_image: 0056.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s22:
 
-.. folio:: § 22
-   :page: 71
+§ 22. Desargues's Theorem and Its Proof in the Plane Using the Congruence Axioms
+================================================================================
 
-§ 22: Desargues's Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence
-=====================================================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us imagine some *planar* geometry laid before us and investigate in general the conditions under which this planar geometry can be conceived as part of a spatial geometry in which at least the axioms of Groups I–III are all fulfilled.
 
-Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the significance of these axioms of space, let us assume a plane geometry and investigate, in general, the conditions for which this plane geometry may be regarded as a part of a geometry of space in which at least the axioms of groups I–III are all fulfilled.
-
-Upon the basis of the axioms of groups I–III, it is well known that the so-called theorem of Desargues may be easily demonstrated. This theorem relates to points of intersection in a plane. Let us assume in particular that the straight line, upon which are situated the points of intersection of the homologous sides of the two triangles, is the straight line which we call the straight line at infinity. We will designate the theorem which arises in this case, together with its converse, as the theorem of Desargues. This theorem is as follows:
+On the basis of the axioms of Groups I–III it is, as is well known, readily possible to prove the so-called :term:`Desargues's theorem <desarguesscher-satz>`; it is a planar intersection-point theorem. In particular, we take the straight line upon which the points of intersection of corresponding sides of the two triangles are to lie as the “line at infinity,” as one says, and designate the resulting theorem together with its converse simply as Desargues's theorem; this theorem reads as follows:
 
 .. _grundlagen-en-thm-32:
 
-**Theorem 32.** (Desargues's theorem.) When two triangles are so situated in a plane that their homologous sides are respectively parallel, then the lines joining the homologous vertices pass through one and the same point, or are parallel to one another.
+**Theorem 32 (Desargues's Theorem).** If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that each pair of :g:`corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` are parallel to one another, then the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`one and the same point <0056.g1:O>` or are parallel to one another; and conversely:
 
-Conversely, if two triangles are so situated in a plane that the straight lines joining the homologous vertices intersect in a common point, or are parallel to one another, and, furthermore, if two pairs of homologous sides are parallel to each other, then the third sides of the two triangles are also parallel to each other.
+If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`a point <0056.g1:O>` or are parallel to one another, and if moreover :g:`two pairs of corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 />` in the triangles are parallel to one another, then the :g:`third sides <0056.g1:/ C A /; 0056.g1:/ C1 A1 />` of the two triangles are also parallel to one another.
 
-As we have already mentioned, theorem 32 is a consequence of the axioms I–III. Because of this fact, the validity of Desargues's theorem in the plane is, in any case, a necessary condition that the geometry of this plane may be regarded as a part of a geometry of space in which the axioms of groups I–III are all fulfilled.
+.. picture:: 0056.g1.svg
+   :alt: Unnumbered Desargues configuration — Two homothetic triangles in perspective from a common point with all three pairs of corresponding sides parallel
+   :caption: **Unnumbered figure (Theorem 32).** Affine Desargues configuration: :g:`two perspective triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` with :g:`concurrent vertex rays <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` from :g:`the center of perspectivity <0056.g1:O>` and pairwise parallel sides.
 
-Let us assume, as in §§ 13–21, pp. 37–70, that we have a plane geometry in which the axioms I, 1–2 and II–IV all hold and, also, that we have introduced in this geometry an algebra of segments conforming to § 15.
+As already mentioned, Theorem 32 is a consequence of Axioms I–III; in accordance with this fact, the validity of Desargues's theorem in the plane is at all events a *necessary* condition for the geometry of this plane to be conceivable as part of a spatial geometry in which the axioms of Groups I–III are all fulfilled.
 
-Now, as has already been established in § 17, there may be made to correspond to each point in the plane a pair of segments :math:`(x, y)` and to each straight line a ratio of three segments :math:`(u:v:w)`, so that the linear equation
-
-.. math::
-
-   ux+vy+w=0
-
-expresses the condition that the point is situated upon the straight line. The system composed of all the segments in our geometry forms, according to § 17, a domain of numbers for which the properties (1–16), enumerated in § 13, are valid. We can, therefore, by means of this domain of numbers, construct a geometry of space in a manner similar to that already employed in § 9 or in § 12, where we made use of the systems of numbers :math:`\Omega` and :math:`\Omega(t)`, respectively. For this purpose, we assume that a system of three segments :math:`(x, y, z)` shall represent a point, and that the ratio of four segments :math:`(u:v:w:r)` shall represent a plane, while a straight line is defined as the intersection of two planes. Hence, the linear equation
+We now assume, as in Chapters III and IV, a *planar* geometry in which Axioms I 1–2 and II–IV hold, and suppose a :term:`segment calculus <streckenrechnung>` introduced into it in accordance with § 15: then, as was shown in § 17, to every point of the plane can be assigned a pair of segments :math:`(x, y)` and to every straight line a ratio of three segments :math:`(u : v : w)` in such a way that the linear equation
 
 .. math::
 
-   ux+vy+wz+r = 0
+   ux + vy + w = 0
 
-expresses the fact that the point :math:`(x, y, z)` lies in the plane :math:`(u: v: w: r)`. Finally, we determine the arrangement of the points upon a straight line, or the points of a plane with respect to a straight line situated in this plane, or the arrangement of the points in space with respect to a plane, by means of inequalities in a manner similar to the method employed for the plane in § 9.
+represents the condition for the united position (incidence) of point and straight line. By § 17, the system of all segments in our geometry forms a number domain for which properties 1–16 enumerated in § 13 hold, and we can therefore construct a spatial geometry by means of this number domain in a manner similar to what was done in § 9 or § 12 with the number system :math:`\mathbf{\Omega}` or :math:`\mathbf{\Omega}(t)`, respectively: for this purpose we stipulate that a system of three segments :math:`(x, y, z)` shall represent a point and the ratios of four segments :math:`(u : v : w : r)` shall represent a plane, while straight lines are defined as intersections of two planes; here the linear equation
 
-Since we obtain again the original plane geometry by putting :math:`z=0`, we know that our plane geometry can be regarded as a part of geometry of space. Now, the validity of Desargues's theorem is, according to the above considerations, a necessary condition for this result.  Hence, in the assumed plane geometry, it follows that Desargues's theorem must also hold.
+.. math::
 
-It will be seen that the result just stated may also be deduced without difficulty from theorem 23 in the theory of proportion.
+   ux + vy + wz + r = 0
 
-.. picture:: /_static/figures/fig_desargues_configuration.svg
-   :alt: Theorem 32: triangles ABC and A'B'C' perspective from O with AB ∥ A'B' and BC ∥ B'C' satisfy AC ∥ A'C'.
-   :caption: **Affine Desargues Configuration of Perspective Triangles (Theorem 32).** Theorem 32: triangles ABC and A'B'C' perspective from O with AB ∥ A'B' and BC ∥ B'C' satisfy AC ∥ A'C'.
+expresses that the point :math:`(x, y, z)` lies in the plane :math:`(u : v : w : r)`. Finally, as regards the order of the points on a straight line, or of the points of a plane with respect to a straight line in it, or finally the order of the points with respect to a plane in space, this is determined by inequalities between segments in an analogous manner to what was done for the plane in § 9.
+
+Since by substituting the value :math:`z = 0` we recover the original planar geometry, we recognize that our planar geometry can be regarded as part of a spatial geometry. Now by the foregoing discussion the validity of Desargues's theorem is a necessary condition for this, and hence it follows that Desargues's theorem must also hold in the assumed planar geometry.
+
+We remark that the fact just established can also be derived directly without difficulty from Theorem 23 in the theory of proportion.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

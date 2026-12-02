@@ -1,0 +1,24 @@
+Philological Notes — Folio 0074 (Printed Page 68)
+=================================================
+
+- **Printed page**: 68
+- **Running header**: ``68  Kap. V. Der Desarguessche Satz.  § 29.``
+- **Sections**: Continuation of § 29 (*Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems*).
+- **Page boundaries (split cues)**:
+  - **Start**: ``lichen Geometrie, in der die Axiome I, II, III sämtlich erfüllt sind.`` (heals trailing hyphen ``räum-lichen`` from p. 67; entire clause continues *Sperrdruck*).
+  - **End**: ``(1), so schliessen wir leicht, dass entweder y_1 = y_2 = y_3 oder`` (continues on p. 69; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``sodass``, ``heisst``, ``heisse``, ``schliessen``.
+  - Pre-1901 spellings: ``Desarguesschen``, ``definiren``, ``Hülfe``.
+  - **Original 1899 print punctuation variant (line 16)**: ``(u'', v'', w'', r'')`` uses commas instead of colons (whereas lines 5, 6, 9, 11, 15, 16 first plane, and 26 all use colons ``(u : v : w : r)`` / ``(u' : v' : w' : r')`` / ``(u'' : v'' : w'' : r'')``).
+  - Displayed formulas verified visually:
+    - ``ux + vy + wz + r = 0`` (left-scaled equivalence ``(au : av : aw : ar)``).
+    - ``a'u' = a''u'', \quad a'v' = a''v'', \quad a'w' = a''w''``
+    - ``(x_1, y_1, z_1), \quad (x_2, y_2, z_2), \quad (x_3, y_3, z_3)``
+    - ``[(u' : v' : w' : r'), \quad (u'' : v'' : w'' : r'')];``
+    - Left-numbered double-inequality system ``(1)``, ``(2)``, ``(3)``:
+      - ``(1)  x_1 < x_2 < x_3, \quad x_1 > x_2 > x_3``
+      - ``(2)  y_1 < y_2 < y_3, \quad y_1 > y_2 > y_3``
+      - ``(3)  z_1 < z_2 < z_3, \quad z_1 > z_2 > z_3``
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none.

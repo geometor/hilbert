@@ -1,0 +1,43 @@
+:folio: 0038
+:page: 32
+:chapter: III
+:section: § 14, § 15
+:title: Ende § 14; § 15. Die Streckenrechnung auf Grund des Pascalschen Satzes
+:worker: HV2
+
+Folio 0038 (Printed p. 32) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``32   Kap. III. Die Lehre von den Proportionen. § 14, 15.``
+- **Sections**:
+  - Conclusion of ``§ 14`` (cyclic-quadrilateral proof of Pascal's Theorem, congruences ``(2*)``–``(6*)``).
+  - New section heading: ``§ 15.`` / ``Die Streckenrechnung auf Grund des Pascalschen Satzes.``
+- **Theorems (Sätze)**: Completes proof of ``Satz 21`` (Pascal's Theorem).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None (continues referencing ``Fig. 20.`` on folio ``0037``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``gilt; dann ist nach einem bekannten Satze ...`` (continues mid-sentence from ``(1*)`` on folio ``0037``, p. 31).
+- **Section break**: ``§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes.``
+- **Page end**: ``... für reelle Zahlen sämtlich unverändert gültig sind.`` (clean paragraph end before folio ``0039``, p. 33).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Congruenz``, ``nothwendig`` (``th``), ``sämtlich``.
+- **Cyclic quadrilaterals named**: ``CBD'A'``, ``BAD'C'``, ``CAD'B'``.
+- **Displayed equations** (all using crossed-arc ``\measuredangle`` and ``\equiv``):
+  - ``(2*)  \measuredangle OBA' \equiv \measuredangle OD'C.``
+  - ``(3*)  \measuredangle OCA' \equiv \measuredangle OAC';``
+  - Unnumbered: ``\measuredangle OD'B \equiv \measuredangle OAC';``
+  - ``(4*)  \measuredangle OAD' \equiv \measuredangle OC'B.``
+  - ``(5*)  \measuredangle OB'C \equiv \measuredangle OC'B;``
+  - Unnumbered: ``\measuredangle OAD' \equiv \measuredangle OB'C;``
+  - ``(6*)  \measuredangle OAB' \equiv \measuredangle OD'C.``
+  - Unnumbered: ``\measuredangle OBA' \equiv \measuredangle OAB'``

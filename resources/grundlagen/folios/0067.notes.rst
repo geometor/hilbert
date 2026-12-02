@@ -1,0 +1,23 @@
+Philological Notes — Folio 0067 (Printed Page 61)
+=================================================
+
+- **Printed page**: 61
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 26.   61``
+- **Sections**: Continuation of § 26 (Hans von Schaper's proof of the left distributive law ``a(b+c) = ab + ac`` via Fig. 44).
+- **Page boundaries (split cues)**:
+  - **Start**: ``der zweiten Aussage des Desarguesschen Satzes folgt daher, dass`` (continues sentence from p. 60).
+  - **End**: ``bindungsgeraden entsprechender Ecken durch den nämlichen Punkt`` (continues on p. 62; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``muss``.
+  - Pre-1901 spellings: ``Desarguesschen``, ``Thatsache``, ``wagerecht`` (single ``a``).
+  - **Diplomatic spelling variant on the same page**: ``wagerecht schraffirten Dreiecken`` (``-irten``, line 13) vs ``schräg schraffierten Dreiecken`` (``-ierten``, line 19).
+  - Displayed formulas verified visually:
+    - ``A'C'' parallel F'G``
+    - ``A'F'' parallel F'H_2``
+    - ``OJ, A'H_2, F''F'``
+    - ``A''F' parallel F''H_1``
+    - ``OJ, A''H_1, F'F''``
+  - Legend above ``Fig. 44.``: ``a(b + c) = ab + ac`` (small ink speck above ``+`` in ``ab + ac``).
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 44.`` (``0067.g1.png`` / ``0067.g1.svg``, ``bbox = [180, 466, 1225, 692]``) — Hans von Schaper's proof of the left distributive law :math:`a(b + c) = ab + ac`: two pairs of oppositely hatched triangles — horizontally hatched :math:`OA'F''` and :math:`JH_2F'`, and diagonally hatched :math:`OA''F'` and :math:`JH_1F''` — with dashed auxiliary lines (*Hülfslinien*) through :math:`G, H_1, H_2, J` yielding :math:`F'F'' \parallel A'A'' \parallel C'C''`.
+  - ``data-id`` elements: axes ``[ O A1 ]``, ``[ O A2 ]``; points ``O``, ``A1`` (A′, b), ``B1`` (B′, ab), ``C1`` (C′, c), ``F1`` (F′, b+c), ``B2`` (B″, b), ``A2`` (A″, ab), ``C2`` (C″, ac), ``F2`` (F″, ab+ac), ``D1``, ``D2``, ``G``, ``H1``, ``H2``, ``J``; triangles ``< O A1 F2 >``, ``< J H2 F1 >``, ``< O A2 F1 >``, ``< J H1 F2 >``; solid and dashed segments ``/ A1 A2 /``, ``/ C1 C2 /``, ``/ F1 F2 /``, ``/ A1 B2 /``, ``/ B1 A2 /``, ``/ B2 D2 /``, ``/ C1 D2 /``, ``/ C2 D1 /``, ``/ B1 D1 /``, ``/ F2 D1 /``, ``/ F1 D2 /``, ``/ F2 J /``, ``/ F1 J /``, ``/ D1 H1 /``, ``/ D2 H2 /``, ``/ A1 F2 /``, ``/ F1 H2 /``, ``/ A2 F1 /``, ``/ F2 H1 /``, ``/ F1 G /``.

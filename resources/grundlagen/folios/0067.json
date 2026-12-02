@@ -1,0 +1,19 @@
+{
+  "folio": "0067",
+  "graphics": [
+    {
+      "id": "g1",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 44",
+      "caption": "Fig. 44. a(b + c) = ab + ac",
+      "file": "0067.g1.png",
+      "png_file": "0067.g1.png",
+      "svg_file": "0067.g1.svg",
+      "bbox": [180, 466, 1225, 692],
+      "white_point": 226,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+:folio: 0017
+:page: 11
+:unit: chapter_01/sec_06
+:language: de
+:status: verified
+
+Folio 0017 (p. 11)
+==================
+
+.. rubric:: § 6. Die Axiomgruppe IV: Axiome der Congruenz
+
+.. picture:: 0017.g1.svg
+   :alt: Fig. 8 — Fig. 8.
+   :caption: **Fig. 8.** Fig. 8.

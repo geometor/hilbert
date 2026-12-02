@@ -1,0 +1,24 @@
+Folio 0018 — Philological Notes
+===============================
+
+- **Printed page**: ``12`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 6, 7.``
+- **Section / Unit**: End of ``chapter_01/sec_06`` (continuation of ``IV 4.``, ``IV 5.``, ``Erklärung.``, ``IV 6.``) and opening of ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Continuation of Axiom ``IV 4.`` (with reflexivity ``\sphericalangle(h, k) \equiv \sphericalangle(h, k)``)
+  - Axiom ``IV 5.`` (transitivity of angle congruence)
+  - ``Erklärung.`` (angles of a triangle ``\sphericalangle BAC`` or ``\sphericalangle A``)
+  - Axiom ``IV 6.`` (SAS axiom asserting both ``\sphericalangle ABC \equiv \sphericalangle A'B'C'`` and ``\sphericalangle ACB \equiv \sphericalangle A'C'B'`` in 1899; cf. ``:ref:`euclid:i.4```)
+  - ``§ 7.`` / ``Folgerungen aus den Axiomen der Congruenz.``
+  - ``Erklärung.`` (begins at bottom: symmetry of segment congruence)
+- **Page Boundary Cues**:
+  - **Start cue**: ``dem Winkel (h', k') ist und`` (continues ``congruent`` from folio ``0017``)
+  - **Unit split cue** (``sec_06`` -> ``sec_07``): ``Axiome der Gruppe IV heissen.`` / ``§ 7.``
+  - **End cue**: ``auch die Strecke AB congruent AB`` (mid-sentence continuation onto top of p. ``13``, folio ``0019``; no hyphen)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography, Notation & Editorial Notes**:
+  - **1899 printing quirk**: The concluding paragraph of ``§ 6`` prints ``Die Axiome IV 3—6`` (verbatim on scan) when classifying the planar axioms of Group IV (following ``IV 1—3`` as linear and ``IV 4, 5`` as angular).
+  - Congruence consistently uses ``\equiv`` (``≡``); angles consistently use ``\sphericalangle`` (``∢``).
+  - Pre-1901 spellings verified: ``congruent``, ``Congruenz``, ``Congruenzen``, ``heisst``, ``heissen``, ``bez.``, ``Dreieckes``.
+  - Italicized technical terms: *abgetragen*, *linearen*, *ebenen*.

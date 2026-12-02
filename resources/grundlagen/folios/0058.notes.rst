@@ -1,0 +1,18 @@
+Philological Notes — Folio 0058 (Printed Page 52)
+=================================================
+
+- **Printed page**: 52
+- **Running header**: ``52  Kap. V. Der Desarguessche Satz.  § 23.``
+- **Sections**: Continuation of § 23 proof of Satz 33 (construction of Hilbert's 1899 ellipse-refraction non-Desarguesian plane).
+- **Page boundaries (split cues)**:
+  - **Start**: ``ist. Zu dem Zwecke gehen wir von einem beliebigen Kreise aus,`` (continues sentence from p. 51).
+  - **End**: ``Den Linienzug, welcher aus den beiden`` (continues on p. 53; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``vergrössert``, ``ausserhalb``, ``grösstmögliche``, ``gewiss``.
+  - Pre-1901 spellings: ``X-Axe``, ``Y-Axe``, ``Coordinaten``, ``Abscisse``, ``construiren``, ``construirten``, ``XY-Ebene``.
+  - **Critical visual formula verification** (positive root denoted with vertical bars ``|...|``):
+    - Displayed: ``x = |\sqrt{1 + 3b^2}|``
+    - Inline: ``b = \tfrac{1}{2}``, ``\tfrac{1}{2}|\sqrt{7}|``, and ``\tfrac{3}{2} > \tfrac{1}{2}|\sqrt{7}|`` (explicit vertical absolute-value bars around ``\sqrt{...}`` in the 1899 print!).
+    - Points/objects: ``C``, ``A``, ``B``, ``a, b``, ``F``, ``g``, ``P``, ``Q``.
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none.

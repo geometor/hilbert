@@ -1,0 +1,48 @@
+:folio: 0030
+:page: 24
+:chapter: II
+:section: § 11, § 12
+:title: Die Unabhängigkeit der Congruenzaxiome; Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
+:worker: HV2
+
+Folio 0030 (Printed p. 24) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``24   Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 11, 12.``
+- **Sections**:
+  - Continuation and end of ``§ 11`` (lines 1–20, including ``Fig. 15.``).
+  - New section heading: ``§ 12.`` / ``Die Unabhängigkeit des Stetigkeitsaxioms V`` / ``(Nicht-Archimedische Geometrie).``
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``Axiom IV 3``, ``Axiom IV 6``, ``erster Congruenzsatz``, ``Archimedisches Axiom V``).
+- **Footnotes**: 1 footnote ``1)`` anchored at ``erfüllt sind^1).`` — cites *G. Veronese*, *Grundzüge der Geometrie*, deutsch von A. Schepp, Leipzig 1894.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 15.`` (``0030.g1.png``, ``0030.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``A_2 A_3 gleich der Länge ...`` (continues mid-sentence from folio ``0029``, p. 23).
+- **Section break**: ``§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie).``
+- **Page end**: ``... sämtlich eindeutig und reell ausführbar;`` (continues onto folio ``0031``, p. 25).
+
+Figure Inventory
+----------------
+
+- **``0030.g1`` (``Fig. 15.``)** — Right isosceles counterexample triangle in the plane :math:`z = 0` illustrating the failure of Axiom IV 6 under the distorted length metric of ``§ 11``.
+  - Printed labels: ``O(0,0)``, ``A(1,0)``, ``B(0,1)``, ``C(1/2, 1/2)``, side length ``1`` along :math:`OA`, side length ``\sqrt{2}`` along :math:`OB`.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``O``, ``A``, ``B``, ``C``
+    - Segments: ``/ O A /``, ``/ O B /``, ``/ A B /``, ``/ A C /``, ``/ B C /``, ``/ O C /``
+    - Polygons: ``< O A B >``, ``< O A C >``, ``< O B C >``
+    - Angles: ``< A O B )``, ``< O C A )``, ``< O C B )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Congruenzsatz``, ``Coordinaten``, ``congruent``, ``construiren``, ``Subtraktion``, ``Multiplikation``, ``sämtliche``, ``sämtlich``, ``Nicht-Archimedische``.
+- **Coordinate table**: Four aligned lines using ditto marks (``„``) for ``mit den Coordinaten``:
+  :math:`O` (:math:`x = 0, y = 0`), :math:`A` (:math:`x = 1, y = 0`), :math:`B` (:math:`x = 0, y = 1`), :math:`C` (:math:`x = \frac{1}{2}, y = \frac{1}{2}`).
+- **Displayed / inline formulas**: :math:`z = 0`, :math:`\frac{1}{2}`, :math:`\sqrt{2}`, :math:`\Omega(t)`, :math:`\Omega`, :math:`\sqrt{1 + \omega^2}` (bold italic :math:`\Omega`, italic :math:`\omega`).
+- **Footnote typography**: *G. Veronese* italicized; title roman.

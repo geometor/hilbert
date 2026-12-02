@@ -1,0 +1,23 @@
+Folio 0016 — Philological Notes
+===============================
+
+- **Printed page**: ``10`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 5, 6.``
+- **Section / Unit**: End of ``chapter_01/sec_05`` (Axiom ``III.``, ``Satz 8.``) and opening of ``chapter_01/sec_06`` (*§ 6. Die Axiomgruppe IV: Axiome der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Axiom ``III.`` (Playfair form of the Parallel Axiom, italicized)
+  - ``Satz 8.`` (transitivity of parallelism; cf. ``:ref:`euclid:i.30```)
+  - ``§ 6.`` / ``Die Axiomgruppe IV: Axiome der Congruenz.``
+  - ``Erklärung.`` (*congruent* for segments)
+  - Axiom ``IV 1.`` (segment construction / transport + reflexivity ``AB \equiv AB``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``III. In einer Ebene α lässt``
+  - **Unit split cue** (``sec_05`` -> ``sec_06``): ``ist ein ebenes Axiom.`` / ``§ 6.``
+  - **End cue**: ``bestimmter Weise abgetragen werden kann.`` (complete paragraph, no cross-page break)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - **Congruence symbol**: Hilbert prints the triple-bar identity sign ``\equiv`` (``≡``), verified on both centered displayed equations ``AB \equiv A'B'.`` and ``AB \equiv AB.`` (including explicit reflexivity clause in 1899 ``IV 1.``).
+  - Pre-1901 spellings verified: ``lässt``, ``ausserhalb``, ``heisst``, ``giebt``, ``dass``, ``In der That`` (``Th``), ``Congruenz``, ``definiren``, ``zu einander``, ``congruent``.
+  - Spaced emphasis (``Sperrdruck``) on *ersteren* and *zweitens*.
+  - Italicized technical terms: *ebenes Axiom*, *congruent*, *abgetragen*.

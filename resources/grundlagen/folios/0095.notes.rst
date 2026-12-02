@@ -1,0 +1,18 @@
+Folio 0095 Notes (p. 89)
+========================
+
+- **Printed page**: 89 (page number ``89`` top-right, no running header; bottom quire signature: ``Hilbert, Grundlagen der Geometrie.  7`` — omitted from body text).
+- **Section**: Start of *Schlusswort.* (note: § 39 ended completely on p. 88 / folio 0094; p. 89 belongs exclusively to *Schlusswort*).
+- **Boundary cues**:
+  - **Start**: ``Schlusswort.`` / ``Die vorstehende Abhandlung ist eine kritische``
+  - **End**: ``zum Beweise einer elementar-geo-`` (hyphenated continuation into folio 0096 ``metrischen``; omit bottom signature ``Hilbert, Grundlagen der Geometrie.  7``).
+- **Heading**: Centered bold ``Schlusswort.``
+- **Figures**: None on this folio.
+- **Formulas, names & typography verified visually**:
+  - Italicized personal names with apostrophe-s possessives: *Abel's* Beweis, *Hermite's* und *Lindemann's* Sätze.
+  - Mathematical constants: ``e`` und ``\pi``.
+  - German quotation marks: ``„Reinheit“`` (``Forderung der „Reinheit“ der Beweismethoden``).
+- **1899 Teubner orthography**:
+  - ``Principien`` (twice), ``Hilfsmitteln`` / ``Hilfsmittel``, ``naturgemässe``, ``in der That`` / ``In der That``, ``Misslingens``, ``Anlass``, ``construiren``, ``aufs Engste`` (capitalized), ``nichts Anderes`` (capitalized), ``Aufschluss``, ``elementar-geo-`` (hyphenated compound across page break).
+  - Note: Comma after ``befriedigt, wenn`` is lightly inked in the letterpress scan but syntactically and visually a comma.
+  - No footnotes on this folio.

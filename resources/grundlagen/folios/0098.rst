@@ -1,0 +1,10 @@
+:folio: 0098
+:page: 92
+:unit: contents
+:language: de
+:status: verified
+
+Folio 0098 (p. 92)
+==================
+
+.. rubric:: Inhalt (Printed Table of Contents, 1899)

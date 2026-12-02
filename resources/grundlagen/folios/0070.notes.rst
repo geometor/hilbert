@@ -1,0 +1,20 @@
+Philological Notes — Folio 0070 (Printed Page 64)
+=================================================
+
+- **Printed page**: 64
+- **Running header**: ``64  Kap. V. Der Desarguessche Satz.  § 27.``
+- **Sections & theorems**:
+  - Continuation of § 27 (*Die Gleichung der Geraden auf Grund der neuen Streckenrechnung*).
+  - ``Definition.`` (affine segment coordinates *Coordinaten* :math:`x, y` along :math:`X`- and :math:`Y`-axes).
+  - **Satz 34.** (italicized enunciation with displayed equation ``ax + by + c = 0;``, spaced italics *Sperrdruck* on ``linksseitig`` emphasizing left-multiplication in non-commutative skew-field segment arithmetic, followed by italicized converse ``Umgekehrt: ...``).
+  - Opening of ``Beweis.`` with Fig. 46.
+- **Page boundaries (split cues)**:
+  - **Start**: ``zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine`` (continues sentence from p. 63).
+  - **End**: ``zu AB; diese Parallele schneide auf der Y-Axe die Strecke e`` (continues on p. 65; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``heissen``.
+  - Pre-1901 spellings: ``X- und Y-Axe``, ``X- bez. Y-Axe``, ``Axen``, ``*Coordinaten*``, ``Hülfe``, ``Desarguesschen``, ``Thatsache``, ``zu Grunde``, ``X-Axe``, ``Y-Axe``.
+  - Displayed equation: ``ax + by + c = 0;``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 46.`` (``0070.g1.png`` / ``0070.g1.svg``, ``bbox = [437, 1572, 1087, 678]``) — equation of a line :math:`l` through the origin :math:`O` in Desarguesian affine coordinates :math:`(X, Y)`: points :math:`C = (OA, OB)` and :math:`P = (x, y)` on :math:`l`, coordinate parallelograms :math:`OACB` and :math:`OxPy`, and parallel lines :math:`h \parallel AB \parallel g` cutting :math:`e` on the :math:`Y`-axis at :math:`1` on the :math:`X`-axis.
+  - ``data-id`` elements: axes ``X``, ``Y``; lines ``l``, ``h``, ``g``; points ``O``, ``1``, ``A``, ``x``, ``e``, ``B``, ``y``, ``C``, ``P``; segments ``/ A B /``, ``/ A C /``, ``/ B C /``, ``/ x P /``, ``/ y P /``.

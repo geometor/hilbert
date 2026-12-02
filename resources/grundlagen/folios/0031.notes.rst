@@ -1,0 +1,32 @@
+:folio: 0031
+:page: 25
+:chapter: II
+:section: § 12
+:title: Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
+:worker: HV2
+
+Folio 0031 (Printed p. 25) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 12.   25``
+- **Section**: Continuation of ``§ 12`` (non-Archimedean geometry over :math:`\Omega(t)`).
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``§ 9``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``der Bereich \Omega(t) enthält daher ...`` (continues mid-sentence from folio ``0030``, p. 24).
+- **Page end**: ``Treffen wir sodann die entsprechenden Fest-`` (hyphenated word split ``Fest-|setzungen`` continuing onto folio ``0032``, p. 26).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``grosse``, ``complexer``, ``definirten``, ``complexen``, ``grösser``, ``heissen``, ``Grösse``, ``addirt``, ``multiplicirt``, ``Thatsache``, ``Gesammtheit`` (double ``m``).
+- **Inline mathematics**: :math:`\Omega(t)` and :math:`\Omega` (bold italic Greek), :math:`c`, :math:`t`, :math:`a, b`, :math:`a > b`, :math:`a < b`, :math:`c = a - b`, :math:`> 0`, :math:`n`, :math:`n < t`, :math:`n - t`, :math:`(x, y, z)`, :math:`(u : v : w : r)`, :math:`u, v, w`.
+- **Displayed equation** (near bottom): ``ux + vy + wz + r = 0`` (no trailing punctuation).

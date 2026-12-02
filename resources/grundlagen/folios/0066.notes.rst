@@ -1,0 +1,29 @@
+Philological Notes — Folio 0066 (Printed Page 60)
+=================================================
+
+- **Printed page**: 60
+- **Running header**: ``60  Kap. V. Der Desarguessche Satz.  § 26.``
+- **Sections**: Continuation of § 26 (completion of associativity of multiplication; statement of both distributive laws ``a(b+c)=ab+ac`` and ``(a+b)c=ac+bc``; setup of Hans von Schaper's proof of the left distributive law for Fig. 44).
+- **Page boundaries (split cues)**:
+  - **Start**: ``Geraden A'D' und B'C' mit F', so sind in den Dreiecken ABF`` (continues sentence from p. 59).
+  - **End**: ``bindungsgeraden entsprechender Ecken einander parallel; nach`` (continues on p. 61; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``muss``, ``heissen``.
+  - Pre-1901 spellings: ``Desarguesschen``, ``in der That``, ``u. s. f.``, ``construiren``, ``Hülfslinien``, ``punktirten``, ``construirter``.
+  - Spaced emphasis (*Sperrdruck*): ``ersteren`` (``Zum Beweise des *ersteren* Gesetzes``).
+  - **Visual formula & symbol verification**:
+    - Displayed distributive laws: ``a(b + c) = ab + ac`` and ``(a + b)c = ac + bc.``
+    - Point/segment assignments: ``b = OA', c = OC'``; ``ab = OB', ab = OA'', ac = OC'' u. s. f.``
+    - Aligned parallel relations with German ditto marks (``„``):
+      - ``B''D_2 parallel C''D_1 parallel zur festen Geraden OA',``
+      - ``B'D_1 „ C'D_2 „ „ „ „ OA'';``
+      - ``A'A'' parallel C'C''``
+      - ``A'B'' parallel B'A'' parallel F'D_2 parallel F''D_1.``
+      - ``F'F'' parallel A'A'' und C'C''``
+      - ``F''J parallel der festen Geraden OA',`` / ``F'J „ „ „ „ OA'';``
+    - Note point letter is explicitly italic capital **``J``** (not ``I``) in ``F''J``, ``F'J``.
+    - Intersections: ``G`` (``C''D_1 \cap C'D_2``), ``H_1`` (``C''D_1 \cap F'J``), ``H_2`` (``C'D_2 \cap F''J``); triangles ``A'B''C''`` and ``F'D_2G``.
+- **Footnote (1)**:
+  - ``[#f0066_1]`` (attached to ``Figur 44``): ``Die Figuren 44, 45 und 47 hat Herr Dr. *von Schaper* entworfen und auch die zugehörigen Beweise ausgeführt.``
+- **Euclid citations**: none.
+- **Figures**: none (Fig. 44 appears on folio 0067 / p. 61).

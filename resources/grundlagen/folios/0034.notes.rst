@@ -1,0 +1,47 @@
+:folio: 0034
+:page: 28
+:chapter: III
+:section: § 13, § 14
+:title: Ende § 13; § 14. Beweis des Pascalschen Satzes
+:worker: HV2
+
+Folio 0034 (Printed p. 28) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``28   Kap. III. Die Lehre von den Proportionen. § 13, 14.``
+- **Sections**:
+  - Conclusion of ``§ 13`` (lines 1–11; cross-references ``Kapitel VI § 32 und § 33``, ``§ 12``, :math:`\Omega(t)`).
+  - New section heading: ``§ 14.`` / ``Beweis des Pascalschen Satzes.``
+- **Theorems (Sätze)**: ``Satz 21^1) (Pascalscher Satz).`` (inset right of ``Fig. 16.``, body in italics; footnote ``1)`` anchored on ``Satz 21``).
+- **Euclid reference**: Mentions ``Euklids Lehre von den Proportionen`` (general reference to Euclid's *Elements*, Book V).
+- **Footnotes**: 1 footnote ``1)`` at bottom — cites *F. Schur*, proof of Pascal's theorem from Axioms I—II, IV in *Math. Ann.* Bd. 51.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 16.`` (``0034.g1.png``, ``0034.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``medisches oder ein Nicht-Archimedisches, ...`` (completes italic hyphenated ``Archi-|medisches`` from folio ``0033``, p. 27).
+- **Section break**: ``§ 14. Beweis des Pascalschen Satzes.``
+- **Page end**: ``Um den Beweis für diesen Satz zu erbringen, führen wir`` (mid-sentence break; continues onto folio ``0035``, p. 29).
+
+Figure Inventory
+----------------
+
+- **``0034.g1`` (``Fig. 16.``)** — Affine Pascal configuration on two intersecting lines (``Satz 21``): points :math:`C, B, A` on the lower line and :math:`A', B', C'` on the upper slanted line with :math:`CB' \parallel BC'`, :math:`CA' \parallel AC'`, and hence :math:`BA' \parallel AB'`.
+  - Printed labels: ``C``, ``B``, ``A`` (lower line), ``A'``, ``B'``, ``C'`` (slanted line).
+  - Interactive ``data-id`` / ``data-ref`` inventory (clean alphanumeric IDs ``A1``, ``B1``, ``C1`` for printed ``A'``, ``B'``, ``C'``):
+    - Points: ``A``, ``B``, ``C``, ``A1``, ``B1``, ``C1``
+    - Lines: ``[ A C ]``, ``[ A1 C1 ]``
+    - Segments: ``/ C B1 /``, ``/ B C1 /``, ``/ C A1 /``, ``/ A C1 /``, ``/ B A1 /``, ``/ A B1 /``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``jenachdem`` (one word!), ``complexe``, ``sämtliche``, ``sämtlichen``, ``Thatsache``, ``bez.``, ``d. h.``.
+- **Emphasis**:
+  - Italics: *medisches*, *Nicht-Archimedisches*, *in der Ebene und unabhängig vom Archimedischen Axiom*, full statement of *Satz 21*, *F. Schur* in footnote.
+- **Notation**: ``Axiome I 1—2 und II—IV`` (en-dash), :math:`\Omega(t)` (bold italic Greek), primes ``A', B', C'``.

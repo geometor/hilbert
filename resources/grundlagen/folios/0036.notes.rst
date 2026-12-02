@@ -1,0 +1,49 @@
+:folio: 0036
+:page: 30
+:chapter: III
+:section: § 14
+:title: Beweis des Pascalschen Satzes
+:worker: HV2
+
+Folio 0036 (Printed p. 30) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``30   Kap. III. Die Lehre von den Proportionen. § 14.``
+- **Section**: Continuation of ``§ 14. Beweis des Pascalschen Satzes`` (metric-angle proof of Pascal's theorem via perpendiculars from :math:`O` onto chords :math:`l, m, n`).
+- **Theorems (Sätze)**: None newly numbered (derives numbered congruences ``(1)``–``(5)``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 19.`` (``0036.g1.png``, ``0036.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``und hieraus folgt die Richtigkeit ...`` (continues mid-sentence from folio ``0035``, p. 29).
+- **Page end**: ``\nu\lambda'\mu' c \equiv \nu'\mu\lambda c'`` (continues onto folio ``0037``, p. 31 with ``oder``).
+
+Figure Inventory
+----------------
+
+- **``0036.g1`` (``Fig. 19.``)** — Labeled Pascal configuration of ``§ 14`` with intersection point :math:`O`, segments :math:`a, b, c` on line :math:`OA`, segments :math:`a', b', c'` on line :math:`OA'`, and parallel chord pairs :math:`l \parallel l^*`, :math:`m \parallel m^*`, :math:`n \parallel n^*`.
+  - Printed labels: ``O``, ``c``, ``b``, ``a``, ``a'``, ``b'``, ``c'``, ``m``, ``l``, ``n``, ``l*``, ``n*``, ``m*``.
+  - Interactive ``data-id`` / ``data-ref`` inventory (clean alphanumeric IDs ``a1``, ``b1``, ``c1`` for ``a'``, ``b'``, ``c'``; ``lstar``, ``mstar``, ``nstar`` for ``l*``, ``m*``, ``n*``):
+    - Points: ``O``, ``a``, ``b``, ``c``, ``a1``, ``b1``, ``c1``
+    - Lines: ``[ O a ]``, ``[ O c1 ]``
+    - Segments: ``m``, ``l``, ``n``, ``lstar``, ``nstar``, ``mstar``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Congruenz``, ``bez.``, ``schliesse``, ``Hülfe`` (archaic ``ü``), ``mit einander``.
+- **Displayed equations**:
+  - ``(1)  \lambda b' \equiv \lambda' c,``
+  - ``(2)  \mu a' \equiv \mu' c,``
+  - ``(3)  \nu a' \equiv \nu' b.``
+  - ``(4)  \lambda c' \equiv \lambda' b,``
+  - ``(5)  \mu c' \equiv \mu' a.``
+  - Unnumbered: ``\nu\lambda'\mu a' \equiv \nu'\mu\lambda' b.``
+  - Unnumbered (page end): ``\nu\lambda'\mu' c \equiv \nu'\mu\lambda c'`` (verify primes carefully: left has ``\lambda'\mu'``, right has ``\nu'`` and ``c'``).
+- **Greek letters**: ``\lambda, \lambda', \mu, \mu', \nu, \nu'`` printed bold upright/slanted; asterisks superscripted (``l^*, m^*, n^*``).

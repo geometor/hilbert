@@ -1,0 +1,22 @@
+Folio 0026 — Philological Notes
+===============================
+
+- **Printed page**: ``20`` (top left).
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 9.``
+- **Section / Unit**: ``chapter_02/sec_09`` (*§ 9. Die Widerspruchslosigkeit der Axiome.*).
+- **Headings & Structural Blocks**:
+  - Continuation of ``§ 9.``: construction of Hilbert's countable Pythagorean algebraic field ``\Omega`` and the planar analytic model satisfying Axioms I–V (translations and opening of rotations).
+- **Page Boundary Cues**:
+  - **Start cue**: ``dies einzusehen, genügt es, eine`` (continues ``Um`` from folio ``0025``)
+  - **End cue**: ``wenn O der feste Drehpunkt`` (mid-sentence continuation onto top of p. ``21``, folio ``0027``; no hyphen)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Mathematical formulas verified:
+    - Field ``\Omega`` generated from ``1`` under ``+``, ``-``, ``\times``, ``\div``, and ``\sqrt{1 + \omega^2}``.
+    - Points ``(x, y)``, lines ``(u : v : w)``, displayed incidence equation ``ux + vy + w = 0``.
+    - Ordered points ``(x_1, y_1), (x_2, y_2), (x_3, y_3), \dots`` and coordinates ``x_1, x_2, x_3, \dots`` / ``y_1, y_2, y_3, \dots``; half-plane sign of ``ux + vy + w`` for Axiom ``II 5``.
+    - Displayed translation equations: ``x' = x + a,`` and ``y' = y + b``.
+    - Rotation points ``O = (0, 0)``, ``E = (1, 0)``, ``C = (a, b)``, angle ``\sphericalangle COE``.
+  - References 1899 axiom groups ``I 1—2``, ``III``, ``II``, ``II 5``.
+  - Pre-1901 spellings verified: ``Grösse``, ``In der That``, ``irgend welche`` (two words), ``nöthig`` (``th``), ``grösser``, ``bez.``, ``Uebereinstimmung`` (``Ue``).

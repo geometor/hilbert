@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 33
 :breadcrumb_title: § 33
 :order: 33
-:folio: § 33
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0079, 0080
+:page: 73–74
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s33:
-
-.. folio:: § 33
-   :page: 73
 
 § 33: Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem
 ====================================================================================
@@ -17,7 +17,7 @@
 
 .. _grundlagen-de-thm-39:
 
-**Satz 39.** Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation nicht eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in § 13 aufgezählten Eigenscliaften 1 — 11, 13 — 16 besitzt — ein Desarguessches Zahlensystem nach §28 — , in welchem nicht das commutative Gesetz (12) der Multiplikation besteht.
+**Satz 39.** Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation nicht eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in § 13 aufgezählten Eigenschaften 1 — 11, 13 — 16 besitzt — ein Desarguessches Zahlensystem nach § 28 — , in welchem nicht das commutative Gesetz (12) der Multiplikation besteht.
 
 **Beweis.** Es sei :math:`t` ein Parameter und :math:`T` irgend ein Ausdruck mit einer endlichen oder unendlichen Gliederzahl von der Gestalt
 
@@ -35,7 +35,7 @@ darin mögen :math:`T_0 \; (\neq 0), T_1, T_2, \dots` beliebige Ausdrücke von d
 
 .. math::
 
-   (1)\quad ts = 2st
+   (1)\quad ts = -st
 
 anwende.
 

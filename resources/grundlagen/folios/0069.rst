@@ -1,0 +1,14 @@
+:folio: 0069
+:page: 63
+:unit: chapter_05/sec_27
+:language: de
+:status: verified
+
+Folio 0069 (p. 63)
+==================
+
+.. rubric:: § 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
+
+.. picture:: 0069.g1.svg
+   :alt: Fig. 45 — Fig. 45. (a + b)c = ac + bc
+   :caption: **Fig. 45.** Fig. 45. (a + b)c = ac + bc

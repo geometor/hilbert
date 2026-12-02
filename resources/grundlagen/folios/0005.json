@@ -1,0 +1,20 @@
+{
+  "folio": "0005",
+  "printed_page": "Title",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "ornament",
+      "kind": "ornament",
+      "label": "B. G. Teubner monogram",
+      "caption": "Verlag von B. G. Teubner monogram",
+      "bbox": [828, 1793, 123, 122],
+      "bbox_xyxy": [828, 1793, 951, 1915],
+      "file": "0005.g1.png",
+      "png_file": "0005.g1.png",
+      "svg_file": "",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

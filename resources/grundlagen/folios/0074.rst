@@ -1,0 +1,10 @@
+:folio: 0074
+:page: 68
+:unit: chapter_05/sec_29
+:language: de
+:status: verified
+
+Folio 0074 (p. 68)
+==================
+
+.. rubric:: § 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems

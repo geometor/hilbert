@@ -1,0 +1,18 @@
+:folio: 0048
+:page: 42
+:unit: chapter_04/sec_19
+:language: de
+:status: verified
+
+Folio 0048 (p. 42)
+==================
+
+.. rubric:: § 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe
+
+.. picture:: 0048.g1.svg
+   :alt: Fig. 29 — Fig. 29
+   :caption: **Fig. 29.** Fig. 29
+
+.. picture:: 0048.g2.svg
+   :alt: Fig. 30 — Fig. 30
+   :caption: **Fig. 30.** Fig. 30

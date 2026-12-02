@@ -2,46 +2,52 @@
 :canonical_id: § 10
 :breadcrumb_title: § 10
 :order: 10
-:folio: § 10
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0027, 0028
+:page: 21–22
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Proves the existence of parallels from incidence, order, and congruence alone, and demonstrates the independence of Euclid's Parallel Axiom III via the spherical-interior model of non-Euclidean geometry.
+:card_image: ../sec_09/0027.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s10:
 
-.. folio:: § 10
-   :page: 30
+§ 10: Independence of the Parallel Axiom (Non-Euclidean Geometry)
+=================================================================
 
-§ 10: Independence of the Axiom of Parallels (Non-Euclidean Geometry)
-=====================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+Having recognized the :term:`consistency <widerspruchslosigkeit>` of the axioms, it is of interest to investigate whether they are all mutually independent (:term:`mutual independence <unabhaengigkeit>`). In fact, it turns out that *none* of the axioms can be derived by logical inference from the remaining ones.
 
-Having shown that the axioms of the above system are not contradictory to one another, it is of interest to investigate the question of their mutual independence. In fact, it may be shown that none of them can be deduced from the remaining ones by any logical process of reasoning.
+As regards first the individual axioms of Groups I, II, and IV, it is easy to carry out the proof that the axioms of one and the same group are each independent *among themselves* [#fn_en_s10_1]_.
 
-First of all, so far as the particular axioms of groups I, II, and IV are concerned, it is easy to show that the axioms of these groups are each independent of the other of the same group. [#fn1]_
+In our presentation, the axioms of Groups I and II lie at the foundation of the remaining axioms, so that it remains only to demonstrate, for each of Groups III, IV, and V, its independence from the others.
 
-According to our presentation, the axioms of groups I and II form the basis of the remaining axioms. It is sufficient, therefore, to show that each of the groups II, IV, and V is independent of the others.
-
-The first statement of the axiom of parallels can be demonstrated by aid of the axioms of groups I, II, and IV. In order to do this, join the given point :math:`A` with any arbitrary point :math:`B` of the straight line :math:`a`. Let :math:`C` be any other point of the given straight line. At the point :math:`A` on :math:`AB`, construct the angle :math:`ABC` so that it shall lie in the same plane :math:`\alpha` as the point :math:`C`, but upon the opposite side of :math:`AB` from it. The straight line thus obtained through :math:`A` does not meet the give straight line :math:`\alpha`; for, if it should cut it, say in the point :math:`D`, and if we suppose :math:`B` to be situated between :math:`C` and :math:`D`, we could then find on :math:`\alpha` a point :math:`D'` so situated that :math:`B` would lie between :math:`D` and :math:`D'`, and, moreover, so that we should have
+The *first* statement of the :term:`Parallel Axiom <parallelenaxiom>` can be proved from the axioms of Groups I, II, and IV. To see this, we join the given point :math:`A` with an arbitrary point :math:`B` of the straight line :math:`a`. Let :math:`C` be further any other point of the straight line :math:`a`; we then lay off :math:`\angle ABC` upon :math:`AB` at the point :math:`A`, toward that side in the same plane :math:`\alpha` on which the point :math:`C` does not lie. The straight line through :math:`A` thus obtained does not meet the straight line :math:`a`. Indeed, suppose it intersected :math:`a` at the point :math:`D`, and let us assume, say, that :math:`B` lies between :math:`C` and :math:`D`; then we could find upon :math:`a` a point :math:`D'` such that :math:`B` lies between :math:`D` and :math:`D'` and moreover
 
 .. math::
 
    AD \equiv BD'
 
-Because of the congruence of the two triangles :math:`ABD` and :math:`BAD'`, we have also
+holds. By the congruence of the triangles :math:`ABD` and :math:`BAD'`, the congruence
 
 .. math::
 
-   \angle ABD \equiv \angle BAD',
+   \angle ABD \equiv \angle BAD'
 
-and since the angles :math:`ABD'` and :math:`ABD` are supplementary, it follows from theorem 12 that the angles :math:`BAD` and :math:`BAD'` are also supplementary. This, however, cannot be true, as, by theorem 1, two straight lines cannot intersect in more than one point, which would be the case if :math:`BAD` and :math:`BAD'` were supplementary.
+would follow; and since the angles :math:`ABD'` and :math:`ABD` are supplementary angles, it would then follow with regard to Theorem 12 that the angles :math:`BAD` and :math:`BAD'` must also be supplementary angles; yet by Theorem 1 this is not the case.
 
-The second statement of the axiom of parallels is independent of all the other axioms. This may be most easily shown in the following well known manner. As the individual elements of a geometry of space, select the points, straight lines, and planes of the ordinary geometry as constructed in § 9, and regard these elements as restricted in extent to the interior of a fixed sphere. Then, define the congruences of this geometry by aid of such linear transformations of the ordinary geometry as transform the fixed sphere into itself. By suitable conventions, we can make this “*non-euclidean geometry*” obey all of the axioms of our system except the axiom of Euclid (group III). Since the possibility of the ordinary geometry has already been established, that of the non-euclidean geometry is now an immediate consequence of the above considerations.
+The *second* statement of the :term:`Parallel Axiom III <parallelenaxiom>` is independent of the remaining axioms; this is shown most simply in the well-known manner as follows. One selects the points, straight lines, and planes of the ordinary geometry constructed in § 9, insofar as they run within the interior of a fixed sphere, by themselves as elements of a spatial geometry, and mediates the congruences of this geometry through those linear transformations of the ordinary geometry that carry the fixed sphere into itself. Under suitable stipulations, one recognizes that in this *“non-Euclidean”* geometry all the axioms hold except the :ref:`Euclidean Axiom III <euclid:i.post.5>`; and since the possibility of ordinary geometry was proved in § 9, the possibility of non-Euclidean geometry now follows as well.
 
-.. [#fn1] See my lectures upon Euclidean Geometry, winter semester of 1898–1899, which were reported by Dr. Von Schaper and manifolded for the members of the class.
+----
+
+.. rubric:: Footnotes
+
+.. [#fn_en_s10_1] Cf. my lectures on :person:`Euclidean <euclid>` geometry (winter semester 1898/99), which were lithographed for my students from an elaboration prepared by :person:`Dr. von Schaper <schaper>`.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

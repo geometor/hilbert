@@ -1,0 +1,22 @@
+Folio 0078 Notes (p. 72)
+========================
+
+- **Printed page**: 72 (running header: ``72  Kap. VI. Der Pascalsche Satz. § 31, 32.``).
+- **Sections**: End of § 31 (*Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes*) and start of § 32 (*Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem*).
+- **Boundary cues**:
+  - **Start**: ``meinen Satze 35 die räumlichen`` (completing ``allge-`` from folio 0077; § 31 ends with ``(Satz 32) gelten soll.``).
+  - **End**: ``zwei solche ganze rationale`` (sentence continues onto folio 0079, no trailing hyphen).
+- **Heading & Theorem**:
+  - ``§ 32.`` centered above bold ``Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem.``
+  - ``Satz 38.`` (italicized enunciation including italic ``§ 13``, ``1—11, 13—17``, and ``12``), followed by ``Beweis.``.
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``n = 1 + 1 + \cdots + 1``
+  - ``an = a(1 + 1 + \cdots + 1) = a \cdot 1 + a \cdot 1 + \cdots + a \cdot 1 = a + a + \cdots + a``
+  - ``na = (1 + 1 + \cdots + 1)a = 1 \cdot a + 1 \cdot a + \cdots + 1 \cdot a = a + a + \cdots + a``
+  - ``a > 0,\ b > 0 \quad ab - ba > 0`` (no comma printed between ``b > 0`` and ``ab - ba > 0``)
+  - Inline ``c (> 0)`` and display ``(a + b + 1) c = ab - ba``
+  - ``d > 0,\ d < 1,\ d < c``
+- **1899 Teubner orthography & typography**:
+  - ``commutative``, ``Multiplikation``, ``Grundthatsachen``, ``giebt`` (``giebt es eine Zahl c (> 0)``), ``Axiome I 3—7``.
+  - No footnotes on this folio.

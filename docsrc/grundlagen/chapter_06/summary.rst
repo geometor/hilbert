@@ -1,8 +1,7 @@
 :layout: book
 :type: summary
-:canonical_id: Chapter VI (Summary)
-:breadcrumb_title: Summary
-:order: 7
+:tracks: English: index | Summary: summary
+:folios: 0077, 0078, 0079, 0080, 0081, 0082, 0083
 
 .. _grundlagen-chapter-6-summary:
 

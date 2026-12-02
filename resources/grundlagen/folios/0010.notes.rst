@@ -1,0 +1,26 @@
+Folio 0010 — Philological Notes
+===============================
+
+- **Printed page**: ``4`` (unnumbered chapter-opening page; no running header or page number printed).
+- **Section / Unit**: ``chapter_01/sec_01`` (*Kapitel I. Die fünf Axiomgruppen.*, *§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen.*).
+- **Headings**:
+  - ``Kapitel I.``
+  - ``Die fünf Axiomgruppen.``
+  - ``§ 1.``
+  - ``Die Elemente der Geometrie und die fünf Axiomgruppen.``
+- **Page Boundary Cues**:
+  - **Start cue**: ``Kapitel I.`` / ``Erklärung. Wir denken drei``
+  - **End cue**: ``Axiom der Stetigkeit (Archimedisches Axiom).`` (complete unit ending at bottom of page, no cross-page break)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography, Notation & Critical Notes**:
+  - Crucial 1899 *editio princeps* axiom-group numbering verified on scan:
+    - ``I 1—7.`` *Verknüpfung* (7 incidence axioms, not 8 as in later editions),
+    - ``II 1—5.`` *Anordnung* (5 order axioms including II 4 before Moore's redundancy proof),
+    - ``III.`` *Parallelen* (*Euklidisches Axiom*) — Group III in 1899 (swapped with Congruence to become IV in 2nd ed. 1903+; relates to ``:ref:`euclid:i.post.5```),
+    - ``IV 1—6.`` *Congruenz* — Group IV in 1899,
+    - ``V.`` *Stetigkeit* (*Archimedisches Axiom*) — single continuity axiom in 1899 (Completeness Axiom V 2 added later).
+  - Symbols verified: ``A, B, C, ...`` (points), ``a, b, c, ...`` (lines), ``\alpha, \beta, \gamma, ...`` (planes).
+  - Pre-1901 spellings verified: ``heissen`` (``ss``), ``congruent`` (``c``), ``Grundthatsachen`` (``th``), ``Congruenz`` (``C``).
+  - Quoted primitive relation terms set with German low-high quotation marks: ``„liegen“``, ``„zwischen“``, ``„parallel“``, ``„congruent“``, ``„stetig“``.
+  - Italicized technical phrases: *Punkte*, *Gerade*, *Ebenen*, *Elemente der linearen Geometrie*, *Elemente der ebenen Geometrie*, *Elemente der räumlichen Geometrie*, *des Raumes*, *Axiome der Geometrie*, and the five group names in the concluding list.

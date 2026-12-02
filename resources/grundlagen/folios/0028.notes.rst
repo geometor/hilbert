@@ -1,0 +1,21 @@
+Folio 0028 — Philological Notes
+===============================
+
+- **Printed page**: ``22`` (top left).
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 10.``
+- **Section / Unit**: ``chapter_02/sec_10`` (conclusion of *§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie).*).
+- **Headings & Structural Blocks**:
+  - Continuation & completion of ``§ 10.``:
+    - Proof of the *first* statement of the Parallel Axiom (existence of a parallel through ``A`` to ``a``) from Groups ``I, II, IV`` (cf. ``:ref:`euclid:i.27```, ``:ref:`euclid:i.31```).
+    - Proof of independence of the *second* statement of Parallel Axiom ``III`` (uniqueness; cf. ``:ref:`euclid:i.post.5```) via the Cayley–Klein / Beltrami ball model (interior of a fixed sphere with projective/linear automorphisms), establishing consistency of Non-Euclidean geometry relative to ``§ 9``.
+- **Page Boundary Cues**:
+  - **Start cue**: ``Die Axiome der Gruppen I``
+  - **End cue**: ``die Möglichkeit der Nicht-Euklidischen Geometrie.`` (clean conclusion of ``§ 10`` at bottom of page, no cross-page break)
+- **Figures**: None.
+- **Footnotes**: None.
+- **1899 Orthography, Notation & Printer Errata Audit**:
+  - **Authentic 1899 typesetting typo verified on scan**: Line 14 prints ``uud D'`` (turned ``n`` printed as ``u`` for ``und D'``).
+  - Displayed equations verified: ``AD \equiv BD'`` and ``\sphericalangle ABD \equiv \sphericalangle BAD'``.
+  - References 1899 axiom groups ``I``, ``II``, ``III``, ``IV``, ``V``, ``Satz 12``, ``Satz 1``, and ``§ 9``.
+  - Pre-1901 spellings verified: ``zu Grunde`` (two words), ``irgend ein`` (two words), ``In der That``, ``Congruenz``, ``müssten``, ``construirten`` (no ``e``), ``so weit`` (two words), ``Congruenzen``, ``ausser``.
+  - Spaced emphasis (``Sperrdruck``) on *erstere* and *zweite*; italicized *„Nicht-Euklidischen“ Geometrie*.

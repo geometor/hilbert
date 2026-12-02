@@ -1,0 +1,23 @@
+Folio 0020 — Philological Notes
+===============================
+
+- **Printed page**: ``14`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7.``
+- **Section / Unit**: ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - ``Beweis.`` (proof of ``Satz 10``, illustrated by ``Fig. 9.``)
+  - ``Satz 11 (Zweiter Congruenzsatz für Dreiecke).`` (ASA congruence; cf. ``:ref:`euclid:i.26```; parenthetical title printed in ``Sperrdruck``)
+  - ``Satz 12.`` (italicized statement: supplementary angles of congruent angles are congruent; illustrated by ``Fig. 10.``)
+  - ``Beweis.`` (begins near bottom, continues onto p. ``15``, folio ``0021``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``Beweis. Nach Axiom IV 6``
+  - **End cue**: ``gehenden Schenkeln derart, dass`` (continues into displayed congruence equations at top of p. ``15``, folio ``0021``; no hyphen)
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Displayed formula in ``Satz 10`` proof: ``\sphericalangle B \equiv \sphericalangle B'`` und ``\sphericalangle C \equiv \sphericalangle C'``.
+  - Pre-1901 spellings verified: ``Congruenzen``, ``congruent``, ``müssten``, ``Thatsache``, ``Thatsachen``, ``Congruenzsatz``, ``im Stande`` (two words).
+- **Figures**:
+  - **``Fig. 9.``** (``0020.g1.png`` / ``0020.g1.svg``, ``bbox=[265, 558, 1342, 305]``): Side-by-side triangles ``ABC`` and ``A'B'C'`` with point ``D'`` on ``B'C'`` and dashed auxiliary segment ``A'D'`` (proof of ``Satz 10``).
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``A1``, ``B1``, ``C1``, ``D1``, ``/ A B /``, ``/ A C /``, ``/ B C /``, ``/ A1 B1 /``, ``/ A1 C1 /``, ``/ B1 C1 /``, ``/ B1 D1 /``, ``/ A1 D1 /``, ``< A B C >``, ``< A1 B1 C1 >``, ``< A1 B1 D1 >``, ``< B A C )``, ``< A B C )``, ``< A C B )``, ``< B1 A1 C1 )``, ``< B1 A1 D1 )``, ``< A1 B1 C1 )``, ``< A1 C1 B1 )``.
+  - **``Fig. 10.``** (``0020.g2.png`` / ``0020.g2.svg``, ``bbox=[309, 1984, 1256, 257]``): Side-by-side figures ``ABCD`` and ``A'B'C'D'`` with collinear bases ``ABD`` / ``A'B'D'``, single angle arcs on ``\sphericalangle ABC`` / ``\sphericalangle A'B'C'``, and double angle arcs on supplementary angles ``\sphericalangle CBD`` / ``\sphericalangle C'B'D'`` (``Satz 12``).
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``D``, ``A1``, ``B1``, ``C1``, ``D1``, ``/ A D /``, ``/ A B /``, ``/ B D /``, ``/ A C /``, ``/ B C /``, ``/ C D /``, ``/ A1 D1 /``, ``/ A1 B1 /``, ``/ B1 D1 /``, ``/ A1 C1 /``, ``/ B1 C1 /``, ``/ C1 D1 /``, ``< A B C >``, ``< C B D >``, ``< A1 B1 C1 >``, ``< C1 B1 D1 >``, ``< A B C )``, ``< C B D )``, ``< A1 B1 C1 )``, ``< C1 B1 D1 )``.

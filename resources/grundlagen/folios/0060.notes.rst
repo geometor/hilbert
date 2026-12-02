@@ -1,0 +1,20 @@
+Philological Notes — Folio 0060 (Printed Page 54)
+=================================================
+
+- **Printed page**: 54
+- **Running header**: ``54  Kap. V. Der Desarguessche Satz.  § 23.``
+- **Sections**: Continuation of § 23 proof of Satz 33 (definition of angle congruence at vertices lying on the ellipse boundary, and setup of the three concurrent lines failing Desargues's Theorem).
+- **Page boundaries (split cues)**:
+  - **Start**: ``mögen die Punkte A, B, C in dieser Reihenfolge und die Punkte`` (continues sentence from p. 53).
+  - **End**: ``genannten drei geraden Linien entspringen, sich, wie Figur 38`` (continues on p. 55; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``ausserhalb``, ``dass``.
+  - Pre-1901 spellings: ``Congruenzen``, ``Desarguessche``, ``XY-Ebene``, ``X-Axe``, ``Y-Axe``, ``mit einander`` (two words), ``bez.``, ``Figur 38`` (spelled out in prose).
+  - **Original 1899 print typo (line 2)**: ``A', B' C'`` (missing comma between ``B'`` and ``C'``; preserve diplomatically or note).
+  - Formulas verified visually:
+    - ``\sphericalangle ABD \equiv \sphericalangle A'B'D'`` und ``\sphericalangle CBD \equiv \sphericalangle C'B'D'``
+    - ``\sphericalangle ABD : \sphericalangle CBD = \sphericalangle A'B'D' : \sphericalangle C'B'D'``
+    - Axiom labels ``IV 1—5`` and ``V``; ellipse points ``x = \tfrac{3}{5}, y = \tfrac{2}{5}`` and ``x = -\tfrac{3}{5}, y = -\tfrac{2}{5}``; origin ``O``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 37.`` (``0060.g1.png`` / ``0060.g1.svg``, ``bbox = [518, 1055, 754, 762]``) — angle congruence comparing refracted lines intersecting at interior vertex :math:`B` (rays :math:`BA, BC, BD`) with refracted line :math:`A'B'C'` and exterior ray :math:`B'D'` meeting at ellipse-boundary vertex :math:`B'`, with single-arc marks on :math:`\angle ABD \equiv \angle A'B'D'` and double-arc marks on :math:`\angle CBD \equiv \angle C'B'D'`.
+  - ``data-id`` elements: ellipse ``E``; vertices ``B``, ``B1`` (B′); endpoint labels ``A``, ``C``, ``D``, ``A1``, ``C1``, ``D1``; branches ``/ A B /``, ``/ B C /``, ``/ B D /``, ``/ A1 B1 /``, ``/ B1 C1 /``, ``/ B1 D1 /``; angles ``< A B D )``, ``< C B D )``, ``< A1 B1 D1 )``, ``< C1 B1 D1 )``.

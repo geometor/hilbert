@@ -1,0 +1,59 @@
+:folio: 0042
+:page: 36
+:chapter: III
+:section: § 16
+:title: Die Proportionen und die Aehnlichkeitssätze
+:worker: HV2
+
+Folio 0042 (Printed p. 36) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``36   Kap. III. Die Lehre von den Proportionen. § 16.``
+- **Section**: Continuation of ``§ 16. Die Proportionen und die Aehnlichkeitssätze``.
+- **Theorems (Sätze)**: ``Satz 22.`` (spaced/*gesperrt* heading, roman body — fundamental theorem of similar triangles :math:`a : b = a' : b'`).
+- **Proof**: ``Beweis.`` — right-triangle case (``Fig. 25.``) followed by general triangle case via incenter :math:`S` and inradius :math:`r` (``Fig. 26.``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 25.`` (``0042.g1.png``, ``0042.g1.svg``) and ``Fig. 26.`` (``0042.g2.png``, ``0042.g2.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Satz 22. Wenn a, b und a', b' ...``
+- **Page end**: ``a_c : r = a'_c : r' | b_a : r = b'_a : r';`` (two-column display at bottom; continues onto folio ``0043``, p. 37).
+
+Figure Inventory
+----------------
+
+- **``0042.g1`` (``Fig. 25.``)** — Right-triangle case of ``Satz 22``: both similar right triangles superposed in the same right angle at :math:`O`, with parallel hypotenuses :math:`(1, e) \parallel (a, b) \parallel (a', b')`.
+  - Printed labels: ``O``, ``1``, ``a``, ``a'`` (horizontal), ``e``, ``b``, ``b'`` (vertical), caption ``Fig. 25.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory (clean alphanumeric ``a1``, ``b1`` for ``a'``, ``b'``):
+    - Points: ``O``, ``1``, ``a``, ``a1``, ``e``, ``b``, ``b1``
+    - Lines: ``[ O a1 ]``, ``[ O b1 ]``
+    - Segments: ``/ 1 e /``, ``/ a b /``, ``/ a1 b1 /``
+    - Angle: ``< a1 O b1 )``
+- **``0042.g2`` (``Fig. 26.``)** — General-triangle case of ``Satz 22``: triangle with angle-bisector intersection (incenter) :math:`S`, three perpendicular inradii :math:`r` dropped to the three sides, splitting the sides into the six tangent segments :math:`c_a, c_b, b_a, b_c, a_c, a_b`.
+  - Printed labels: ``S``, ``r`` (three times), ``c_a``, ``c_b``, ``b_a``, ``b_c``, ``a_c``, ``a_b``, caption ``Fig. 26.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``S``, ``Fa``, ``Fb``, ``Fc``
+    - Segments (sides): ``ca``, ``cb``, ``ba``, ``bc``, ``ac``, ``ab``
+    - Segments (bisectors & inradii): ``/ A S /``, ``/ B S /``, ``/ C S /``, ``ra``, ``rb``, ``rc``
+    - Polygon: ``< A B C >``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``construiren``, ``bez.``, ``d. h.``, ``spezielle``.
+- **Spaced emphasis (*gesperrt*)**: ``Satz 22.``, ``Beweis.``.
+- **Displayed equations**:
+  - ``a : b = a' : b'.``
+  - ``b = ea, \quad b' = ea';``
+  - ``ab' = ba'``
+  - ``a : b = a' : b'.``
+  - Subscript segment lists right of ``Fig. 26.``: ``a_b, a_c, b_c, b_a, c_a, c_b`` / ``bez.`` / ``a'_b, a'_c, b'_c, b'_a, c'_a, c'_b.``
+  - Two-column proportions with vertical rule ``|``:
+    ``a_b : r = a'_b : r' \mid b_c : r = b'_c : r'``
+    ``a_c : r = a'_c : r' \mid b_a : r = b'_a : r';``

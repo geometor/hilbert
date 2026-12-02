@@ -1,0 +1,10 @@
+:folio: 0094
+:page: 88
+:unit: chapter_07/sec_39
+:language: de
+:status: verified
+
+Folio 0094 (p. 88)
+==================
+
+.. rubric:: § 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers

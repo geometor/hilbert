@@ -1,0 +1,10 @@
+:folio: 0028
+:page: 22
+:unit: chapter_02/sec_10
+:language: de
+:status: verified
+
+Folio 0028 (p. 22)
+==================
+
+.. rubric:: § 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)

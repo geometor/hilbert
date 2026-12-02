@@ -1,0 +1,19 @@
+Folio 0009 — Philological Notes
+===============================
+
+- **Printed page**: ``3`` (unnumbered opening page of the treatise text; inferred from half-title p. ``1`` on folio ``0007`` and p. ``5`` on folio ``0011``).
+- **Section / Unit**: ``introduction`` (*Einleitung*).
+- **Headings**: ``Einleitung.``
+- **Page Boundary Cues**:
+  - **Start cue (epigraph)**: ``So fängt denn alle menschliche`` (Kant, *Kritik der reinen Vernunft*, Elementarlehre 2. T. 2. Abt.)
+  - **Start cue (body)**: ``Einleitung.`` / ``Die Geometrie bedarf — ebenso``
+  - **End cue (body)**: ``möglichst klar zu Tage tritt.`` (complete paragraph, no cross-page hyphen)
+  - **End cue (footnote)**: ``Math. Ann. Bd. 50.``
+- **Figures**: None.
+- **Footnotes**:
+  - ``1)`` Anchored after ``Litteratur`` in paragraph 1: cites *G. Veronese*, „Grundzüge der Geometrie“, deutsch von *A. Schepp*, Leipzig 1894 (Anhang), und *F. Klein*, „Zur ersten Verteilung des *Lobatschefskiy*-Preises“, Math. Ann. Bd. 50.
+- **1899 Orthography & Typography**:
+  - Pre-1901 spellings verified on scan: ``Grundthatsachen`` (``th``), ``heissen`` (``ss``), ``Litteratur`` (``tt``), ``dass`` (``ss``), ``Verteilung`` (no ``h``), ``Lobatschefskiy`` (italicized).
+  - Spaced emphasis (``Sperrdruck``) on *Axiome*, *einfaches*, *vollständiges*.
+  - Italicized personal names: *Euklid*, *G. Veronese*, *A. Schepp*, *F. Klein*, *Lobatschefskiy*.
+  - Centered closing horizontal rule below footnote; bottom-right quire signature ``1*``.

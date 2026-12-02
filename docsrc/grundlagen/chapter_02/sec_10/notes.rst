@@ -1,8 +1,10 @@
 :layout: book
+:type: notes
 :canonical_id: § 10 (Notes)
 :breadcrumb_title: Notes
 :order: 10
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0027, 0028
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-notes-s10:
 
@@ -31,7 +33,7 @@ Two profound consequences emerge for the GEOMETOR ecosystem:
 2. Why Axiom IV 6 Cannot Be Proved (`§ 11` & Euclid `I.4`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Compare § 11 with :person:`Heath <heath>`'s commentary on `Euclid I.4` (Vol. I, pp. 249–250): for two thousand years geometers tried to *prove* SAS from linear segment equality and angle equality alone. :person:`Hilbert <hilbert>`'s § 11 model settles why every such attempt was doomed: the norm :math:`\|(dx, dy, dz)\| = \sqrt{(dx + dy)^2 + dy^2 + dz^2}` is a bona fide translation-invariant normed space (Minkowski/Banach norm whose unit ball in :math:`z=0` is the tilted ellipse :math:`(x+y)^2 + y^2 = 1`), so segments add linearly along every line (`IV 3`) while Euclidean angle measure satisfies `IV 4–5`, yet rotation fails to preserve segment length! Hence without `IV 6`, linear congruence and angular congruence remain uncoupled.
+Compare § 11 with :person:`Heath <heath>`'s commentary on :ref:`Euclid I.4 <euclid:i.4>` (Vol. I, pp. 249–250): for two thousand years geometers tried to *prove* SAS from linear segment equality and angle equality alone. :person:`Hilbert <hilbert>`'s § 11 model settles why every such attempt was doomed: the norm :math:`\|(dx, dy, dz)\| = \sqrt{(dx + dy)^2 + dy^2 + dz^2}` is a bona fide translation-invariant normed space (Minkowski/Banach norm whose unit ball in :math:`z=0` is the tilted ellipse :math:`(x+y)^2 + y^2 = 1`), so segments add linearly along every line (`IV 3`) while Euclidean angle measure satisfies `IV 4–5`, yet rotation fails to preserve segment length! Hence without `IV 6`, linear congruence and angular congruence remain uncoupled.
 
 3. Hilbert's Algebraic Non-Archimedean Field :math:`\Omega(t)` (`§ 12`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -44,5 +46,27 @@ Cross-Repository Concordance Links
 *(See the full* :ref:`Euclid–Hoenen–Hilbert–Pappus Master Concordance <concordance>` *for complete tables.)*
 
 * **§ 9, § 10, § 11, § 12** (:ref:`concordance-sec-09-12-metamathematics`): Constructs Hilbert's minimal countable Pythagorean field Ω (closed under +, −, ×, ÷, and √(1+ω²)) to prove relative consistency of Axioms I–V, and builds explicit analytic countermodels establishing the mutual independence of Parallels (III), SAS Congruence (IV 6), and Continuity (V).
-  - :external+euclid:doc:`Euclid — Post. 5; I.4; V.Def.4 <heath/volume_I/book_i/postulates/commentary>`: Proves rigorously by analytic models that neither Euclid's Parallel Postulate (Post. 5), nor SAS Congruence (I.4 / IV 6), nor Archimedes's Principle (V.Def.4) can be deduced from the remaining axioms.
+  - :external+euclid:doc:`Euclid — Post. 5; I.4; V.Def.4 <heath/volume_I/book_i/postulates/commentary>`: Proves rigorously by analytic models that neither Euclid's Parallel Postulate (:ref:`Post. 5 <euclid:i.post.5>`), nor SAS Congruence (:ref:`I.4 <euclid:i.4>` / IV 6), nor Archimedes's Principle (:ref:`V.Def.4 <euclid:v.def.4>`) can be deduced from the remaining axioms.
   - :external+hoenen:doc:`Hoenen — Caput I § 6 fn. 14; Caput V § 1.1 & § 4 <de_noetica_geometriae/caput-5/index>`: Demonstrates Hoenen's thesis that Hilbert proves geometric non-contradiction only relative to the arithmetic of algebraic/real numbers Ω, leaving the consistency and intuition of number foundational.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0027 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0027.png>`__
+     - 21
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0027.notes.rst>`__)
+   * - `0028 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0028.png>`__
+     - 22
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0028.notes.rst>`__)

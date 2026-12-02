@@ -1,0 +1,40 @@
+:folio: 0046
+:page: 40
+:chapter: IV
+:section: § 18
+:title: Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene — § 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen
+:worker: HV2
+
+Folio 0046 (Printed p. 40) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``40   Kap. IV. Die Lehre von den Flächeninhalten in der Ebene. § 18.``
+- **Chapter heading**: ``Kapitel IV.`` / ``Die Lehre von den Flächeninhalten in der Ebene.``
+- **Section heading**: ``§ 18.`` / ``Die Flächengleichheit und Inhaltsgleichheit von Polygonen.``
+- **Definitions / Explanations** (spaced/*gesperrt* lead-ins):
+  - ``Erklärung.`` (decomposition of polygon :math:`P` into :math:`P_1` and :math:`P_2`)
+  - ``Definition.`` (*flächengleich* — equidecomposability into finitely many pairwise congruent triangles)
+  - ``Definition.`` (*inhaltsgleich* oder *von gleichem Inhalte* — equicomplementability)
+- **Euclid reference**: Mentions ``die Euklidische Lehre von den Flächeninhalten`` (Euclid's *Elements*, Book I).
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``Kapitel III``, ``Axiome I 1—2 und II—IV``, ``Satz 21``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene.`` / ``§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen.``
+- **Page end**: ``... sind die übrigbleibenden Polygone inhaltsgleich.`` (clean end of paragraph before folio ``0047``, p. 41).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``zu Grunde``, ``sämtlicher``, ``d. h.``, ``heissen``, ``congruent``, ``so dass``.
+- **Emphasis**:
+  - Italics: *in der Ebene und unabhängig vom Archimedischen Axiom*, *flächengleich*, *inhaltsgleich*, *von gleichem Inhalte*.
+  - Spaced (*gesperrt*): ``Erklärung.``, ``P zerfällt in P_1 und P_2``, ``P_1 und P_2 setzen P zusammen``, ``Definition.`` (twice).
+- **Inline symbols**: polygons :math:`P`, :math:`P_1`, :math:`P_2`.

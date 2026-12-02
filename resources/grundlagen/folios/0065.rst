@@ -1,0 +1,14 @@
+:folio: 0065
+:page: 59
+:unit: chapter_05/sec_26
+:language: de
+:status: verified
+
+Folio 0065 (p. 59)
+==================
+
+.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+
+.. picture:: 0065.g1.svg
+   :alt: Fig. 43 — Fig. 43. a(bc) = (ab)c
+   :caption: **Fig. 43.** Fig. 43. a(bc) = (ab)c

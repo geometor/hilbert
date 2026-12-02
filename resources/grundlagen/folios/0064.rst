@@ -1,0 +1,18 @@
+:folio: 0064
+:page: 58
+:unit: chapter_05/sec_25
+:language: de
+:status: verified
+
+Folio 0064 (p. 58)
+==================
+
+.. rubric:: § 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung
+
+.. picture:: 0064.g1.svg
+   :alt: Fig. 41 — Fig. 41. a + b = b + a
+   :caption: **Fig. 41.** Fig. 41. a + b = b + a
+
+.. picture:: 0064.g2.svg
+   :alt: Fig. 42 — Fig. 42. a + (b + c) = (a + b) + c
+   :caption: **Fig. 42.** Fig. 42. a + (b + c) = (a + b) + c

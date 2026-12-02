@@ -1,0 +1,18 @@
+:folio: 0012
+:page: 6
+:unit: chapter_01/sec_03
+:language: de
+:status: verified
+
+Folio 0012 (p. 6)
+=================
+
+.. rubric:: § 3. Die Axiomgruppe II: Axiome der Anordnung
+
+.. picture:: 0012.g1.svg
+   :alt: Fig. 1 — Fig. 1.
+   :caption: **Fig. 1.** Fig. 1.
+
+.. picture:: 0012.g2.svg
+   :alt: Fig. 2 — Fig. 2.
+   :caption: **Fig. 2.** Fig. 2.

@@ -2,50 +2,46 @@
 :canonical_id: § 8
 :breadcrumb_title: § 8
 :order: 8
-:folio: § 8
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0025
+:page: 19
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Axiom Group V introduces Archimedes's Axiom as a single linear continuity axiom guaranteeing that finitely many repeated copies of any segment eventually surpass any given point along a straight line.
+:card_image: 0025.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s8:
 
-.. folio:: § 8
-   :page: 24
+§ 8: Axiom Group V: Axiom of Continuity (Archimedes's Axiom)
+============================================================
 
-§ 8: Group V: Axiom of Continuity (Archimedes's Axiom)
-======================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+This axiom makes possible the introduction of the concept of continuity into geometry; in order to state it, we must first establish a convention concerning the equality of two segments on a straight line. For this purpose we may either take the axioms of segment congruence as our basis and accordingly designate congruent segments as “equal,” or, on the basis of Axiom Groups I–II, determine by suitable constructions (cf. Chap. V, § 24) how a segment is to be laid off from a point of a given straight line so that a definite new segment “equal” to it arises. After such a convention, the :term:`Archimedean Axiom <archimedisches-axiom>` reads as follows:\ [#fn_en_s8_1]_
 
-This axiom makes possible the introduction into geometry of the idea of continuity. In order to state this axiom, we must first establish a convention concerning the equality of two segments. For this purpose, we can either base our idea of equality upon the axioms relating to the congruence of segments and define as “*equal*” the correspondingly congruent segments, or upon the basis of groups I and II, we may determine how, by suitable constructions (see Chap. V, § 24), a segment is to be laid off from a point of a given straight line so that a new, definite segment is obtained “*equal*” to it. In conformity with such a
-
-convention, the axiom of Archimedes may be stated as follows:
-
-*V. Let* :math:`A_1` *be any point upon a straight line between the arbitrarily chosen points* :math:`A` *and* :math:`B`. *Take the points* :math:`A_2`, :math:`A_3`, :math:`A_4,\ldots` *so that* :math:`A_1` *lies between* :math:`A` *and* :math:`A_2`, :math:`A_2` *between* :math:`A_1` *and* :math:`A_3`, :math:`A_3` *between* :math:`A_2` *and* :math:`A_4` *etc. Moreover, let the segments*
+**V.** Let :g:`A_1 <0025.g1:A1>` be an arbitrary point on a straight line :g:`a <0025.g1:[ A An ]>` between the arbitrarily given points :g:`A <0025.g1:A>` and :g:`B <0025.g1:B>`; let us then construct the points :g:`A_2 <0025.g1:A2>`, :g:`A_3 <0025.g1:A3>`, :g:`A_4 <0025.g1:A4>`, :math:`\dots`, so that :g:`A_1 <0025.g1:A1>` lies between :g:`A <0025.g1:A>` and :g:`A_2 <0025.g1:A2>`, furthermore :g:`A_2 <0025.g1:A2>` lies between :g:`A_1 <0025.g1:A1>` and :g:`A_3 <0025.g1:A3>`, furthermore :g:`A_3 <0025.g1:A3>` lies between :g:`A_2 <0025.g1:A2>` and :g:`A_4 <0025.g1:A4>`, and so forth, and moreover the segments
 
 .. math::
 
-   A A_1, \; A_1 A_2, \; A_2 A_3, \; A_3 A_4, \;\ldots
+   AA_1, \quad A_1A_2, \quad A_2A_3, \quad A_3A_4, \quad \dots
 
-*be equal to one another. Then, among this series of points, there always exists a certain point* :math:`A_n` *such that* :math:`B` *lies between* :math:`A` *and* :math:`A_n`.
+are equal to one another: then in the sequence of points :g:`A_2 <0025.g1:A2>`, :g:`A_3 <0025.g1:A3>`, :g:`A_4 <0025.g1:A4>`, :math:`\dots` there always exists a point :g:`A_n <0025.g1:An>` such that :g:`B <0025.g1:B>` lies between :g:`A <0025.g1:A>` and :g:`A_n <0025.g1:An>`.
 
-The axiom of Archimedes is a *linear* axiom.
+.. picture:: 0025.g1.svg
+   :alt: Fig. 13 — Straight line carrying equally spaced Archimedean points A, A1, A2, A3, A4, ..., An-1, B, An with B between A and An (Axiom V).
+   :caption: **Fig. 13.** Iterated equal segments surpassing B under Archimedes's Axiom (Axiom V).
 
-**Remark**. [#fn1]_ To the preceeding five groups of axioms, we may add the following one, which, although not of a purely geometrical nature, merits particular attention from a theoretical point of view. It may be expressed in the following form:
-
-**Axiom of Completeness**. [#fn2]_ *(Vollständigkeit): To a system of points, straight lines, and planes, it is impossible to add other elements in such a manner that the system thus generalized shall form a new geometry obeying all of the five groups of axioms. In other words, the elements of geometry form a system which is not susceptible of extension, if we regard the five groups of axioms as valid.*
-
-This axiom gives us nothing directly concerning the existence of limiting points, or of the idea of convergence. Nevertheless, it enables us to demonstrate Bolzano's theorem by virtue of which, for all sets of points situated upon a straight line between two definite points of the same line, there exists necessarily a point of condensation, that is to say, a limiting point. From a theoretical point of view, the value of this axiom is that it leads indirectly to the introduction of limiting points, and, hence, renders it possible to establish a one-to-one correspondence between the points of a segment and the system of real numbers. However, in what is to follow, no use will be made of the “axiom of completeness.”
+The Archimedean Axiom is a *linear* axiom.
 
 ----
 
 .. rubric:: Footnotes
 
-.. [#fn1] Added by Professor Hilbert in the French translation.—*Tr.*
-
-.. [#fn2] See Hilbert, “Ueber den Zahlenbegriff,” *Berichte der deutschen Mathematiker-Vereinigung*, 1900.
+.. [#fn_en_s8_1] Named after :person:`Archimedes <archimedes>` and rooted in :person:`Eudoxus <eudoxus>`'s criterion of comparability (:ref:`Euclid V.Def.4 <euclid:v.def.4>`) and the method of exhaustion (:ref:`Euclid X.1 <euclid:x.1>`). In the June 1899 Teubner first edition, Group V consists solely of Archimedes's Axiom; Hilbert added the second-order :term:`Axiom of Completeness <vollstaendigkeit>` (V 2) in 1900 (:cite:`Hilbert 1900 <hilbert:1900:zahlbegriff>`, :cite:`Laugel 1900 <hilbert:1900:french>`, and :cite:`Townsend 1902 <hilbert:1902:en>`), securing circle-circle intersections of the sort assumed in :ref:`Euclid I.1 <euclid:i.1>` over the full real continuum.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

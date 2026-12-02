@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 15
 :breadcrumb_title: § 15
 :order: 15
-:folio: § 15
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0038, 0039, 0040, 0041
+:page: 32–35
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s15:
-
-.. folio:: § 15
-   :page: 32
 
 § 15: Die Streckenrechnung auf Grund des Pascalschen Satzes
 ===========================================================
@@ -24,6 +24,10 @@ Wenn :math:`A, B, C` drei Punkte einer Geraden sind und :math:`B` zwischen :math
 .. math::
 
    c = a + b.
+
+.. picture:: 0039.g1.svg
+   :alt: Streckenaddition c = a + b
+   :caption: Streckenaddition :math:`c = a + b`.
 
 Die Strecken :math:`a` und :math:`b` heissen *kleiner* als :math:`c`, in Zeichen:
 
@@ -59,6 +63,10 @@ Scheitel 0 aus die Strecke 1 und ferner ebenfalls vom Scheitel 0 aus die Strecke
 
    c = ab.
 
+.. picture:: 0039.g2.svg
+   :alt: Fig. 21 — Geometrische Definition der Streckenmultiplikation c = ab
+   :caption: **Fig. 21.**
+
 Wir wollen vor Allem beweisen, dass für die eben definirte Multiplikation der Strecken das commutative Gesetz
 
 .. math::
@@ -69,6 +77,10 @@ gültig ist. Zu dem Zwecke construiren wir zuerst auf die oben festgesetzte Weis
 
 eine Gerade und ziehen zu dieser Geraden durch den Endpunkt von a auf dem ersten Schenkel eine Parallele: dieselbe schneidet auf dem anderen Schenkel die Strecke ba ab; in der That fällt diese Strecke ba, wie die Figur 22 zeigt, wegen der Parallelität der punktirten Hülfslinien nach dem Pascalschen Satze (Satz 21) mit der vorhin construirten Strecke ab zusammen.
 
+.. picture:: 0040.g1.svg
+   :alt: Fig. 22 — Beweis des commutativen Gesetzes ab = ba mittels des Pascalschen Satzes
+   :caption: **Fig. 22.**
+
 Um für unsere Multiplikation der Strecken das associative Gesetz
 
 .. math::
@@ -76,6 +88,10 @@ Um für unsere Multiplikation der Strecken das associative Gesetz
    a(bc) = (ab)c
 
 zu beweisen, construiren wir erst die Strecke :math:`d = bc`, dann :math:`da`, ferner die Strecke :math:`e = ba` und dann :math:`ec`. Dass die Endpunkte von :math:`da` und :math:`ec` zusammenfallen, ist wiederum auf Grund des Pascalschen Satzes aus der Figur 23 unmittelbar ersichtlich und mit Benutzung des bereits bewiesenen commutativen Gesetzes folgt hieraus die obige Formel für das associative Gesetz der Streckenmultiplikation.
+
+.. picture:: 0040.g2.svg
+   :alt: Fig. 23 — Beweis des associativen Gesetzes a(bc) = (ab)c mittels des Pascalschen Satzes
+   :caption: **Fig. 23.**
 
 Endlich gilt in unserer Streckenrechnung auch das distributive Gesetz
 
@@ -85,12 +101,8 @@ Endlich gilt in unserer Streckenrechnung auch das distributive Gesetz
 
 Um dasselbe zu beweisen, construiren wir die Strecken :math:`ab`, :math:`ac` und :math:`a(b + c)` und ziehen dann durch den Endpunkt der Strecke :math:`c` (s. Figur 24) eine Parallele zu dem anderen Schenkel des rechten Winkels. Die Congruenz der beiden rechtwinkligen in der Figur 24 schraffirten Dreiecke und die Anwendung des Satzes von der Gleichheit der Gegenseiten im Parallelogramm liefert dann den gewünschten Nachweis.
 
+.. picture:: 0041.g1.svg
+   :alt: Fig. 24 — Beweis des distributiven Gesetzes a(b + c) = ab + ac
+   :caption: **Fig. 24.**
+
 Sind :math:`b` und :math:`c` zwei beliebige Strecken, so giebt es stets eine Strecke :math:`a`, sodass :math:`c = ab` wird; diese Strecke :math:`a` wird mit :math:`\frac{c}{b}` bezeichnet und der *Quotient* von :math:`c` durch :math:`b` genannt.
-
-.. picture:: /_static/figures/fig_segment_multiplication.svg
-   :alt: Geometric product c = ab on orthogonal rays and proof of ab = ba via Pappus/Pascal parallels.
-   :caption: **Hilbert's Segment Multiplication c = ab and Commutativity ab = ba (§ 15).** Geometric product c = ab on orthogonal rays and proof of ab = ba via Pappus/Pascal parallels.
-
-.. picture:: /_static/figures/fig_segment_distributive.svg
-   :alt: Distributivity a(b + c) = ab + ac established via congruent right triangles and parallelogram translation.
-   :caption: **Geometric Proof of the Distributive Law a(b + c) = ab + ac (§ 15).** Distributivity a(b + c) = ab + ac established via congruent right triangles and parallelogram translation.

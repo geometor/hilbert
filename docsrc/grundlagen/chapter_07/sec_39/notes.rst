@@ -1,8 +1,10 @@
 :layout: book
+:type: notes
 :canonical_id: § 39 (Notes)
 :breadcrumb_title: Notes
 :order: 39
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0091, 0092, 0093, 0094
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-notes-s39:
 
@@ -17,11 +19,12 @@ GEOMETOR Commentary & Cross-Repository Notes
 1. From *Streckenübertrager* (1899) to *Eichmass* (Later Editions) & `geometor/elements`
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In ``geometor/elements`` and :person:`Euclid <euclid>`'s Book I, straightedge (`Postulates 1–2`) and collapsible/modern compass (`Postulate 3`, `I.2–3`) generate quadratic field extensions via line-circle and circle-circle intersections (`Euclid I.1, I.22`). Why does Chapter VII replace the full compass with a **transferer of segments** (:term:`Streckenübertrager <streckenuebertrager>` in 1899; Townsend: *"transferer of segments"*)?
+In ``geometor/elements`` and :person:`Euclid <euclid>`'s :ref:`Book I <euclid:book-i>`, straightedge (:ref:`Postulate 1 <euclid:i.post.1>`–:ref:`2 <euclid:i.post.2>`) and collapsible/modern compass (:ref:`Postulate 3 <euclid:i.post.3>`, :ref:`I.2 <euclid:i.2>`–:ref:`I.3 <euclid:i.3>`) generate quadratic field extensions via line-circle and circle-circle intersections (:ref:`Euclid I.1 <euclid:i.1>`, :ref:`I.22 <euclid:i.22>`). Why does Chapter VII replace the full compass with a **transferer of segments** (:term:`Streckenübertrager <streckenuebertrager>` in 1899; Townsend: *"transferer of segments"*)?
 
 * Because **Axioms** `I–V` (**without** *Vollständigkeit*) **never mention circles intersecting circles!** Axiom `IV 1` only guarantees laying off a given segment :math:`AB` along a given straight line from a point :math:`A'`.
-* In later editions (e.g., 7th ed., 1930), :person:`Hilbert <hilbert>` sharpened this instrument even further to the **fixed-unit gauge** (:term:`Eichmass <eichmass>`), which can only lay off a *single fixed unit segment* :math:`1` along any ray—because once parallel lines (`Problem 2`) are constructible, any segment ratio can be transferred via parallels using a single fixed unit!
-* Look at `fig_gauge_constructions.svg` (`§ 36`, `Problem 5`): to drop a perpendicular without drawing intersecting circles (`Euclid I.11–12`), :person:`Hilbert <hilbert>` lays off four equal radii :math:`AB = AC = AD = AE` from :math:`A` along the base line and two oblique rays through :math:`A`; by Thales's semicircle theorem (`Euclid III.31`), :math:`\angle BDC` and :math:`\angle BEC` are right angles, so :math:`BD` and :math:`CE` are two altitudes of :math:`\triangle BCF` meeting at its orthocenter :math:`H`, making the third line :math:`FH` strictly perpendicular to :math:`BC` using **straightedge and segment-transferer alone**!
+* In later editions (e.g., 7th ed., 1930), :person:`Hilbert <hilbert>` sharpened this instrument even further to the **fixed-unit gauge** (:term:`Eichmass <eichmass>`), which can only lay off a *single fixed unit segment* :math:`1` along any ray—because once parallel lines (`Problem 2`, cf. :ref:`Euclid I.31 <euclid:i.31>`) are constructible, any segment ratio can be transferred via parallels using a single fixed unit!
+* Look at **Fig. 49** (`0085.g2.svg`, `§ 36`, `Problem 5`): to drop a perpendicular without drawing intersecting circles (:ref:`Euclid I.11 <euclid:i.11>`–:ref:`I.12 <euclid:i.12>`), :person:`Hilbert <hilbert>` lays off four equal radii :math:`AB = AC = AD = AE` from :math:`A` along the base line and two oblique rays through :math:`A`; by Thales's semicircle theorem (:ref:`Euclid III.31 <euclid:iii.31>`), :math:`\angle BDC` and :math:`\angle BEC` are right angles, so :math:`BD` and :math:`CE` are two altitudes of :math:`\triangle BCF` meeting at its orthocenter :math:`H`, making the third line :math:`FH` strictly perpendicular to :math:`BC` using **straightedge and segment-transferer alone**!
+* In § 39, `Theorem 44` shows that every Gauss-constructible regular polygon—including the classical constructions of :ref:`Euclid IV.11 <euclid:iv.11>` (pentagon), :ref:`IV.15 <euclid:iv.15>` (hexagon), and :ref:`IV.16 <euclid:iv.16>` (15-gon)—can be executed by straightedge and segment-transporter alone.
 
 2. Birth of Real Algebraic Geometry & Hilbert's 17th Problem (`§§ 37–39`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -40,3 +43,33 @@ Cross-Repository Concordance Links
   - :external+euclid:doc:`Euclid — Post. 1–3; Book I, Props. 1–3, 9–12, 22–23, 31; Book XI (Polyhedra) <heath/volume_I/book_i/propositions/01/commentary>`: Determines exactly which Euclidean straightedge-and-compass problems (Post. 1–3) can be solved without circle-circle intersections using only a straightedge and segment-transferer (Streckenübertrager / Eichmass), linking geometry to totally real quadratic number towers and sums of squares.
   - :external+hoenen:doc:`Hoenen — Caput III–V (Constructibility, Existence, and Purity of Method) <de_noetica_geometriae/caput-5/index>`: Echoes Hilbert's concluding methodological principle of 'purity of method' (Reinheit der Methode): employing in every proof only those axioms intrinsically demanded by the nature of the proposition.
   - :external+pappus:doc:`Pappus — Synagoge Book III & VII (Plane, Solid, and Linear Construction Problems) <theorems/cross-ratios-harmonics/index>`: Refines Pappus's ancient classification of plane (ruler-and-compass) problems by splitting quadratic extensions √α into Pythagorean sums of squares (constructible by ruler + segment-transferer) vs. general positive radicals requiring full compass intersections.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0091 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.png>`__
+     - 85
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.notes.rst>`__)
+   * - `0092 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0092.png>`__
+     - 86
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0092.notes.rst>`__)
+   * - `0093 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0093.png>`__
+     - 87
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0093.notes.rst>`__)
+   * - `0094 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0094.png>`__
+     - 88
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0094.notes.rst>`__)

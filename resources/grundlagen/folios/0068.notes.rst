@@ -1,0 +1,22 @@
+Philological Notes — Folio 0068 (Printed Page 62)
+=================================================
+
+- **Printed page**: 62
+- **Running header**: ``62  Kap. V. Der Desarguessche Satz.  § 26.``
+- **Sections**: Continuation of § 26 (completion of the left distributive law ``a(b+c) = ab + ac``; setup of Hans von Schaper's proof of the right distributive law ``(a+b)c = ac + bc`` for Fig. 45).
+- **Page boundaries (split cues)**:
+  - **Start**: ``P, und mithin folgt, dass`` (continues sentence from p. 61).
+  - **End**: ``denen B'D' und G'D' die Gerade A'H' treffen, bez. mit C' und F';`` (continues on p. 63; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``muss``.
+  - Pre-1901 spellings: ``commutative``, ``u. s. f.``, ``bez.``
+  - Spaced emphasis (*Sperrdruck*): ``zweiten`` (``Zum Beweise der *zweiten* Formel``).
+  - **Visual formula & aligned table verification** (note German ditto marks ``„`` and explicit capital **``J``**, not ``I``, in ``HJ``, ``H'J'``, ``DJ``, ``D'J'``):
+    - ``H_1H_2 parallel A'A''`` / ``H_1H_2 parallel C'C''.``
+    - ``Figur F''H_2C'C''H_1F'F''.``
+    - Parallel block: ``F''H_2 parallel C'F' parallel C''H_1`` / ``H_2C' „ F''C'' „ H_1F'`` / ``C'C'' „ H_1H_2``; then ``F'F'' parallel H_1H_2`` and ``F'F'' parallel A'A''``.
+    - Fig. 45 assignments: ``1 = OD, a = OA, a = OB, b = OG, c = OD'``; ``ac = OA', ac = OB', bc = OG' u. s. f.``
+    - Parallel blocks: ``GH parallel G'H' parallel zur festen Geraden OA,`` / ``AH „ A'H' „ „ „ „ OB``; ``AB parallel A'B',`` / ``BD „ B'D',`` / ``DG „ D'G',`` / ``HJ „ H'J'.``; conclusion ``DJ parallel D'J'``.
+    - Intersections: ``C = BD \cap AH``, ``F = GD \cap AH``, ``C' = B'D' \cap A'H'``, ``F' = G'D' \cap A'H'``.
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none (Fig. 45 appears on folio 0069 / p. 63).

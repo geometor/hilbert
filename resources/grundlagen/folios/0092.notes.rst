@@ -1,0 +1,21 @@
+Folio 0092 Notes (p. 86)
+========================
+
+- **Printed page**: 86 (running header: ``86  Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 39.``).
+- **Section**: § 39 (*Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers*), continued from p. 85 (folio 0091) and continuing onto p. 87 (folio 0093).
+- **Boundary cues**:
+  - **Start**: ``tischen Natur der Aufgabe und ihrer`` (completing ``analy-`` from folio 0091).
+  - **End**: ``Quadraten sich stets zurückführen lässt auf`` (sentence continues onto folio 0093, no trailing hyphen).
+- **Theorem**:
+  - ``Satz 44.`` — italicized enunciation (including ``n`` and ``2^n``), followed by ``Beweis.``.
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - Inline ``n``, ``2^n``, ``p``, ``f_1(p)`` (twice), ``Satz 43``.
+  - Nested-radical displays at page bottom:
+    - ``\sqrt{a^2 + b^2 + c^2} = \sqrt{(\sqrt{a^2 + b^2})^2 + c^2},``
+    - ``\sqrt{a^2 + b^2 + c^2 + d^2} = \sqrt{(\sqrt{a^2 + b^2 + c^2})^2 + d^2},``
+    - Followed by a full-width centered row of spaced continuation dots.
+- **1899 Teubner orthography & typography**:
+  - Printed *Sperrdruck* on ``eines`` (``rationale Funktionen eines Parameters p``) and ``zuerst`` (``Punkte zuerst zu ziehen ist``).
+  - ``lässt``, ``mittelst``, ``Coordinaten``, ``ausschliesslich``, ``Coefficienten``, ``müsste``, ``schliessen``, ``Werte``.
+  - No footnotes on this folio.

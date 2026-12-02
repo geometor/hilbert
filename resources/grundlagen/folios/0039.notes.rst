@@ -1,0 +1,57 @@
+:folio: 0039
+:page: 33
+:chapter: III
+:section: § 15
+:title: Die Streckenrechnung auf Grund des Pascalschen Satzes
+:worker: HV2
+
+Folio 0039 (Printed p. 33) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 15.   33``
+- **Section**: Continuation of ``§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes`` (definition of segment addition :math:`c = a + b`, order relations, associative & commutative laws of addition, and geometric construction of segment multiplication :math:`c = ab`).
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``Congruenzaxiome IV 1—3``).
+- **Footnotes**: None.
+- **Signature mark**: ``Hilbert, Grundlagen der Geometrie.                           3`` (gathering signature ``3`` at bottom of p. 33).
+- **Figures**:
+  - Unnumbered inline diagram: segment addition :math:`c = a + b` (``0039.g1.png``, ``0039.g1.svg``).
+  - ``Fig 21.`` (printed without period after ``Fig``): geometric segment multiplication :math:`c = ab` (``0039.g2.png``, ``0039.g2.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Statt des Wortes „congruent“ und des Zeichens \equiv ...`` (new paragraph opening page).
+- **Page end**: ``c = ab.`` (displayed equation above signature mark ``3``; clean sentence end before folio ``0040``, p. 34).
+
+Figure Inventory
+----------------
+
+- **``0039.g1`` (Unnumbered — Streckenaddition :math:`c = a + b`)** — Horizontal segment :math:`AC` with opposing upper dimension arrows :math:`a` and :math:`b` and lower total span arrow :math:`c = a + b`.
+  - Printed labels: ``a``, ``b``, ``c = a + b``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Segments: ``a``, ``b``, ``c``
+- **``0039.g2`` (``Fig 21.``)** — Right-angle construction of segment product :math:`c = ab`: unit segment :math:`1` and segment :math:`b` laid off from :math:`O` on the horizontal leg, segment :math:`a` on the vertical leg, parallel through :math:`b` to line :math:`(1, a)` cutting off :math:`ab` on the vertical leg.
+  - Printed labels: ``O``, ``1``, ``b``, ``a``, ``ab`` (caption printed ``Fig 21.`` without period after ``Fig``).
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``O``, ``1``, ``b``, ``a``, ``ab``
+    - Lines: ``[ O b ]``, ``[ O ab ]``
+    - Segments: ``1``, ``b``, ``a``, ``ab``, ``/ 1 a /``, ``/ b ab /``
+    - Angle: ``< b O ab )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``congruent``, ``heissen``, ``heisst``, ``grösser``, ``Congruenzaxiomen``, ``definirte``, ``definiren``, ``Construction``.
+- **Emphasis**:
+  - Italics: *Summe*, *Produkt*
+  - Spaced (*gesperrt*): ``associative``, ``commutative``
+- **Displayed equations**:
+  - ``c = a + b.``
+  - ``a < c, \quad b < c,``
+  - ``c > a, \quad c > b.``
+  - ``a + (b + c) = (a + b) + c``
+  - ``a + b = b + a``
+  - ``c = ab.``

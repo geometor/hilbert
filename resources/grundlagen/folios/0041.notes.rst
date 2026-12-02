@@ -1,0 +1,56 @@
+:folio: 0041
+:page: 35
+:chapter: III
+:section: § 15, § 16
+:title: Ende § 15; § 16. Die Proportionen und die Aehnlichkeitssätze
+:worker: HV2
+
+Folio 0041 (Printed p. 35) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 15, 16.   35``
+- **Sections**:
+  - Conclusion of ``§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes`` (proof of the distributive law :math:`a(b + c) = ab + ac` via ``Fig. 24.`` and definition of the segment *Quotient* :math:`c / b`).
+  - New section heading: ``§ 16.`` / ``Die Proportionen und die Aehnlichkeitssätze.``
+- **Definitions / Explanations**:
+  - ``Erklärung.`` (spaced/*gesperrt*): definition of *Proportion* :math:`a : b = a' : b'` as :math:`ab' = ba'`.
+  - ``Definition.`` (spaced/*gesperrt*): definition of *ähnlich* (similar triangles).
+- **Euclid reference**: Mentions *Euklids* ``Lehre von den Proportionen`` (Euclid's *Elements*, Book V).
+- **Footnotes**: None.
+- **Signature mark**: ``3*`` at bottom right.
+- **Figures**: ``Fig. 24.`` (``0041.g1.png``, ``0041.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Satzes aus der Figur 23 unmittelbar ersichtlich ...`` (continues mid-sentence from folio ``0040``, p. 34).
+- **Section break**: ``§ 16. Die Proportionen und die Aehnlichkeitssätze.``
+- **Page end**: ``... entsprechende Winkel in ihnen congruent sind.`` (clean sentence end above signature ``3*``; continues onto folio ``0042``, p. 36).
+
+Figure Inventory
+----------------
+
+- **``0041.g1`` (``Fig. 24.``)** — Proof of the distributive law :math:`a(b + c) = ab + ac`: right-angle legs bearing :math:`b, 1, c, b+c` horizontally and :math:`ab, a, ac, a(b+c)` vertically, four parallel sloped lines :math:`(b, ab) \parallel (1, a) \parallel (c, ac) \parallel (b+c, a(b+c))`, vertical parallel through :math:`c` meeting the top line at :math:`Q`, and two diagonally hatched congruent right triangles ``T1`` (:math:`\triangle O\,b\,(ab)`) and ``T2`` (:math:`\triangle c\,(b+c)\,Q`).
+  - Printed labels: ``O``, ``b``, ``1``, ``c``, ``b+c`` (horizontal), ``ab``, ``a``, ``ac``, ``a(b+c)`` (vertical), formula ``a(b+c) = ab + ac`` above caption ``Fig. 24.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``O``, ``b``, ``1``, ``c``, ``bc`` (``b+c``), ``ab``, ``a``, ``ac``, ``abc`` (``a(b+c)``), ``Q``
+    - Lines: ``[ O bc ]``, ``[ O abc ]``
+    - Segments: ``/ b ab /``, ``/ 1 a /``, ``/ c ac /``, ``/ bc abc /``, ``/ c Q /``
+    - Polygons: ``T1`` (first hatched triangle), ``T2`` (second hatched triangle), ``< ac a(b+c) Q c >`` (parallelogram)
+    - Angle: ``< bc O abc )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``Streckenmultiplikation``, ``construiren``, ``Congruenz``, ``schraffirten``, ``giebt``, ``sodass``, ``Aehnlichkeitssätze`` (``Ae``, not ``Ä``), ``Hülfe`` (``ü``), ``congruent``.
+- **Emphasis**:
+  - Italics: *Quotient*, *Euklids*, *Proportion*, *ähnlich*
+  - Spaced (*gesperrt*): ``distributive``, ``Erklärung``, ``Definition``
+- **Displayed equations**:
+  - ``a(b + c) = ab + ac.``
+  - ``a : b = a' : b'``
+  - ``ab' = ba'.``
+- **Inline fraction**: :math:`\frac{c}{b}`.

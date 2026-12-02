@@ -1,0 +1,33 @@
+{
+  "folio": "0064",
+  "graphics": [
+    {
+      "id": "g1",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 41",
+      "caption": "Fig. 41. a + b = b + a",
+      "file": "0064.g1.png",
+      "png_file": "0064.g1.png",
+      "svg_file": "0064.g1.svg",
+      "bbox": [342, 296, 594, 456],
+      "white_point": 223,
+      "publish_png": false,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 42",
+      "caption": "Fig. 42. a + (b + c) = (a + b) + c",
+      "file": "0064.g2.png",
+      "png_file": "0064.g2.png",
+      "svg_file": "0064.g2.svg",
+      "bbox": [606, 1502, 770, 474],
+      "white_point": 223,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

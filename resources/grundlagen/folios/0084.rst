@@ -1,0 +1,10 @@
+:folio: 0084
+:page: 78
+:unit: chapter_07/sec_36
+:language: de
+:status: verified
+
+Folio 0084 (p. 78)
+==================
+
+.. rubric:: § 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers

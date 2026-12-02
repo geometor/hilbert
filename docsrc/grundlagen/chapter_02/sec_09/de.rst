@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 9
 :breadcrumb_title: § 9
 :order: 9
-:folio: § 9
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0025, 0026, 0027
+:page: 19–21
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s9:
-
-.. folio:: § 9
-   :page: 19
 
 § 9: Die Widerspruchslosigkeit der Axiome
 =========================================
@@ -47,7 +47,13 @@ vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Pu
    y' &= \frac{b}{\sqrt{a^2 + b^2}} x + \frac{a}{\sqrt{a^2 + b^2}} y
    \end{aligned}
 
-zu setzen ist. Da die Zahl
+zu setzen ist.
+
+.. picture:: 0027.g1.svg
+   :alt: Fig. 14 — Drehung um den Winkel COE im Bereich Omega (§ 9).
+   :caption: **Fig. 14.**
+
+Da die Zahl
 
 .. math::
 

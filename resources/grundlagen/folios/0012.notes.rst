@@ -1,0 +1,27 @@
+Folio 0012 — Philological Notes
+===============================
+
+- **Printed page**: ``6`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 2, 3.``
+- **Section / Unit**: End of ``chapter_01/sec_02`` (``Satz 1.``, ``Satz 2.``) and opening of ``chapter_01/sec_03`` (*§ 3. Die Axiomgruppe II: Axiome der Anordnung*).
+- **Headings & Structural Blocks**:
+  - ``Satz 1.``, ``Satz 2.`` (finishing ``§ 2``)
+  - ``§ 3.`` / ``Die Axiomgruppe II: Axiome der Anordnung`` (with footnote ``1)`` on heading)
+  - ``Erklärung.``
+  - Axioms ``II 1.``, ``II 2.``, ``II 3.``, ``II 4.`` (italicized statements; note ``II 4`` is present in 1899 prior to E. H. Moore's 1902 redundancy proof)
+  - ``Definition.`` (*Strecke* ``AB`` oder ``BA``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``Satz 1. Zwei Geraden einer``
+  - **Unit split cue** (``sec_02`` -> ``sec_03``): ``eine und nur eine Ebene.`` / ``§ 3.``
+  - **End cue (body)**: ``innerhalb der Strecke AB ge-`` (**cross-page hyphen** continuing to ``legen;`` at top of p. ``7``, folio ``0013``)
+  - **End cue (footnote)**: ``II 5 von M. Pasch her.``
+- **Footnotes**:
+  - ``1)`` Anchored after heading ``Anordnung``: attributes the axioms of order to *M. Pasch*, *Vorlesungen über neuere Geometrie*, Leipzig 1882, and specifically attributes Axiom ``II 5`` to *M. Pasch*.
+- **1899 Orthography & Typography**:
+  - Pre-1901 forms verified: ``so wie`` (two words in ``Satz 2``), ``giebt`` (``Satz 2``, ``II 2``, ``II 3``), ``definiren`` (no ``e``), ``zu einander`` (two words), ``andern``, ``dass``, ``heissen``.
+  - Italicized technical terms: *Anordnung*, *zwischen*, *Strecke*, *innerhalb*.
+- **Figures**:
+  - **``Fig. 1.``** (``0012.g1.png`` / ``0012.g1.svg``, ``bbox=[248, 1182, 764, 86]``): Horizontal line with three ticked points ``A``, ``B``, ``C`` illustrating Axiom ``II 1.``.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``[ A C ]`` (aliases ``[ A B ]``, ``[ B C ]``, ``a``), ``/ A B /``, ``/ B C /``, ``/ A C /``.
+  - **``Fig. 2.``** (``0012.g2.png`` / ``0012.g2.svg``, ``bbox=[244, 1498, 842, 86]``): Horizontal line with four ticked points ``A``, ``B``, ``C``, ``D`` illustrating Axiom ``II 2.``.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``D``, ``[ A D ]`` (aliases ``[ A C ]``, ``[ A B ]``, ``[ B C ]``, ``[ C D ]``, ``[ B D ]``, ``a``), ``/ A B /``, ``/ B C /``, ``/ C D /``, ``/ A C /``, ``/ B D /``, ``/ A D /``.

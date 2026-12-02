@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 11
 :breadcrumb_title: § 11
 :order: 11
-:folio: § 11
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0029, 0030
+:page: 23–24
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s11:
-
-.. folio:: § 11
-   :page: 23
 
 § 11: Die Unabhängigkeit der Congruenzaxiome
 ============================================
@@ -48,10 +48,10 @@ Das Axiom IV 6 oder vielmehr der erste Congruenzsatz für Dreiecke ist in unsere
 | :math:`B` mit den Coordinaten :math:`x = 0, \quad y = 1`,
 | :math:`C` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
 
+.. picture:: 0030.g1.svg
+   :alt: Fig. 15 — Rechtwinkliges Gegendreieck OAB mit Mittelpunkt C(1/2, 1/2) in der Ebene z = 0
+   :caption: **Fig. 15.**
+
 so sind in den beiden (rechtwinkligen) Dreiecken :math:`OAC` und :math:`OBC` die Winkel bei :math:`C` und die anliegenden Seiten entsprechend congruent, da die Seite :math:`OC` beiden Dreiecken gemeinsam ist und die Strecken :math:`AC` und :math:`BC` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :math:`OA` und :math:`OB` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
 
 Es ist auch nicht schwer, in dieser Geometrie zwei Dreiecke zu finden, für welche das Axiom IV 6 selbst nicht erfüllt ist.
-
-.. picture:: /_static/figures/fig_non_congruence_model.svg
-   :alt: Hilbert's § 11 analytic geometry where segment congruence obeys IV 1–5 yet fails SAS (IV 6).
-   :caption: **Anisotropic Countermodel to Congruence Axiom IV 6 (§ 11).** Hilbert's § 11 analytic geometry where segment congruence obeys IV 1–5 yet fails SAS (IV 6).

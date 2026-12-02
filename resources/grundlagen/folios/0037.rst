@@ -1,0 +1,14 @@
+:folio: 0037
+:page: 31
+:unit: chapter_03/sec_14
+:language: de
+:status: verified
+
+Folio 0037 (p. 31)
+==================
+
+.. rubric:: § 14. Beweis des Pascalschen Satzes
+
+.. picture:: 0037.g1.svg
+   :alt: Fig. 20 — Fig. 20
+   :caption: **Fig. 20.** Fig. 20

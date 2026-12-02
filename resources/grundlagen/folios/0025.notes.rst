@@ -1,0 +1,25 @@
+Folio 0025 — Philological Notes
+===============================
+
+- **Printed page**: ``19`` (top right).
+- **Running header**: ``Kap. II. Die Widerspruchslosigkeit u. gegens. Unabhängigkeit der Axiome. § 9.`` (anticipates Chapter II / ``§ 9``, though ``§ 8`` occupies the upper half of the page).
+- **Quire signature**: Bottom-right signature ``2*`` (omitted from body text).
+- **Section / Unit**: Complete ``chapter_01/sec_08`` (*§ 8. Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom).*) in upper half, followed by the opening of ``chapter_02/sec_09`` (*Kapitel II. Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.*, *§ 9. Die Widerspruchslosigkeit der Axiome.*) in lower half.
+- **Headings & Structural Blocks**:
+  - ``§ 8.`` / ``Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom).``
+  - Axiom ``V.`` (italicized statement with displayed sequence ``AA_1, A_1A_2, A_2A_3, A_3A_4, ...`` and ``Fig. 13.``)
+  - ``Kapitel II.`` / ``Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.``
+  - ``§ 9.`` / ``Die Widerspruchslosigkeit der Axiome.``
+- **Page Boundary Cues**:
+  - **Start cue**: ``§ 8.`` / ``Dieses Axiom ermöglicht die Einführung``
+  - **Unit split cue** (``chapter_01/sec_08`` -> ``chapter_02/sec_09``): ``ist ein lineares Axiom.`` / ``Kapitel II.``
+  - **End cue**: ``der aufgestellten Axiome widerspricht. Um`` (mid-sentence continuation onto top of p. ``20``, folio ``0026``; no hyphen)
+- **Footnotes**: None.
+- **1899 Orthography & Notation Audit**:
+  - Single Continuity Axiom ``V.`` in 1899 (Completeness Axiom ``V 2`` not yet added; added in the 1900 French / 1903 2nd German editions).
+  - Internal cross-reference verified: ``(vgl. Kap. V § 24)``.
+  - Pre-1901 spellings verified: ``Streckencongruenz``, ``zu Grunde`` (two words), ``congruente``, ``Constructionen``, ``construire``, ``giebt``, ``mit einander`` (two words), ``Thatsache``.
+  - Italicized technical term: *lineares* (in *ein lineares Axiom*).
+- **Figures**:
+  - **``Fig. 13.``** (``0025.g1.png`` / ``0025.g1.svg``, ``bbox=[50, 1320, 1415, 110]``): Horizontal line carrying equally spaced Archimedean points ``A``, ``A_1``, ``A_2``, ``A_3``, ``A_4``, ..., ``A_{n-1}``, ``B``, ``A_n`` with ``B`` lying between ``A_{n-1}`` and ``A_n`` (Axiom ``V.``).
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``A1`` (``A_1``), ``A2`` (``A_2``), ``A3`` (``A_3``), ``A4`` (``A_4``), ``An1`` (``A_{n-1}``), ``B``, ``An`` (``A_n``), ``[ A An ]`` (aliases ``a``, ``[ A B ]``, ``[ A A1 ]``), ``/ A A1 /``, ``/ A1 A2 /``, ``/ A2 A3 /``, ``/ A3 A4 /``, ``/ A B /``, ``/ A An /``, ``/ An1 An /``.

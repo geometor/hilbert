@@ -1,0 +1,20 @@
+Philological Notes — Folio 0053 (Printed Page 47)
+=================================================
+
+- **Printed page**: 47
+- **Running header**: ``Kap. IV. Die Lehre von den Flächeninhalten in der Ebene.  § 21.   47``
+- **Sections**: Continuation of § 21 (*Die Inhaltsgleichheit und das Flächenmass*).
+- **Page boundaries (split cues)**:
+  - **Start**: ``aus. Nehmen wir an, dass diese beiden Flächenmasse`` (completes sentence from p. 46).
+  - **End**: ``Da die Dreiecke innerhalb des Polygons P bez. die`` (sentence continues on p. 48; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``Flächenmasse``, ``dass``, ``Flächenmass``, ``Flächenmassen``, ``sodass``.
+  - Pre-1901 spellings: ``ergiebt``, ``construiren``, ``markiren``; ``nötig`` (already modern ``ö``); abbreviation ``bez.`` (*beziehungsweise*).
+  - Spaced emphasis (*Sperrdruck*): ``zwei beliebige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.``
+  - Formulas verified visually:
+    - ``AB · AC = AB' · AC'`` and ``AB : AB' = AC' : AC`` (slight ink fleck beside the single prime on ``AC'``; mathematically and visually single prime ``C'``).
+    - ``g = g_1 + g_2 + ... + g_n.``
+    - ``AB = g``, ``h = 1``, ``A_1, A_2, ..., A_{n-1}``, and ``g_1 = AA_1, g_2 = A_1A_2, ..., g_{n-1} = A_{n-2}A_{n-1}, g_n = A_{n-1}B``.
+  - Footnotes: none. Euclid citations: none.
+- **Figure**: ``Fig. 35.`` (``0053.g1.png`` / ``0053.g1.svg``, ``bbox = [310, 1660, 938, 438]``) — triangle :math:`ABC` with base :math:`AB = g` subdivided at :math:`A_1, A_2, A_3, \dots, A_{n-1}` into segments :math:`g_1, g_2, g_3, \dots, g_n`, solid vertical altitude :math:`h = 1` falling between :math:`A_1` and :math:`A_2`, and dashed cevians from :math:`C` to :math:`A_1, A_2, A_3, A_{n-1}`.
+  - ``data-id`` elements: points ``A``, ``A1``, ``A2``, ``A3``, ``An1``, ``B``, ``C``; base & edges ``/ A B /``, ``/ A C /``, ``/ B C /``; altitude ``h`` (``/ C H /``); cevians ``/ C A1 /``, ``/ C A2 /``, ``/ C A3 /``, ``/ C An1 /``; base segments ``g1``, ``g2``, ``g3``, ``gn``; triangles ``< A B C >``, ``< A A1 C >``, ``< A1 A2 C >``, ``< A2 A3 C >``, ``< An1 B C >``.

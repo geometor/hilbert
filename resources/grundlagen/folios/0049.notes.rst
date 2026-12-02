@@ -1,0 +1,53 @@
+:folio: 0049
+:page: 43
+:chapter: IV
+:section: § 19, § 20
+:title: Ende § 19; § 20. Das Flächenmass von Dreiecken und Polygonen
+:worker: HV2
+
+Folio 0049 (Printed p. 43) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. IV. Die Lehre von den Flächeninhalten in der Ebene. § 19, 20.   43``
+- **Sections**:
+  - Conclusion of ``§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe`` (states ``Satz 28.`` and analyzes Euclid's proof via Common Notion 5).
+  - New section heading: ``§ 20.`` / ``Das Flächenmass von Dreiecken und Polygonen.``
+- **Theorems (Sätze)**: ``Satz 28.`` (roman label, italic statement: *Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe.*).
+- **Definitions**: ``Definition.`` (spaced/*gesperrt*) in ``§ 20`` defining the *Flächenmass des Dreiecks* :math:`F(\Delta)` via ``Satz 22`` (:math:`a : h_b = b : h_a`, :math:`ah_a = bh_b`).
+- **Validated Euclid InterSphinx Citations**:
+  - ``im ersten Buch der Elemente des Euklid als 39^{ster} Satz`` -> ``:ref:`ersten Buch der Elemente des Euklid als 39ster Satz <euclid:i.39>``` (Book I, Proposition 39; ``euclid:i.39``).
+  - ``„Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν“`` -> ``:ref:`„Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν“ <euclid:i.cn.5>``` (Book I, Common Notion 5; ``euclid:i.cn.5``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: ``Fig. 31.`` (``0049.g1.png``, ``0049.g1.svg``).
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``besondere lassen es unsere bisherigen Betrachtungen ...`` (completes hyphenated ``Ins-|besondere`` from folio ``0048``, p. 42).
+- **Section break**: ``§ 20. Das Flächenmass von Dreiecken und Polygonen.``
+- **Page end**: ``... und werde mit F(\Delta) bezeichnet.`` (clean paragraph end before folio ``0050``, p. 44).
+
+Figure Inventory
+----------------
+
+- **``0049.g1`` (``Fig. 31.``)** — Acute triangle :math:`ABC` with sides :math:`a, b, c` and two perpendicular altitudes :math:`h_a = AD \perp BC` and :math:`h_b = BE \perp AC` demonstrating :math:`a h_a = b h_b` via similarity of :math:`\triangle BCE` and :math:`\triangle ACD`.
+  - Printed labels: ``A``, ``B``, ``C``, ``D``, ``E``, ``a``, ``b``, ``c``, ``h_a``, ``h_b``, caption ``Fig. 31.``.
+  - Interactive ``data-id`` / ``data-ref`` inventory:
+    - Points: ``A``, ``B``, ``C``, ``D``, ``E``
+    - Sides & altitudes: ``a``, ``b``, ``c``, ``ha``, ``hb``
+    - Triangles: ``< A B C >``, ``< A C D >``, ``< B C E >``
+    - Right angles: ``< A D C )``, ``< B E C )``
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``sämtlichen``, ``notwendig``, ``d. h.``, ``Ueberlegung`` (``Ue``), ``folgendermassen``, ``39^{ster}`` (superscript ``ster``), ``Grössensatz``, ``Hülfe``, ``Flächenmasses``, ``nöthig`` (``th``), ``Flächenmass``, ``construiren``, ``Aehnlichkeit`` (``Ae``), ``heisse``.
+- **Polytonic Greek quotation**: ``„Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν“`` (italicized inside German quotes; note oxia/acute on ``μεῖζόν`` before enclitic ``ἐστιν``).
+- **Displayed equations**:
+  - ``a : h_b = b : h_a,``
+  - ``ah_a = bh_b;``
+- **Inline symbols**: :math:`h_a = AD`, :math:`h_b = BE`, :math:`\Delta` (italic Greek triangle symbol), :math:`F(\Delta)`.

@@ -1,0 +1,21 @@
+Philological Notes — Folio 0055 (Printed Page 49)
+=================================================
+
+- **Printed page**: 49
+- **Running header**: ``Kapitel V. Der Desarguessche Satz.  § 22.   49``
+- **Quire signature (footer, omitted from text)**: ``Hilbert, Grundlagen der Geometrie.   4``
+- **Sections & theorems**:
+  - Conclusion of Chapter IV / § 21 (two short paragraphs ending ``Flächeninhalten begründet.``).
+  - **Kapitel V. Der Desarguessche Satz.**
+  - **§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome.**
+  - Opening of **Satz 32. (Desarguesscher Satz.)** (roman type; continues onto p. 50).
+- **Page boundaries (split cues)**:
+  - **Start**: ``dass ein Polygon, welches ganz im Inneren eines anderen Polygons`` (continues from p. 48).
+  - **End**: ``die Verbindungslinien der entsprechenden Ecken durch einen Punkt`` (continues on p. 50; no trailing hyphen).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``muss``, ``lässt``.
+  - Pre-1901 spellings: ``Hülfe``, ``Congruenzaxiome``, ``Desarguessche`` / ``Desarguesschen`` / ``Desarguesscher`` (without apostrophe); note ``Teil`` already lacks ``h``.
+  - Spaced emphasis (*Sperrdruck*): ``ebene`` (in ``irgend eine *ebene* Geometrie``).
+  - Typographic details: German low-high quotes ``„Unendlichfernen“``; em-dashes in axiom ranges ``II—V``, ``3—7``, ``I—III``.
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none.

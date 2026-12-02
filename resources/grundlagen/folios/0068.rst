@@ -1,0 +1,10 @@
+:folio: 0068
+:page: 62
+:unit: chapter_05/sec_26
+:language: de
+:status: verified
+
+Folio 0068 (p. 62)
+==================
+
+.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung

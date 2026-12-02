@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 17
 :breadcrumb_title: § 17
 :order: 17
-:folio: § 17
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0043, 0044, 0045
+:page: 37–39
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s17:
-
-.. folio:: § 17
-   :page: 37
 
 § 17: Die Gleichungen der Geraden und Ebenen
 ============================================
@@ -22,6 +22,10 @@ Zu dem bisherigen System von Strecken fügen wir noch ein zweites ebensolches Sy
 * Wenn :math:`a > b` und :math:`c > 0`, so folgt stets :math:`ac > bc`.
 
 Wir nehmen nun in einer Ebene :math:`\alpha` durch einen Punkt :math:`O` zwei zu einander senkrechte Gerade als festes rechtwinkliges Axenkreuz an und tragen dann die beliebigen Strecken :math:`x, y` von :math:`O` aus auf den beiden Geraden ab, und zwar nach der einen oder nach der anderen Seite hin, jenachdem die abzutragende Strecke :math:`x` bez. :math:`y` positiv oder negativ ist; sodann errichten wir die Lote in den Endpunkten der Strecken :math:`x, y` und bestimmen den Schnittpunkt :math:`P` dieser Lote: die Strecken :math:`x, y` heissen die *Coordinaten* des Punktes :math:`P`; jeder Punkt der Ebene :math:`\alpha` ist durch seine Coordinaten :math:`x, y`, die positive oder negative Strecken oder :math:`0` sein können, eindeutig bestimmt.
+
+.. picture:: 0044.g1.svg
+   :alt: Fig. 27 — Rechtwinkliges Axenkreuz OX, OY mit Geraden l und Parallele l′
+   :caption: **Fig. 27.**
 
 Es sei :math:`l` irgend eine Gerade in der Ebene :math:`\alpha`, die durch :math:`O` und durch einen Punkt :math:`C` mit den Coordinaten :math:`a, b` gehe. Sind dann :math:`x, y` die Coordinaten irgend eines Punktes von :math:`l`, so finden wir leicht aus Satz 22
 

@@ -1,0 +1,19 @@
+{
+  "folio": "0065",
+  "graphics": [
+    {
+      "id": "g1",
+      "kind": "diagram",
+      "type": "diagram",
+      "label": "Fig. 43",
+      "caption": "Fig. 43. a(bc) = (ab)c",
+      "file": "0065.g1.png",
+      "png_file": "0065.g1.png",
+      "svg_file": "0065.g1.svg",
+      "bbox": [244, 1502, 1128, 742],
+      "white_point": 224,
+      "publish_png": false,
+      "invert_png": false
+    }
+  ]
+}

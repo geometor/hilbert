@@ -1,0 +1,27 @@
+Folio 0022 — Philological Notes
+===============================
+
+- **Printed page**: ``16`` (top left).
+- **Running header**: ``Kap. I. Die fünf Axiomgruppen. § 7.``
+- **Section / Unit**: ``chapter_01/sec_07`` (*§ 7. Folgerungen aus den Axiomen der Congruenz.*).
+- **Headings & Structural Blocks**:
+  - Completion of ``Beweis.`` of ``Satz 13.``
+  - ``Satz 14.`` (addition of adjacent congruent angles)
+  - Introductory remark citing *Euklid* on right angles (``:ref:`euclid:i.post.4```)
+  - ``Satz 15.`` (italicized: *Alle rechten Winkel sind einander congruent.*)
+  - ``Beweis:`` of ``Satz 15.`` (with ``Fig. 12.``; continues onto p. ``17``, folio ``0023``)
+- **Page Boundary Cues**:
+  - **Start cue**: ``erfüllt sind. Wegen der Congruenz`` (continues ``OB \equiv O'B'`` from folio ``0021``)
+  - **End cue**: ``des Winkels BAD oder des Winkels CAD`` (mid-sentence continuing onto top of p. ``17``, folio ``0023``; no hyphen)
+- **Footnotes**: None.
+- **1899 Orthography, Notation & Cross-References**:
+  - **Explicit Euclid reference**: Hilbert states that *Euklid* (italicized) placed ``Satz 15.`` among the axioms ("— meiner Meinung nach mit Unrecht —"), referencing Euclid's Postulate 4 (``:ref:`euclid:i.post.4```).
+  - Displayed formulas verified:
+    - ``AB \equiv A'B', \sphericalangle OAB \equiv \sphericalangle O'A'B', \sphericalangle OBA \equiv \sphericalangle O'B'A'.``
+    - ``\sphericalangle(h, l) \equiv \sphericalangle(h', l')`` und ``\sphericalangle(k, l) \equiv \sphericalangle(k', l')``
+    - ``\sphericalangle(h, k) \equiv \sphericalangle(h', k').``
+  - Notice ``Beweis:`` uses a colon (instead of period) in ``Satz 15.``.
+  - Pre-1901 spellings verified: ``Congruenz``, ``In der That``, ``mittelst``, ``unter einander``, ``congruent``, ``Thatsache``.
+- **Figures**:
+  - **``Fig. 12.``** (``0022.g1.png`` / ``0022.g1.svg``, ``bbox=[234, 1816, 1402, 476]``): Side-by-side right angles ``BAD/CAD`` (with perpendicular ``AD`` and two symmetric dashed rays ``AD''``, ``AD'''``) and ``B'A'D'/C'A'D'`` illustrating the proof of ``Satz 15.``.
+    - ``data-id`` / ``data-ref`` elements: ``A``, ``B``, ``C``, ``D``, ``D2`` (display ``D''``), ``D3`` (display ``D'''``), ``A1``, ``B1``, ``C1``, ``D1``, ``[ B C ]``, ``[ B1 C1 ]``, ``/ A B /``, ``/ A C /``, ``/ A D /``, ``/ A D2 /``, ``/ A D3 /``, ``/ A1 B1 /``, ``/ A1 C1 /``, ``/ A1 D1 /``, ``< B A D )``, ``< C A D )``, ``< B A D2 )``, ``< C A D3 )``, ``< B1 A1 D1 )``, ``< C1 A1 D1 )``.

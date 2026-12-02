@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 32
 :breadcrumb_title: § 32
 :order: 32
-:folio: § 32
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0078
+:page: 72
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s32:
-
-.. folio:: § 32
-   :page: 72
 
 § 32: Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem
 ==============================================================================
@@ -61,32 +61,32 @@ ist. Endlich wählen wir eine Zahl :math:`d`, die zugleich den Ungleichungen
 
    d > 0, \quad d < 1, \quad d < c
 
-genügt, und bezeichnen mit :math:`m` und :math:`n` zwei solche ganze rationale Zahlen :math:`\ge 0`, für die
+genügt, und bezeichnen mit :math:`m` und :math:`n` zwei solche ganze rationale Zahlen :math:`\geqq 0`, für die
 
 .. math::
 
-   md \le a < (m + 1)d \quad \text{bez.} \quad nd \le b < (n + 1)d
+   md < a \leqq (m + 1)d \quad \text{bez.} \quad nd < b \leqq (n + 1)d
 
 wird. Das Vorhandensein solcher Zahlen :math:`m, n` ist eine unmittelbare Folgerung des Archimedischen Satzes (Satz 17 in § 13). Mit Rücksicht auf die Bemerkung zu Anfang dieses Beweises erhalten wir aus den letzteren Ungleichungen durch Multiplikation
 
 .. math::
 
    \begin{aligned}
-   ab &< mnd^2 + (m + n + 1)d^2, \\
-   ba &\ge mnd^2,
+   ab &\leqq mnd^2 + (m + n + 1)d^2, \\
+   ba &> mnd^2,
    \end{aligned}
 
 also durch Subtraktion
 
 .. math::
 
-   ab - ba < (m + n + 1)d^2.
+   ab - ba \leqq (m + n + 1)d^2.
 
 Nun ist
 
 .. math::
 
-   md \le a, \quad nd \le b, \quad d < 1
+   md < a, \quad nd < b, \quad d < 1
 
 und folglich
 

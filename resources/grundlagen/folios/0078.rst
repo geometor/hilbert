@@ -1,0 +1,10 @@
+:folio: 0078
+:page: 72
+:unit: chapter_06/sec_32
+:language: de
+:status: verified
+
+Folio 0078 (p. 72)
+==================
+
+.. rubric:: § 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem

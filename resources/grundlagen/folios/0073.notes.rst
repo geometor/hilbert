@@ -1,0 +1,26 @@
+Philological Notes — Folio 0073 (Printed Page 67)
+=================================================
+
+- **Printed page**: 67
+- **Running header**: ``Kap. V. Der Desarguessche Satz.  § 28, 29.   67``
+- **Quire signature (footer, omitted from text)**: ``5*``
+- **Sections**:
+  - Continuation and conclusion of § 28 (order relations ``a < b`` and ``a > b`` via the six four-point orderings; definition of *Desarguessches Zahlensystem*).
+  - **§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems.** (heading and opening sentence fragment).
+- **Page boundaries (split cues)**:
+  - **Start**: ``Ferner haben wir in § 25 und § 26 mit Hülfe des Desargues-`` (new paragraph continuing § 28 from p. 66).
+  - **End**: ``gelegt; dasselbe ermöglicht uns den Aufbau einer räum-`` (**trailing word hyphen** ``räum-`` healed with ``lichen`` on p. 68).
+- **1899 orthography, typography & formulas**:
+  - Antiqua ``ss`` for ``ß``: ``dass``, ``gemäss``, ``grösser``, ``ausser``, ``gewiss``.
+  - Pre-1901 spellings: ``Hülfe``, ``Desarguesschen``, ``commutativen``, ``Multiplikation``, ``complexes``, ``im Folgenden``, ``Gesamtheit``.
+  - Italicized defined terms: ``*kleiner*``, ``*grösser*``, ``*Desarguessches Zahlensystem*``.
+  - Spaced emphasis (*Sperrdruck*):
+    - ``d. h. die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze``
+    - ``dasselbe ermöglicht uns den Aufbau einer räum-`` (continues onto p. 68).
+  - **Original 1899 print typo (line 16)**: printed literally ``die Strecke a = OA grösser als die Strecke b = OA`` (error for ``b = OB``; compare ``b = OB`` on line 11 above).
+  - Displayed formulas verified visually:
+    - ``ABOE, AOBE, AOEB, OABE, OAEB, OEAB`` and ``a < b.``
+    - ``BAOE, BOAE, BOEA, OBAE, OBEA, OEBA`` and ``a > b.``
+    - Law ranges with em-dashes: ``7—11``, ``13—16``, ``1—11, 13—16``; Desarguesian number system ``D``.
+  - Footnotes: none. Euclid citations: none.
+- **Figures**: none.

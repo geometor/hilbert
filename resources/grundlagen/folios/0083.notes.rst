@@ -1,0 +1,18 @@
+Folio 0083 Notes (p. 77)
+========================
+
+- **Printed page**: 77 (running header: ``Kap. VI. Der Pascalsche Satz. § 35.  77``).
+- **Section**: End of § 35 (*Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes*) and end of *Kapitel VI*.
+- **Boundary cues**:
+  - **Start**: ``von drei Zahlen (u : v : w)``
+  - **End**: ``auf die Congruenzsätze zurückzugreifen.`` (concludes § 35 and Chapter VI cleanly).
+- **Figures**: None on this folio.
+- **Formulas verified visually**:
+  - ``(u : v : w)``, ``x, y, u, v, w``, display ``ux + vy + w = 0``.
+  - ``\Omega`` (twice, referencing ``§ 9``), ``(x, y)``.
+  - ``p_1, \dots, p_r``, ``A(p_1, \dots, p_r)`` (three occurrences), ``Rechnungsgesetze 7—12 in § 13`` (twice), ``E`` und ``E'``.
+- **1899 Teubner orthography & typography**:
+  - Preserved mixed C/K spellings printed on the same page: ``construirten``, ``Coefficienten``, ``commutative``, ``Coordinatenrechnung``, ``Congruenzsätze`` alongside ``Multiplikation``, ``Konstruktion``, ``Kombination``.
+  - Also ``gewiss``, ``bez.``, ``schliessen``, ``muss``, ``sodass``, ``Axen`` / ``Axenkreuzes``, ``Uebereinstimmung``, ``Hülfspunkte``, ``Hülfsgeraden``.
+  - Printed *Sperrdruck* on ``nicht`` in the closing sentence (``brauchen wir also nicht auf die Congruenzsätze zurückzugreifen.``).
+  - No footnotes on this folio.

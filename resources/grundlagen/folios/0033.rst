@@ -1,0 +1,10 @@
+:folio: 0033
+:page: 27
+:unit: chapter_03/sec_13
+:language: de
+:status: verified
+
+Folio 0033 (p. 27)
+==================
+
+.. rubric:: § 13. Complexe Zahlensysteme

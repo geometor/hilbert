@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 26
 :breadcrumb_title: § 26
 :order: 26
-:folio: § 26
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0065, 0066, 0067, 0068, 0069
+:page: 59–63
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s26:
-
-.. folio:: § 26
-   :page: 59
 
 § 26: Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
 ==================================================================================================================
@@ -39,7 +39,13 @@ gegeben. Um gemäss der Vorschrift in § 24 der Reihe nach die Strecken
 
    bc = OB' \; \text{und} \quad bc = OC', \quad ab = OD, \quad (ab)c = OD'
 
-zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss. Bezeichnen wir nun den Schnittpunkt der Geraden :math:`AD` und :math:`BC` mit :math:`F` und den Schnittpunkt der Geraden :math:`A'D'` und :math:`B'C'` mit :math:`F'`, so sind in den Dreiecken :math:`ABF` und :math:`A'B'F'` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :math:`O, F, F'` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :math:`CDF` und :math:`C'D'F'` anwenden und erkennen hieraus, dass in der That :math:`CD` parallel :math:`C'D'` ist.
+zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss.
+
+.. picture:: 0065.g1.svg
+   :alt: Fig. 43 — Beweis des associativen Gesetzes der Multiplikation a(bc) = (ab)c
+   :caption: **Fig. 43.** :math:`a(bc) = (ab)c`.
+
+Bezeichnen wir nun den Schnittpunkt der Geraden :math:`AD` und :math:`BC` mit :math:`F` und den Schnittpunkt der Geraden :math:`A'D'` und :math:`B'C'` mit :math:`F'`, so sind in den Dreiecken :math:`ABF` und :math:`A'B'F'` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :math:`O, F, F'` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :math:`CDF` und :math:`C'D'F'` anwenden und erkennen hieraus, dass in der That :math:`CD` parallel :math:`C'D'` ist.
 
 Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Satzes die beiden distributiven Gesetze:
 
@@ -85,7 +91,13 @@ In den beiden Dreiecken :math:`A'B''C''` und :math:`F'D_2G` laufen die Verbindun
 
    A'C'' \; \text{parallel} \; F'G
 
-sein muss. In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
+sein muss.
+
+.. picture:: 0067.g1.svg
+   :alt: Fig. 44 — Beweis des ersten distributiven Gesetzes a(b + c) = ab + ac nach Dr. von Schaper
+   :caption: **Fig. 44.** :math:`a(b + c) = ab + ac`.
+
+In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
 
 .. math::
 
@@ -176,6 +188,10 @@ Die Behauptung läuft darauf hinaus, dass dann auch
 sein muss.
 
 Wir bezeichnen die Punkte, in denen :math:`BD` und :math:`GD` die Gerade :math:`AH` treffen, bez. mit :math:`C` und :math:`F` und ferner die Punkte, in denen :math:`B'D'` und :math:`G'D'` die Gerade :math:`A'H'` treffen, bez. mit :math:`C'` und :math:`F'`; endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :math:`FJ` und :math:`F'J'`.
+
+.. picture:: 0069.g1.svg
+   :alt: Fig. 45 — Beweis des zweiten distributiven Gesetzes (a + b)c = ac + bc nach Dr. von Schaper
+   :caption: **Fig. 45.** :math:`(a + b)c = ac + bc`.
 
 In den Dreiecken :math:`ABC` und :math:`A'B'C'` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :math:`O, C, C'` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :math:`CDF` und :math:`C'D'F'`, dass :math:`O, F, F'` auf einer Geraden liegen, und die Betrachtung der Dreiecke :math:`FGH` und :math:`F'G'H'` lehrt, dass :math:`O, H, H'` Punkte einer Geraden sind. Nun laufen in den Dreiecken :math:`FHJ` und :math:`F'H'J'` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`O`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :math:`FJ` und :math:`F'J'` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :math:`DFJ` und :math:`D'F'J'`, dass die Geraden :math:`DJ` und :math:`D'J'` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
 

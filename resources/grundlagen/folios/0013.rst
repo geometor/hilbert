@@ -1,0 +1,18 @@
+:folio: 0013
+:page: 7
+:unit: chapter_01/sec_04
+:language: de
+:status: verified
+
+Folio 0013 (p. 7)
+=================
+
+.. rubric:: § 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung
+
+.. picture:: 0013.g1.svg
+   :alt: Fig. 3 — Fig. 3.
+   :caption: **Fig. 3.** Fig. 3.
+
+.. picture:: 0013.g2.svg
+   :alt: Fig. 4 — Fig. 4.
+   :caption: **Fig. 4.** Fig. 4.

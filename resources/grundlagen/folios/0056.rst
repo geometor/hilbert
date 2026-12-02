@@ -1,0 +1,14 @@
+:folio: 0056
+:page: 50
+:unit: chapter_05/sec_22
+:language: de
+:status: verified
+
+Folio 0056 (p. 50)
+==================
+
+.. rubric:: § 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome
+
+.. picture:: 0056.g1.svg
+   :alt: Fig. 35a (unnumbered) — Desarguessche Konfiguration (unnummerierte Figur in Satz 32).
+   :caption: **Fig. 35a (unnumbered).** Desarguessche Konfiguration (unnummerierte Figur in Satz 32).

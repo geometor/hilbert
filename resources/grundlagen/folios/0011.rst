@@ -1,0 +1,10 @@
+:folio: 0011
+:page: 5
+:unit: chapter_01/sec_02
+:language: de
+:status: verified
+
+Folio 0011 (p. 5)
+=================
+
+.. rubric:: § 2. Die Axiomgruppe I: Axiome der Verknüpfung

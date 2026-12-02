@@ -1,0 +1,51 @@
+:folio: 0052
+:page: 46
+:chapter: IV
+:section: § 20, § 21
+:title: Die Inhaltsgleichheit und das Flächenmass
+:language: de
+
+dem aus :math:`Q` und :math:`Q'` zusammengesetzten Polygon flächengleich ausfällt. Aus den beiden Gleichungen:
+
+.. math::
+
+   F(P + P') &= F(Q + Q'), \\
+   F(P') &= F(Q')
+
+schliessen wir leicht
+
+.. math::
+
+   F(P) = F(Q),
+
+d. h. *inhaltsgleiche Polygone haben gleiches Flächenmass.*
+
+Aus der letzteren Thatsache entnehmen wir unmittelbar den Beweis des Satzes 28. Bezeichnen wir nämlich die gleiche Grundlinie der beiden Dreiecke mit :math:`g`, die zugehörigen Höhen mit :math:`h` und :math:`h'`, so schliessen wir aus der angenommenen Inhaltsgleichheit der beiden Dreiecke, dass dieselben auch gleiches Flächenmass haben müssen, d. h. es folgt:
+
+.. math::
+
+   \tfrac{1}{2} g h = \tfrac{1}{2} g h'
+
+und mithin nach Division durch :math:`\tfrac{1}{2} g`
+
+.. math::
+
+   h = h';
+
+dies ist die Aussage des Satzes 28.
+
+§ 21. Die Inhaltsgleichheit und das Flächenmass.
+================================================
+
+In § 20 haben wir gefunden, dass inhaltsgleiche Polygone stets gleiches Flächenmass haben. Diese Aussage lässt sich auch umkehren.
+
+.. picture:: 0052.g1.svg
+   :alt: Fig. 34 — Zwei rechtwinklige Dreiecke ABC und AB'C' mit gemeinsamem rechtem Winkel bei A und parallelen Verbindungsstrecken BC' und CB'
+   :caption: Fig. 34.
+
+Um diese Umkehrung zu beweisen, betrachten wir zunächst zwei Dreiecke :g:`ABC <0052.g1:< A B C >>` und :g:`AB'C' <0052.g1:< A B1 C1 >>` mit gemeinsamem rechten Winkel bei :g:`A <0052.g1:A>`. Die Flächenmasse dieser beiden Dreiecke drücken sich durch die Formeln
+
+.. math::
+
+   F(ABC) &= \tfrac{1}{2} AB \cdot AC, \\
+   F(AB'C') &= \tfrac{1}{2} AB' \cdot AC'

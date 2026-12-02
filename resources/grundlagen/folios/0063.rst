@@ -1,0 +1,14 @@
+:folio: 0063
+:page: 57
+:unit: chapter_05/sec_25
+:language: de
+:status: verified
+
+Folio 0063 (p. 57)
+==================
+
+.. rubric:: § 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung
+
+.. picture:: 0063.g1.svg
+   :alt: Fig. 40 — Fig. 40.
+   :caption: **Fig. 40.** Fig. 40.

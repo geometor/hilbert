@@ -1,0 +1,14 @@
+:folio: 0061
+:page: 55
+:unit: chapter_05/sec_24
+:language: de
+:status: verified
+
+Folio 0061 (p. 55)
+==================
+
+.. rubric:: § 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
+
+.. picture:: 0061.g1.svg
+   :alt: Fig. 38 — Fig. 38.
+   :caption: **Fig. 38.** Fig. 38.

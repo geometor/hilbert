@@ -1,0 +1,14 @@
+:folio: 0015
+:page: 9
+:unit: chapter_01/sec_05
+:language: de
+:status: verified
+
+Folio 0015 (p. 9)
+=================
+
+.. rubric:: § 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)
+
+.. picture:: 0015.g1.svg
+   :alt: Fig. 7 — Fig. 7.
+   :caption: **Fig. 7.** Fig. 7.

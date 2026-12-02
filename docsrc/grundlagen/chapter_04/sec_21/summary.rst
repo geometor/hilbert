@@ -1,8 +1,10 @@
 :layout: book
+:type: summary
 :canonical_id: § 21 (Summary)
 :breadcrumb_title: Summary
 :order: 21
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0052, 0053, 0054, 0055
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-summary-s21:
 
@@ -14,4 +16,4 @@
 Section Overview
 ----------------
 
-* **§ 21 — Converse Equivalence and De Zolt's Postulate (Theorems 30–31)**: Proves conversely that any two polygons with equal segment-valued area measure are *inhaltsgleich* (`Theorem 30`), and deduces :person:`Antonio De Zolt <de-zolt>`'s postulate / `Euclid C.N. 5` (`Theorem 31`): if a rectangle is dissected into triangles and even a single triangle is omitted, the remaining triangles can never refill the rectangle!
+* **§ 21 — Converse Equivalence and De Zolt's Postulate (Theorems 30–31)**: Proves conversely that any two polygons with equal segment-valued area measure are *inhaltsgleich* (`Theorem 30`), and deduces :person:`Antonio De Zolt <de-zolt>`'s postulate / :ref:`Euclid C.N. 5 <euclid:i.cn.5>` (`Theorem 31`): if a rectangle is dissected into triangles and even a single triangle is omitted, the remaining triangles can never refill the rectangle!

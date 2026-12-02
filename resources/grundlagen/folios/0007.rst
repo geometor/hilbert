@@ -1,0 +1,14 @@
+:folio: 0007
+:page: 1
+:unit: title-de
+:title: Grundlagen der Geometrie (Schmutztitel)
+:language: de
+:signature: 1
+
+GRUNDLAGEN DER GEOMETRIE
+========================
+
+VON
+
+**Dr. DAVID HILBERT,**
+O. PROFESSOR AN DER UNIVERSITÄT GÖTTINGEN.

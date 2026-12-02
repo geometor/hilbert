@@ -1,0 +1,17 @@
+Folio 0082 Notes (p. 76)
+========================
+
+- **Printed page**: 76 (running header: ``76  Kap. VI. Der Pascalsche Satz. § 34, 35.``).
+- **Sections**: End of § 34 (*Beweis der beiden Sätze über den Pascalschen Satz. (Nicht-Pascalsche Geometrie.)*) and start of § 35 (*Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes*).
+- **Boundary cues**:
+  - **Start**: ``offenbar für die Streckenrechnung der`` (§ 34 ends with ``Parallelenaxiom zu Grunde gelegt wird.``).
+  - **End**: ``und jeder Geraden ein Verhältnis`` (continues onto folio 0083, no trailing hyphen).
+- **Heading**:
+  - ``§ 35.`` centered above bold two-line title ``Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen / und des Pascalschen Satzes.``.
+- **Figures**: None printed on this folio (textual cross-references to ``§ 24 (Fig. 40)`` and ``§ 15 (Fig. 21)``).
+- **Formulas & typography verified visually**:
+  - ``\Omega(s, t)`` (twice), ``(x, y)``, ``Axiome I, II, III``, ``Axiome I 1—2, II—V``, ``Kap. III § 17``.
+  - Italicized coinages with German quotes: *„Nicht-Pascalsche“ Geometrie* and *„Nicht-Archimedische“ Geometrie*.
+- **1899 Teubner orthography**:
+  - ``commutative``, ``Multiplikation``, ``gemäss``, ``Construktion``, ``construiren``, ``construirt``, ``Hülfe``, ``sämtlichen``, ``Uebereinstimmung``, ``lässt``, ``Teil``, ``zu Grunde`` (two words), ``mittelst``, ``bez.``, ``schliesslich``, ``vermittelst``, ``Axenkreuzes`` (with ``x``).
+  - No footnotes on this folio.

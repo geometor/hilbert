@@ -1,0 +1,35 @@
+:folio: 0045
+:page: 39
+:chapter: III
+:section: § 17
+:title: Die Gleichungen der Geraden und Ebenen (Schluss des III. Kapitels)
+:worker: HV2
+
+Folio 0045 (Printed p. 39) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 17.   39``
+- **Section**: Conclusion of ``§ 17. Die Gleichungen der Geraden und Ebenen`` and end of Chapter III (dyadic rational coordinatization of a line via the Archimedean axiom, algebraicity of :math:`\Omega`, and adjunction of ideal/irrational elements recovering ordinary analytic space geometry).
+- **Theorems (Sätze)**: None formally numbered on this page (cites ``Kap. II § 9``, ``Axiome I—V``).
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Wir wählen auf der Geraden zwei beliebige Punkte ...`` (new paragraph opening page).
+- **Page end**: ``... die gewöhnliche analytische Geometrie des Raumes.`` (clean end of Chapter III before Chapter IV on folio ``0046``, p. 40).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``halbiren``, ``u. s. w.``, ``hintereinander`` (one word here, contrasting with ``hinter einander`` on p. 26), ``erteilen``, ``bez.``, ``so dass``, ``notwendig`` (without ``h``, contrasting with ``nothwendig`` on p. 32), ``existiren``, ``im allgemeinen`` (lowercase ``a``), ``sämtliche``.
+- **Spaced emphasis (*gesperrt*)**: ``„ideale“``, ``„irrationale“``.
+- **Inline mathematical expressions**:
+  - Dyadic fractions: :math:`\frac{1}{2}`, :math:`0\frac{1}{2}`, :math:`\frac{1}{4}`, :math:`\frac{1}{2^n}`, :math:`0\frac{1}{2^n}`, :math:`\frac{m}{2^n}`, :math:`-\frac{m}{2^n}`.
+  - Order inequalities: :math:`\alpha < \beta < \gamma` oder :math:`\alpha > \beta > \gamma` (Greek letters bold italic).
+  - Algebraic field: :math:`\Omega` (bold italic Greek).

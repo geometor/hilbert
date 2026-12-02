@@ -1,0 +1,14 @@
+:folio: 0060
+:page: 54
+:unit: chapter_05/sec_23
+:language: de
+:status: verified
+
+Folio 0060 (p. 54)
+==================
+
+.. rubric:: § 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
+
+.. picture:: 0060.g1.svg
+   :alt: Fig. 37 — Fig. 37.
+   :caption: **Fig. 37.** Fig. 37.

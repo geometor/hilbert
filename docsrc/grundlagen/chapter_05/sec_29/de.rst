@@ -1,21 +1,21 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 29
 :breadcrumb_title: § 29
 :order: 29
-:folio: § 29
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0073, 0074, 0075, 0076
+:page: 67–70
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s29:
-
-.. folio:: § 29
-   :page: 67
 
 § 29: Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
 ====================================================================================
 
 .. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
 
-Es sei nun irgend ein Desarguessches Zahlensystem D vorgelegt; dasselbe ermöglicht uns den Aufbau einer räumliehen Geometrie, in der die Axiome I, II, III sämtlich erfüllt sind.
+Es sei nun irgend ein Desarguessches Zahlensystem :math:`D` vorgelegt; dasselbe ermöglicht uns den Aufbau einer räumlichen Geometrie, in der die Axiome I, II, III sämtlich erfüllt sind.
 
 Um dies einzusehen, denken wir uns das System von irgend drei Zahlen :math:`(x, y, z)` des Desarguesschen Zahlensystems :math:`D` als einen Punkt und das System von irgend vier Zahlen :math:`(u : v : w : r)` in :math:`D`, von denen die ersten drei Zahlen nicht zugleich :math:`0` sind, als eine Ebene; doch sollen die Systeme :math:`(u : v : w : r)` und :math:`(au : av : aw : ar)`, wo :math:`a` irgend eine von :math:`0` verschiedene Zahl in :math:`D` bedeutet, die nämliche Ebene darstellen. Das Bestehen der Gleichung
 
@@ -68,37 +68,37 @@ leiten wir durch linksseitige Multiplikation derselben mit geeigneten Zahlen aus
 
 .. math::
 
-   (4)\quad u'''x_i + v'''y_i + r''' = 0 \qquad (i = 1, 2, 3)
+   u'''x_i + v'''y_i + r''' = 0 \qquad (i = 1, 2, 3) \tag{4}
 
 ab. Hierin ist der Coefficient :math:`v'''` sicher nicht :math:`0`, da sonst die Gleichheit der drei Zahlen :math:`x_1, x_2, x_3` folgen würde. Aus
 
 .. math::
 
-   x_1 \lesseqgtr x_2 \lesseqgtr x_3
+   x_1 \lessgtr x_2 \lessgtr x_3
 
 schliessen wir
 
 .. math::
 
-   u'''x_1 \gtreqless u'''x_2 \gtreqless u'''x_3
+   u'''x_1 \lesseqqgtr u'''x_2 \lesseqqgtr u'''x_3
 
 und mithin wegen (4)
 
 .. math::
 
-   v'''y_1 + r''' \lesseqgtr v'''y_2 + r''' \lesseqgtr v'''y_3 + r'''
+   v'''y_1 + r''' \lesseqqgtr v'''y_2 + r''' \lesseqqgtr v'''y_3 + r'''
 
 und daher
 
 .. math::
 
-   v'''y_1 \lesseqgtr v'''y_2 \lesseqgtr v'''y_3,
+   v'''y_1 \lesseqqgtr v'''y_2 \lesseqqgtr v'''y_3,
 
 und da :math:`v'''` nicht :math:`0` ist, so haben wir
 
 .. math::
 
-   y_1 \lesseqgtr y_2 \lesseqgtr y_3;
+   y_1 \lesseqqgtr y_2 \lesseqqgtr y_3;
 
 in jeder dieser Doppelungleichungen soll stets entweder durchweg das obere oder durchweg das mittlere oder durchweg das untere Zeichen gelten.
 

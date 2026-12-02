@@ -1,0 +1,14 @@
+Folio 0075 Notes (p. 69)
+========================
+
+- **Printed page**: 69 (running header: ``Kap. V. Der Desarguessche Satz. § 29.``).
+- **Section**: § 29 (*Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems*), continued from p. 68 (folio 0074) and continuing onto p. 70 (folio 0076).
+- **Boundary cues**:
+  - **Start**: ``notwendig eine der beiden Doppelungleichungen (2)``
+  - **End**: ``zu beweisen, dass diese Fest-`` (hyphenated continuation into folio 0076 ``setzung``).
+- **Figures**: None on this folio.
+- **1899 Teubner orthography & typography**:
+  - Preserved ``muss``, ``In der That``, ``Multiplikation``, ``Coefficient``, ``schliessen``, ``Ueberlegungen``, ``dass``, ``grösser``, ``bez.`` (abbreviated *beziehungsweise*).
+  - Preserved printed equation number ``(4)`` (left-flushed in Teubner 1899) via ``\tag{4}``.
+  - Preserved the stacked binary inequality ``\lessgtr`` on :math:`x_1 \lessgtr x_2 \lessgtr x_3` vs. the three-tier stacked inequality ``\lesseqqgtr`` (:math:`<`, ``=``, :math:`>`) in the subsequent four displays, matching Hilbert's explicit gloss (*das obere oder ... das mittlere oder ... das untere Zeichen*).
+  - Preserved end-of-page word hyphen ``Fest-`` for cross-folio healing into folio 0076 (``setzung``).

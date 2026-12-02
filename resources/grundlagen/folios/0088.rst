@@ -1,0 +1,10 @@
+:folio: 0088
+:page: 82
+:unit: chapter_07/sec_38
+:language: de
+:status: verified
+
+Folio 0088 (p. 82)
+==================
+
+.. rubric:: § 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten

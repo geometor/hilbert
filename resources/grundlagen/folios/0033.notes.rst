@@ -1,0 +1,51 @@
+:folio: 0033
+:page: 27
+:chapter: III
+:section: § 13
+:title: Complexe Zahlensysteme
+:worker: HV2
+
+Folio 0033 (Printed p. 27) — Visual Audit Notes
+===============================================
+
+Page Structure
+--------------
+
+- **Running header**: ``Kap. III. Die Lehre von den Proportionen. § 13.   27``
+- **Section**: Continuation of ``§ 13. Complexe Zahlensysteme``.
+- **Subheadings** (spaced/*gesperrt*):
+  - Continuation of ``Sätze der Verknüpfung (1—12)``: end of law ``4.``, laws ``5.``–``12.``
+  - ``Sätze der Anordnung (13—16).`` (laws ``13.``–``16.``)
+  - ``Archimedischer Satz (17).`` (law ``17.``)
+- **Footnotes**: None.
+- **Signature mark**: None.
+- **Figures**: None.
+
+Text Split Anchors
+------------------
+
+- **Page start**: ``Zeichen`` / ``ab = c oder c = ab.`` (completes law ``4.`` from folio ``0032``, p. 26).
+- **Page end**: ``Ein Zahlensystem heisse ein Archi-`` (italic hyphenated word split ``Archi-|medisches`` continuing onto folio ``0034``, p. 28).
+
+Orthography, Typography & Formula Verification
+----------------------------------------------
+
+- **1899 Teubner spelling**: ``giebt``, ``heisse``, ``so dass``, ``existirt``, ``bez.``, ``grösser``, ``heisst``, ``addiren``, ``complexes``.
+- **Emphasis**:
+  - Italics: *complexes Zahlensystem*, *Zahlensystem*, *Archi-*
+  - Spaced (*gesperrt*): ``Sätze der Anordnung``, ``Archimedischer Satz``
+- **Displayed equations**:
+  - Law 4: ``ab = c`` oder ``c = ab.``
+  - Law 5: ``a \cdot 1 = a`` und ``1 \cdot a = a``
+  - Law 6: ``ax = b`` bez. ``ya = b``
+  - Laws 7–12 (aligned on ``=``, final period only on 12):
+    ``7. a + (b + c) = (a + b) + c``;
+    ``8. a + b = b + a``;
+    ``9. a(bc) = (ab)c``;
+    ``10. a(b + c) = ab + ac``;
+    ``11. (a + b)c = ac + bc``;
+    ``12. ab = ba.``
+  - Law 13: ``a > b`` und ``b < a.``
+  - Law 15: ``a + c > b + c`` und ``c + a > c + b.``
+  - Law 16: ``ac > bc`` und ``ca > cb.``
+  - Law 17: ``a + a + \cdots + a > b.``

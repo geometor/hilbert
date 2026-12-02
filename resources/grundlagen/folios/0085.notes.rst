@@ -1,0 +1,31 @@
+Folio 0085 Notes (p. 79)
+========================
+
+- **Printed page**: 79 (running header: ``Kap. VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V. § 36.  79``).
+- **Section**: § 36 (*Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers*), continued from p. 78 (folio 0084) and continuing onto p. 80 (folio 0086).
+- **Boundary cues**:
+  - **Start**: ``Wir erkennen unmittelbar, dass diese Aufgabe 5``
+  - **End**: ``bestimmen dann auf zwei beliebigen anderen`` (sentence continues onto folio 0086, no trailing hyphen).
+- **Theorem**:
+  - ``Satz 40.`` (italicized enunciation with upright Roman ``I—V``; followed by ``Beweis.``).
+- **Figures (2 calibrated vector SVGs)**:
+  1. **Fig. 48.** (``0085.g1.png`` / ``0085.g1.svg``, ``bbox: [968, 958, 508, 444]``, right-aligned beside proof of *Aufgabe 2*):
+     - Construction of a parallel ``PQ`` through ``P`` to a given line ``AB`` using only straightedge and segment transporter (``PA = AC``, ``CB = BQ``).
+     - Exact midpoint construction verified at **100.0%** stroke-to-ink overlap (``r = 4 px``).
+     - Interactive ``data-id`` / ``data-ref`` elements:
+       - Points: ``P``, ``Q``, ``A``, ``B``, ``C``
+       - Lines: ``[ P Q ]``, ``[ A B ]``
+       - Segments: ``/ P A /``, ``/ A C /``, ``/ P C /``, ``/ C B /``, ``/ B Q /``, ``/ C Q /``, ``/ P Q /``, ``/ A B /``
+       - Polygons: ``< P Q C >``, ``< A B C >``
+  2. **Fig. 49.** (``0085.g2.png`` / ``0085.g2.svg``, ``bbox: [403, 1760, 839, 592]``, centered at bottom of page, accompanying *Aufgabe 5*):
+     - Construction of a perpendicular to given line ``BC`` using only straightedge and segment transporter: ``AB = AC = AD = AE`` places ``B, C, D, E`` on a semicircle centered at ``A``, so ``BD`` and ``CE`` meet at ``F``, ``BE`` and ``CD`` meet at orthocenter ``H``, and line ``FH`` is perpendicular to ``BC``.
+     - Exact Thales-semicircle & orthocenter construction verified at **100.0%** stroke-to-ink overlap (``r = 4 px``).
+     - Interactive ``data-id`` / ``data-ref`` elements:
+       - Points: ``A``, ``B``, ``C``, ``D``, ``E``, ``F``, ``H``
+       - Lines: ``[ B C ]``, ``[ F H ]``
+       - Segments: ``/ A B /``, ``/ A C /``, ``/ A D /``, ``/ A E /``, ``/ B D /``, ``/ D F /``, ``/ F B /``, ``/ C E /``, ``/ E F /``, ``/ F C /``, ``/ B E /``, ``/ C D /``, ``/ F H /``
+       - Polygons: ``< B C F >``, ``< B D C >``, ``< B E C >``, ``< A B D >``, ``< A C E >``
+- **1899 Teubner orthography & typography**:
+  - Printed *Sperrdruck* on ``Lineals`` and ``Streckenübertrager`` in paragraph 2, and on ``Satz`` in ``Satz 40.``.
+  - ``Aufgaben 1—4``, ``Aufgaben 1—5``, ``sämtlichen``, ``mittelst``, ``ausschliesslicher``, ``irgend einem``, ``andern`` (printed ``andern``, not ``anderen``, in Aufgabe 2, whereas ``anderen`` appears at page bottom).
+  - No footnotes on this folio.

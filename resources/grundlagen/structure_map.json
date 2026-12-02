@@ -1,0 +1,1921 @@
+{
+  "edition": "grundlagen",
+  "title": "Grundlagen der Geometrie (Festschrift, 1899)",
+  "author": "David Hilbert",
+  "publisher": "Verlag von B. G. Teubner, Leipzig",
+  "year": 1899,
+  "witness": "Internet Archive grundlagendergeo00hilb (Wellesley College Library — Helen A. Merrill, Göttingen, May 1902)",
+  "total_scans": 102,
+  "content_folios": 92,
+  "non_content_folios": 10,
+  "folios": {
+    "0001": {
+      "role": "cover",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Front marbled board cover (Wellesley QA 681 H58)",
+      "kind": "blank"
+    },
+    "0002": {
+      "role": "provenance",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Wellesley College Library bookplate (Helen A. Merrill, Göttingen, May 1902)",
+      "kind": "archive_boilerplate"
+    },
+    "0003": {
+      "role": "blank",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Blank front endpaper (recto)",
+      "kind": "blank"
+    },
+    "0004": {
+      "role": "blank",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Blank front endpaper (verso)",
+      "kind": "blank"
+    },
+    "0005": {
+      "role": "title_page",
+      "content": true,
+      "printed_page": "Title",
+      "unit": "title-de",
+      "notes": "1899 Festschrift main title page (B. G. Teubner, Leipzig; Mit 50 in den Text gedruckten Figuren)",
+      "kind": "title_page"
+    },
+    "0006": {
+      "role": "blank",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Title page verso with Wellesley accession notes",
+      "kind": "blank"
+    },
+    "0007": {
+      "role": "half_title",
+      "content": true,
+      "printed_page": "1",
+      "unit": "title-de",
+      "notes": "Half-title page (p. 1)",
+      "kind": "half_title"
+    },
+    "0008": {
+      "role": "boilerplate",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Internet Archive 2012 digitization boilerplate (p. 2 verso)",
+      "kind": "archive_boilerplate"
+    },
+    "0009": {
+      "role": "content",
+      "content": true,
+      "printed_page": "3",
+      "unit": "introduction",
+      "notes": "Einleitung (Introduction)",
+      "kind": "body"
+    },
+    "0010": {
+      "role": "content",
+      "content": true,
+      "printed_page": "4",
+      "unit": "chapter_01/sec_01",
+      "notes": "§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen",
+      "kind": "body"
+    },
+    "0011": {
+      "role": "content",
+      "content": true,
+      "printed_page": "5",
+      "unit": "chapter_01/sec_02",
+      "notes": "§ 2. Die Axiomgruppe I: Axiome der Verknüpfung",
+      "kind": "body"
+    },
+    "0012": {
+      "role": "content",
+      "content": true,
+      "printed_page": "6",
+      "unit": "chapter_01/sec_03",
+      "notes": "§ 3. Die Axiomgruppe II: Axiome der Anordnung",
+      "kind": "body"
+    },
+    "0013": {
+      "role": "content",
+      "content": true,
+      "printed_page": "7",
+      "unit": "chapter_01/sec_04",
+      "notes": "§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung",
+      "kind": "body"
+    },
+    "0014": {
+      "role": "content",
+      "content": true,
+      "printed_page": "8",
+      "unit": "chapter_01/sec_04",
+      "notes": "§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung",
+      "kind": "body"
+    },
+    "0015": {
+      "role": "content",
+      "content": true,
+      "printed_page": "9",
+      "unit": "chapter_01/sec_05",
+      "notes": "§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)",
+      "kind": "body"
+    },
+    "0016": {
+      "role": "content",
+      "content": true,
+      "printed_page": "10",
+      "unit": "chapter_01/sec_06",
+      "notes": "§ 6. Die Axiomgruppe IV: Axiome der Congruenz",
+      "kind": "body"
+    },
+    "0017": {
+      "role": "content",
+      "content": true,
+      "printed_page": "11",
+      "unit": "chapter_01/sec_06",
+      "notes": "§ 6. Die Axiomgruppe IV: Axiome der Congruenz",
+      "kind": "body"
+    },
+    "0018": {
+      "role": "content",
+      "content": true,
+      "printed_page": "12",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0019": {
+      "role": "content",
+      "content": true,
+      "printed_page": "13",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0020": {
+      "role": "content",
+      "content": true,
+      "printed_page": "14",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0021": {
+      "role": "content",
+      "content": true,
+      "printed_page": "15",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0022": {
+      "role": "content",
+      "content": true,
+      "printed_page": "16",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0023": {
+      "role": "content",
+      "content": true,
+      "printed_page": "17",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0024": {
+      "role": "content",
+      "content": true,
+      "printed_page": "18",
+      "unit": "chapter_01/sec_07",
+      "notes": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "kind": "body"
+    },
+    "0025": {
+      "role": "content",
+      "content": true,
+      "printed_page": "19",
+      "unit": "chapter_01/sec_08",
+      "notes": "§ 8. Axiomgruppe V (Fig. 13) & opening of Kapitel II / § 9",
+      "kind": "body"
+    },
+    "0026": {
+      "role": "content",
+      "content": true,
+      "printed_page": "20",
+      "unit": "chapter_02/sec_09",
+      "notes": "§ 9. Die Widerspruchslosigkeit der Axiome",
+      "kind": "body"
+    },
+    "0027": {
+      "role": "content",
+      "content": true,
+      "printed_page": "21",
+      "unit": "chapter_02/sec_10",
+      "notes": "§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)",
+      "kind": "body"
+    },
+    "0028": {
+      "role": "content",
+      "content": true,
+      "printed_page": "22",
+      "unit": "chapter_02/sec_10",
+      "notes": "§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)",
+      "kind": "body"
+    },
+    "0029": {
+      "role": "content",
+      "content": true,
+      "printed_page": "23",
+      "unit": "chapter_02/sec_11",
+      "notes": "§ 11. Die Unabhängigkeit der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0030": {
+      "role": "content",
+      "content": true,
+      "printed_page": "24",
+      "unit": "chapter_02/sec_12",
+      "notes": "§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)",
+      "kind": "body"
+    },
+    "0031": {
+      "role": "content",
+      "content": true,
+      "printed_page": "25",
+      "unit": "chapter_02/sec_12",
+      "notes": "§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)",
+      "kind": "body"
+    },
+    "0032": {
+      "role": "content",
+      "content": true,
+      "printed_page": "26",
+      "unit": "chapter_03/sec_13",
+      "notes": "§ 13. Complexe Zahlensysteme",
+      "kind": "body"
+    },
+    "0033": {
+      "role": "content",
+      "content": true,
+      "printed_page": "27",
+      "unit": "chapter_03/sec_13",
+      "notes": "§ 13. Complexe Zahlensysteme",
+      "kind": "body"
+    },
+    "0034": {
+      "role": "content",
+      "content": true,
+      "printed_page": "28",
+      "unit": "chapter_03/sec_14",
+      "notes": "§ 14. Beweis des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0035": {
+      "role": "content",
+      "content": true,
+      "printed_page": "29",
+      "unit": "chapter_03/sec_14",
+      "notes": "§ 14. Beweis des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0036": {
+      "role": "content",
+      "content": true,
+      "printed_page": "30",
+      "unit": "chapter_03/sec_14",
+      "notes": "§ 14. Beweis des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0037": {
+      "role": "content",
+      "content": true,
+      "printed_page": "31",
+      "unit": "chapter_03/sec_14",
+      "notes": "§ 14. Beweis des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0038": {
+      "role": "content",
+      "content": true,
+      "printed_page": "32",
+      "unit": "chapter_03/sec_15",
+      "notes": "§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0039": {
+      "role": "content",
+      "content": true,
+      "printed_page": "33",
+      "unit": "chapter_03/sec_15",
+      "notes": "§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0040": {
+      "role": "content",
+      "content": true,
+      "printed_page": "34",
+      "unit": "chapter_03/sec_15",
+      "notes": "§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0041": {
+      "role": "content",
+      "content": true,
+      "printed_page": "35",
+      "unit": "chapter_03/sec_16",
+      "notes": "§ 16. Die Proportionen und die Aehnlichkeitssätze",
+      "kind": "body"
+    },
+    "0042": {
+      "role": "content",
+      "content": true,
+      "printed_page": "36",
+      "unit": "chapter_03/sec_16",
+      "notes": "§ 16. Die Proportionen und die Aehnlichkeitssätze",
+      "kind": "body"
+    },
+    "0043": {
+      "role": "content",
+      "content": true,
+      "printed_page": "37",
+      "unit": "chapter_03/sec_17",
+      "notes": "§ 17. Die Gleichungen der Geraden und Ebenen",
+      "kind": "body"
+    },
+    "0044": {
+      "role": "content",
+      "content": true,
+      "printed_page": "38",
+      "unit": "chapter_03/sec_17",
+      "notes": "§ 17. Die Gleichungen der Geraden und Ebenen",
+      "kind": "body"
+    },
+    "0045": {
+      "role": "content",
+      "content": true,
+      "printed_page": "39",
+      "unit": "chapter_03/sec_17",
+      "notes": "§ 17. Die Gleichungen der Geraden und Ebenen",
+      "kind": "body"
+    },
+    "0046": {
+      "role": "content",
+      "content": true,
+      "printed_page": "40",
+      "unit": "chapter_04/sec_18",
+      "notes": "§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen",
+      "kind": "body"
+    },
+    "0047": {
+      "role": "content",
+      "content": true,
+      "printed_page": "41",
+      "unit": "chapter_04/sec_19",
+      "notes": "§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe",
+      "kind": "body"
+    },
+    "0048": {
+      "role": "content",
+      "content": true,
+      "printed_page": "42",
+      "unit": "chapter_04/sec_19",
+      "notes": "§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe",
+      "kind": "body"
+    },
+    "0049": {
+      "role": "content",
+      "content": true,
+      "printed_page": "43",
+      "unit": "chapter_04/sec_20",
+      "notes": "§ 20. Das Flächenmass von Dreiecken und Polygonen",
+      "kind": "body"
+    },
+    "0050": {
+      "role": "content",
+      "content": true,
+      "printed_page": "44",
+      "unit": "chapter_04/sec_20",
+      "notes": "§ 20. Das Flächenmass von Dreiecken und Polygonen",
+      "kind": "body"
+    },
+    "0051": {
+      "role": "content",
+      "content": true,
+      "printed_page": "45",
+      "unit": "chapter_04/sec_20",
+      "notes": "§ 20. Das Flächenmass von Dreiecken und Polygonen",
+      "kind": "body"
+    },
+    "0052": {
+      "role": "content",
+      "content": true,
+      "printed_page": "46",
+      "unit": "chapter_04/sec_21",
+      "notes": "§ 21. Die Inhaltsgleichheit und das Flächenmass",
+      "kind": "body"
+    },
+    "0053": {
+      "role": "content",
+      "content": true,
+      "printed_page": "47",
+      "unit": "chapter_04/sec_21",
+      "notes": "§ 21. Die Inhaltsgleichheit und das Flächenmass",
+      "kind": "body"
+    },
+    "0054": {
+      "role": "content",
+      "content": true,
+      "printed_page": "48",
+      "unit": "chapter_04/sec_21",
+      "notes": "§ 21. Die Inhaltsgleichheit und das Flächenmass",
+      "kind": "body"
+    },
+    "0055": {
+      "role": "content",
+      "content": true,
+      "printed_page": "49",
+      "unit": "chapter_05/sec_22",
+      "notes": "§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0056": {
+      "role": "content",
+      "content": true,
+      "printed_page": "50",
+      "unit": "chapter_05/sec_22",
+      "notes": "§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0057": {
+      "role": "content",
+      "content": true,
+      "printed_page": "51",
+      "unit": "chapter_05/sec_23",
+      "notes": "§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0058": {
+      "role": "content",
+      "content": true,
+      "printed_page": "52",
+      "unit": "chapter_05/sec_23",
+      "notes": "§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0059": {
+      "role": "content",
+      "content": true,
+      "printed_page": "53",
+      "unit": "chapter_05/sec_23",
+      "notes": "§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0060": {
+      "role": "content",
+      "content": true,
+      "printed_page": "54",
+      "unit": "chapter_05/sec_23",
+      "notes": "§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome",
+      "kind": "body"
+    },
+    "0061": {
+      "role": "content",
+      "content": true,
+      "printed_page": "55",
+      "unit": "chapter_05/sec_24",
+      "notes": "§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes",
+      "kind": "body"
+    },
+    "0062": {
+      "role": "content",
+      "content": true,
+      "printed_page": "56",
+      "unit": "chapter_05/sec_24",
+      "notes": "§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes",
+      "kind": "body"
+    },
+    "0063": {
+      "role": "content",
+      "content": true,
+      "printed_page": "57",
+      "unit": "chapter_05/sec_25",
+      "notes": "§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0064": {
+      "role": "content",
+      "content": true,
+      "printed_page": "58",
+      "unit": "chapter_05/sec_25",
+      "notes": "§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0065": {
+      "role": "content",
+      "content": true,
+      "printed_page": "59",
+      "unit": "chapter_05/sec_26",
+      "notes": "§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0066": {
+      "role": "content",
+      "content": true,
+      "printed_page": "60",
+      "unit": "chapter_05/sec_26",
+      "notes": "§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0067": {
+      "role": "content",
+      "content": true,
+      "printed_page": "61",
+      "unit": "chapter_05/sec_26",
+      "notes": "§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0068": {
+      "role": "content",
+      "content": true,
+      "printed_page": "62",
+      "unit": "chapter_05/sec_26",
+      "notes": "§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0069": {
+      "role": "content",
+      "content": true,
+      "printed_page": "63",
+      "unit": "chapter_05/sec_27",
+      "notes": "§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0070": {
+      "role": "content",
+      "content": true,
+      "printed_page": "64",
+      "unit": "chapter_05/sec_27",
+      "notes": "§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0071": {
+      "role": "content",
+      "content": true,
+      "printed_page": "65",
+      "unit": "chapter_05/sec_27",
+      "notes": "§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung",
+      "kind": "body"
+    },
+    "0072": {
+      "role": "content",
+      "content": true,
+      "printed_page": "66",
+      "unit": "chapter_05/sec_28",
+      "notes": "§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem",
+      "kind": "body"
+    },
+    "0073": {
+      "role": "content",
+      "content": true,
+      "printed_page": "67",
+      "unit": "chapter_05/sec_29",
+      "notes": "§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems",
+      "kind": "body"
+    },
+    "0074": {
+      "role": "content",
+      "content": true,
+      "printed_page": "68",
+      "unit": "chapter_05/sec_29",
+      "notes": "§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems",
+      "kind": "body"
+    },
+    "0075": {
+      "role": "content",
+      "content": true,
+      "printed_page": "69",
+      "unit": "chapter_05/sec_29",
+      "notes": "§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems",
+      "kind": "body"
+    },
+    "0076": {
+      "role": "content",
+      "content": true,
+      "printed_page": "70",
+      "unit": "chapter_05/sec_30",
+      "notes": "§ 30. Die Bedeutung des Desarguesschen Satzes",
+      "kind": "body"
+    },
+    "0077": {
+      "role": "content",
+      "content": true,
+      "printed_page": "71",
+      "unit": "chapter_06/sec_31",
+      "notes": "§ 31. Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0078": {
+      "role": "content",
+      "content": true,
+      "printed_page": "72",
+      "unit": "chapter_06/sec_32",
+      "notes": "§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem",
+      "kind": "body"
+    },
+    "0079": {
+      "role": "content",
+      "content": true,
+      "printed_page": "73",
+      "unit": "chapter_06/sec_33",
+      "notes": "§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem",
+      "kind": "body"
+    },
+    "0080": {
+      "role": "content",
+      "content": true,
+      "printed_page": "74",
+      "unit": "chapter_06/sec_33",
+      "notes": "§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem",
+      "kind": "body"
+    },
+    "0081": {
+      "role": "content",
+      "content": true,
+      "printed_page": "75",
+      "unit": "chapter_06/sec_34",
+      "notes": "§ 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)",
+      "kind": "body"
+    },
+    "0082": {
+      "role": "content",
+      "content": true,
+      "printed_page": "76",
+      "unit": "chapter_06/sec_35",
+      "notes": "§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0083": {
+      "role": "content",
+      "content": true,
+      "printed_page": "77",
+      "unit": "chapter_06/sec_35",
+      "notes": "§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes",
+      "kind": "body"
+    },
+    "0084": {
+      "role": "content",
+      "content": true,
+      "printed_page": "78",
+      "unit": "chapter_07/sec_36",
+      "notes": "§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0085": {
+      "role": "content",
+      "content": true,
+      "printed_page": "79",
+      "unit": "chapter_07/sec_36",
+      "notes": "§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0086": {
+      "role": "content",
+      "content": true,
+      "printed_page": "80",
+      "unit": "chapter_07/sec_37",
+      "notes": "§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte",
+      "kind": "body"
+    },
+    "0087": {
+      "role": "content",
+      "content": true,
+      "printed_page": "81",
+      "unit": "chapter_07/sec_37",
+      "notes": "§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte",
+      "kind": "body"
+    },
+    "0088": {
+      "role": "content",
+      "content": true,
+      "printed_page": "82",
+      "unit": "chapter_07/sec_38",
+      "notes": "§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten",
+      "kind": "body"
+    },
+    "0089": {
+      "role": "content",
+      "content": true,
+      "printed_page": "83",
+      "unit": "chapter_07/sec_38",
+      "notes": "§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten",
+      "kind": "body"
+    },
+    "0090": {
+      "role": "content",
+      "content": true,
+      "printed_page": "84",
+      "unit": "chapter_07/sec_38",
+      "notes": "§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten",
+      "kind": "body"
+    },
+    "0091": {
+      "role": "content",
+      "content": true,
+      "printed_page": "85",
+      "unit": "chapter_07/sec_39",
+      "notes": "§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0092": {
+      "role": "content",
+      "content": true,
+      "printed_page": "86",
+      "unit": "chapter_07/sec_39",
+      "notes": "§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0093": {
+      "role": "content",
+      "content": true,
+      "printed_page": "87",
+      "unit": "chapter_07/sec_39",
+      "notes": "§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0094": {
+      "role": "content",
+      "content": true,
+      "printed_page": "88",
+      "unit": "chapter_07/sec_39",
+      "notes": "§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers",
+      "kind": "body"
+    },
+    "0095": {
+      "role": "content",
+      "content": true,
+      "printed_page": "89",
+      "unit": "conclusion",
+      "notes": "Schlusswort (Conclusion & Acknowledgments)",
+      "kind": "body"
+    },
+    "0096": {
+      "role": "content",
+      "content": true,
+      "printed_page": "90",
+      "unit": "conclusion",
+      "notes": "Schlusswort (Conclusion & Acknowledgments)",
+      "kind": "body"
+    },
+    "0097": {
+      "role": "contents",
+      "content": true,
+      "printed_page": "91",
+      "unit": "contents",
+      "notes": "Inhalt (Printed Table of Contents, 1899)",
+      "kind": "body"
+    },
+    "0098": {
+      "role": "contents",
+      "content": true,
+      "printed_page": "92",
+      "unit": "contents",
+      "notes": "Inhalt (Printed Table of Contents, 1899)",
+      "kind": "body"
+    },
+    "0099": {
+      "role": "blank",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Blank rear flyleaf",
+      "kind": "blank"
+    },
+    "0100": {
+      "role": "boilerplate",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Wellesley College Library Date Due slip",
+      "kind": "archive_boilerplate"
+    },
+    "0101": {
+      "role": "boilerplate",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Wellesley College Library barcode and checkout pocket",
+      "kind": "archive_boilerplate"
+    },
+    "0102": {
+      "role": "cover",
+      "content": false,
+      "printed_page": "",
+      "unit": "",
+      "notes": "Back marbled board cover",
+      "kind": "blank"
+    }
+  },
+  "units": {
+    "introduction": {
+      "order": 1,
+      "title_en": "Introduction",
+      "title_de": "Einleitung",
+      "folios": [
+        "0009"
+      ],
+      "pages": "3",
+      "figures": []
+    },
+    "chapter_01/sec_01": {
+      "order": 1,
+      "title_en": "§ 1. The Elements of Geometry and the Five Groups of Axioms",
+      "title_de": "§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen",
+      "folios": [
+        "0010"
+      ],
+      "pages": "4",
+      "figures": []
+    },
+    "chapter_01/sec_02": {
+      "order": 2,
+      "title_en": "§ 2. Axiom Group I: Axioms of Incidence",
+      "title_de": "§ 2. Die Axiomgruppe I: Axiome der Verknüpfung",
+      "folios": [
+        "0011",
+        "0012"
+      ],
+      "pages": "5–6",
+      "figures": []
+    },
+    "chapter_01/sec_03": {
+      "order": 3,
+      "title_en": "§ 3. Axiom Group II: Axioms of Order",
+      "title_de": "§ 3. Die Axiomgruppe II: Axiome der Anordnung",
+      "folios": [
+        "0012",
+        "0013"
+      ],
+      "pages": "6–7",
+      "figures": [
+        {
+          "id": "0012.g1",
+          "svg": "0012.g1.svg",
+          "label": "Fig. 1",
+          "caption": "Fig. 1.",
+          "folio": "0012"
+        },
+        {
+          "id": "0012.g2",
+          "svg": "0012.g2.svg",
+          "label": "Fig. 2",
+          "caption": "Fig. 2.",
+          "folio": "0012"
+        },
+        {
+          "id": "0013.g1",
+          "svg": "0013.g1.svg",
+          "label": "Fig. 3",
+          "caption": "Fig. 3.",
+          "folio": "0013"
+        }
+      ]
+    },
+    "chapter_01/sec_04": {
+      "order": 4,
+      "title_en": "§ 4. Consequences of the Axioms of Incidence and Order",
+      "title_de": "§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung",
+      "folios": [
+        "0013",
+        "0014",
+        "0015"
+      ],
+      "pages": "7–9",
+      "figures": [
+        {
+          "id": "0013.g2",
+          "svg": "0013.g2.svg",
+          "label": "Fig. 4",
+          "caption": "Fig. 4.",
+          "folio": "0013"
+        },
+        {
+          "id": "0014.g1",
+          "svg": "0014.g1.svg",
+          "label": "Fig. 5",
+          "caption": "Fig. 5.",
+          "folio": "0014"
+        },
+        {
+          "id": "0014.g2",
+          "svg": "0014.g2.svg",
+          "label": "Fig. 6",
+          "caption": "Fig. 6.",
+          "folio": "0014"
+        },
+        {
+          "id": "0015.g1",
+          "svg": "0015.g1.svg",
+          "label": "Fig. 7",
+          "caption": "Fig. 7.",
+          "folio": "0015"
+        }
+      ]
+    },
+    "chapter_01/sec_05": {
+      "order": 5,
+      "title_en": "§ 5. Axiom Group III: Axiom of Parallels (Euclid's Axiom)",
+      "title_de": "§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)",
+      "folios": [
+        "0015",
+        "0016"
+      ],
+      "pages": "9–10",
+      "figures": []
+    },
+    "chapter_01/sec_06": {
+      "order": 6,
+      "title_en": "§ 6. Axiom Group IV: Axioms of Congruence",
+      "title_de": "§ 6. Die Axiomgruppe IV: Axiome der Congruenz",
+      "folios": [
+        "0016",
+        "0017",
+        "0018"
+      ],
+      "pages": "10–12",
+      "figures": [
+        {
+          "id": "0017.g1",
+          "svg": "0017.g1.svg",
+          "label": "Fig. 8",
+          "caption": "Fig. 8.",
+          "folio": "0017"
+        }
+      ]
+    },
+    "chapter_01/sec_07": {
+      "order": 7,
+      "title_en": "§ 7. Consequences of the Axioms of Congruence",
+      "title_de": "§ 7. Folgerungen aus den Axiomen der Congruenz",
+      "folios": [
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024"
+      ],
+      "pages": "12–18",
+      "figures": [
+        {
+          "id": "0020.g1",
+          "svg": "0020.g1.svg",
+          "label": "Fig. 9",
+          "caption": "Fig. 9.",
+          "folio": "0020"
+        },
+        {
+          "id": "0020.g2",
+          "svg": "0020.g2.svg",
+          "label": "Fig. 10",
+          "caption": "Fig. 10.",
+          "folio": "0020"
+        },
+        {
+          "id": "0021.g1",
+          "svg": "0021.g1.svg",
+          "label": "Fig. 11",
+          "caption": "Fig. 11.",
+          "folio": "0021"
+        },
+        {
+          "id": "0022.g1",
+          "svg": "0022.g1.svg",
+          "label": "Fig. 12",
+          "caption": "Fig. 12.",
+          "folio": "0022"
+        }
+      ]
+    },
+    "chapter_01/sec_08": {
+      "order": 8,
+      "title_en": "§ 8. Axiom Group V: Axiom of Continuity (Archimedes's Axiom)",
+      "title_de": "§ 8. Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)",
+      "folios": [
+        "0025"
+      ],
+      "pages": "19",
+      "figures": [
+        {
+          "id": "0025.g1",
+          "svg": "0025.g1.svg",
+          "label": "Fig. 13",
+          "caption": "Fig. 13.",
+          "folio": "0025"
+        }
+      ]
+    },
+    "chapter_02/sec_09": {
+      "order": 9,
+      "title_en": "§ 9. Consistency of the Axioms",
+      "title_de": "§ 9. Die Widerspruchslosigkeit der Axiome",
+      "folios": [
+        "0025",
+        "0026",
+        "0027"
+      ],
+      "pages": "19–21",
+      "figures": [
+        {
+          "id": "0027.g1",
+          "svg": "0027.g1.svg",
+          "label": "Fig. 14",
+          "caption": "Fig. 14.",
+          "folio": "0027"
+        }
+      ]
+    },
+    "chapter_02/sec_10": {
+      "order": 10,
+      "title_en": "§ 10. Independence of the Axiom of Parallels (Non-Euclidean Geometry)",
+      "title_de": "§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)",
+      "folios": [
+        "0027",
+        "0028"
+      ],
+      "pages": "21–22",
+      "figures": []
+    },
+    "chapter_02/sec_11": {
+      "order": 11,
+      "title_en": "§ 11. Independence of the Axioms of Congruence",
+      "title_de": "§ 11. Die Unabhängigkeit der Congruenzaxiome",
+      "folios": [
+        "0029",
+        "0030"
+      ],
+      "pages": "23–24",
+      "figures": [
+        {
+          "id": "0030.g1",
+          "svg": "0030.g1.svg",
+          "label": "Fig. 15",
+          "caption": "Fig. 15",
+          "folio": "0030"
+        }
+      ]
+    },
+    "chapter_02/sec_12": {
+      "order": 12,
+      "title_en": "§ 12. Independence of the Axiom of Continuity V (Non-Archimedean Geometry)",
+      "title_de": "§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)",
+      "folios": [
+        "0030",
+        "0031",
+        "0032"
+      ],
+      "pages": "24–26",
+      "figures": []
+    },
+    "chapter_03/sec_13": {
+      "order": 13,
+      "title_en": "§ 13. Complex Number Systems",
+      "title_de": "§ 13. Complexe Zahlensysteme",
+      "folios": [
+        "0032",
+        "0033",
+        "0034"
+      ],
+      "pages": "26–28",
+      "figures": []
+    },
+    "chapter_03/sec_14": {
+      "order": 14,
+      "title_en": "§ 14. Proof of Pascal's Theorem",
+      "title_de": "§ 14. Beweis des Pascalschen Satzes",
+      "folios": [
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038"
+      ],
+      "pages": "28–32",
+      "figures": [
+        {
+          "id": "0034.g1",
+          "svg": "0034.g1.svg",
+          "label": "Fig. 16",
+          "caption": "Fig. 16",
+          "folio": "0034"
+        },
+        {
+          "id": "0035.g1",
+          "svg": "0035.g1.svg",
+          "label": "Fig. 17",
+          "caption": "Fig. 17",
+          "folio": "0035"
+        },
+        {
+          "id": "0035.g2",
+          "svg": "0035.g2.svg",
+          "label": "Fig. 18",
+          "caption": "Fig. 18",
+          "folio": "0035"
+        },
+        {
+          "id": "0036.g1",
+          "svg": "0036.g1.svg",
+          "label": "Fig. 19",
+          "caption": "Fig. 19",
+          "folio": "0036"
+        },
+        {
+          "id": "0037.g1",
+          "svg": "0037.g1.svg",
+          "label": "Fig. 20",
+          "caption": "Fig. 20",
+          "folio": "0037"
+        }
+      ]
+    },
+    "chapter_03/sec_15": {
+      "order": 15,
+      "title_en": "§ 15. Segment Calculus Based on Pascal's Theorem",
+      "title_de": "§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes",
+      "folios": [
+        "0038",
+        "0039",
+        "0040",
+        "0041"
+      ],
+      "pages": "32–35",
+      "figures": [
+        {
+          "id": "0039.g1",
+          "svg": "0039.g1.svg",
+          "label": "Streckenaddition (c = a + b)",
+          "caption": "Streckenaddition (c = a + b)",
+          "folio": "0039"
+        },
+        {
+          "id": "0039.g2",
+          "svg": "0039.g2.svg",
+          "label": "Fig 21.",
+          "caption": "Fig 21.",
+          "folio": "0039"
+        },
+        {
+          "id": "0040.g1",
+          "svg": "0040.g1.svg",
+          "label": "Fig. 22",
+          "caption": "Fig. 22",
+          "folio": "0040"
+        },
+        {
+          "id": "0040.g2",
+          "svg": "0040.g2.svg",
+          "label": "Fig. 23",
+          "caption": "Fig. 23",
+          "folio": "0040"
+        },
+        {
+          "id": "0041.g1",
+          "svg": "0041.g1.svg",
+          "label": "Fig. 24",
+          "caption": "Fig. 24",
+          "folio": "0041"
+        }
+      ]
+    },
+    "chapter_03/sec_16": {
+      "order": 16,
+      "title_en": "§ 16. Proportions and the Theorems of Similarity",
+      "title_de": "§ 16. Die Proportionen und die Aehnlichkeitssätze",
+      "folios": [
+        "0041",
+        "0042",
+        "0043"
+      ],
+      "pages": "35–37",
+      "figures": [
+        {
+          "id": "0042.g1",
+          "svg": "0042.g1.svg",
+          "label": "Fig. 25",
+          "caption": "Fig. 25",
+          "folio": "0042"
+        },
+        {
+          "id": "0042.g2",
+          "svg": "0042.g2.svg",
+          "label": "Fig. 26",
+          "caption": "Fig. 26",
+          "folio": "0042"
+        }
+      ]
+    },
+    "chapter_03/sec_17": {
+      "order": 17,
+      "title_en": "§ 17. Equations of Straight Lines and Planes",
+      "title_de": "§ 17. Die Gleichungen der Geraden und Ebenen",
+      "folios": [
+        "0043",
+        "0044",
+        "0045"
+      ],
+      "pages": "37–39",
+      "figures": [
+        {
+          "id": "0044.g1",
+          "svg": "0044.g1.svg",
+          "label": "Fig. 27",
+          "caption": "Fig. 27",
+          "folio": "0044"
+        }
+      ]
+    },
+    "chapter_04/sec_18": {
+      "order": 18,
+      "title_en": "§ 18. Equidecomposability and Equal Content of Polygons",
+      "title_de": "§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen",
+      "folios": [
+        "0046",
+        "0047"
+      ],
+      "pages": "40–41",
+      "figures": [
+        {
+          "id": "0047.g1",
+          "svg": "0047.g1.svg",
+          "label": "Fig. 28",
+          "caption": "Fig. 28",
+          "folio": "0047"
+        }
+      ]
+    },
+    "chapter_04/sec_19": {
+      "order": 19,
+      "title_en": "§ 19. Parallelograms and Triangles of Equal Base and Altitude",
+      "title_de": "§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe",
+      "folios": [
+        "0047",
+        "0048",
+        "0049"
+      ],
+      "pages": "41–43",
+      "figures": [
+        {
+          "id": "0048.g1",
+          "svg": "0048.g1.svg",
+          "label": "Fig. 29",
+          "caption": "Fig. 29",
+          "folio": "0048"
+        },
+        {
+          "id": "0048.g2",
+          "svg": "0048.g2.svg",
+          "label": "Fig. 30",
+          "caption": "Fig. 30",
+          "folio": "0048"
+        }
+      ]
+    },
+    "chapter_04/sec_20": {
+      "order": 20,
+      "title_en": "§ 20. The Measure of Area of Triangles and Polygons",
+      "title_de": "§ 20. Das Flächenmass von Dreiecken und Polygonen",
+      "folios": [
+        "0049",
+        "0050",
+        "0051",
+        "0052"
+      ],
+      "pages": "43–46",
+      "figures": [
+        {
+          "id": "0049.g1",
+          "svg": "0049.g1.svg",
+          "label": "Fig. 31",
+          "caption": "Fig. 31",
+          "folio": "0049"
+        },
+        {
+          "id": "0050.g1",
+          "svg": "0050.g1.svg",
+          "label": "Fig. 32",
+          "caption": "Fig. 32",
+          "folio": "0050"
+        },
+        {
+          "id": "0050.g2",
+          "svg": "0050.g2.svg",
+          "label": "Fig. 33",
+          "caption": "Fig. 33",
+          "folio": "0050"
+        }
+      ]
+    },
+    "chapter_04/sec_21": {
+      "order": 21,
+      "title_en": "§ 21. Equal Content and the Measure of Area",
+      "title_de": "§ 21. Die Inhaltsgleichheit und das Flächenmass",
+      "folios": [
+        "0052",
+        "0053",
+        "0054",
+        "0055"
+      ],
+      "pages": "46–49",
+      "figures": [
+        {
+          "id": "0052.g1",
+          "svg": "0052.g1.svg",
+          "label": "Fig. 34",
+          "caption": "Fig. 34.",
+          "folio": "0052"
+        },
+        {
+          "id": "0053.g1",
+          "svg": "0053.g1.svg",
+          "label": "Fig. 35",
+          "caption": "Fig. 35.",
+          "folio": "0053"
+        }
+      ]
+    },
+    "chapter_05/sec_22": {
+      "order": 22,
+      "title_en": "§ 22. Desargues's Theorem and Its Proof in the Plane Using the Congruence Axioms",
+      "title_de": "§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome",
+      "folios": [
+        "0055",
+        "0056",
+        "0057"
+      ],
+      "pages": "49–51",
+      "figures": [
+        {
+          "id": "0056.g1",
+          "svg": "0056.g1.svg",
+          "label": "Fig. 35a (unnumbered)",
+          "caption": "Desarguessche Konfiguration (unnummerierte Figur in Satz 32).",
+          "folio": "0056"
+        }
+      ]
+    },
+    "chapter_05/sec_23": {
+      "order": 23,
+      "title_en": "§ 23. Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms",
+      "title_de": "§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome",
+      "folios": [
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061"
+      ],
+      "pages": "51–55",
+      "figures": [
+        {
+          "id": "0059.g1",
+          "svg": "0059.g1.svg",
+          "label": "Fig. 36",
+          "caption": "Fig. 36.",
+          "folio": "0059"
+        },
+        {
+          "id": "0060.g1",
+          "svg": "0060.g1.svg",
+          "label": "Fig. 37",
+          "caption": "Fig. 37.",
+          "folio": "0060"
+        },
+        {
+          "id": "0061.g1",
+          "svg": "0061.g1.svg",
+          "label": "Fig. 38",
+          "caption": "Fig. 38.",
+          "folio": "0061"
+        }
+      ]
+    },
+    "chapter_05/sec_24": {
+      "order": 24,
+      "title_en": "§ 24. Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem",
+      "title_de": "§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes",
+      "folios": [
+        "0061",
+        "0062",
+        "0063"
+      ],
+      "pages": "55–57",
+      "figures": [
+        {
+          "id": "0062.g1",
+          "svg": "0062.g1.svg",
+          "label": "Fig. 39",
+          "caption": "Fig. 39.",
+          "folio": "0062"
+        },
+        {
+          "id": "0063.g1",
+          "svg": "0063.g1.svg",
+          "label": "Fig. 40",
+          "caption": "Fig. 40.",
+          "folio": "0063"
+        }
+      ]
+    },
+    "chapter_05/sec_25": {
+      "order": 25,
+      "title_en": "§ 25. The Commutative and Associative Laws of Addition in the New Segment Calculus",
+      "title_de": "§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung",
+      "folios": [
+        "0063",
+        "0064"
+      ],
+      "pages": "57–58",
+      "figures": [
+        {
+          "id": "0064.g1",
+          "svg": "0064.g1.svg",
+          "label": "Fig. 41",
+          "caption": "Fig. 41. a + b = b + a",
+          "folio": "0064"
+        },
+        {
+          "id": "0064.g2",
+          "svg": "0064.g2.svg",
+          "label": "Fig. 42",
+          "caption": "Fig. 42. a + (b + c) = (a + b) + c",
+          "folio": "0064"
+        }
+      ]
+    },
+    "chapter_05/sec_26": {
+      "order": 26,
+      "title_en": "§ 26. The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus",
+      "title_de": "§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung",
+      "folios": [
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069"
+      ],
+      "pages": "59–63",
+      "figures": [
+        {
+          "id": "0065.g1",
+          "svg": "0065.g1.svg",
+          "label": "Fig. 43",
+          "caption": "Fig. 43. a(bc) = (ab)c",
+          "folio": "0065"
+        },
+        {
+          "id": "0067.g1",
+          "svg": "0067.g1.svg",
+          "label": "Fig. 44",
+          "caption": "Fig. 44. a(b + c) = ab + ac",
+          "folio": "0067"
+        },
+        {
+          "id": "0069.g1",
+          "svg": "0069.g1.svg",
+          "label": "Fig. 45",
+          "caption": "Fig. 45. (a + b)c = ac + bc",
+          "folio": "0069"
+        }
+      ]
+    },
+    "chapter_05/sec_27": {
+      "order": 27,
+      "title_en": "§ 27. The Equation of the Straight Line Based on the New Segment Calculus",
+      "title_de": "§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung",
+      "folios": [
+        "0069",
+        "0070",
+        "0071",
+        "0072"
+      ],
+      "pages": "63–66",
+      "figures": [
+        {
+          "id": "0070.g1",
+          "svg": "0070.g1.svg",
+          "label": "Fig. 46",
+          "caption": "Fig. 46.",
+          "folio": "0070"
+        },
+        {
+          "id": "0071.g1",
+          "svg": "0071.g1.svg",
+          "label": "Fig. 47",
+          "caption": "Fig. 47.",
+          "folio": "0071"
+        }
+      ]
+    },
+    "chapter_05/sec_28": {
+      "order": 28,
+      "title_en": "§ 28. The Totality of Segments Conceived as a Complex Number System",
+      "title_de": "§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem",
+      "folios": [
+        "0072",
+        "0073"
+      ],
+      "pages": "66–67",
+      "figures": []
+    },
+    "chapter_05/sec_29": {
+      "order": 29,
+      "title_en": "§ 29. Construction of a Spatial Geometry by Means of a Desarguesian Number System",
+      "title_de": "§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems",
+      "folios": [
+        "0073",
+        "0074",
+        "0075",
+        "0076"
+      ],
+      "pages": "67–70",
+      "figures": []
+    },
+    "chapter_05/sec_30": {
+      "order": 30,
+      "title_en": "§ 30. The Significance of Desargues's Theorem",
+      "title_de": "§ 30. Die Bedeutung des Desarguesschen Satzes",
+      "folios": [
+        "0076"
+      ],
+      "pages": "70",
+      "figures": []
+    },
+    "chapter_06/sec_31": {
+      "order": 31,
+      "title_en": "§ 31. Two Theorems on the Provability of Pascal's Theorem",
+      "title_de": "§ 31. Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes",
+      "folios": [
+        "0077"
+      ],
+      "pages": "71",
+      "figures": []
+    },
+    "chapter_06/sec_32": {
+      "order": 32,
+      "title_en": "§ 32. The Commutative Law of Multiplication in an Archimedean Number System",
+      "title_de": "§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem",
+      "folios": [
+        "0078"
+      ],
+      "pages": "72",
+      "figures": []
+    },
+    "chapter_06/sec_33": {
+      "order": 33,
+      "title_en": "§ 33. The Commutative Law of Multiplication in a Non-Archimedean Number System",
+      "title_de": "§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem",
+      "folios": [
+        "0079",
+        "0080"
+      ],
+      "pages": "73–74",
+      "figures": []
+    },
+    "chapter_06/sec_34": {
+      "order": 34,
+      "title_en": "§ 34. Proof of the Two Theorems on Pascal's Theorem (Non-Pascalian Geometry)",
+      "title_de": "§ 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)",
+      "folios": [
+        "0081"
+      ],
+      "pages": "75",
+      "figures": []
+    },
+    "chapter_06/sec_35": {
+      "order": 35,
+      "title_en": "§ 35. Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems",
+      "title_de": "§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes",
+      "folios": [
+        "0082",
+        "0083"
+      ],
+      "pages": "76–77",
+      "figures": []
+    },
+    "chapter_07/sec_36": {
+      "order": 36,
+      "title_en": "§ 36. Geometrical Constructions Using Straightedge and Segment-Transporter",
+      "title_de": "§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers",
+      "folios": [
+        "0084",
+        "0085",
+        "0086"
+      ],
+      "pages": "78–80",
+      "figures": [
+        {
+          "id": "0085.g1",
+          "svg": "0085.g1.svg",
+          "label": "Fig. 48",
+          "caption": "Fig. 48.",
+          "folio": "0085"
+        },
+        {
+          "id": "0085.g2",
+          "svg": "0085.g2.svg",
+          "label": "Fig. 49",
+          "caption": "Fig. 49.",
+          "folio": "0085"
+        },
+        {
+          "id": "0086.g1",
+          "svg": "0086.g1.svg",
+          "label": "Fig. 50",
+          "caption": "Fig. 50.",
+          "folio": "0086"
+        }
+      ]
+    },
+    "chapter_07/sec_37": {
+      "order": 37,
+      "title_en": "§ 37. Analytic Representation of the Coordinates of Constructible Points",
+      "title_de": "§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte",
+      "folios": [
+        "0086",
+        "0087",
+        "0088"
+      ],
+      "pages": "80–82",
+      "figures": []
+    },
+    "chapter_07/sec_38": {
+      "order": 38,
+      "title_en": "§ 38. Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares",
+      "title_de": "§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten",
+      "folios": [
+        "0088",
+        "0089",
+        "0090",
+        "0091"
+      ],
+      "pages": "82–85",
+      "figures": []
+    },
+    "chapter_07/sec_39": {
+      "order": 39,
+      "title_en": "§ 39. Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter",
+      "title_de": "§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers",
+      "folios": [
+        "0091",
+        "0092",
+        "0093",
+        "0094"
+      ],
+      "pages": "85–88",
+      "figures": []
+    },
+    "conclusion": {
+      "order": 9,
+      "title_en": "Conclusion",
+      "title_de": "Schlusswort",
+      "folios": [
+        "0095",
+        "0096"
+      ],
+      "pages": "89–90",
+      "figures": []
+    },
+    "contents": {
+      "order": 10,
+      "title_en": "Contents (1899 Printed Table of Contents)",
+      "title_de": "Inhalt (1899)",
+      "folios": [
+        "0097",
+        "0098"
+      ],
+      "pages": "91–92",
+      "figures": []
+    }
+  },
+  "book_docsrc": "grundlagen",
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "order": 1,
+      "nav_title": "Foundations of Geometry",
+      "breadcrumb_title": "Foundations of Geometry",
+      "title": "Foundations of Geometry",
+      "book_title": "Foundations of Geometry",
+      "book_subtitle": "Grundlagen der Geometrie — David Hilbert (1899)",
+      "author": "David Hilbert",
+      "publisher": "Verlag von B. G. Teubner, Leipzig",
+      "location": "Leipzig / Göttingen",
+      "year": 1899,
+      "languages": "English, German",
+      "tracks": "English: index | German (1899): title-de | Summary: summary",
+      "folios": "0005, 0007",
+      "kicker": "Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures",
+      "description": "David Hilbert's 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend's 1902 historical translation.",
+      "excerpt": "David Hilbert's 1899 axiomatic foundation of Euclidean geometry across five axiom groups, consistency and independence models, segment arithmetic, plane area, Desargues, Pascal, and ruler-and-gauge constructions.",
+      "card_image": "grundlagen/chapter_01/sec_03/0013.g1.svg",
+      "media_style": "vector",
+      "featured": 1,
+      "anchors": [
+        "grundlagen-index"
+      ],
+      "rubric": "*Grundlagen der Geometrie* — David Hilbert (B. G. Teubner, Leipzig, 1899)",
+      "title_page_lines": [
+        "**Author:** :person:`David Hilbert <hilbert>` (1862–1943), *o. Professor an der Universität Göttingen*",
+        "**Primary Witness (1899):** *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil, B. G. Teubner, Leipzig, 1899 (*Mit 50 in den Text gedruckten Figuren*; 102 scanned folios, Wellesley copy of Helen A. Merrill, Göttingen, May 1902)",
+        "**Primary English Track:** GEOMETOR semantic translation directly from the 1899 Teubner witness, wired with interactive ``:g:`` diagrams and canonical ``geometor/euclid`` InterSphinx links",
+        "**Companion Historical Translation:** :person:`Edgar Jerome Townsend <townsend>` (Open Court, Chicago, 1902)"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“So fängt denn alle menschliche Erkenntnis mit Anschauungen an, geht von da zu Begriffen und endigt mit Ideen.”",
+          "“Thus all human knowledge begins with intuitions, passes thence to concepts, and ends with ideas.”"
+        ],
+        "attribution": ":person:`Immanuel Kant <kant>`, :cite:`*Kritik der reinen Vernunft* <kant:1781>`, *Elementarlehre*, 2. T., 2. Abt. (*A 702 / B 730*)"
+      },
+      "collection_heading": "Treatise Structure",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_01",
+      "type": "chapter",
+      "canonical_id": "Chapter I",
+      "breadcrumb_title": "Chapter I",
+      "order": 2,
+      "title": "Chapter I: The Five Groups of Axioms",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025",
+      "excerpt": "Establishes the primitive elements (points, lines, planes) and Hilbert's five independent axiom groups—incidence, order, parallels, congruence, and Archimedean continuity—across §§ 1–8 with Figures 1–13.",
+      "card_image": "sec_03/0013.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-1",
+        "grundlagen-chapter-1-en",
+        "grundlagen-chapter-1-de",
+        "grundlagen-chapter-1-notes"
+      ],
+      "rubric": "*Kapitel I: Die fünf Axiomgruppen* — §§ 1–8 (pp. 4–19 · Figs. 1–13)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_02",
+      "type": "chapter",
+      "canonical_id": "Chapter II",
+      "breadcrumb_title": "Chapter II",
+      "order": 3,
+      "title": "Chapter II: Consistency and Mutual Independence of the Axioms",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032",
+      "excerpt": "Proves relative consistency via the countable Pythagorean field Omega and constructs non-Euclidean, non-congruence, and non-Archimedean models across §§ 9–12 with Figures 14–15.",
+      "card_image": "sec_09/0027.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-2",
+        "grundlagen-chapter-2-en",
+        "grundlagen-chapter-2-de",
+        "grundlagen-chapter-2-notes"
+      ],
+      "rubric": "*Kapitel II: Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome* — §§ 9–12 (pp. 19–26 · Figs. 14–15)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_03",
+      "type": "chapter",
+      "canonical_id": "Chapter III",
+      "breadcrumb_title": "Chapter III",
+      "order": 4,
+      "title": "Chapter III: The Theory of Proportion",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "excerpt": "Establishes Euclidean proportion and similarity without the Archimedean axiom by proving Pascal's theorem and building a commutative segment calculus across §§ 13–17 with Figures 16–27.",
+      "card_image": "sec_14/0034.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-3",
+        "grundlagen-chapter-3-en",
+        "grundlagen-chapter-3-de",
+        "grundlagen-chapter-3-notes"
+      ],
+      "rubric": "*Kapitel III: Die Lehre von den Proportionen* — §§ 13–17 (pp. 26–39 · Figs. 16–27)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_04",
+      "type": "chapter",
+      "canonical_id": "Chapter IV",
+      "breadcrumb_title": "Chapter IV",
+      "order": 5,
+      "title": "Chapter IV: The Theory of Plane Areas",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "excerpt": "Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35.",
+      "card_image": "sec_18/0047.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-4",
+        "grundlagen-chapter-4-en",
+        "grundlagen-chapter-4-de",
+        "grundlagen-chapter-4-notes"
+      ],
+      "rubric": "*Kapitel IV: Die Lehre von den Flächeninhalten in der Ebene* — §§ 18–21 (pp. 40–49 · Figs. 28–35)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_05",
+      "type": "chapter",
+      "canonical_id": "Chapter V",
+      "breadcrumb_title": "Chapter V",
+      "order": 6,
+      "title": "Chapter V: Desargues's Theorem",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076",
+      "excerpt": "Proves the unprovability of Desargues's theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across §§ 22–30 with Figures 35a–47.",
+      "card_image": "sec_23/0059.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-5",
+        "grundlagen-chapter-5-en",
+        "grundlagen-chapter-5-de",
+        "grundlagen-chapter-5-notes"
+      ],
+      "rubric": "*Kapitel V: Der Desarguessche Satz* — §§ 22–30 (pp. 49–70 · Figs. 35a–47)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_06",
+      "type": "chapter",
+      "canonical_id": "Chapter VI",
+      "breadcrumb_title": "Chapter VI",
+      "order": 7,
+      "title": "Chapter VI: Pascal's Theorem",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0077, 0078, 0079, 0080, 0081, 0082, 0083",
+      "excerpt": "Establishes that Pascal's theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.",
+      "card_image": "../chapter_03/sec_14/0037.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-6",
+        "grundlagen-chapter-6-en",
+        "grundlagen-chapter-6-de",
+        "grundlagen-chapter-6-notes"
+      ],
+      "rubric": "*Kapitel VI: Der Pascalsche Satz* — §§ 31–35 (pp. 71–77)",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "chapter_07",
+      "type": "chapter",
+      "canonical_id": "Chapter VII",
+      "breadcrumb_title": "Chapter VII",
+      "order": 8,
+      "title": "Chapter VII: Geometrical Constructions Based on Axioms I–V",
+      "tracks": "English: index | Summary: summary",
+      "folios": "0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094",
+      "excerpt": "Characterizes exact constructions feasible by straightedge and segment-transporter alone through totally positive algebraic extensions and sums of four squares across §§ 36–39 with Figures 48–50.",
+      "card_image": "sec_36/0085.g2.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-chapter-7",
+        "grundlagen-chapter-7-en",
+        "grundlagen-chapter-7-de",
+        "grundlagen-chapter-7-notes"
+      ],
+      "rubric": "*Kapitel VII: Die geometrischen Konstruktionen auf Grund der Axiome I–V* — §§ 36–39 (pp. 78–88 · Figs. 48–50)",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
+}

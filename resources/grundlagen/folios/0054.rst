@@ -1,0 +1,10 @@
+:folio: 0054
+:page: 48
+:unit: chapter_04/sec_21
+:language: de
+:status: verified
+
+Folio 0054 (p. 48)
+==================
+
+.. rubric:: § 21. Die Inhaltsgleichheit und das Flächenmass

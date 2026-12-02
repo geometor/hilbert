@@ -1,0 +1,10 @@
+:folio: 0082
+:page: 76
+:unit: chapter_06/sec_35
+:language: de
+:status: verified
+
+Folio 0082 (p. 76)
+==================
+
+.. rubric:: § 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes

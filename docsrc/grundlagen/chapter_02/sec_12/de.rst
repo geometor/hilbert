@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 12
 :breadcrumb_title: § 12
 :order: 12
-:folio: § 12
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0030, 0031, 0032
+:page: 24–26
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s12:
-
-.. folio:: § 12
-   :page: 24
 
 § 12: Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
 ================================================================================
