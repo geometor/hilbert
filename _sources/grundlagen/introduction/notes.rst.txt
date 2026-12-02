@@ -1,8 +1,10 @@
 :layout: book
+:type: notes
 :canonical_id: Introduction (Notes)
 :breadcrumb_title: Notes
 :order: 1
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0009
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-introduction-notes:
 
@@ -51,3 +53,21 @@ Cross-Repository Concordance Links
 * **Introduction** (:ref:`concordance-epigraph-intro`): Hilbert opens with Kant's triad of sense, understanding, and reason, formulating the modern metamathematical program: simplicity, completeness, mutual independence, and consistency of geometric axioms.
   - :external+euclid:doc:`Euclid — Book I, Def. 1–23, Post. 1–5, C.N. 1–5 <heath/volume_I/book_i/definitions/commentary>`: Hilbert recasts Euclid's three-tier foundation (Definitions, Postulates, Common Notions) into implicit axiomatic definitions across five independent groups.
   - :external+hoenen:doc:`Hoenen — Caput I § 5–6; Caput V § 1.1–1.3 <de_noetica_geometriae/caput-5/index>`: Contrasts Hilbert's purely formal hypothetico-deductive axiomatics (logical correctness and non-contradiction) with Aristotle's Posterior Analytics (demonstrative truth from intelligible principles) and Freudenthal's semi-axiomatics.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0009 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0009.png>`__
+     - 3
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0009.notes.rst>`__)

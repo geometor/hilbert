@@ -2,40 +2,62 @@
 :canonical_id: § 3
 :breadcrumb_title: § 3
 :order: 3
-:folio: § 3
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0012, 0013
+:page: 6–7
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Axiom Group II defines the primitive ternary relation of betweenness through four linear order axioms (II 1–4), defines line segments and their interior and exterior points, and introduces Pasch's planar separation axiom (II 5).
+:card_image: 0012.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s3:
 
-.. folio:: § 3
-   :page: 6
+§ 3: Axiom Group II: Axioms of Order
+====================================
 
-§ 3: Group II: Axioms of Order
-==============================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+The axioms of this group\ [#fn_en_s3_1]_ define the concept “:term:`between <zwischen>`” and, on the basis of this concept, make possible the :term:`ordering <anordnung>` of points upon a straight line, in a plane, and in space.
 
-The axioms of this group define the idea expressed by the word “between,” and make possible, upon the basis of this idea, an *order of sequence* of the points upon a straight line, in a plane, and in space. The points of a straight line have a certain relation to one another which the word “between” serves to describe. The axioms of this group are as follows:
+**Explanation.** The points of a straight line stand in certain mutual relations to one another, for the description of which the word “:term:`between <zwischen>`” serves us in particular.
 
-**II, 1.** *If* :math:`A`, :math:`B`, :math:`C` *are points of a straight line and* :math:`B` *lies between* :math:`A` *and* :math:`C`, *then* :math:`B` *lies also between* :math:`C` *and* :math:`A`.
+**II 1.** If :g:`A <0012.g1:A>`, :g:`B <0012.g1:B>`, :g:`C <0012.g1:C>` are points of a straight line :g:`AC <0012.g1:[ A C ]>`, and :g:`B <0012.g1:B>` lies between :g:`A <0012.g1:A>` and :g:`C <0012.g1:C>`, then :g:`B <0012.g1:B>` also lies between :g:`C <0012.g1:C>` and :g:`A <0012.g1:A>`.
 
-**II, 2.** *If* :math:`A` *and* :math:`C` *are two points of a straight line, then there exists at least one point* :math:`B` *lying between* :math:`A` *and* :math:`C` *and at least one point* :math:`D` *so situated that* :math:`C` *lies between* :math:`A` *and* :math:`D`.
+.. picture:: 0012.g1.svg
+   :alt: Fig. 1 — Three collinear points A, B, C on a straight line with B between A and C (Axiom II 1).
+   :caption: **Fig. 1.** Symmetry of linear betweenness (Axiom II 1).
 
-**II, 3.** *Of any three points situated on a straight line, there is always one and only one which lies between the other two.*
+**II 2.** If :g:`A <0012.g2:A>` and :g:`C <0012.g2:C>` are two points of a straight line :g:`AD <0012.g2:[ A D ]>`, then there always exists at least one point :g:`B <0012.g2:B>` that lies between :g:`A <0012.g2:A>` and :g:`C <0012.g2:C>`, and at least one point :g:`D <0012.g2:D>` such that :g:`C <0012.g2:C>` lies between :g:`A <0012.g2:A>` and :g:`D <0012.g2:D>`.
 
-**II, 4.** *Any four points* :math:`A`, :math:`B`, :math:`C`, :math:`D` *of a straight line can always be so arranged that* :math:`B` *shall lie between* :math:`A` *and* :math:`C` *and also between* :math:`A` *and* :math:`D`, *and, furthermore, that* :math:`C` *shall lie between* :math:`A` *and* :math:`D` *and also between* :math:`B` *and* :math:`D`.
+.. picture:: 0012.g2.svg
+   :alt: Fig. 2 — Four collinear points A, B, C, D on a straight line with B between A and C, and C between A and D (Axiom II 2).
+   :caption: **Fig. 2.** Linear density and prolongation (Axiom II 2).
 
-**Definition**. We will call the system of two points :math:`A` and :math:`B`, lying upon a straight line, a *segment* and denote it by :math:`AB` or :math:`BA`. The points lying between :math:`A` and :math:`B` are called the *points of the segment* :math:`AB` or the *points lying within the segment* :math:`AB`. All other points of the straight line are referred to as the *points lying* *outside the segment* :math:`AB`. The points :math:`A` and :math:`B` are called the *extremities* of the segment :math:`AB`.
+**II 3.** Among any three points of a straight line, there is always one and only one that lies between the other two.
 
-**II, 5.** *Let* :math:`A`, :math:`B`, :math:`C` *be three points not lying in the same straight line and let* :math:`a` *be a straight line lying in the plane* :math:`ABC` *and not passing through any of the points* :math:`A`, :math:`B`, :math:`C`. *Then, if the straight line* :math:`a` *passes through a point of the segment* :math:`AB`, *it will also pass through either a point of the segment* :math:`BC` *or a point of the segment* :math:`AC`. Axioms II, 1–4 contain statements concerning the points of a straight line only, and, hence, we will call them the *linear axioms of group II*. Axiom II, 5 relates to the elements of plane geometry and, consequently, shall be called the *plane axiom of group II*.
+**II 4.**\ [#fn_en_s3_2]_ Any four points :math:`A, B, C, D` of a straight line can always be ordered so that :math:`B` lies between :math:`A` and :math:`C` and also between :math:`A` and :math:`D`, and furthermore :math:`C` lies between :math:`A` and :math:`D` and also between :math:`B` and :math:`D`.
 
-.. picture:: /_static/figures/fig_betweenness_pasch.svg
-   :alt: Linear order of collinear points A, B, C, D and Pasch's Axiom (II 5) with secant a piercing side AB at P and side AC at Q.
-   :caption: **Linear Betweenness (II 1–4) and Pasch's Planar Separation Axiom (II 5).** Linear order of collinear points A, B, C, D and Pasch's Axiom (II 5) with secant a piercing side AB at P and side AC at Q.
+**Definition.** The system of two points :math:`A` and :math:`B` lying upon a straight line :math:`a` we call a :term:`segment <strecke>` and denote by :math:`AB` or :math:`BA`. The points between :math:`A` and :math:`B` are called *points of the segment* :math:`AB`, or are also said to lie *within* the segment :math:`AB`; all remaining points of the straight line :math:`a` are said to lie *outside* the segment :math:`AB`. The points :math:`A, B` are called the *endpoints* of the segment :math:`AB`.
+
+**II 5.** Let :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>` be three points not lying in a straight line, and let :g:`a <0013.g1:a>` be a straight line in the plane :g:`ABC <0013.g1:< A B C >>` that meets none of the points :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>`: if the straight line :g:`a <0013.g1:a>` passes through a point within the segment :g:`AB <0013.g1:/ A B />`, then it always passes either through a point of the segment :g:`BC <0013.g1:/ B C />` or through a point of the segment :g:`AC <0013.g1:/ A C />`.\ [#fn_en_s3_3]_
+
+.. picture:: 0013.g1.svg
+   :alt: Fig. 3 — Triangle ABC cut by straight line a passing through segment AB and exiting through segment BC (Pasch's Axiom II 5).
+   :caption: **Fig. 3.** Pasch's planar separation axiom (Axiom II 5).
+
+Axioms II 1–4 contain statements solely concerning points on a straight line and shall therefore be called the *linear axioms of Group II*; Axiom II 5 contains a statement concerning the elements of plane geometry and shall therefore be called the *plane axiom of Group II*.
+
+----
+
+.. rubric:: Footnotes
+
+.. [#fn_en_s3_1] These axioms were first thoroughly investigated by :person:`M. Pasch <pasch>` in his :cite:`*Vorlesungen über neuere Geometrie* <pasch:1882>`, Leipzig 1882. In particular, Axiom II 5 (:term:`Pasch's Axiom <pasch-axiom>`) originates with :person:`M. Pasch <pasch>`.
+.. [#fn_en_s3_2] In 1902 :person:`E. H. Moore <moore>` (:cite:`Moore 1902 <moore:1902>`) proved that Axiom II 4 is deducible from the remaining axioms of Groups I and II; Hilbert retained it here in the 1899 first edition and later converted it into a theorem.
+.. [#fn_en_s3_3] Group II formalizes the betweenness and planar separation properties left implicit in :person:`Euclid <euclid>`'s *Elements*—for example in :ref:`Euclid I.1 <euclid:i.1>`, :ref:`I.10 <euclid:i.10>`, and :ref:`I.16 <euclid:i.16>`.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

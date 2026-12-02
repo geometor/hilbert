@@ -1,8 +1,7 @@
 :layout: book
 :type: summary
-:canonical_id: Chapter VII (Summary)
-:breadcrumb_title: Summary
-:order: 8
+:tracks: English: index | Summary: summary
+:folios: 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094
 
 .. _grundlagen-chapter-7-summary:
 

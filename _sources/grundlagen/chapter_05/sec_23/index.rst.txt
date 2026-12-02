@@ -2,66 +2,76 @@
 :canonical_id: § 23
 :breadcrumb_title: § 23
 :order: 23
-:folio: § 23
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0057, 0058, 0059, 0060, 0061
+:page: 51–55
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Proves the unprovability of Desargues's theorem in the plane without triangle congruence IV 6 (Theorem 33) by constructing Hilbert's 1899 refracted-ellipse non-Desarguesian geometry.
+:card_image: 0059.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s23:
 
-.. folio:: § 23
-   :page: 74
+§ 23. Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms
+=====================================================================================
 
-§ 23: The Impossibility of Demonstrating Desargues's Theorem for the Plane Without the Help of the Axioms of Congruence
-=======================================================================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
-
-We shall now investigate the question whether or no in plane geometry Desargues's theorem may be deduced without the assistance of the axioms of congruence. This leads us to the following result:
+We now investigate the question whether :term:`Desargues's theorem <desarguesscher-satz>` can also be proved in planar geometry without the aid of the :term:`congruence axioms <congruenz>`, and thereby arrive at the following result:
 
 .. _grundlagen-en-thm-33:
 
-**Theorem 33.** A plane geometry exists in which the axioms I 1–2, II–III, IV 1–5, V, that is to say, all linear and all plane axioms with the exception of axiom IV, 6 of congruence, are fulfilled, but in which the theorem of Desargues (theorem 32) is not valid. Desargues's theorem is not, therefore, a consequence solely of the axioms mentioned; for, its demonstration necessitates either the space axioms or all of the axioms of congruence.
+**Theorem 33.** *There exists a planar geometry in which Axioms* I 1–2, II–III, IV 1–5, V—*that is, all linear and planar axioms with the exception of the congruence axiom* IV 6—*are fulfilled, whereas Desargues's theorem* (Theorem 32) *does* **not** *hold. Desargues's theorem therefore cannot be deduced from the axioms named alone: its proof necessarily requires either the spatial axioms or all of the congruence axioms.*
 
-**Proof.** Select in the ordinary plane geometry (the possibility of which has already been demonstrated in § 9, pp. 27–30) any two straight lines perpendicular to each other as the axes of :math:`x` and :math:`y`. Construct about the origin :math:`O` of this system of co-ordinates an ellipse having the major and minor axes equal to 1 and :math:`\frac{1}{2}`, respectively. Finally, let :math:`F` denote the point situated upon the positive :math:`x`-axis at the distance :math:`\frac{3}{2}` from :math:`O`. Consider all of the circles which cut the ellipse in four real points. These points may be either distinct or in any way coincident. Of all the points situated upon these circles, we shall attempt to determine the one which lies upon the :math:`x`-axis farthest from the origin. For this purpose, let us begin with an arbitrary circle cutting the ellipse in four distinct points and intersecting the positive :math:`x`-axis in the point :math:`C`. Suppose this circle then turned about the point :math:`C` in such a manner that two or more of the four points of intersection with the ellipse finally coincide in a single point :math:`A`, while the rest of them remain real. Increase now the resulting tangent circle in such a way that :math:`A` always remains a point of tangency with the ellipse. In this way we obtain a circle which is either tangent to the ellipse in also a second point :math:`B`, or which has with the ellipse a four-point contact in :math:`A`. Moreover, this circle cuts the positive :math:`x`-axis in a point more remote than :math:`C`. The desired farthest point will accordingly be found among those points of intersection of the positive :math:`x`-axis by circles lying exterior to the ellipse and being doubly tangent to it. All such circles must lie, as we can easily see, symmetrically with respect to the :math:`y`-axis. Let :math:`a`, :math:`b` be the co-ordinates of any point on the ellipse. Then an easy calculation shows that the circle, which is symmetrical with respect to :math:`y`-axis and tangent to the ellipse at this point, cuts off from the positive :math:`x`-axis the segment
+**Proof.** In ordinary planar geometry, the possibility of which has already been recognized in Chapter II, § 9, we choose any two mutually perpendicular straight lines as coordinate axes :g:`X <0059.g1:X>`, :g:`Y <0059.g1:Y>` and imagine an :g:`ellipse <0059.g1:E>` constructed about the origin :g:`O <0059.g1:O>` of this coordinate system as center with semi-axes :g:`1 <0059.g1:A10>` and :g:`1/2 <0059.g1:B05>`; finally, we denote by :g:`F <0059.g1:F>` the point lying on the positive :g:`X <0059.g1:X>`-axis at the distance :math:`\frac{3}{2}` from :g:`O <0059.g1:O>`.
 
-.. math::
-
-   x = \mid \sqrt{1 + 3b^2} \mid.
-
-The greatest possible value of this expression occurs for :math:`b = \frac{1}{2}` and, hence, is equal to :math:`\frac{1}{2}\mid\sqrt{7}\mid`. Since the point on the :math:`x`-axis which we have denoted by :math:`F` has for its abscissa the value :math:`\frac{3}{2} > \frac{1}{2} \mid\sqrt{7}\mid`, it follows that *among the circles cutting the ellipse four times there is certainly none which passes through the point* :math:`F`.
-
-We will now construct a new plane geometry in the following manner. As points in this new geometry, let us take the points of the :math:`(xy)`-plane. We will define a straight line of our new geometry in the following manner. Every straight line of the :math:`(xy)`-plane which is either tangent to the fixed ellipse, or does not cut it at all, is taken unchanged as a straight line of the new geometry. However, when any straight line :math:`g` of the :math:`(xy)`-plane cuts the ellipse, say in the points :math:`P` and :math:`Q`, we will then define the corresponding
-
-straight line of the new geometry as follows. Construct a circle passing through the points :math:`P` and :math:`Q` and the fixed point :math:`F`. From what has just been said, this circle will have no other point in common with the ellipse. We will now take the broken line, consisting of the arc :math:`PQ` just mentioned and the two parts of the straight line :math:`g` extending outward indefinitely from the points :math:`P` and :math:`Q`, as the required straight line in our new geometry. Let us suppose all of the broken lines constructed which correspond to straight lines of the :math:`(xy)`-plane. We have then a system of broken lines which, considered as straight lines of our new geometry, evidently satisfy the axioms I, 1–2 and III. By a convention as to the actual arrangement of the points and the straight lines in our new geometry, we have also the axioms II fulfilled.
-
-Moreover, we will call two segments :math:`AB` and :math:`A'B'` congruent in this new geometry, if the broken line extending between :math:`A` and :math:`B` has equal length, in the ordinary sense of the word, with the broken line extending from :math:`A'` to :math:`B'`.
-
-Finally, we need a convention concerning the congruence of angles. So long as neither of the vertices of the angles to be compared lies upon the ellipse, we call the two angles congruent to each other, if they are equal in the ordinary sense. In all other cases we make the following convention. Let :math:`A, B, C` be points which follow one another in this order upon a straight line of our new geometry, and let :math:`A', B', C'` be also points which lie in this order upon another straight line of our new geometry. Let :math:`D` be a point lying outside of the straight line :math:`ABC` and :math:`D'` be a point outside of the straight :math:`A'B'C'`. We will now say that, in our new geometry, the angles between these straight lines fulfill the congruences
+We now consider the totality of all circles that intersect the :g:`ellipse <0059.g1:E>` in four real points—distinct or coincident in any manner—and seek to determine among all points lying on these circles that point on the positive :g:`X <0059.g1:X>`-axis which is farthest removed from the origin. To this end we start from an arbitrary circle that cuts the ellipse in four points and meets the positive :g:`X <0059.g1:X>`-axis at a point :math:`C`. We then imagine this circle rotated about the point :math:`C` in such a way that two or more of the four points of intersection coalesce into a single point :math:`A` while the remaining ones stay real. Let the resulting tangent circle then be enlarged in such a way that the point :math:`A` always remains a point of tangency with the ellipse; by doing so we necessarily arrive at a circle that either touches the ellipse at a further point :math:`B` or has four-point contact with the ellipse at :math:`A`, and that moreover meets the positive :g:`X <0059.g1:X>`-axis at a point farther out than :math:`C`. The farthest point sought will therefore be found among those points cut out on the positive :g:`X <0059.g1:X>`-axis by the doubly tangent circles running outside the ellipse. Now the doubly tangent circles running outside the ellipse all lie symmetrically with respect to the :g:`Y <0059.g1:Y>`-axis, as is readily seen. Let :math:`a, b` be the coordinates of any point of the ellipse: then an easy calculation shows that the circle tangent at this point and symmetric with respect to the :g:`Y <0059.g1:Y>`-axis cuts off on the positive :g:`X <0059.g1:X>`-axis the segment
 
 .. math::
 
-   \angle ABD \equiv \angle A'B'D' \quad \text{and} \quad \angle CBD \equiv \angle C'B'D'
+   x = |\sqrt{1 + 3b^2}|.
 
-whenever the natural angles between the corresponding broken lines of the ordinary geometry fulfill the proportion
+The largest possible value of this expression occurs for :math:`b = \frac{1}{2}` and is thus equal to :math:`\frac{1}{2}|\sqrt{7}|`. Since the point on the :g:`X <0059.g1:X>`-axis denoted above by :g:`F <0059.g1:F>` has abscissa :math:`\frac{3}{2} > \frac{1}{2}|\sqrt{7}|`, it follows *that among the circles meeting the ellipse four times, there is certainly none that passes through the point* :g:`F <0059.g1:F>`.
+
+We now construct a new planar geometry in the following manner. As points of the new geometry we take the points of the :math:`XY`-plane; as straight lines of the new geometry we take unchanged those straight lines of the :math:`XY`-plane that :g:`touch <0059.g1:g_tan>` or :g:`do not meet <0059.g1:g_ext>` the fixed :g:`ellipse <0059.g1:E>`. If, on the other hand, :g:`g <0059.g1:g>` is a straight line of the :math:`XY`-plane that meets the :g:`ellipse <0059.g1:E>` in two points :g:`P <0059.g1:P>` and :g:`Q <0059.g1:Q>`, we construct a :g:`circle <0059.g1:c_PQ>` through :g:`P <0059.g1:P>`, :g:`Q <0059.g1:Q>`, and the fixed point :g:`F <0059.g1:F>`; as follows from what was proved above, this circle has no further point in common with the ellipse. In place of the portion of the straight line :g:`g <0059.g1:g>` lying inside the ellipse between :g:`P <0059.g1:P>` and :g:`Q <0059.g1:Q>`, we now imagine substituted that :g:`arc PQ <0059.g1:/ P Q />` of the newly constructed circle which runs between :g:`P <0059.g1:P>` and :g:`Q <0059.g1:Q>` inside the ellipse. We take the composite line (*Linienzug*) consisting of the two infinite portions of the straight line :g:`g <0059.g1:g>` issuing from :g:`P <0059.g1:P>` and :g:`Q <0059.g1:Q>` together with the circular arc :g:`PQ <0059.g1:/ P Q />` just constructed as a straight line of the new geometry to be formed.
+
+.. picture:: 0059.g1.svg
+   :alt: Fig. 36 — Hilbert's 1899 non-Desarguesian ellipse-refraction plane with ellipse x² + 4y² = 1, point F = (3/2, 0), unrefracted tangent and exterior lines, and secants refracted inside the ellipse along circumcircles through F
+   :caption: **Fig. 36.** Hilbert's 1899 :term:`non-Desarguesian <nicht-desarguessche-geometrie>` ellipse-refraction model: secant :g:`g <0059.g1:g>` meeting :g:`ellipse E <0059.g1:E>` at :g:`P <0059.g1:P>` and :g:`Q <0059.g1:Q>` is replaced internally by the circular arc :g:`PQ <0059.g1:/ P Q />` of the :g:`circle <0059.g1:c_PQ>` through :g:`P <0059.g1:P>`, :g:`Q <0059.g1:Q>`, and :g:`F <0059.g1:F>`.
+
+If we imagine the corresponding composite lines constructed for all straight lines of the :math:`XY`-plane, there arises a system of composite lines which, conceived as straight lines of a geometry, evidently satisfy Axioms I 1–2 and III. Upon stipulating the natural order for the points and straight lines in our new geometry, we immediately recognize that Axioms II also hold.
+
+Furthermore, we call two segments :math:`AB` and :math:`A'B'` congruent in our new geometry if the composite line running between :math:`A` and :math:`B` has the same natural length as the composite line running between :math:`A'` and :math:`B'`.
+
+Finally, we require a stipulation regarding the congruence of angles. Whenever neither vertex of the angles to be compared lies on the :g:`ellipse <0060.g1:E>`, we call two angles congruent to one another if they are equal in the ordinary sense. In the other case we make the following stipulation. Let the points :g:`A <0060.g1:A>`, :g:`B <0060.g1:B>`, :g:`C <0060.g1:C>` lie in this order on one straight line of our new geometry, and the points :g:`A′ <0060.g1:A1>`, :g:`B′ <0060.g1:B1>`, :g:`C′ <0060.g1:C1>` in this order on another; let :g:`D <0060.g1:D>` be a point outside the straight line :g:`ABC <0060.g1:/ A B /; 0060.g1:/ B C />` and :g:`D′ <0060.g1:D1>` a point outside the straight line :g:`A′B′C′ <0060.g1:/ A1 B1 /; 0060.g1:/ B1 C1 />`: then for the angles between these straight lines in our new geometry, the congruences
 
 .. math::
 
-   \angle ABD: \angle CBD = \angle A'B'D' : \angle C'B'D'.
+   \sphericalangle ABD \equiv \sphericalangle A'B'D' \quad \text{and} \quad \sphericalangle CBD \equiv \sphericalangle C'B'D'
 
-These conventions render the axioms IV, 1–5 and V valid.
+shall hold whenever the natural angles between the corresponding composite lines in ordinary geometry satisfy the proportion
 
-In order to see that Desargues's theorem does not hold for our new geometry, let us consider the following three ordinary straight lines of the :math:`(xy)`-plane; viz., the axis of :math:`x`, the axis of :math:`y`, and the straight line joining the two points of the ellipse :math:`(\frac{3}{5},\frac{2}{5})` and :math:`(-\frac{3}{5},-\frac{2}{5})`. Since these three ordinary straight lines pass through the origin, we can easily construct two triangles so that their vertices shall lie respectively upon these three straight lines and their homologous sides shall be parallel and all three sides shall lie exterior to the ellipse. As we may see from figure 40, or show
+.. math::
 
-by an easy calculation, the broken lines arising from the three straight lines in question do not intersect in a common point. Hence, it follows that Desargues's theorem certainly does not hold for this particular plane geometry in which we have constructed the two triangles just considered.
+   \sphericalangle ABD : \sphericalangle CBD = \sphericalangle A'B'D' : \sphericalangle C'B'D'.
 
-This new geometry serves at the same time as an example of a plane geometry in which the axioms I, 1–2, II–III, IV, 1–5, V all hold, but which cannot be considered as a part of a geometry of space.
+Under these stipulations, Axioms IV 1–5 and V are also valid.
 
-.. picture:: /_static/figures/fig_non_desarguesian_plane.svg
-   :alt: Theorem 33: Euclidean lines cutting the ellipse are replaced inside the boundary by circular arcs through F, satisfying planar I 1–2, II, III, IV 1–5, V while violating Desargues.
-   :caption: **Hilbert's 1899 Non-Desarguesian Plane via Ellipse Arc Refraction (§ 23).** Theorem 33: Euclidean lines cutting the ellipse are replaced inside the boundary by circular arcs through F, satisfying planar I 1–2, II, III, IV 1–5, V while violating Desargues.
+.. picture:: 0060.g1.svg
+   :alt: Fig. 37 — Angle congruence stipulation comparing interior vertex B (rays BA, BC, BD) with ellipse-boundary vertex B′ (refracted line A′B′C′ and ray B′D′) via proportional natural angles
+   :caption: **Fig. 37.** Angle congruence at ellipse-boundary vertex :g:`B′ <0060.g1:B1>` compared against interior vertex :g:`B <0060.g1:B>`: :g:`∠ABD <0060.g1:< A B D )>` corresponds to :g:`∠A′B′D′ <0060.g1:< A1 B1 D1 )>` and :g:`∠CBD <0060.g1:< C B D )>` corresponds to :g:`∠C′B′D′ <0060.g1:< C1 B1 D1 )>`.
+
+To see that Desargues's theorem does not hold in our newly constructed geometry, we consider the following three ordinary straight lines in the :math:`XY`-plane: the :g:`X-axis <0061.g1:X>`, the :g:`Y-axis <0061.g1:Y_eucl>`, and the :g:`straight line <0061.g1:gD_eucl>` joining the two :g:`ellipse <0061.g1:E>` points :g:`(3/5, 2/5) <0061.g1:Q>` and :g:`(−3/5, −2/5) <0061.g1:P>`. Since these three ordinary straight lines pass through the origin :g:`O <0061.g1:O>`, we can easily specify two triangles whose vertices lie respectively on those three straight lines, whose corresponding sides run pairwise parallel to one another, and which all lie outside the :g:`ellipse <0061.g1:E>`. Since the :g:`composite lines <0061.g1:X; 0061.g1:Y; 0061.g1:gD>` arising from the three straight lines just named—as Fig. 38 shows and as one readily confirms by calculation—do not meet in a single point, it follows that Desargues's theorem certainly does not hold in the new planar geometry for the two triangles just constructed.
+
+.. picture:: 0061.g1.svg
+   :alt: Fig. 38 — Non-concurrency counterexample to Desargues's theorem: refracted X-axis, refracted Y-axis, and refracted diagonal through (±3/5, ±2/5) fail to meet at a common point inside the ellipse
+   :caption: **Fig. 38.** Failure of Desargues's theorem: the :g:`X-axis <0061.g1:X>`, the refracted :g:`Y-axis <0061.g1:Y>`, and the refracted :g:`diagonal <0061.g1:gD>` through :g:`(3/5, 2/5) <0061.g1:Q>` and :g:`(−3/5, −2/5) <0061.g1:P>` (refraction circles through :g:`F <0061.g1:F>`) fail to concur.
+
+The planar geometry we have constructed serves at the same time as an example of a planar geometry in which Axioms I 1–2, II–III, IV 1–5, V hold, and which nevertheless *cannot* be conceived as part of a spatial geometry.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

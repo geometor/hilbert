@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 12: Independence of the Axiom of Continuity (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_12/" />
-  <meta name="description" content="In order to demonstrate the independence of the axiom of Archimedes, we must produce a geometry in which all of the axioms are fulfilled with the exception of the one in question. 1" />
+  <meta name="description" content="Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 12: Independence of the Axiom of Continuity (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="In order to demonstrate the independence of the axiom of Archimedes, we must produce a geometry in which all of the axioms are fulfilled with the exception of the one in question. 1" />
+  <meta property="og:title" content="§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_12/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 12: Independence of the Axiom of Continuity (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="In order to demonstrate the independence of the axiom of Archimedes, we must produce a geometry in which all of the axioms are fulfilled with the exception of the one in question. 1" />
+  <meta name="twitter:title" content="§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry) — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 12">
+<body class="is-book-page book-theme-classical-serif" data-folio="0030">
   <header>
     <div class="logo">
       <a href="../../../index.html" title="Home">
@@ -86,7 +86,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_02/sec_12/index" data-folio="§ 12" data-canonical-id="§ 12" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_02/sec_12/index" data-folio="0030" data-canonical-id="§ 12" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -106,7 +106,9 @@
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="de.html">German</a>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
                 <span class="book-track-sep">&middot;</span>
@@ -122,29 +124,25 @@
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <span class="folio-anchor" id="folio-§ 12" data-folio="§ 12" data-page="34"></span><section class="level-1" id="independence-of-the-axiom-of-continuity-non-archimedean-geometry">
-        <h1>§ 12: Independence of the Axiom of Continuity (Non-Archimedean Geometry)<a class="headerlink" href="#independence-of-the-axiom-of-continuity-non-archimedean-geometry" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>The Foundations of Geometry</em> (Authorized Translation by E. J. Townsend, 1902)</p>
-        <p>In order to demonstrate the independence of the axiom of Archimedes, we must produce a geometry in which all of the axioms are fulfilled with the exception of the one in question. <a class="footnote-reference brackets" href="#fn2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p>
-        <p>For this purpose, we construct a domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> of all those algebraic functions of <span class="math notranslate nohighlight">\(t\)</span> which may be obtained from <span class="math notranslate nohighlight">\(t\)</span> by means of the four arithmetical operations of addition, subtraction, multiplication, division, and the fifth operation <span class="math notranslate nohighlight">\(\sqrt{1+\omega^2}\)</span>, where <span class="math notranslate nohighlight">\(\omega\)</span> represents any function arising from the application of these five operations. The elements of <span class="math notranslate nohighlight">\(\Omega(t)\)</span>—just as was previously the case for <span class="math notranslate nohighlight">\(\Omega\)</span>—constitute an enumerable set. These five operations may all be performed without introducing imaginaries, and that in only one way. The domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> contains, therefore, only real, single-valued functions of <span class="math notranslate nohighlight">\(t\)</span>.</p>
-        <p>Let <span class="math notranslate nohighlight">\(c\)</span> be any function of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span>. Since this function <span class="math notranslate nohighlight">\(c\)</span> is an algebraic function of <span class="math notranslate nohighlight">\(t\)</span>, it can in no case vanish for more than a finite number of values of <span class="math notranslate nohighlight">\(t\)</span>, and, hence, for sufficiently large positive values of <span class="math notranslate nohighlight">\(t\)</span>, it must remain always positive or always negative.</p>
-        <p>Let us now regard the functions of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> as a kind of complex numbers. In the system of complex numbers thus defined, all of the ordinary rules of operation evidently hold. Moreover, if <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span> are any two distinct numbers of this system, then <span class="math notranslate nohighlight">\(a\)</span> is said to be greater than, or less than, <span class="math notranslate nohighlight">\(b\)</span> (written <span class="math notranslate nohighlight">\(a&gt;b\)</span> or <span class="math notranslate nohighlight">\(a&lt;b\)</span>) according as the difference <span class="math notranslate nohighlight">\(c = a-b\)</span> is always positive or always negative for sufficiently large values of <span class="math notranslate nohighlight">\(t\)</span>. By the adoption of this convention for the numbers of our system, it is possible to arrange them according to their magnitude in a manner analogous to that employed for real numbers. We readily see also that, for this system of complex numbers, the validity of an inequality is not destroyed by adding the same or equal numbers to both members, or by multiplying both members by the same number, providing it is greater than zero.</p>
-        <p>If <span class="math notranslate nohighlight">\(n\)</span> is any arbitrary positive integral rational number, then, for the two numbers <span class="math notranslate nohighlight">\(n\)</span> and <span class="math notranslate nohighlight">\(t\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega (t)\)</span>, the inequality <span class="math notranslate nohighlight">\(n&lt;t\)</span> certainly holds; for, the difference <span class="math notranslate nohighlight">\(n-t\)</span>, considered as a function of <span class="math notranslate nohighlight">\(t\)</span>, is always negative for sufficiently large values of <span class="math notranslate nohighlight">\(t\)</span>. We express this fact in the following manner: The two numbers <span class="math notranslate nohighlight">\(l\)</span> and <span class="math notranslate nohighlight">\(t\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega (t)\)</span>, each of which is greater than zero, possess the property that any multiple whatever of the first always remains smaller than the second.</p>
-        <p>From the complex numbers of the domain <span class="math notranslate nohighlight">\(\Omega (t)\)</span>, we now proceed to construct a geometry in exactly the same manner as in § 9, where we took as the basis of our consideration the algebraic numbers of the domain <span class="math notranslate nohighlight">\(\Omega\)</span>. We will regard a system of three numbers <span class="math notranslate nohighlight">\((x,y,z)\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega (t)\)</span> as defining a point, and the ratio of any four such numbers <span class="math notranslate nohighlight">\((u:v:w:r)\)</span>, where <span class="math notranslate nohighlight">\(u\)</span>, <span class="math notranslate nohighlight">\(v\)</span>, <span class="math notranslate nohighlight">\(w\)</span> are not all zero, as defining a plane. Finally, the existence of the equation</p>
+        <section class="level-1" id="independence-of-the-axiom-of-continuity-v-non-archimedean-geometry">
+        <span id="grundlagen-en-s12"></span><h1>§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)<a class="headerlink" href="#independence-of-the-axiom-of-continuity-v-non-archimedean-geometry" title="Link to this heading">¶</a></h1>
+        <p class="rubric">David Hilbert — <em>Foundations of Geometry</em> (GEOMETOR Semantic Translation from the 1899 Teubner Witness)</p>
+        <p>In order to prove the <a class="term-ref glossary-term" id="occ-term-unabhaengigkeit-1" href="../../glossary.html#term-unabhaengigkeit" data-term="unabhaengigkeit" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">independence</a> of the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-1" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes V</a>, we must construct a geometry in which all the axioms are fulfilled with the exception of the Axiom of <a class="person-ref" id="occ-person-archimedes-1" href="../../people/archimedes.html" data-person="archimedes" title="Archimedes (c. 287 – c. 212 BC): Archimedes of Syracuse (c. 287 – c. 212 BC) — Ancient Greek Mathematician, Physicist &amp; Engineer">Archimedes</a> <a class="footnote-reference brackets" href="#fn-en-s12-1" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>.</p>
+        <p>For this purpose we construct the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> of all those algebraic functions of <span class="math notranslate nohighlight">\(t\)</span> which arise from <span class="math notranslate nohighlight">\(t\)</span> through the four arithmetical operations of addition, subtraction, multiplication, and division, together with the fifth operation <span class="math notranslate nohighlight">\(\sqrt{1 + \omega^2}\)</span>; here <span class="math notranslate nohighlight">\(\omega\)</span> shall signify any function that has already been generated by means of those five operations. The set of elements of <span class="math notranslate nohighlight">\(\Omega(t)\)</span> is—just as for <span class="math notranslate nohighlight">\(\Omega\)</span>—a countable set. The five operations are all uniquely and really executable; the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> therefore contains only single-valued and real functions of <span class="math notranslate nohighlight">\(t\)</span>.</p>
+        <p>Let <span class="math notranslate nohighlight">\(c\)</span> be any function of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span>. Since the function <span class="math notranslate nohighlight">\(c\)</span> is an algebraic function of <span class="math notranslate nohighlight">\(t\)</span>, it can in any case vanish for only a finite number of values of <span class="math notranslate nohighlight">\(t\)</span>, and hence for sufficiently large positive values of <span class="math notranslate nohighlight">\(t\)</span> the function <span class="math notranslate nohighlight">\(c\)</span> will turn out to be either always positive or always negative.</p>
+        <p>We now regard the functions of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> as a kind of complex numbers; evidently all the ordinary rules of calculation are valid in the complex number system thus defined. Furthermore, if <span class="math notranslate nohighlight">\(a, b\)</span> are any two distinct numbers of this complex number system, let the number <span class="math notranslate nohighlight">\(a\)</span> be called greater than or less than <span class="math notranslate nohighlight">\(b\)</span>—in symbols, <span class="math notranslate nohighlight">\(a &gt; b\)</span> or <span class="math notranslate nohighlight">\(a &lt; b\)</span>—according as the difference <span class="math notranslate nohighlight">\(c = a - b\)</span>, viewed as a function of <span class="math notranslate nohighlight">\(t\)</span>, turns out to be always positive or always negative for sufficiently large positive values of <span class="math notranslate nohighlight">\(t\)</span>. Under this stipulation, an arrangement of the numbers of our complex number system according to magnitude is possible of the same ordinary kind as for real numbers; likewise, as one easily recognizes, the theorems hold for our complex numbers according to which inequalities remain valid when one adds the same number to both sides or multiplies both sides by the same number <span class="math notranslate nohighlight">\(&gt; 0\)</span>.</p>
+        <p>If <span class="math notranslate nohighlight">\(n\)</span> denotes an arbitrary positive rational integer, then for the two numbers <span class="math notranslate nohighlight">\(n\)</span> and <span class="math notranslate nohighlight">\(t\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> the inequality <span class="math notranslate nohighlight">\(n &lt; t\)</span> certainly holds, since the difference <span class="math notranslate nohighlight">\(n - t\)</span>, regarded as a function of <span class="math notranslate nohighlight">\(t\)</span>, evidently turns out always negative for sufficiently large positive values of <span class="math notranslate nohighlight">\(t\)</span>. We express this fact as follows: the two numbers <span class="math notranslate nohighlight">\(1\)</span> and <span class="math notranslate nohighlight">\(t\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span>, both of which are <span class="math notranslate nohighlight">\(&gt; 0\)</span>, possess the property that any multiple whatsoever of the former always remains smaller than the latter number.</p>
+        <p>We now build out of the complex numbers of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> a geometry in exactly the same manner as was done in § 9 on the basis of the domain <span class="math notranslate nohighlight">\(\Omega\)</span> of algebraic numbers: we conceive of a system of three numbers <span class="math notranslate nohighlight">\((x, y, z)\)</span> of the domain <span class="math notranslate nohighlight">\(\Omega(t)\)</span> as a point, and the ratios of any four numbers <span class="math notranslate nohighlight">\((u : v : w : r)\)</span> from <span class="math notranslate nohighlight">\(\Omega(t)\)</span>, provided <span class="math notranslate nohighlight">\(u, v, w\)</span> are not all zero, as a plane; furthermore, let the holding of the equation</p>
         <div class="math notranslate nohighlight">
-        \[xu + yv + zw + r = 0\]</div>
-        <p>shall express the condition that the point <span class="math notranslate nohighlight">\((x, y, z)\)</span> lies in the plane <span class="math notranslate nohighlight">\((u:v:w:r)\)</span>. Let the straight line be defined in our geometry as the totality of all the points lying simultaneously in the same two planes. If now we adopt conventions corresponding to those of § 9 concerning the arrangement of elements and the laying off of angles and of segments, we shall obtain a <em>“non-archimedean” geometry</em> where, as the properties of the complex number system already investigated show, all of the axioms, with the exception of that of Archimedes, are fulfilled. In fact, we can lay off successively the segment 1 upon the segment <span class="math notranslate nohighlight">\(t\)</span> an arbitrary number of times without reaching the end point of the segment <span class="math notranslate nohighlight">\(t\)</span>, which is a contradiction to the axiom of Archimedes.</p>
-        <p>THE THEORY OF PROPORTION. <a class="footnote-reference brackets" href="#fn3" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p>
+        \[ux + vy + wz + r = 0\]</div>
+        <p>express that the point <span class="math notranslate nohighlight">\((x, y, z)\)</span> lies in the plane <span class="math notranslate nohighlight">\((u : v : w : r)\)</span>, and let the straight line be the totality of all points lying in two planes. If we then make the corresponding stipulations concerning the arrangement of elements and the laying off of segments and angles as in § 9, there arises a “<a class="term-ref glossary-term" id="occ-term-nicht-archimedische-geometrie-1" href="../../glossary.html#term-nicht-archimedische-geometrie" data-term="nicht-archimedische-geometrie" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">non-Archimedean</a>” geometry in which, as the properties of the complex number system <span class="math notranslate nohighlight">\(\Omega(t)\)</span> discussed above show, all the axioms with the exception of the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-2" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a> are fulfilled.</p>
+        <p>Indeed, we can lay off the segment <span class="math notranslate nohighlight">\(1\)</span> along the segment <span class="math notranslate nohighlight">\(t\)</span> arbitrarily many times in succession without covering the endpoint of the segment <span class="math notranslate nohighlight">\(t\)</span>; this contradicts the demand of the Axiom of <a class="person-ref" id="occ-person-archimedes-2" href="../../people/archimedes.html" data-person="archimedes" title="Archimedes (c. 287 – c. 212 BC): Archimedes of Syracuse (c. 287 – c. 212 BC) — Ancient Greek Mathematician, Physicist &amp; Engineer">Archimedes</a>.</p>
         <hr class="docutils" />
         <p class="rubric">Footnotes</p>
         <aside class="footnote-list brackets">
-        <aside class="footnote brackets" id="fn2" role="doc-footnote">
+        <aside class="footnote brackets" id="fn-en-s12-1" role="doc-footnote">
         <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
-        <p>In his very scholarly book,—<em>Grundzüge der Geometrie</em>, German translation by A. Schepp, Leipzig, 1894,—G. Veronese has also attempted the construction of a geometry independent of the axiom of Archimedes.</p>
-        </aside>
-        <aside class="footnote brackets" id="fn3" role="doc-footnote">
-        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">2</a><span class="fn-bracket">]</span></span>
-        <p>See also Schur, <em>Math. Annalen</em>, Vol. 55, p. 265.—<em>Tr.</em></p>
+        <p><a class="person-ref" id="occ-person-veronese-1" href="../../people/veronese.html" data-person="veronese" title="Veronese (1854 – 1917): Giuseppe Veronese (1854 – 1917) — Italian Geometer &amp; Pioneer of Non-Archimedean Geometry">G. Veronese</a>, in his profound work <a class="citation-ref" id="occ-cite-veronese-1894-1" href="../../../bibliography/veronese-1894.html" data-cite="veronese:1894" title="Giuseppe Veronese — Grundzüge der Geometrie von mehreren Dimensionen und mehreren Arten gradliniger Einheiten in elementarer Form entwickelt (1891): Giuseppe Veronese — Grundzüge der Geometrie von mehreren Dimensionen und mehreren Arten gradliniger Einheiten in elementarer Form…"><em>Grundzüge der Geometrie</em></a>, translated into German by A. Schepp, Leipzig 1894, likewise made the attempt to build up a geometry that is independent of the Axiom of Archimedes.</p>
         </aside>
         </aside>
         <div class="toctree-wrapper compound">
@@ -169,8 +167,10 @@
             <a class="book-nav-btn" href="../../chapter_03/index.html" title="Chapter III: The Theory of Proportion"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://github.com/geometor/hilbert/blob/main/resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1285" target="_blank" rel="noopener" title="View Folio § 12 (p. 34)" data-folio="§ 12">§ 12</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0030.png" target="_blank" rel="noopener" title="View Folio 0030 PNG" data-folio="0030">0030</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0031.png" target="_blank" rel="noopener" title="View Folio 0031 PNG" data-folio="0031">0031</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0032.png" target="_blank" rel="noopener" title="View Folio 0032 PNG" data-folio="0032">0032</a>
           </nav>
         </div>
       </footer>
@@ -222,10 +222,14 @@
         <li><a href="../../../types/book.html">book</a></li>
         <li><a href="../../../types/book_title.html">book_title</a></li>
         <li><a href="../../../types/chapter.html">chapter</a></li>
+        <li><a href="../../../types/contents.html">contents</a></li>
+        <li><a href="../../../types/de.html">de</a></li>
+        <li><a href="../../../types/notes.html">notes</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
         <li><a href="../../../types/summary.html">summary</a></li>
+        <li><a href="../../../types/translation.html">translation</a></li>
       </ul>
     </aside>
   </div>
@@ -247,7 +251,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

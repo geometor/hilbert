@@ -53,7 +53,7 @@ Glossary
 .. _term-epharmozein:
 
 **ἐφαρμόζειν (epharmozein)** (Greek · *To apply / superpose / coincide*)
-   Euclid's method of superposition in Common Notion 4 and Propositions I.4 and I.8 ('the triangle being applied to the triangle...'). Replaced in Hilbert's § 6–7 by static relational congruence axioms (IV 1–6), as detailed by T. L. Heath (Vol. I, pp. 228–230, 249–250).
+   Euclid's method of superposition in :ref:`Common Notion 4 <euclid:i.cn.4>` and Propositions :ref:`I.4 <euclid:i.4>` and :ref:`I.8 <euclid:i.8>` ('the triangle being applied to the triangle...'). Replaced in Hilbert's § 6–7 by static relational congruence axioms (IV 1–6), as detailed by T. L. Heath (Vol. I, pp. 228–230, 249–250).
 
 .. _term-erklaerung:
 
@@ -68,12 +68,12 @@ Glossary
 .. _term-flaechengleich:
 
 **flächengleich (later: zerlegungsgleich)** (German · *Equal in area by decomposition / Equidecomposable (Townsend: 'equal by addition')*)
-   In Hilbert's 1899 First Edition (§ 18), two polygons are flächengleich if they can be dissected into a finite number of pairwise congruent triangles. In later German editions Hilbert renamed this relation zerlegungsgleich (cited by Heath on Euclid I.35, Vol. I p. 328).
+   In Hilbert's 1899 First Edition (§ 18), two polygons are flächengleich if they can be dissected into a finite number of pairwise congruent triangles. In later German editions Hilbert renamed this relation zerlegungsgleich (cited by Heath on :ref:`Euclid I.35 <euclid:i.35>`, Vol. I p. 328).
 
 .. _term-flaechenmass:
 
 **Flächenmass (Inhaltsmass)** (German · *Measure of Area*)
-   Signed segment-product value assigned to oriented triangles and polygons in § 20 (half the product of base and altitude in Hilbert's Streckenrechnung), enabling Hilbert to prove De Zolt's postulate (Euclid C.N. 5, Theorem 30) without Archimedes's Axiom.
+   Signed segment-product value assigned to oriented triangles and polygons in § 20 (half the product of base and altitude in Hilbert's Streckenrechnung), enabling Hilbert to prove De Zolt's postulate (:ref:`Euclid C.N. 5 <euclid:i.cn.5>`, Theorem 30) without Archimedes's Axiom.
 
 .. _term-halbstrahl:
 
@@ -173,7 +173,7 @@ Glossary
 .. _term-zerlegungsgleich:
 
 **zerlegungsgleich** (German · *Equidecomposable (equal by dissection)*)
-   Hilbert's later-edition term (replacing 1899 flächengleich in § 18, cited by Heath on Euclid I.35) for two polygons or polyhedra that can be partitioned into finitely many pairwise congruent simplices.
+   Hilbert's later-edition term (replacing 1899 flächengleich in § 18, cited by Heath on :ref:`Euclid I.35 <euclid:i.35>`) for two polygons or polyhedra that can be partitioned into finitely many pairwise congruent simplices.
 
 .. _term-zwischen:
 

@@ -2,125 +2,113 @@
 :canonical_id: § 32
 :breadcrumb_title: § 32
 :order: 32
-:folio: § 32
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0078
+:page: 72
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Proves Theorem 38, demonstrating that in any Archimedean ordered number system satisfying laws 1 to 11 and 13 to 17 of section 13, the commutative law of multiplication follows necessarily from the remaining laws of arithmetic.
+:card_image: ../../chapter_03/sec_14/0037.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s32:
 
-.. folio:: § 32
-   :page: 105
+§ 32. The Commutative Law of Multiplication in an Archimedean Number System
+===========================================================================
 
-§ 32: The Commutative Law of Multiplication for an Archimedean Number System
-============================================================================
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
-
-The demonstration of theorems 36 and 37 rests essentially upon certain mutual relations concerning the laws of operation and the fundamental propositions of arithmetic, a knowledge of which is of itself of interest. We will state the two following theorems.
+The proofs of Theorems 36 and 37 rest essentially upon certain mutual relations holding among the rules of calculation and fundamental facts of arithmetic, the knowledge of which appears to be of interest on its own account. We establish the following two theorems:
 
 .. _grundlagen-en-thm-38:
 
-**Theorem 38.** For an archimedean number system, the commutative law of multiplication is a necessary consequence of the remaining laws of operation; that is to say, if a number system possesses the properties 1–11, 13–17 given in § 13, it follows necessarily that this system satisfies also formula 12.
+**Theorem 38.** *For an Archimedean number system, the commutative law of multiplication is a necessary consequence of the remaining laws of calculation; that is, if a number system possesses the properties* 1–11, 13–17 *enumerated in § 13, it necessarily follows that it also satisfies formula* 12.
 
-**Proof**. Let us observe first of all that, if :math:`a` is an arbitrary number of the system, and, if
-
-.. math::
-
-   n = 1+1+\cdots+1
-
-is a positive integral rational number, then for :math:`n` and :math:`a` the commutative law of multiplication always holds. In fact, we have
+**Proof.** First we observe that if :math:`a` is any number of the number system and
 
 .. math::
 
-   \begin{aligned}
-   an &= a(1+ 1 + \cdots +1) \\
-   &= a \cdot 1 + a\cdot 1 +\cdots +a\cdot 1\\
-   &= a + a +\cdots +a
-   \end{aligned}
+   n = 1 + 1 + \cdots + 1
+
+is a positive rational integer, then the commutative law of multiplication always holds for :math:`a` and :math:`n`; for we have
+
+.. math::
+
+   an = a(1 + 1 + \cdots + 1) = a \cdot 1 + a \cdot 1 + \cdots + a \cdot 1 = a + a + \cdots + a
 
 and likewise
 
 .. math::
 
-   \begin{aligned}
-   na &= (1+ 1 + \cdots +1)a \\
-   &= 1 \cdot a + 1\cdot a + \cdots + 1\cdot a\\
-   &= a + a +\cdots +a.
-   \end{aligned}
+   na = (1 + 1 + \cdots + 1)a = 1 \cdot a + 1 \cdot a + \cdots + 1 \cdot a = a + a + \cdots + a.
 
-Suppose now, in contradiction to our hypothesis, :math:`a, b` to be numbers of this system, for which the commutative law of multiplication does not hold. It is then at once evident that we may make the assumption that we have
+Now suppose, contrary to our assertion, that :math:`a, b` are two numbers of the number system for which the commutative law of multiplication does not hold. We may then, as is readily seen, make the assumptions
 
 .. math::
 
-   a> 0 \text{, } b > 0 \text{, } ab-ba > 0.
+   a > 0, \quad b > 0, \quad ab - ba > 0.
 
-By virtue of condition 6 of § 13, there exists a number :math:`c(> 0)`, such that
-
-.. math::
-
-   (a+b+1) c = ab-ba.
-
-Finally, if we select a number :math:`d`, satisfying simultaneously the inequalities
+By requirement 6 in § 13 there exists a number :math:`c \; (> 0)` such that
 
 .. math::
 
-   d> 0 \text{, } d < 1 \text{, } d<c,
+   (a + b + 1)c = ab - ba.
 
-and denote by :math:`m` and :math:`n` two such integral rational numbers :math:`\ge 0` that we have respectively
-
-.. math::
-
-   md < a \le (m+1) d
-
-and
+Finally, we choose a number :math:`d` satisfying simultaneously the inequalities
 
 .. math::
 
-   nd < b \le (n+1) d
+   d > 0, \quad d < 1, \quad d < c,
 
-then the existence of the numbers :math:`m` and :math:`n` is an immediate consequence of the theorem of Archimedes (theorem 17, § 13). Recalling now the remark made at the beginning of this proof, we have by the multiplication of the last inequalities
+and denote by :math:`m` and :math:`n` two rational integers :math:`\geqq 0` such that
+
+.. math::
+
+   md < a \leqq (m + 1)d \quad \text{and respectively} \quad nd < b \leqq (n + 1)d.
+
+The existence of such integers :math:`m, n` is an immediate consequence of the :term:`Archimedean theorem <archimedisches-axiom>` (Theorem 17 in § 13). Bearing in mind the remark at the opening of this proof, we obtain from the latter inequalities by multiplication
 
 .. math::
 
    \begin{aligned}
-   ab &\le mnd^2 + (m+n+1)d^2\\
+   ab &\leqq mnd^2 + (m + n + 1)d^2, \\
    ba &> mnd^2,
    \end{aligned}
 
-and, hence, by subtraction
+and hence by subtraction
 
 .. math::
 
-   ab-ba \le (m+n+1)d^2.
+   ab - ba \leqq (m + n + 1)d^2.
 
-We have, however,
-
-.. math::
-
-   md<a \text{, } nd<b, \text{, } d<1
-
-and, consequently,
+Now we have
 
 .. math::
 
-   (m+n+1)d<a+b+1;
+   md < a, \quad nd < b, \quad d < 1,
 
-i.e.,
-
-.. math::
-
-   ab-ba<(a+b+1)d,
-
-or, since :math:`d<c`, we have
+and consequently
 
 .. math::
 
-   ab-ba<(a+b+1)c.
+   (m + n + 1)d < a + b + 1,
 
-This inequality stands in contradiction to the definition of the number :math:`c`, and, hence, the validity of the theorem 38 follows.
+that is,
+
+.. math::
+
+   ab - ba < (a + b + 1)d,
+
+or, since :math:`d < c`,
+
+.. math::
+
+   ab - ba < (a + b + 1)c.
+
+This inequality contradicts the determination of the number :math:`c`, and the proof of Theorem 38 is thereby complete.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 18
 :breadcrumb_title: § 18
 :order: 18
-:folio: § 18
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0046, 0047
+:page: 40–41
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s18:
-
-.. folio:: § 18
-   :page: 40
 
 § 18: Die Flächengleichheit und Inhaltsgleichheit von Polygonen
 ===============================================================
@@ -17,7 +17,7 @@
 
 Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome 1 1 — 2 und II — IV.
 
-Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, die Euklidische Lehre von den Flächeninhalten mittelst der genannten Axiome, d. h. in der Ebene und unabhängig vom Archimedische n Axiom zu begründen.
+Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, :ref:`die Euklidische Lehre von den Flächeninhalten <euclid:book-i>` mittelst der genannten Axiome, d. h. in der Ebene und unabhängig vom Archimedische n Axiom zu begründen.
 
 Da nach den Entwickelungen im Kapitel III die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.
 
@@ -36,6 +36,10 @@ Ferner gelten folgende Sätze :
 **Satz 24.** Sind zwei Polygone :math:`P_1` und :math:`P_2` mit einem dritten Polygon :math:`P_3` flächengleich, so sind sie auch unter einander flächengleich. Sind zwei Polygone mit einem dritten inhaltsgleich, so sind sie unter einander inhaltsgleich.
 
 **Beweis.** Nach Voraussetzung lässt sich sowohl für :math:`P_1` als auch für :math:`P_2` eine Zerlegung in Dreiecke angeben, so dass einer jeden dieser beiden Zerlegungen je eine Zerlegung des Polygons :math:`P_3` in congruente Dreiecke entspricht. Indem wir diese Zerlegungen von :math:`P_3` gleichzeitig in Betracht ziehen, wird im Allgemeinen jedes Dreieck der einen Zerlegung durch Strecken, welche der anderen Zerlegung angehören, in Polygone zerlegt. Wir fügen nun noch so viele Strecken hinzu, dass jedes dieser Polygone selbst wieder in Dreiecke zerfällt und bringen dann die zwei entsprechenden Zerlegungen in Dreiecke in :math:`P_1` und in :math:`P_2` an; dann zerfallen offenbar diese beiden Polygone :math:`P_1` und :math:`P_2` in gleich viele paarweise einander congruente Dreiecke und sind somit nach der Definition einander flächengleich.
+
+.. picture:: 0047.g1.svg
+   :alt: Fig. 28 — Gemeinsame Dreieckszerlegung der Polygone P1, P2 und P3 in 16 paarweise congruente Dreiecke
+   :caption: **Fig. 28.**
 
 Der Beweis der zweiten Aussage des Satzes 24 ergiebt sich nunmehr ohne Schwierigkeit.
 

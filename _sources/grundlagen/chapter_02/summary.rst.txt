@@ -1,8 +1,7 @@
 :layout: book
 :type: summary
-:canonical_id: Chapter II (Summary)
-:breadcrumb_title: Summary
-:order: 3
+:tracks: English: index | Summary: summary
+:folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032
 
 .. _grundlagen-chapter-2-summary:
 
@@ -14,7 +13,7 @@ Chapter II: The Compatibility and Mutual Independence of the Axioms — Summary
 Having erected the five axiom groups in Chapter I, :person:`Hilbert <hilbert>` inaugurates **model-theoretic metamathematics** in Chapter II, establishing both :term:`compatibility <widerspruchslosigkeit>` (*Widerspruchslosigkeit*) and mutual :term:`independence <unabhaengigkeit>` (*Unabhängigkeit*) through four explicit analytic coordinate models:
 
 * **§ 9 — Relative Consistency via the Pythagorean Field** :math:`\Omega`: Constructs the countable algebraic number domain :math:`\Omega \subset \mathbb{R}` generated from :math:`1` by finite applications of :math:`+, -, \times, \div` and the fifth operation :math:`\sqrt{1 + \omega^2}`. Defining points as :math:`(x, y) \in \Omega^2`, lines as homogeneous ratios :math:`(u : v : w)`, order via algebraic inequalities, and displacements via rational/Pythagorean orthogonal rotations, :person:`Hilbert <hilbert>` proves that every contradiction deducible from Axioms `I–V` would already appear in the arithmetic of :math:`\Omega`.
-* **§ 10 — Independence of the Parallel Axiom III**: Proves first that existence of parallels follows from `I, II, IV` alone (via alternate angles, `Euclid I.27`), and then restricts the :math:`\Omega`-space of § 9 to the interior of a fixed sphere equipped with projective Cayley–:person:`Klein <klein>` collineations preserving the sphere, yielding a consistent :person:`Bolyai <bolyai>`–:person:`Lobachevsky <lobachevsky>` hyperbolic geometry in which `I, II, IV, V` hold while `III` fails.
+* **§ 10 — Independence of the Parallel Axiom III**: Proves first that existence of parallels follows from `I, II, IV` alone (via alternate angles, :ref:`Euclid I.27 <euclid:i.27>`), and then restricts the :math:`\Omega`-space of § 9 to the interior of a fixed sphere equipped with projective Cayley–:person:`Klein <klein>` collineations preserving the sphere, yielding a consistent :person:`Bolyai <bolyai>`–:person:`Lobachevsky <lobachevsky>` hyperbolic geometry in which `I, II, IV, V` hold while `III` fails.
 * **§ 11 — Independence of Congruence Axiom IV 6 (SAS)**: Retains ordinary points, lines, planes, and angles, but redefines segment length between :math:`(x_1, y_1, z_1)` and :math:`(x_2, y_2, z_2)` by the anisotropic norm
 
   .. math::

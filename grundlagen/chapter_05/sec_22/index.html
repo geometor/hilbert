@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 22. Desargues’s Theorem and Its Proof in the Plane Using the Congruence Axioms — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/" />
-  <meta name="description" content="Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the…" />
+  <meta name="description" content="Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the…" />
+  <meta property="og:title" content="§ 22. Desargues’s Theorem and Its Proof in the Plane Using the Congruence Axioms — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the…" />
+  <meta name="twitter:title" content="§ 22. Desargues’s Theorem and Its Proof in the Plane Using the Congruence Axioms — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 22">
+<body class="is-book-page book-theme-classical-serif" data-folio="0055">
   <header>
     <div class="logo">
       <a href="../../../index.html" title="Home">
@@ -86,7 +86,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_05/sec_22/index" data-folio="§ 22" data-canonical-id="§ 22" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_05/sec_22/index" data-folio="0055" data-canonical-id="§ 22" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -106,7 +106,9 @@
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="de.html">German</a>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
                 <span class="book-track-sep">&middot;</span>
@@ -117,76 +119,97 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_23/index.html" title="§ 23: The Impossibility of Demonstrating Desargues’s Theorem for the Plane Without the Help of the Axioms of Congruence"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_23/index.html" title="§ 23. Unprovability of Desargues’s Theorem in the Plane Without the Congruence Axioms"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <span class="folio-anchor" id="folio-§ 22" data-folio="§ 22" data-page="71"></span><section class="level-1" id="desargues-s-theorem-and-its-demonstration-for-plane-geometry-by-aid-of-the-axioms-of-congruence">
-        <h1>§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence<a class="headerlink" href="#desargues-s-theorem-and-its-demonstration-for-plane-geometry-by-aid-of-the-axioms-of-congruence" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>The Foundations of Geometry</em> (Authorized Translation by E. J. Townsend, 1902)</p>
-        <p>Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the significance of these axioms of space, let us assume a plane geometry and investigate, in general, the conditions for which this plane geometry may be regarded as a part of a geometry of space in which at least the axioms of groups I–III are all fulfilled.</p>
-        <p>Upon the basis of the axioms of groups I–III, it is well known that the so-called theorem of Desargues may be easily demonstrated. This theorem relates to points of intersection in a plane. Let us assume in particular that the straight line, upon which are situated the points of intersection of the homologous sides of the two triangles, is the straight line which we call the straight line at infinity. We will designate the theorem which arises in this case, together with its converse, as the theorem of Desargues. This theorem is as follows:</p>
-        <p id="grundlagen-en-thm-32"><strong>Theorem 32.</strong> (Desargues’s theorem.) When two triangles are so situated in a plane that their homologous sides are respectively parallel, then the lines joining the homologous vertices pass through one and the same point, or are parallel to one another.</p>
-        <p>Conversely, if two triangles are so situated in a plane that the straight lines joining the homologous vertices intersect in a common point, or are parallel to one another, and, furthermore, if two pairs of homologous sides are parallel to each other, then the third sides of the two triangles are also parallel to each other.</p>
-        <p>As we have already mentioned, theorem 32 is a consequence of the axioms I–III. Because of this fact, the validity of Desargues’s theorem in the plane is, in any case, a necessary condition that the geometry of this plane may be regarded as a part of a geometry of space in which the axioms of groups I–III are all fulfilled.</p>
-        <p>Let us assume, as in §§ 13–21, pp. 37–70, that we have a plane geometry in which the axioms I, 1–2 and II–IV all hold and, also, that we have introduced in this geometry an algebra of segments conforming to § 15.</p>
-        <p>Now, as has already been established in § 17, there may be made to correspond to each point in the plane a pair of segments <span class="math notranslate nohighlight">\((x, y)\)</span> and to each straight line a ratio of three segments <span class="math notranslate nohighlight">\((u:v:w)\)</span>, so that the linear equation</p>
-        <div class="math notranslate nohighlight">
-        \[ux+vy+w=0\]</div>
-        <p>expresses the condition that the point is situated upon the straight line. The system composed of all the segments in our geometry forms, according to § 17, a domain of numbers for which the properties (1–16), enumerated in § 13, are valid. We can, therefore, by means of this domain of numbers, construct a geometry of space in a manner similar to that already employed in § 9 or in § 12, where we made use of the systems of numbers <span class="math notranslate nohighlight">\(\Omega\)</span> and <span class="math notranslate nohighlight">\(\Omega(t)\)</span>, respectively. For this purpose, we assume that a system of three segments <span class="math notranslate nohighlight">\((x, y, z)\)</span> shall represent a point, and that the ratio of four segments <span class="math notranslate nohighlight">\((u:v:w:r)\)</span> shall represent a plane, while a straight line is defined as the intersection of two planes. Hence, the linear equation</p>
-        <div class="math notranslate nohighlight">
-        \[ux+vy+wz+r = 0\]</div>
-        <p>expresses the fact that the point <span class="math notranslate nohighlight">\((x, y, z)\)</span> lies in the plane <span class="math notranslate nohighlight">\((u: v: w: r)\)</span>. Finally, we determine the arrangement of the points upon a straight line, or the points of a plane with respect to a straight line situated in this plane, or the arrangement of the points in space with respect to a plane, by means of inequalities in a manner similar to the method employed for the plane in § 9.</p>
-        <p>Since we obtain again the original plane geometry by putting <span class="math notranslate nohighlight">\(z=0\)</span>, we know that our plane geometry can be regarded as a part of geometry of space. Now, the validity of Desargues’s theorem is, according to the above considerations, a necessary condition for this result.  Hence, in the assumed plane geometry, it follows that Desargues’s theorem must also hold.</p>
-        <p>It will be seen that the result just stated may also be deduced without difficulty from theorem 23 in the theory of proportion.</p>
+        <section class="level-1" id="desargues-s-theorem-and-its-proof-in-the-plane-using-the-congruence-axioms">
+        <span id="grundlagen-en-s22"></span><h1>§ 22. Desargues’s Theorem and Its Proof in the Plane Using the Congruence Axioms<a class="headerlink" href="#desargues-s-theorem-and-its-proof-in-the-plane-using-the-congruence-axioms" title="Link to this heading">¶</a></h1>
+        <p class="rubric">David Hilbert — <em>Foundations of Geometry</em> (GEOMETOR Semantic Translation from the 1899 Teubner Witness)</p>
+        <p>Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us imagine some <em>planar</em> geometry laid before us and investigate in general the conditions under which this planar geometry can be conceived as part of a spatial geometry in which at least the axioms of Groups I–III are all fulfilled.</p>
+        <p>On the basis of the axioms of Groups I–III it is, as is well known, readily possible to prove the so-called <a class="term-ref glossary-term" id="occ-term-desarguesscher-satz-1" href="../../glossary.html#term-desarguesscher-satz" data-term="desarguesscher-satz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Desargues's theorem</a>; it is a planar intersection-point theorem. In particular, we take the straight line upon which the points of intersection of corresponding sides of the two triangles are to lie as the “line at infinity,” as one says, and designate the resulting theorem together with its converse simply as Desargues’s theorem; this theorem reads as follows:</p>
+        <p id="grundlagen-en-thm-32"><strong>Theorem 32 (Desargues’s Theorem).</strong> If <span class="geom-ref" data-ref="0056.g1:&lt; A B C &gt;; 0056.g1:&lt; A1 B1 C1 &gt;" title="&lt; A B C &gt;; &lt; A1 B1 C1 &gt;">two triangles</span> lie in a plane in such a way that each pair of <span class="geom-ref" data-ref="0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 /" title="/ A B /; / A1 B1 /; / B C /; / B1 C1 /; / C A /; / C1 A1 /">corresponding sides</span> are parallel to one another, then the <span class="geom-ref" data-ref="0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]" title="[ O A ]; [ O B ]; [ O C ]">lines joining the corresponding vertices</span> pass through <span class="geom-ref" data-ref="0056.g1:O" title="O">one and the same point</span> or are parallel to one another; and conversely:</p>
+        <p>If <span class="geom-ref" data-ref="0056.g1:&lt; A B C &gt;; 0056.g1:&lt; A1 B1 C1 &gt;" title="&lt; A B C &gt;; &lt; A1 B1 C1 &gt;">two triangles</span> lie in a plane in such a way that the <span class="geom-ref" data-ref="0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]" title="[ O A ]; [ O B ]; [ O C ]">lines joining the corresponding vertices</span> pass through <span class="geom-ref" data-ref="0056.g1:O" title="O">a point</span> or are parallel to one another, and if moreover <span class="geom-ref" data-ref="0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /" title="/ A B /; / A1 B1 /; / B C /; / B1 C1 /">two pairs of corresponding sides</span> in the triangles are parallel to one another, then the <span class="geom-ref" data-ref="0056.g1:/ C A /; 0056.g1:/ C1 A1 /" title="/ C A /; / C1 A1 /">third sides</span> of the two triangles are also parallel to one another.</p>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 220" width="485" height="220" data-graphic-id="fig_desargues_configuration" data-proposition="S.22" data-svg-scope="s-10b49833">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235" width="400" height="235" data-coord-space="pixel" data-graphic-id="0056.g1" data-folio="0056" data-graphic="g1" data-svg-scope="s-7eff4f8d">
           <style>
-            svg[data-svg-scope="s-10b49833"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
-            svg[data-svg-scope="s-10b49833"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-accent-line { stroke: var(--geom-accent); stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-assert-line { stroke: var(--geom-assert); stroke-width: 2.2; stroke-dasharray: 6, 3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-circle { stroke: var(--geom-fg); stroke-width: 1.6; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-arc { stroke: var(--geom-accent); stroke-width: 1.9; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-ang-arc { stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-10b49833"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.05; stroke: none }
-            svg[data-svg-scope="s-10b49833"] .geom-polygon-gnomon { fill: var(--geom-accent); fill-opacity: 0.14; stroke: none }
-            svg[data-svg-scope="s-10b49833"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-10b49833"] .geom-point-accent { fill: var(--geom-accent); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-10b49833"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 14px; font-weight: 700; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-10b49833"] .geom-label-sm { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 11.5px; font-weight: 700; fill: var(--geom-fg); opacity: 0.85; user-select: none }
+            svg[data-svg-scope="s-7eff4f8d"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-7eff4f8d"] [data-ref]:hover, svg[data-svg-scope="s-7eff4f8d"] [data-id]:hover, svg[data-svg-scope="s-7eff4f8d"] .highlight, svg[data-svg-scope="s-7eff4f8d"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-polygon:hover, svg[data-svg-scope="s-7eff4f8d"] polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-7eff4f8d"] circle.geom-point:hover, svg[data-svg-scope="s-7eff4f8d"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-7eff4f8d"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-7eff4f8d"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-7eff4f8d"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-7eff4f8d"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
           </style>
-          <line x1="42.00" y1="112.00" x2="433.21" y2="-54.06" class="geom-line" />
-          <line x1="42.00" y1="112.00" x2="466.42" y2="134.24" class="geom-line" />
-          <line x1="42.00" y1="112.00" x2="430.26" y2="284.86" class="geom-line" />
-          <polygon points="175.47,55.34 236.73,122.21 188.17,177.08" class="geom-polygon" />
-          <polygon points="306.28,-0.18 427.57,132.21 331.41,240.85" class="geom-polygon-gnomon" />
-          <line x1="175.47" y1="55.34" x2="236.73" y2="122.21" class="geom-bold" />
-          <line x1="236.73" y1="122.21" x2="188.17" y2="177.08" class="geom-bold" />
-          <line x1="306.28" y1="-0.18" x2="427.57" y2="132.21" class="geom-bold" />
-          <line x1="427.57" y1="132.21" x2="331.41" y2="240.85" class="geom-bold" />
-          <line x1="175.47" y1="55.34" x2="188.17" y2="177.08" class="geom-assert-line" />
-          <line x1="306.28" y1="-0.18" x2="331.41" y2="240.85" class="geom-assert-line" />
-          <circle cx="42.00" cy="112.00" r="3.30" class="geom-point" />
-          <text x="28.00" y="117.00" text-anchor="middle" class="geom-label">O</text>
-          <circle cx="175.47" cy="55.34" r="3.30" class="geom-point" />
-          <text x="171.47" y="45.34" text-anchor="middle" class="geom-label">A</text>
-          <circle cx="236.73" cy="122.21" r="3.30" class="geom-point" />
-          <text x="242.73" y="113.21" text-anchor="middle" class="geom-label">B</text>
-          <circle cx="188.17" cy="177.08" r="3.30" class="geom-point" />
-          <text x="184.17" y="194.08" text-anchor="middle" class="geom-label">C</text>
-          <circle cx="306.28" cy="-0.18" r="3.30" class="geom-point" />
-          <text x="306.28" y="-10.18" text-anchor="middle" class="geom-label">A'</text>
-          <circle cx="427.57" cy="132.21" r="3.30" class="geom-point" />
-          <text x="437.57" y="124.21" text-anchor="middle" class="geom-label">B'</text>
-          <circle cx="331.41" cy="240.85" r="3.30" class="geom-point" />
-          <text x="333.41" y="258.85" text-anchor="middle" class="geom-label">C'</text>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <polygon id="el-tri-ABC" data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-type="polygon" points="96.75,133.6 148.5,226.0 177.1,173.0" class="geom-polygon" />
+            <polygon id="el-tri-A1B1C1" data-id="&lt; A1 B1 C1 &gt;" data-ref="&lt; A1 B1 C1 &gt;" data-type="polygon" points="175.65,49.55 274.5,226.0 329.1,124.8" class="geom-polygon" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <polygon id="hl-tri-ABC" data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="96.75,133.6 148.5,226.0 177.1,173.0" class="geom-polygon geom-overlay" />
+            <polygon id="hl-tri-A1B1C1" data-id="&lt; A1 B1 C1 &gt;" data-ref="&lt; A1 B1 C1 &gt;" points="175.65,49.55 274.5,226.0 329.1,124.8" class="geom-polygon geom-overlay" />
+            <path id="hl-seg-AB" data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 96.75 133.6 L 122.62 179.8 L 148.5 226.0" />
+            <path id="hl-seg-BC" data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 148.5 226.0 L 162.8 199.5 L 177.1 173.0" />
+            <path id="hl-seg-CA" data-id="/ C A /" data-ref="/ C A /" class="geom-line geom-overlay" d="M 177.1 173.0 L 136.92 153.3 L 96.75 133.6" />
+            <path id="hl-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" class="geom-line geom-overlay" d="M 175.65 49.55 L 225.08 137.78 L 274.5 226.0" />
+            <path id="hl-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" class="geom-line geom-overlay" d="M 274.5 226.0 L 301.8 175.4 L 329.1 124.8" />
+            <path id="hl-seg-C1A1" data-id="/ C1 A1 /" data-ref="/ C1 A1 /" class="geom-line geom-overlay" d="M 329.1 124.8 L 252.38 87.18 L 175.65 49.55" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path id="el-ray-OA" data-id="[ O A ]" data-ref="[ O A ]" data-type="line" class="geom-line" d="M 10.0 226.0 L 113.25 116.0 L 216.5 6.0" />
+            <path id="el-ray-OC" data-id="[ O C ]" data-ref="[ O C ]" data-type="line" class="geom-line" d="M 10.0 226.0 L 200.0 165.75 L 390.0 105.5" />
+            <path id="el-ray-OB" data-id="[ O B ]" data-ref="[ O B ]" data-type="line" class="geom-line" d="M 10.0 226.0 L 186.75 226.0 L 363.5 226.0" />
+            <path id="el-seg-AB" data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-line" d="M 96.75 133.6 L 122.62 179.8 L 148.5 226.0" />
+            <path id="el-seg-BC" data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-line" d="M 148.5 226.0 L 162.8 199.5 L 177.1 173.0" />
+            <path id="el-seg-CA" data-id="/ C A /" data-ref="/ C A /" data-type="segment" class="geom-line" d="M 177.1 173.0 L 136.92 153.3 L 96.75 133.6" />
+            <path id="el-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="segment" class="geom-line" d="M 175.65 49.55 L 225.08 137.78 L 274.5 226.0" />
+            <path id="el-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="segment" class="geom-line" d="M 274.5 226.0 L 301.8 175.4 L 329.1 124.8" />
+            <path id="el-seg-C1A1" data-id="/ C1 A1 /" data-ref="/ C1 A1 /" data-type="segment" class="geom-line" d="M 329.1 124.8 L 252.38 87.18 L 175.65 49.55" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle id="el-pt-O" data-id="O" data-ref="O" data-type="point" cx="10.0" cy="226.0" r="2.2" class="geom-point" />
+            <circle id="el-pt-A" data-id="A" data-ref="A" data-type="point" cx="96.75" cy="133.6" r="2.2" class="geom-point" />
+            <circle id="el-pt-B" data-id="B" data-ref="B" data-type="point" cx="148.5" cy="226.0" r="2.2" class="geom-point" />
+            <circle id="el-pt-C" data-id="C" data-ref="C" data-type="point" cx="177.1" cy="173.0" r="2.2" class="geom-point" />
+            <circle id="el-pt-A1" data-id="A1" data-ref="A1" data-type="point" cx="175.65" cy="49.55" r="2.2" class="geom-point" />
+            <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="274.5" cy="226.0" r="2.2" class="geom-point" />
+            <circle id="el-pt-C1" data-id="C1" data-ref="C1" data-type="point" cx="329.1" cy="124.8" r="2.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels" />
         </svg>
-        <figcaption><strong>Affine Desargues Configuration of Perspective Triangles (Theorem 32).</strong> Theorem 32: triangles ABC and A’B’C’ perspective from O with AB ∥ A’B’ and BC ∥ B’C’ satisfy AC ∥ A’C’.</figcaption>
+        <figcaption><strong>Unnumbered figure (Theorem 32).</strong> Affine Desargues configuration: <span class="geom-ref" data-ref="0056.g1:&lt; A B C &gt;; 0056.g1:&lt; A1 B1 C1 &gt;" title="&lt; A B C &gt;; &lt; A1 B1 C1 &gt;">two perspective triangles</span> with <span class="geom-ref" data-ref="0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]" title="[ O A ]; [ O B ]; [ O C ]">concurrent vertex rays</span> from <span class="geom-ref" data-ref="0056.g1:O" title="O">the center of perspectivity</span> and pairwise parallel sides.</figcaption>
         </figure>
+        <p>As already mentioned, Theorem 32 is a consequence of Axioms I–III; in accordance with this fact, the validity of Desargues’s theorem in the plane is at all events a <em>necessary</em> condition for the geometry of this plane to be conceivable as part of a spatial geometry in which the axioms of Groups I–III are all fulfilled.</p>
+        <p>We now assume, as in Chapters III and IV, a <em>planar</em> geometry in which Axioms I 1–2 and II–IV hold, and suppose a <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segment calculus</a> introduced into it in accordance with § 15: then, as was shown in § 17, to every point of the plane can be assigned a pair of segments <span class="math notranslate nohighlight">\((x, y)\)</span> and to every straight line a ratio of three segments <span class="math notranslate nohighlight">\((u : v : w)\)</span> in such a way that the linear equation</p>
+        <div class="math notranslate nohighlight">
+        \[ux + vy + w = 0\]</div>
+        <p>represents the condition for the united position (incidence) of point and straight line. By § 17, the system of all segments in our geometry forms a number domain for which properties 1–16 enumerated in § 13 hold, and we can therefore construct a spatial geometry by means of this number domain in a manner similar to what was done in § 9 or § 12 with the number system <span class="math notranslate nohighlight">\(\mathbf{\Omega}\)</span> or <span class="math notranslate nohighlight">\(\mathbf{\Omega}(t)\)</span>, respectively: for this purpose we stipulate that a system of three segments <span class="math notranslate nohighlight">\((x, y, z)\)</span> shall represent a point and the ratios of four segments <span class="math notranslate nohighlight">\((u : v : w : r)\)</span> shall represent a plane, while straight lines are defined as intersections of two planes; here the linear equation</p>
+        <div class="math notranslate nohighlight">
+        \[ux + vy + wz + r = 0\]</div>
+        <p>expresses that the point <span class="math notranslate nohighlight">\((x, y, z)\)</span> lies in the plane <span class="math notranslate nohighlight">\((u : v : w : r)\)</span>. Finally, as regards the order of the points on a straight line, or of the points of a plane with respect to a straight line in it, or finally the order of the points with respect to a plane in space, this is determined by inequalities between segments in an analogous manner to what was done for the plane in § 9.</p>
+        <p>Since by substituting the value <span class="math notranslate nohighlight">\(z = 0\)</span> we recover the original planar geometry, we recognize that our planar geometry can be regarded as part of a spatial geometry. Now by the foregoing discussion the validity of Desargues’s theorem is a necessary condition for this, and hence it follows that Desargues’s theorem must also hold in the assumed planar geometry.</p>
+        <p>We remark that the fact just established can also be derived directly without difficulty from Theorem 23 in the theory of proportion.</p>
         <div class="toctree-wrapper compound">
         </div>
         </section>
@@ -206,11 +229,13 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_23/index.html" title="§ 23: The Impossibility of Demonstrating Desargues’s Theorem for the Plane Without the Help of the Axioms of Congruence"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_23/index.html" title="§ 23. Unprovability of Desargues’s Theorem in the Plane Without the Congruence Axioms"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://github.com/geometor/hilbert/blob/main/resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2685" target="_blank" rel="noopener" title="View Folio § 22 (p. 71)" data-folio="§ 22">§ 22</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0055.png" target="_blank" rel="noopener" title="View Folio 0055 PNG" data-folio="0055">0055</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0056.png" target="_blank" rel="noopener" title="View Folio 0056 PNG" data-folio="0056">0056</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0057.png" target="_blank" rel="noopener" title="View Folio 0057 PNG" data-folio="0057">0057</a>
           </nav>
         </div>
       </footer>
@@ -262,10 +287,14 @@
         <li><a href="../../../types/book.html">book</a></li>
         <li><a href="../../../types/book_title.html">book_title</a></li>
         <li><a href="../../../types/chapter.html">chapter</a></li>
+        <li><a href="../../../types/contents.html">contents</a></li>
+        <li><a href="../../../types/de.html">de</a></li>
+        <li><a href="../../../types/notes.html">notes</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
         <li><a href="../../../types/summary.html">summary</a></li>
+        <li><a href="../../../types/translation.html">translation</a></li>
       </ul>
     </aside>
   </div>
@@ -287,7 +316,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

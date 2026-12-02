@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 15: An Algebra of Segments, Based Upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 15: The Calculus of Segments Based upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_15/" />
-  <meta name="description" content="Pascal’s theorem, which was demonstrated in the last section, puts us in a position to introduce into geometry a method of calculating with segments, in which all of the rules for calculating…" />
+  <meta name="description" content="Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 15: An Algebra of Segments, Based Upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Pascal’s theorem, which was demonstrated in the last section, puts us in a position to introduce into geometry a method of calculating with segments, in which all of the rules for calculating…" />
+  <meta property="og:title" content="§ 15: The Calculus of Segments Based upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_15/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 15: An Algebra of Segments, Based Upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Pascal’s theorem, which was demonstrated in the last section, puts us in a position to introduce into geometry a method of calculating with segments, in which all of the rules for calculating…" />
+  <meta name="twitter:title" content="§ 15: The Calculus of Segments Based upon Pascal’s Theorem — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 15">
+<body class="is-book-page book-theme-classical-serif" data-folio="0038">
   <header>
     <div class="logo">
       <a href="../../../index.html" title="Home">
@@ -86,7 +86,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_03/sec_15/index" data-folio="§ 15" data-canonical-id="§ 15" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_03/sec_15/index" data-folio="0038" data-canonical-id="§ 15" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -99,14 +99,16 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14: Demonstration of Pascal’s Theorem">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14: Proof of Pascal’s Theorem">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="de.html">German</a>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
                 <span class="book-track-sep">&middot;</span>
@@ -117,144 +119,469 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportion and the Theorems of Similitude"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <span class="folio-anchor" id="folio-§ 15" data-folio="§ 15" data-page="46"></span><section class="level-1" id="an-algebra-of-segments-based-upon-pascal-s-theorem">
-        <h1>§ 15: An Algebra of Segments, Based Upon Pascal’s Theorem<a class="headerlink" href="#an-algebra-of-segments-based-upon-pascal-s-theorem" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>The Foundations of Geometry</em> (Authorized Translation by E. J. Townsend, 1902)</p>
-        <p>Pascal’s theorem, which was demonstrated in the last section, puts us in a position to introduce into geometry a method of calculating with segments, in which all of the rules for calculating with real numbers remain valid without any modification.</p>
-        <p>Instead of the word “congruent” and the sign <span class="math notranslate nohighlight">\(\equiv\)</span>, we make use, in the algebra of segments, of the word “equal” and the sign <span class="math notranslate nohighlight">\(=\)</span>.</p>
-        <p>If <span class="math notranslate nohighlight">\(A, B, C\)</span> are three points of a straight line and if <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then we say that <span class="math notranslate nohighlight">\(c = AC\)</span> is the <em>sum</em> of the two segments <span class="math notranslate nohighlight">\(a=AB\)</span> and <span class="math notranslate nohighlight">\(b=BC\)</span>. We indicate this by writing</p>
+        <section class="level-1" id="the-calculus-of-segments-based-upon-pascal-s-theorem">
+        <span id="grundlagen-en-s15"></span><h1>§ 15: The Calculus of Segments Based upon Pascal’s Theorem<a class="headerlink" href="#the-calculus-of-segments-based-upon-pascal-s-theorem" title="Link to this heading">¶</a></h1>
+        <p class="rubric">David Hilbert — <em>Foundations of Geometry</em> (GEOMETOR Semantic Translation from the 1899 Teubner Witness)</p>
+        <p><a class="term-ref glossary-term" id="occ-term-pascalscher-satz-1" href="../../glossary.html#term-pascalscher-satz" data-term="pascalscher-satz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Pascal's Theorem</a>, proved in the preceding section, puts us in a position to introduce into geometry a <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">calculus of segments</a> in which all the rules of calculation for real numbers remain valid without alteration.</p>
+        <p>Instead of the word “congruent” and the sign <span class="math notranslate nohighlight">\(\equiv\)</span>, we make use in the calculus of segments of the word “equal” and the sign <span class="math notranslate nohighlight">\(=\)</span>.</p>
+        <p>If <span class="math notranslate nohighlight">\(A, B, C\)</span> are three points of a straight line and <span class="math notranslate nohighlight">\(B\)</span> lies <a class="term-ref glossary-term" id="occ-term-zwischen-1" href="../../glossary.html#term-zwischen" data-term="zwischen" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">between</a> <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then we designate <span class="geom-ref" data-ref="0039.g1:c" title="c">c</span> (<span class="math notranslate nohighlight">\(= AC\)</span>) as the <em>sum</em> of the two <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> <span class="geom-ref" data-ref="0039.g1:a" title="a">a</span> (<span class="math notranslate nohighlight">\(= AB\)</span>) and <span class="geom-ref" data-ref="0039.g1:b" title="b">b</span> (<span class="math notranslate nohighlight">\(= BC\)</span>) and set</p>
         <div class="math notranslate nohighlight">
-        \[c=a+b.\]</div>
-        <p>The segments <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> are said to be smaller than c, which fact we indicate by writing</p>
+        \[c = a + b.\]</div>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 155" width="590" height="155" data-coord-space="pixel" data-graphic-id="0039.g1" data-folio="0039" data-graphic="g1" data-svg-scope="s-4ea675fd">
+          <style>
+            svg[data-svg-scope="s-4ea675fd"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-4ea675fd"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-circle, svg[data-svg-scope="s-4ea675fd"] .geom-ellipse, svg[data-svg-scope="s-4ea675fd"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-4ea675fd"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-4ea675fd"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-4ea675fd"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-4ea675fd"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-4ea675fd"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-4ea675fd"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-4ea675fd"] [data-ref]:hover, svg[data-svg-scope="s-4ea675fd"] [data-id]:hover, svg[data-svg-scope="s-4ea675fd"] .highlight, svg[data-svg-scope="s-4ea675fd"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-4ea675fd"] text[data-ref]:hover, svg[data-svg-scope="s-4ea675fd"] text[data-id]:hover, svg[data-svg-scope="s-4ea675fd"] text.highlight, svg[data-svg-scope="s-4ea675fd"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-4ea675fd"] .geom-polygon:hover, svg[data-svg-scope="s-4ea675fd"] polygon.geom-highlight-active, svg[data-svg-scope="s-4ea675fd"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-4ea675fd"] .geom-point:hover, svg[data-svg-scope="s-4ea675fd"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-4ea675fd"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-4ea675fd"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-4ea675fd"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-4ea675fd"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <path data-id="c" data-ref="c" data-type="segment" class="geom-bold" d="M 14.00 77.00 L 294.50 77.00 L 575.00 77.00" />
+            <path data-id="a" data-ref="a" data-type="segment" class="geom-line" d="M 14.00 77.00 L 171.08 77.00 L 328.16 77.00" />
+            <path data-id="b" data-ref="b" data-type="segment" class="geom-line" d="M 328.16 77.00 L 451.58 77.00 L 575.00 77.00" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path data-id="c" data-ref="c" class="geom-line geom-overlay" d="M 14.00 77.00 L 294.50 77.00 L 575.00 77.00" />
+            <path data-id="a" data-ref="a" class="geom-line geom-overlay" d="M 14.00 77.00 L 171.08 77.00 L 328.16 77.00" />
+            <path data-id="b" data-ref="b" class="geom-line geom-overlay" d="M 328.16 77.00 L 451.58 77.00 L 575.00 77.00" />
+            <path data-id="a" data-ref="a" class="geom-line geom-overlay" d="M 34.00 31.00 L 20.00 41.00 L 34.00 51.00 M 20.00 41.00 L 151.08 41.00 M 195.08 41.00 L 326.16 41.00 M 312.16 31.00 L 326.16 41.00 L 312.16 51.00" />
+            <path data-id="b" data-ref="b" class="geom-line geom-overlay" d="M 344.16 31.00 L 330.16 41.00 L 344.16 51.00 M 330.16 41.00 L 427.58 41.00 M 471.58 41.00 L 569.00 41.00 M 555.00 31.00 L 569.00 41.00 L 555.00 51.00" />
+            <path data-id="c" data-ref="c" class="geom-line geom-overlay" d="M 34.00 109.00 L 20.00 119.00 L 34.00 129.00 M 20.00 119.00 L 202.50 119.00 M 386.50 119.00 L 569.00 119.00 M 555.00 109.00 L 569.00 119.00 L 555.00 129.00" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="a" data-ref="a" data-type="segment" class="geom-line" d="M 34.00 31.00 L 20.00 41.00 L 34.00 51.00 M 20.00 41.00 L 151.08 41.00 M 195.08 41.00 L 326.16 41.00 M 312.16 31.00 L 326.16 41.00 L 312.16 51.00" />
+            <path data-id="b" data-ref="b" data-type="segment" class="geom-line" d="M 344.16 31.00 L 330.16 41.00 L 344.16 51.00 M 330.16 41.00 L 427.58 41.00 M 471.58 41.00 L 569.00 41.00 M 555.00 31.00 L 569.00 41.00 L 555.00 51.00" />
+            <path data-id="c" data-ref="c" data-type="segment" class="geom-line" d="M 34.00 109.00 L 20.00 119.00 L 34.00 129.00 M 20.00 119.00 L 202.50 119.00 M 386.50 119.00 L 569.00 119.00 M 555.00 109.00 L 569.00 119.00 L 555.00 129.00" />
+          </g>
+          <g data-layer="points" id="points">
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="a" data-ref="a" x="171.08" y="47.00" text-anchor="middle" class="geom-label">a</text>
+            <text data-id="b" data-ref="b" x="451.58" y="47.00" text-anchor="middle" class="geom-label">b</text>
+            <text data-id="c" data-ref="c" x="294.50" y="125.00" text-anchor="middle" class="geom-label">c = a + b</text>
+          </g>
+        </svg>
+        <figcaption>Collinear segment addition <span class="geom-ref" data-ref="0039.g1:a" title="a">a</span> + <span class="geom-ref" data-ref="0039.g1:b" title="b">b</span> = <span class="geom-ref" data-ref="0039.g1:c" title="c">c</span>.</figcaption>
+        </figure>
+        <p>The segments <span class="geom-ref" data-ref="0039.g1:a" title="a">a</span> and <span class="geom-ref" data-ref="0039.g1:b" title="b">b</span> are called <em>smaller</em> than <span class="geom-ref" data-ref="0039.g1:c" title="c">c</span>, in symbols:</p>
         <div class="math notranslate nohighlight">
-        \[a&lt;c,\ b&lt;c.\]</div>
-        <p>On the other hand, <span class="math notranslate nohighlight">\(c\)</span> is said to be larger than <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, and we indicate this by writing</p>
+        \[a &lt; c, \quad b &lt; c,\]</div>
+        <p>and <span class="geom-ref" data-ref="0039.g1:c" title="c">c</span> is called <em>greater</em> than <span class="geom-ref" data-ref="0039.g1:a" title="a">a</span> and <span class="geom-ref" data-ref="0039.g1:b" title="b">b</span>, in symbols:</p>
         <div class="math notranslate nohighlight">
-        \[c&gt;a,\ c&gt;b.\]</div>
-        <p>From the linear axioms of congruence (axioms IV, 1–3), we easily see that, for the above definition of addition of segments, the associative law</p>
+        \[c &gt; a, \quad c &gt; b.\]</div>
+        <p>From the linear <a class="term-ref glossary-term" id="occ-term-congruenz-1" href="../../glossary.html#term-congruenz" data-term="congruenz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">axioms of congruence</a> IV 1–3 we easily gather that for the addition of segments just defined, the <em>associative</em> law</p>
         <div class="math notranslate nohighlight">
-        \[a+(b+c)=(a+b)+c,\]</div>
-        <p>as well as the commutative law</p>
+        \[a + (b + c) = (a + b) + c\]</div>
+        <p>as well as the <em>commutative</em> law</p>
         <div class="math notranslate nohighlight">
-        \[a+b = b+a\]</div>
+        \[a + b = b + a\]</div>
         <p>is valid.</p>
-        <p>In order to define geometrically the product of two segments <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, we shall make use of the following construction. Select any convenient segment, which, having been selected, shall remain constant throughout the discussion, and denote the same by <span class="math notranslate nohighlight">\(1\)</span>. Upon the one side of a right angle, lay off from the vertex <span class="math notranslate nohighlight">\(O\)</span> the segment <span class="math notranslate nohighlight">\(1\)</span> and also the segment <span class="math notranslate nohighlight">\(b\)</span>. Then, from <span class="math notranslate nohighlight">\(O\)</span> lay off upon the other side of the right angle the segment <span class="math notranslate nohighlight">\(a\)</span>. Join the extremities of the segments <span class="math notranslate nohighlight">\(1\)</span> and <span class="math notranslate nohighlight">\(a\)</span> by a straight line, and from the extremity of <span class="math notranslate nohighlight">\(b\)</span> draw a line parallel to this straight line. This parallel will cut off from the other side of the right angle a segment <span class="math notranslate nohighlight">\(c\)</span>. We call this segment <span class="math notranslate nohighlight">\(c\)</span> the <em>product</em> of the segments <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, and indicate this relation by writing</p>
+        <p>In order to define geometrically the product of a segment <span class="geom-ref" data-ref="0039.g2:a" title="a">a</span> by a segment <span class="geom-ref" data-ref="0039.g2:b" title="b">b</span>, we employ the following construction. We first choose an arbitrary segment, which remains the same throughout the entire discussion, and denote it by <span class="geom-ref" data-ref="0039.g2:1" title="1">1</span>. Next, upon the one side <span class="geom-ref" data-ref="0039.g2:[ O b ]" title="[ O b ]">Ob</span> of a <span class="geom-ref" data-ref="0039.g2:&lt; b O ab )" title="&lt; b O ab )">right angle</span> from the vertex <span class="geom-ref" data-ref="0039.g2:O" title="O">O</span>, we lay off the segment <span class="geom-ref" data-ref="0039.g2:1" title="1">1</span> and also from the vertex <span class="geom-ref" data-ref="0039.g2:O" title="O">O</span> the segment <span class="geom-ref" data-ref="0039.g2:b" title="b">b</span>; then upon the other side <span class="geom-ref" data-ref="0039.g2:[ O ab ]" title="[ O ab ]">O(ab)</span> we lay off the segment <span class="geom-ref" data-ref="0039.g2:a" title="a">a</span>. We join the endpoints of the segments <span class="geom-ref" data-ref="0039.g2:1" title="1">1</span> and <span class="geom-ref" data-ref="0039.g2:a" title="a">a</span> by a <span class="geom-ref" data-ref="0039.g2:/ 1 a /" title="/ 1 a /">straight line</span> and draw a <span class="geom-ref" data-ref="0039.g2:/ b ab /" title="/ b ab /">parallel</span> to this straight line through the endpoint of the segment <span class="geom-ref" data-ref="0039.g2:b" title="b">b</span>; let this parallel cut off upon the other side a segment <span class="math notranslate nohighlight">\(c\)</span> (<span class="geom-ref" data-ref="0039.g2:ab" title="ab">ab</span>): we then call this segment <span class="math notranslate nohighlight">\(c\)</span> the <em>product</em> of the segment <span class="math notranslate nohighlight">\(a\)</span> by the segment <span class="math notranslate nohighlight">\(b\)</span> and denote it by</p>
         <div class="math notranslate nohighlight">
-        \[c=ab.\]</div>
-        <p>% required for correct placement of Figure 23</p>
-        <p>We shall now demonstrate that, for this definition of the multiplication of segments, the <em>commutative</em> law</p>
-        <div class="math notranslate nohighlight">
-        \[ab=ba\]</div>
-        <p>holds. For this purpose, we construct in the above manner the product <span class="math notranslate nohighlight">\(ab\)</span>. Furthermore, lay off from <span class="math notranslate nohighlight">\(0\)</span> upon the first side (I) of the right angle the segment <span class="math notranslate nohighlight">\(a\)</span> and upon the other side (II) the segment <span class="math notranslate nohighlight">\(b\)</span>. Connect by a straight line the extremity of the segment <span class="math notranslate nohighlight">\(1\)</span> with the extremity of <span class="math notranslate nohighlight">\(b\)</span>, situated on II, and draw through the endpoint of <span class="math notranslate nohighlight">\(a\)</span>, on I, a line parallel to this straight line. This parallel will determine, by its intersection with the side II, the segment <span class="math notranslate nohighlight">\(ba\)</span>. But, because the two dotted lines are, by Pascal’s theorem, parallel, the segment <span class="math notranslate nohighlight">\(ba\)</span> just found coincides with the segment <span class="math notranslate nohighlight">\(ab\)</span> previously constructed, and our proposition is established. In order to show that the <em>associative</em> law</p>
-        <div class="math notranslate nohighlight">
-        \[a(bc)=(ab)c\]</div>
-        <p>holds for the multiplication of segments, we construct first of all the segment <span class="math notranslate nohighlight">\(d=be\)</span>, then <span class="math notranslate nohighlight">\(da\)</span>, after that the segment <span class="math notranslate nohighlight">\(e=ba\)</span>, and finally <span class="math notranslate nohighlight">\(ec\)</span>. By virtue of Pascal’s theorem, the extremities of the segments <span class="math notranslate nohighlight">\(da\)</span> and <span class="math notranslate nohighlight">\(ec\)</span> coincide, as may be clearly seen from figure 24.</p>
-        <p>If now we apply the commutative law which we have just demonstrated, we obtain the above formula, which expresses the associative law for the multiplication of two segments.</p>
-        <p>Finally, <em>the distributive</em> law</p>
-        <div class="math notranslate nohighlight">
-        \[a(b+c) = ab+ac\]</div>
-        <p>also holds for our algebra of segments. In order to demonstrate this, we construct the segments, <span class="math notranslate nohighlight">\(ab\)</span>, <span class="math notranslate nohighlight">\(ac\)</span>,</p>
-        <p>and <span class="math notranslate nohighlight">\(a(b+c)\)</span>, and draw through the extremity of the segment <span class="math notranslate nohighlight">\(c\)</span> (Fig. 25) a straight line parallel to the other side of the right angle. From the congruence of the two right-angled triangles which are shaded in the figure and the application of the theorem relating to the equality of the opposite sides of a parallelogram, the desired result follows. If <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(c\)</span> are any two arbitrary segments, there is always a segment <span class="math notranslate nohighlight">\(a\)</span> to be found such that <span class="math notranslate nohighlight">\(c=ab\)</span>. This segment <span class="math notranslate nohighlight">\(a\)</span> is denoted by <span class="math notranslate nohighlight">\(\frac{c}{b}\)</span> and is called the <em>quotient</em> of <span class="math notranslate nohighlight">\(c\)</span> by <span class="math notranslate nohighlight">\(b\)</span>.</p>
+        \[c = ab.\]</div>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 224" width="445" height="224" data-graphic-id="fig_segment_multiplication" data-proposition="S.15" data-svg-scope="s-ad8740c3">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 666 386" width="666" height="386" data-coord-space="pixel" data-graphic-id="0039.g2" data-folio="0039" data-graphic="g2" data-svg-scope="s-104f12e6">
           <style>
-            svg[data-svg-scope="s-ad8740c3"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
-            svg[data-svg-scope="s-ad8740c3"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-accent-line { stroke: var(--geom-accent); stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-assert-line { stroke: var(--geom-assert); stroke-width: 2.2; stroke-dasharray: 6, 3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-circle { stroke: var(--geom-fg); stroke-width: 1.6; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-arc { stroke: var(--geom-accent); stroke-width: 1.9; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-ang-arc { stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.05; stroke: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-polygon-gnomon { fill: var(--geom-accent); fill-opacity: 0.14; stroke: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-ad8740c3"] .geom-point-accent { fill: var(--geom-accent); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-ad8740c3"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 14px; font-weight: 700; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-ad8740c3"] .geom-label-sm { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 11.5px; font-weight: 700; fill: var(--geom-fg); opacity: 0.85; user-select: none }
+            svg[data-svg-scope="s-104f12e6"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-104f12e6"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-circle, svg[data-svg-scope="s-104f12e6"] .geom-ellipse, svg[data-svg-scope="s-104f12e6"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-104f12e6"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-104f12e6"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-104f12e6"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-104f12e6"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-104f12e6"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-104f12e6"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-104f12e6"] [data-ref]:hover, svg[data-svg-scope="s-104f12e6"] [data-id]:hover, svg[data-svg-scope="s-104f12e6"] .highlight, svg[data-svg-scope="s-104f12e6"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-104f12e6"] text[data-ref]:hover, svg[data-svg-scope="s-104f12e6"] text[data-id]:hover, svg[data-svg-scope="s-104f12e6"] text.highlight, svg[data-svg-scope="s-104f12e6"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-104f12e6"] .geom-polygon:hover, svg[data-svg-scope="s-104f12e6"] polygon.geom-highlight-active, svg[data-svg-scope="s-104f12e6"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-104f12e6"] .geom-point:hover, svg[data-svg-scope="s-104f12e6"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-104f12e6"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-104f12e6"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-104f12e6"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-104f12e6"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
           </style>
-          <line x1="65.00" y1="195.00" x2="425.00" y2="195.00" class="geom-line" />
-          <line x1="65.00" y1="195.00" x2="65.00" y2="18.00" class="geom-line" />
-          <line x1="76.00" y1="195.00" x2="76.00" y2="184.00" class="geom-dashed" />
-          <line x1="65.00" y1="184.00" x2="76.00" y2="184.00" class="geom-dashed" />
-          <line x1="65.00" y1="127.00" x2="177.20" y2="195.00" class="geom-bold" />
-          <line x1="65.00" y1="35.20" x2="328.67" y2="195.00" class="geom-bold" />
-          <line x1="65.00" y1="127.00" x2="224.80" y2="195.00" class="geom-dashed" />
-          <line x1="65.00" y1="82.80" x2="328.67" y2="195.00" class="geom-dashed" />
-          <line x1="177.20" y1="195.00" x2="65.00" y2="82.80" class="geom-accent-line" />
-          <line x1="224.80" y1="195.00" x2="65.00" y2="35.20" class="geom-accent-line" />
-          <circle cx="65.00" cy="195.00" r="3.30" class="geom-point" />
-          <text x="53.00" y="209.00" text-anchor="middle" class="geom-label">O</text>
-          <circle cx="133.00" cy="195.00" r="3.30" class="geom-point" />
-          <text x="133.00" y="212.00" text-anchor="middle" class="geom-label">1</text>
-          <circle cx="177.20" cy="195.00" r="3.30" class="geom-point" />
-          <text x="177.20" y="212.00" text-anchor="middle" class="geom-label">a</text>
-          <circle cx="224.80" cy="195.00" r="3.30" class="geom-point" />
-          <text x="224.80" y="212.00" text-anchor="middle" class="geom-label">b</text>
-          <circle cx="328.67" cy="195.00" r="3.30" class="geom-point" />
-          <text x="328.67" y="212.00" text-anchor="middle" class="geom-label">ab = ba</text>
-          <circle cx="65.00" cy="127.00" r="3.30" class="geom-point" />
-          <text x="51.00" y="131.00" text-anchor="middle" class="geom-label">1</text>
-          <circle cx="65.00" cy="82.80" r="3.30" class="geom-point" />
-          <text x="51.00" y="86.80" text-anchor="middle" class="geom-label">a</text>
-          <circle cx="65.00" cy="35.20" r="3.30" class="geom-point" />
-          <text x="51.00" y="39.20" text-anchor="middle" class="geom-label">b</text>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <path data-id="/ 1 a /" data-ref="/ 1 a /" data-type="segment" class="geom-line" d="M 275.00 321.00 L 188.50 271.00 L 102.00 221.00" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" data-type="segment" class="geom-line" d="M 566.00 321.00 L 334.00 186.90 L 102.00 52.79" />
+            <path data-id="1" data-ref="1" data-type="segment" class="geom-bold" d="M 102.00 321.00 L 188.50 321.00 L 275.00 321.00" />
+            <path data-id="b" data-ref="b" data-type="segment" class="geom-line" d="M 102.00 321.00 L 334.00 321.00 L 566.00 321.00" />
+            <path data-id="a" data-ref="a" data-type="segment" class="geom-line" d="M 102.00 321.00 L 102.00 271.00 L 102.00 221.00" />
+            <path data-id="ab" data-ref="ab" data-type="segment" class="geom-line" d="M 102.00 321.00 L 102.00 186.90 L 102.00 52.79" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path data-id="[ O b ]" data-ref="[ O b ]" class="geom-line geom-overlay" d="M 102.00 321.00 L 376.50 321.00 L 651.00 321.00" />
+            <path data-id="[ O ab ]" data-ref="[ O ab ]" class="geom-line geom-overlay" d="M 102.00 321.00 L 102.00 167.50 L 102.00 14.00" />
+            <path data-id="/ 1 a /" data-ref="/ 1 a /" class="geom-line geom-overlay" d="M 275.00 321.00 L 188.50 271.00 L 102.00 221.00" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" class="geom-line geom-overlay" d="M 566.00 321.00 L 334.00 186.90 L 102.00 52.79" />
+            <path data-id="1" data-ref="1" class="geom-line geom-overlay" d="M 102.00 321.00 L 188.50 321.00 L 275.00 321.00" />
+            <path data-id="b" data-ref="b" class="geom-line geom-overlay" d="M 102.00 321.00 L 334.00 321.00 L 566.00 321.00" />
+            <path data-id="a" data-ref="a" class="geom-line geom-overlay" d="M 102.00 321.00 L 102.00 271.00 L 102.00 221.00" />
+            <path data-id="ab" data-ref="ab" class="geom-line geom-overlay" d="M 102.00 321.00 L 102.00 186.90 L 102.00 52.79" />
+            <path data-id="&lt; b O ab )" data-ref="&lt; b O ab )" data-type="angle" class="geom-ang-arc geom-overlay" d="M 124.00 321.00 A 22.00 22.00 0 0 0 117.56 305.44 A 22.00 22.00 0 0 0 102.00 299.00" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="[ O b ]" data-ref="[ O b ]" data-type="line" class="geom-bold" d="M 102.00 321.00 L 376.50 321.00 L 651.00 321.00" />
+            <path data-id="[ O ab ]" data-ref="[ O ab ]" data-type="line" class="geom-bold" d="M 102.00 321.00 L 102.00 167.50 L 102.00 14.00" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle data-id="O" data-ref="O" data-type="point" cx="102.00" cy="321.00" r="3.2" class="geom-point" />
+            <circle data-id="1" data-ref="1" data-type="point" cx="275.00" cy="321.00" r="3.2" class="geom-point" />
+            <circle data-id="b" data-ref="b" data-type="point" cx="566.00" cy="321.00" r="3.2" class="geom-point" />
+            <circle data-id="a" data-ref="a" data-type="point" cx="102.00" cy="221.00" r="3.2" class="geom-point" />
+            <circle data-id="ab" data-ref="ab" data-type="point" cx="102.00" cy="52.79" r="3.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="O" data-ref="O" x="84.00" y="347.00" text-anchor="end" class="geom-label">O</text>
+            <text data-id="1" data-ref="1" x="275.00" y="349.00" text-anchor="middle" class="geom-label-roman">1</text>
+            <text data-id="b" data-ref="b" x="566.00" y="349.00" text-anchor="middle" class="geom-label">b</text>
+            <text data-id="a" data-ref="a" x="84.00" y="227.00" text-anchor="end" class="geom-label">a</text>
+            <text data-id="ab" data-ref="ab" x="84.00" y="58.79" text-anchor="end" class="geom-label">ab</text>
+          </g>
         </svg>
-        <figcaption><strong>Hilbert’s Segment Multiplication c = ab and Commutativity ab = ba (§ 15).</strong> Geometric product c = ab on orthogonal rays and proof of ab = ba via Pappus/Pascal parallels.</figcaption>
+        <figcaption><strong>Fig. 21.</strong> Geometric construction of the segment product <span class="geom-ref" data-ref="0039.g2:ab" title="ab">ab</span> from unit segment <span class="geom-ref" data-ref="0039.g2:1" title="1">1</span>, <span class="geom-ref" data-ref="0039.g2:a" title="a">a</span>, and <span class="geom-ref" data-ref="0039.g2:b" title="b">b</span>.</figcaption>
         </figure>
+        <p>We wish above all to prove that for the multiplication of segments just defined, the <em>commutative</em> law</p>
+        <div class="math notranslate nohighlight">
+        \[ab = ba\]</div>
+        <p>is valid. For this purpose we first construct the segment <span class="geom-ref" data-ref="0040.g1:ab" title="ab">ab</span> in the manner stipulated above. Further, we lay off upon the first side <span class="geom-ref" data-ref="0040.g1:[ O b ]" title="[ O b ]">Ob</span> of the <span class="geom-ref" data-ref="0040.g1:&lt; b O bv )" title="&lt; b O bv )">right angle</span> the segment <span class="geom-ref" data-ref="0040.g1:a" title="a">a</span> and upon the other side <span class="geom-ref" data-ref="0040.g1:[ O bv ]" title="[ O bv ]">Ob′</span> the segment <span class="geom-ref" data-ref="0040.g1:bv" title="bv">b</span>, join the endpoint of the segment <span class="geom-ref" data-ref="0040.g1:1" title="1">1</span> with the endpoint of <span class="geom-ref" data-ref="0040.g1:bv" title="bv">b</span> on the other side by a <span class="geom-ref" data-ref="0040.g1:/ 1 bv /" title="/ 1 bv /">straight line</span>, and draw through the endpoint of <span class="geom-ref" data-ref="0040.g1:a" title="a">a</span> on the first side a <span class="geom-ref" data-ref="0040.g1:/ a ab /" title="/ a ab /">parallel</span> to this straight line: it cuts off upon the other side the segment <span class="math notranslate nohighlight">\(ba\)</span>; indeed, as Figure 22 shows, because of the parallelism of the dotted auxiliary lines <span class="geom-ref" data-ref="0040.g1:/ a av /" title="/ a av /">(a, a)</span> and <span class="geom-ref" data-ref="0040.g1:/ b bv /" title="/ b bv /">(b, b)</span>, this segment <span class="math notranslate nohighlight">\(ba\)</span> coincides by <a class="term-ref glossary-term" id="occ-term-pascalscher-satz-2" href="../../glossary.html#term-pascalscher-satz" data-term="pascalscher-satz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Pascal's Theorem</a> (Theorem 21) with the segment <span class="geom-ref" data-ref="0040.g1:ab" title="ab">ab</span> previously constructed.</p>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 222" width="460" height="222" data-graphic-id="fig_segment_distributive" data-proposition="S.15b" data-svg-scope="s-05065eec">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 554" width="612" height="554" data-coord-space="pixel" data-graphic-id="0040.g1" data-folio="0040" data-graphic="g1" data-svg-scope="s-26dbf602">
           <style>
-            svg[data-svg-scope="s-05065eec"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
-            svg[data-svg-scope="s-05065eec"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-accent-line { stroke: var(--geom-accent); stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-assert-line { stroke: var(--geom-assert); stroke-width: 2.2; stroke-dasharray: 6, 3; stroke-linecap: round; stroke-linejoin: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-circle { stroke: var(--geom-fg); stroke-width: 1.6; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-arc { stroke: var(--geom-accent); stroke-width: 1.9; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-ang-arc { stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-05065eec"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.05; stroke: none }
-            svg[data-svg-scope="s-05065eec"] .geom-polygon-gnomon { fill: var(--geom-accent); fill-opacity: 0.14; stroke: none }
-            svg[data-svg-scope="s-05065eec"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-05065eec"] .geom-point-accent { fill: var(--geom-accent); stroke: var(--geom-point-stroke); stroke-width: 1.1 }
-            svg[data-svg-scope="s-05065eec"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 14px; font-weight: 700; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-05065eec"] .geom-label-sm { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 11.5px; font-weight: 700; fill: var(--geom-fg); opacity: 0.85; user-select: none }
+            svg[data-svg-scope="s-26dbf602"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-26dbf602"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-circle, svg[data-svg-scope="s-26dbf602"] .geom-ellipse, svg[data-svg-scope="s-26dbf602"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-26dbf602"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-26dbf602"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-26dbf602"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-26dbf602"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-26dbf602"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-26dbf602"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-26dbf602"] [data-ref]:hover, svg[data-svg-scope="s-26dbf602"] [data-id]:hover, svg[data-svg-scope="s-26dbf602"] .highlight, svg[data-svg-scope="s-26dbf602"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-26dbf602"] text[data-ref]:hover, svg[data-svg-scope="s-26dbf602"] text[data-id]:hover, svg[data-svg-scope="s-26dbf602"] text.highlight, svg[data-svg-scope="s-26dbf602"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-26dbf602"] .geom-polygon:hover, svg[data-svg-scope="s-26dbf602"] polygon.geom-highlight-active, svg[data-svg-scope="s-26dbf602"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-26dbf602"] .geom-point:hover, svg[data-svg-scope="s-26dbf602"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-26dbf602"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-26dbf602"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-26dbf602"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-26dbf602"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
           </style>
-          <line x1="55.00" y1="192.00" x2="435.00" y2="192.00" class="geom-line" />
-          <line x1="55.00" y1="192.00" x2="55.00" y2="22.00" class="geom-line" />
-          <polygon points="55.00,192.00 217.40,192.00 55.00,99.20" class="geom-polygon" />
-          <polygon points="55.00,99.20 217.40,118.40 346.20,192.00 55.00,25.60" class="geom-polygon-gnomon" />
-          <line x1="55.00" y1="128.00" x2="167.00" y2="192.00" class="geom-dashed" />
-          <line x1="55.00" y1="99.20" x2="217.40" y2="192.00" class="geom-bold" />
-          <line x1="55.00" y1="25.60" x2="346.20" y2="192.00" class="geom-bold" />
-          <line x1="55.00" y1="99.20" x2="217.40" y2="118.40" class="geom-accent-line" />
-          <line x1="217.40" y1="192.00" x2="217.40" y2="118.40" class="geom-accent-line" />
-          <circle cx="55.00" cy="192.00" r="3.30" class="geom-point" />
-          <text x="43.00" y="206.00" text-anchor="middle" class="geom-label">O</text>
-          <circle cx="55.00" cy="128.00" r="3.30" class="geom-point" />
-          <text x="41.00" y="132.00" text-anchor="middle" class="geom-label">1</text>
-          <circle cx="55.00" cy="99.20" r="3.30" class="geom-point" />
-          <text x="41.00" y="103.20" text-anchor="middle" class="geom-label">b</text>
-          <circle cx="55.00" cy="25.60" r="3.30" class="geom-point" />
-          <text x="33.00" y="29.60" text-anchor="middle" class="geom-label">b+c</text>
-          <circle cx="167.00" cy="192.00" r="3.30" class="geom-point" />
-          <text x="167.00" y="209.00" text-anchor="middle" class="geom-label">a</text>
-          <circle cx="217.40" cy="192.00" r="3.30" class="geom-point" />
-          <text x="217.40" y="209.00" text-anchor="middle" class="geom-label">ab</text>
-          <circle cx="346.20" cy="192.00" r="3.30" class="geom-point" />
-          <text x="336.20" y="209.00" text-anchor="middle" class="geom-label">a(b+c) = ab+ac</text>
-          <circle cx="217.40" cy="118.40" r="3.30" class="geom-point" />
-          <text x="229.40" y="114.40" text-anchor="middle" class="geom-label">D</text>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <path data-id="/ 1 av /" data-ref="/ 1 av /" data-type="segment" class="geom-line" d="M 273.50 494.00 L 181.25 431.75 L 89.00 369.50" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" data-type="segment" class="geom-line" d="M 446.00 494.00 L 267.50 373.55 L 89.00 253.10" />
+            <path data-id="/ 1 bv /" data-ref="/ 1 bv /" data-type="segment" class="geom-line" d="M 273.50 494.00 L 181.25 315.50 L 89.00 137.00" />
+            <path data-id="/ a ab /" data-ref="/ a ab /" data-type="segment" class="geom-line" d="M 213.50 494.00 L 151.25 373.55 L 89.00 253.10" />
+            <path data-id="/ a av /" data-ref="/ a av /" data-type="segment" class="geom-dashed" d="M 213.50 494.00 L 151.25 431.75 L 89.00 369.50" />
+            <path data-id="/ b bv /" data-ref="/ b bv /" data-type="segment" class="geom-dashed" d="M 446.00 494.00 L 267.50 315.50 L 89.00 137.00" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path data-id="[ O b ]" data-ref="[ O b ]" class="geom-line geom-overlay" d="M 89.00 494.00 L 343.00 494.00 L 597.00 494.00" />
+            <path data-id="[ O bv ]" data-ref="[ O bv ]" class="geom-line geom-overlay" d="M 89.00 494.00 L 89.00 254.00 L 89.00 14.00" />
+            <path data-id="/ 1 av /" data-ref="/ 1 av /" class="geom-line geom-overlay" d="M 273.50 494.00 L 181.25 431.75 L 89.00 369.50" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" class="geom-line geom-overlay" d="M 446.00 494.00 L 267.50 373.55 L 89.00 253.10" />
+            <path data-id="/ 1 bv /" data-ref="/ 1 bv /" class="geom-line geom-overlay" d="M 273.50 494.00 L 181.25 315.50 L 89.00 137.00" />
+            <path data-id="/ a ab /" data-ref="/ a ab /" class="geom-line geom-overlay" d="M 213.50 494.00 L 151.25 373.55 L 89.00 253.10" />
+            <path data-id="/ a av /" data-ref="/ a av /" class="geom-line geom-overlay" d="M 213.50 494.00 L 151.25 431.75 L 89.00 369.50" />
+            <path data-id="/ b bv /" data-ref="/ b bv /" class="geom-line geom-overlay" d="M 446.00 494.00 L 267.50 315.50 L 89.00 137.00" />
+            <path data-id="&lt; b O bv )" data-ref="&lt; b O bv )" data-type="angle" class="geom-ang-arc geom-overlay" d="M 109.00 494.00 A 20.00 20.00 0 0 0 103.14 479.86 A 20.00 20.00 0 0 0 89.00 474.00" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="[ O b ]" data-ref="[ O b ]" data-type="line" class="geom-bold" d="M 89.00 494.00 L 343.00 494.00 L 597.00 494.00" />
+            <path data-id="[ O bv ]" data-ref="[ O bv ]" data-type="line" class="geom-bold" d="M 89.00 494.00 L 89.00 254.00 L 89.00 14.00" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle data-id="O" data-ref="O" data-type="point" cx="89.00" cy="494.00" r="3.2" class="geom-point" />
+            <circle data-id="a" data-ref="a" data-type="point" cx="213.50" cy="494.00" r="3.2" class="geom-point" />
+            <circle data-id="1" data-ref="1" data-type="point" cx="273.50" cy="494.00" r="3.2" class="geom-point" />
+            <circle data-id="b" data-ref="b" data-type="point" cx="446.00" cy="494.00" r="3.2" class="geom-point" />
+            <circle data-id="av" data-ref="av" data-type="point" cx="89.00" cy="369.50" r="3.2" class="geom-point" />
+            <circle data-id="ab" data-ref="ab" data-type="point" cx="89.00" cy="253.10" r="3.2" class="geom-point" />
+            <circle data-id="bv" data-ref="bv" data-type="point" cx="89.00" cy="137.00" r="3.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="O" data-ref="O" x="71.00" y="520.00" text-anchor="end" class="geom-label">O</text>
+            <text data-id="a" data-ref="a" x="213.50" y="522.00" text-anchor="middle" class="geom-label">a</text>
+            <text data-id="1" data-ref="1" x="273.50" y="522.00" text-anchor="middle" class="geom-label-roman">1</text>
+            <text data-id="b" data-ref="b" x="446.00" y="522.00" text-anchor="middle" class="geom-label">b</text>
+            <text data-id="av" data-ref="av" x="71.00" y="375.50" text-anchor="end" class="geom-label">a</text>
+            <text data-id="ab" data-ref="ab" x="71.00" y="259.10" text-anchor="end" class="geom-label">ab</text>
+            <text data-id="bv" data-ref="bv" x="71.00" y="143.00" text-anchor="end" class="geom-label">b</text>
+          </g>
         </svg>
-        <figcaption><strong>Geometric Proof of the Distributive Law a(b + c) = ab + ac (§ 15).</strong> Distributivity a(b + c) = ab + ac established via congruent right triangles and parallelogram translation.</figcaption>
+        <figcaption><strong>Fig. 22.</strong> Proof of the commutative law <span class="math notranslate nohighlight">\(ab = ba\)</span> via Pascal’s Theorem.</figcaption>
         </figure>
+        <p>In order to prove for our multiplication of segments the <em>associative</em> law</p>
+        <div class="math notranslate nohighlight">
+        \[a(bc) = (ab)c,\]</div>
+        <p>we first construct the segment <span class="geom-ref" data-ref="0040.g2:d" title="d">d = bc</span>, then <span class="geom-ref" data-ref="0040.g2:da" title="da">da</span>, next the segment <span class="geom-ref" data-ref="0040.g2:e" title="e">e = ba</span>, and then <span class="math notranslate nohighlight">\(ec\)</span>. That the endpoints of <span class="geom-ref" data-ref="0040.g2:da" title="da">da</span> and <span class="math notranslate nohighlight">\(ec\)</span> coincide is again immediately evident from Figure 23 on the basis of Pascal’s Theorem (with <span class="geom-ref" data-ref="0040.g2:/ 1 b /" title="/ 1 b /">(1, b)</span> <span class="math notranslate nohighlight">\(\parallel\)</span> <span class="geom-ref" data-ref="0040.g2:/ c d /" title="/ c d /">(c, d)</span> <span class="math notranslate nohighlight">\(\parallel\)</span> <span class="geom-ref" data-ref="0040.g2:/ a e /" title="/ a e /">(a, e)</span>, <span class="geom-ref" data-ref="0040.g2:/ 1 d /" title="/ 1 d /">(1, d)</span> <span class="math notranslate nohighlight">\(\parallel\)</span> <span class="geom-ref" data-ref="0040.g2:/ a da /" title="/ a da /">(a, da)</span>, and <span class="geom-ref" data-ref="0040.g2:/ 1 e /" title="/ 1 e /">(1, e)</span> <span class="math notranslate nohighlight">\(\parallel\)</span> <span class="geom-ref" data-ref="0040.g2:/ c da /" title="/ c da /">(c, da)</span>), and by employing the commutative law already proved, the above formula for the associative law of segment multiplication follows immediately.</p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 639" width="876" height="639" data-coord-space="pixel" data-graphic-id="0040.g2" data-folio="0040" data-graphic="g2" data-svg-scope="s-57d1c9c7">
+          <style>
+            svg[data-svg-scope="s-57d1c9c7"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-circle, svg[data-svg-scope="s-57d1c9c7"] .geom-ellipse, svg[data-svg-scope="s-57d1c9c7"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-57d1c9c7"] [data-ref]:hover, svg[data-svg-scope="s-57d1c9c7"] [data-id]:hover, svg[data-svg-scope="s-57d1c9c7"] .highlight, svg[data-svg-scope="s-57d1c9c7"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-57d1c9c7"] text[data-ref]:hover, svg[data-svg-scope="s-57d1c9c7"] text[data-id]:hover, svg[data-svg-scope="s-57d1c9c7"] text.highlight, svg[data-svg-scope="s-57d1c9c7"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-polygon:hover, svg[data-svg-scope="s-57d1c9c7"] polygon.geom-highlight-active, svg[data-svg-scope="s-57d1c9c7"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-point:hover, svg[data-svg-scope="s-57d1c9c7"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-57d1c9c7"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-57d1c9c7"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-57d1c9c7"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-57d1c9c7"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <path data-id="/ 1 b /" data-ref="/ 1 b /" data-type="segment" class="geom-line" d="M 432.00 552.00 L 309.00 506.00 L 186.00 460.00" />
+            <path data-id="/ c d /" data-ref="/ c d /" data-type="segment" class="geom-line" d="M 594.00 552.00 L 390.00 475.71 L 186.00 399.41" />
+            <path data-id="/ a e /" data-ref="/ a e /" data-type="segment" class="geom-line" d="M 736.00 552.00 L 461.00 449.15 L 186.00 346.31" />
+            <path data-id="/ 1 d /" data-ref="/ 1 d /" data-type="segment" class="geom-line" d="M 432.00 552.00 L 309.00 475.71 L 186.00 399.41" />
+            <path data-id="/ a da /" data-ref="/ a da /" data-type="segment" class="geom-line" d="M 736.00 552.00 L 461.00 381.43 L 186.00 210.85" />
+            <path data-id="/ 1 e /" data-ref="/ 1 e /" data-type="segment" class="geom-line" d="M 432.00 552.00 L 309.00 449.15 L 186.00 346.31" />
+            <path data-id="/ c da /" data-ref="/ c da /" data-type="segment" class="geom-line" d="M 594.00 552.00 L 390.00 381.43 L 186.00 210.85" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path data-id="[ O a ]" data-ref="[ O a ]" class="geom-line geom-overlay" d="M 186.00 552.00 L 523.50 552.00 L 861.00 552.00" />
+            <path data-id="[ O da ]" data-ref="[ O da ]" class="geom-line geom-overlay" d="M 186.00 552.00 L 186.00 283.00 L 186.00 14.00" />
+            <path data-id="/ 1 b /" data-ref="/ 1 b /" class="geom-line geom-overlay" d="M 432.00 552.00 L 309.00 506.00 L 186.00 460.00" />
+            <path data-id="/ c d /" data-ref="/ c d /" class="geom-line geom-overlay" d="M 594.00 552.00 L 390.00 475.71 L 186.00 399.41" />
+            <path data-id="/ a e /" data-ref="/ a e /" class="geom-line geom-overlay" d="M 736.00 552.00 L 461.00 449.15 L 186.00 346.31" />
+            <path data-id="/ 1 d /" data-ref="/ 1 d /" class="geom-line geom-overlay" d="M 432.00 552.00 L 309.00 475.71 L 186.00 399.41" />
+            <path data-id="/ a da /" data-ref="/ a da /" class="geom-line geom-overlay" d="M 736.00 552.00 L 461.00 381.43 L 186.00 210.85" />
+            <path data-id="/ 1 e /" data-ref="/ 1 e /" class="geom-line geom-overlay" d="M 432.00 552.00 L 309.00 449.15 L 186.00 346.31" />
+            <path data-id="/ c da /" data-ref="/ c da /" class="geom-line geom-overlay" d="M 594.00 552.00 L 390.00 381.43 L 186.00 210.85" />
+            <path data-id="&lt; a O da )" data-ref="&lt; a O da )" data-type="angle" class="geom-ang-arc geom-overlay" d="M 206.00 552.00 A 20.00 20.00 0 0 0 200.14 537.86 A 20.00 20.00 0 0 0 186.00 532.00" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="[ O a ]" data-ref="[ O a ]" data-type="line" class="geom-bold" d="M 186.00 552.00 L 523.50 552.00 L 861.00 552.00" />
+            <path data-id="[ O da ]" data-ref="[ O da ]" data-type="line" class="geom-bold" d="M 186.00 552.00 L 186.00 283.00 L 186.00 14.00" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle data-id="O" data-ref="O" data-type="point" cx="186.00" cy="552.00" r="3.2" class="geom-point" />
+            <circle data-id="1" data-ref="1" data-type="point" cx="432.00" cy="552.00" r="3.2" class="geom-point" />
+            <circle data-id="c" data-ref="c" data-type="point" cx="594.00" cy="552.00" r="3.2" class="geom-point" />
+            <circle data-id="a" data-ref="a" data-type="point" cx="736.00" cy="552.00" r="3.2" class="geom-point" />
+            <circle data-id="b" data-ref="b" data-type="point" cx="186.00" cy="460.00" r="3.2" class="geom-point" />
+            <circle data-id="d" data-ref="d" data-type="point" cx="186.00" cy="399.41" r="3.2" class="geom-point" />
+            <circle data-id="e" data-ref="e" data-type="point" cx="186.00" cy="346.31" r="3.2" class="geom-point" />
+            <circle data-id="da" data-ref="da" data-type="point" cx="186.00" cy="210.85" r="3.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="O" data-ref="O" x="168.00" y="576.00" text-anchor="end" class="geom-label">O</text>
+            <text data-id="1" data-ref="1" x="432.00" y="578.00" text-anchor="middle" class="geom-label-roman">1</text>
+            <text data-id="c" data-ref="c" x="594.00" y="578.00" text-anchor="middle" class="geom-label">c</text>
+            <text data-id="a" data-ref="a" x="736.00" y="578.00" text-anchor="middle" class="geom-label">a</text>
+            <text data-id="b" data-ref="b" x="168.00" y="466.00" text-anchor="end" class="geom-label">b</text>
+            <text data-id="d" data-ref="d" x="168.00" y="405.41" text-anchor="end" class="geom-label">d = bc</text>
+            <text data-id="e" data-ref="e" x="168.00" y="352.31" text-anchor="end" class="geom-label">e = ba</text>
+            <text data-id="da" data-ref="da" x="168.00" y="216.85" text-anchor="end" class="geom-label">da = (bc)a</text>
+          </g>
+        </svg>
+        <figcaption><strong>Fig. 23.</strong> Proof of the associative law <span class="math notranslate nohighlight">\(a(bc) = (ab)c\)</span> via Pascal’s Theorem.</figcaption>
+        </figure>
+        <p>Finally, the <em>distributive</em> law</p>
+        <div class="math notranslate nohighlight">
+        \[a(b + c) = ab + ac\]</div>
+        <p>also holds in our calculus of segments. To prove it, we construct the segments <span class="geom-ref" data-ref="0041.g1:ab" title="ab">ab</span>, <span class="geom-ref" data-ref="0041.g1:ac" title="ac">ac</span>, and <span class="geom-ref" data-ref="0041.g1:abc" title="abc">a(b + c)</span>, and then draw through the endpoint of the segment <span class="geom-ref" data-ref="0041.g1:c" title="c">c</span> (see Figure 24) a <span class="geom-ref" data-ref="0041.g1:/ c Q /" title="/ c Q /">parallel</span> to the other side of the <span class="geom-ref" data-ref="0041.g1:&lt; bc O abc )" title="&lt; bc O abc )">right angle</span>. The congruence of the two right-angled triangles shaded in Figure 24 (<span class="geom-ref" data-ref="0041.g1:T1" title="T1">first triangle</span> and <span class="geom-ref" data-ref="0041.g1:T2" title="T2">second triangle</span>) and the application of the theorem on the equality of opposite sides in a <span class="geom-ref" data-ref="0041.g1:&lt; ac a(b+c) Q c &gt;" title="&lt; ac a(b+c) Q c &gt;">parallelogram</span> then furnish the desired proof.</p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 838 499" width="838" height="499" data-coord-space="pixel" data-graphic-id="0041.g1" data-folio="0041" data-graphic="g1" data-svg-scope="s-94db1cb9">
+          <style>
+            svg[data-svg-scope="s-94db1cb9"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-94db1cb9"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-circle, svg[data-svg-scope="s-94db1cb9"] .geom-ellipse, svg[data-svg-scope="s-94db1cb9"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-94db1cb9"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-94db1cb9"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-94db1cb9"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-94db1cb9"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-94db1cb9"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-94db1cb9"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-94db1cb9"] [data-ref]:hover, svg[data-svg-scope="s-94db1cb9"] [data-id]:hover, svg[data-svg-scope="s-94db1cb9"] .highlight, svg[data-svg-scope="s-94db1cb9"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-94db1cb9"] text[data-ref]:hover, svg[data-svg-scope="s-94db1cb9"] text[data-id]:hover, svg[data-svg-scope="s-94db1cb9"] text.highlight, svg[data-svg-scope="s-94db1cb9"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-94db1cb9"] .geom-polygon:hover, svg[data-svg-scope="s-94db1cb9"] polygon.geom-highlight-active, svg[data-svg-scope="s-94db1cb9"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-94db1cb9"] .geom-point:hover, svg[data-svg-scope="s-94db1cb9"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-94db1cb9"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-94db1cb9"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-94db1cb9"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-94db1cb9"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <pattern id="geom-hatch-0041" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="10" stroke="var(--geom-fg)" stroke-width="1.2" stroke-opacity="0.42" />
+            </pattern>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <polygon data-id="T1" data-ref="T1" data-type="polygon" points="165.00,440.00 360.00,440.00 165.00,307.00" fill="url(#geom-hatch-0041)" stroke="none" />
+            <polygon data-id="T2" data-ref="T2" data-type="polygon" points="563.00,440.00 758.00,440.00 563.00,307.00" fill="url(#geom-hatch-0041)" stroke="none" />
+            <polygon data-id="&lt; ac a(b+c) Q c &gt;" data-ref="&lt; ac a(b+c) Q c &gt;" data-type="polygon" points="165.00,168.54 165.00,35.54 563.00,307.00 563.00,440.00" class="geom-polygon" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" data-type="segment" class="geom-line" d="M 360.00 440.00 L 262.50 373.50 L 165.00 307.00" />
+            <path data-id="/ 1 a /" data-ref="/ 1 a /" data-type="segment" class="geom-line" d="M 450.00 440.00 L 307.50 342.81 L 165.00 245.62" />
+            <path data-id="/ c ac /" data-ref="/ c ac /" data-type="segment" class="geom-line" d="M 563.00 440.00 L 364.00 304.27 L 165.00 168.54" />
+            <path data-id="/ bc abc /" data-ref="/ bc abc /" data-type="segment" class="geom-line" d="M 758.00 440.00 L 461.50 237.77 L 165.00 35.54" />
+            <path data-id="/ c Q /" data-ref="/ c Q /" data-type="segment" class="geom-line" d="M 563.00 440.00 L 563.00 373.50 L 563.00 307.00" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <polygon data-id="T1" data-ref="T1" points="165.00,440.00 360.00,440.00 165.00,307.00" class="geom-polygon geom-overlay" />
+            <polygon data-id="T2" data-ref="T2" points="563.00,440.00 758.00,440.00 563.00,307.00" class="geom-polygon geom-overlay" />
+            <polygon data-id="&lt; ac a(b+c) Q c &gt;" data-ref="&lt; ac a(b+c) Q c &gt;" points="165.00,168.54 165.00,35.54 563.00,307.00 563.00,440.00" class="geom-polygon geom-overlay" />
+            <path data-id="[ O bc ]" data-ref="[ O bc ]" class="geom-line geom-overlay" d="M 165.00 440.00 L 494.00 440.00 L 823.00 440.00" />
+            <path data-id="[ O abc ]" data-ref="[ O abc ]" class="geom-line geom-overlay" d="M 165.00 440.00 L 165.00 227.00 L 165.00 14.00" />
+            <path data-id="/ b ab /" data-ref="/ b ab /" class="geom-line geom-overlay" d="M 360.00 440.00 L 262.50 373.50 L 165.00 307.00" />
+            <path data-id="/ 1 a /" data-ref="/ 1 a /" class="geom-line geom-overlay" d="M 450.00 440.00 L 307.50 342.81 L 165.00 245.62" />
+            <path data-id="/ c ac /" data-ref="/ c ac /" class="geom-line geom-overlay" d="M 563.00 440.00 L 364.00 304.27 L 165.00 168.54" />
+            <path data-id="/ bc abc /" data-ref="/ bc abc /" class="geom-line geom-overlay" d="M 758.00 440.00 L 461.50 237.77 L 165.00 35.54" />
+            <path data-id="/ c Q /" data-ref="/ c Q /" class="geom-line geom-overlay" d="M 563.00 440.00 L 563.00 373.50 L 563.00 307.00" />
+            <path data-id="&lt; bc O abc )" data-ref="&lt; bc O abc )" data-type="angle" class="geom-ang-arc geom-overlay" d="M 185.00 440.00 A 20.00 20.00 0 0 0 179.14 425.86 A 20.00 20.00 0 0 0 165.00 420.00" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="[ O bc ]" data-ref="[ O bc ]" data-type="line" class="geom-bold" d="M 165.00 440.00 L 494.00 440.00 L 823.00 440.00" />
+            <path data-id="[ O abc ]" data-ref="[ O abc ]" data-type="line" class="geom-bold" d="M 165.00 440.00 L 165.00 227.00 L 165.00 14.00" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle data-id="O" data-ref="O" data-type="point" cx="165.00" cy="440.00" r="3.2" class="geom-point" />
+            <circle data-id="b" data-ref="b" data-type="point" cx="360.00" cy="440.00" r="3.2" class="geom-point" />
+            <circle data-id="1" data-ref="1" data-type="point" cx="450.00" cy="440.00" r="3.2" class="geom-point" />
+            <circle data-id="c" data-ref="c" data-type="point" cx="563.00" cy="440.00" r="3.2" class="geom-point" />
+            <circle data-id="bc" data-ref="bc" data-type="point" cx="758.00" cy="440.00" r="3.2" class="geom-point" />
+            <circle data-id="ab" data-ref="ab" data-type="point" cx="165.00" cy="307.00" r="3.2" class="geom-point" />
+            <circle data-id="a" data-ref="a" data-type="point" cx="165.00" cy="245.62" r="3.2" class="geom-point" />
+            <circle data-id="ac" data-ref="ac" data-type="point" cx="165.00" cy="168.54" r="3.2" class="geom-point" />
+            <circle data-id="abc" data-ref="abc" data-type="point" cx="165.00" cy="35.54" r="3.2" class="geom-point" />
+            <circle data-id="Q" data-ref="Q" data-type="point" cx="563.00" cy="307.00" r="3.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="O" data-ref="O" x="147.00" y="466.00" text-anchor="end" class="geom-label">O</text>
+            <text data-id="b" data-ref="b" x="360.00" y="468.00" text-anchor="middle" class="geom-label">b</text>
+            <text data-id="1" data-ref="1" x="450.00" y="468.00" text-anchor="middle" class="geom-label-roman">1</text>
+            <text data-id="c" data-ref="c" x="563.00" y="468.00" text-anchor="middle" class="geom-label">c</text>
+            <text data-id="bc" data-ref="bc" x="768.00" y="468.00" text-anchor="middle" class="geom-label">b + c</text>
+            <text data-id="ab" data-ref="ab" x="147.00" y="313.00" text-anchor="end" class="geom-label">ab</text>
+            <text data-id="a" data-ref="a" x="147.00" y="251.62" text-anchor="end" class="geom-label">a</text>
+            <text data-id="ac" data-ref="ac" x="147.00" y="174.54" text-anchor="end" class="geom-label">ac</text>
+            <text data-id="abc" data-ref="abc" x="147.00" y="41.54" text-anchor="end" class="geom-label">a(b + c)</text>
+          </g>
+        </svg>
+        <figcaption><strong>Fig. 24.</strong> Proof of the distributive law <span class="math notranslate nohighlight">\(a(b + c) = ab + ac\)</span>.</figcaption>
+        </figure>
+        <p>If <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(c\)</span> are any two arbitrary segments, there always exists a segment <span class="math notranslate nohighlight">\(a\)</span> such that <span class="math notranslate nohighlight">\(c = ab\)</span>; this segment <span class="math notranslate nohighlight">\(a\)</span> is denoted by <span class="math notranslate nohighlight">\(\frac{c}{b}\)</span> and is called the <em>quotient</em> of <span class="math notranslate nohighlight">\(c\)</span> by <span class="math notranslate nohighlight">\(b\)</span>.</p>
         <div class="toctree-wrapper compound">
         </div>
         </section>
@@ -264,7 +591,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14: Demonstration of Pascal’s Theorem">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14: Proof of Pascal’s Theorem">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -274,11 +601,14 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportion and the Theorems of Similitude"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://github.com/geometor/hilbert/blob/main/resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L1773" target="_blank" rel="noopener" title="View Folio § 15 (p. 46)" data-folio="§ 15">§ 15</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0038.png" target="_blank" rel="noopener" title="View Folio 0038 PNG" data-folio="0038">0038</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0039.png" target="_blank" rel="noopener" title="View Folio 0039 PNG" data-folio="0039">0039</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0040.png" target="_blank" rel="noopener" title="View Folio 0040 PNG" data-folio="0040">0040</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0041.png" target="_blank" rel="noopener" title="View Folio 0041 PNG" data-folio="0041">0041</a>
           </nav>
         </div>
       </footer>
@@ -330,10 +660,14 @@
         <li><a href="../../../types/book.html">book</a></li>
         <li><a href="../../../types/book_title.html">book_title</a></li>
         <li><a href="../../../types/chapter.html">chapter</a></li>
+        <li><a href="../../../types/contents.html">contents</a></li>
+        <li><a href="../../../types/de.html">de</a></li>
+        <li><a href="../../../types/notes.html">notes</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
         <li><a href="../../../types/summary.html">summary</a></li>
+        <li><a href="../../../types/translation.html">translation</a></li>
       </ul>
     </aside>
   </div>
@@ -355,7 +689,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

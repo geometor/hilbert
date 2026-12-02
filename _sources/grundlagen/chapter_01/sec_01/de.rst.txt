@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 1
 :breadcrumb_title: § 1
 :order: 1
-:folio: § 1
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0010
+:page: 4
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s1:
-
-.. folio:: § 1
-   :page: 4
 
 § 1: Die Elemente der Geometrie und die fünf Axiomgruppen
 =========================================================
@@ -23,6 +23,6 @@ Die Axiome der Geometrie gliedern sich in fünf Gruppen; jede einzelne dieser Gr
 
 * **I 1–7.** Axiome der *Verknüpfung*,
 * **II 1–5.** Axiome der *Anordnung*,
-* **III.** Axiom der *Parallelen* (*Euklidisches Axiom*),
+* **III.** Axiom der *Parallelen* (:ref:`Euklidisches Axiom <euclid:i.post.5>`),
 * **IV 1–6.** Axiome der *Congruenz*,
 * **V.** Axiom der *Stetigkeit* (*Archimedisches Axiom*).

@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 525" width="455" height="525" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0050.g2" data-folio="0050" data-graphic="g2">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      background-color: var(--geom-bg);
+    }
+    .geom-line {
+      stroke: var(--geom-fg);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg);
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed {
+      stroke: var(--geom-fg);
+      stroke-width: 1.4;
+      stroke-dasharray: 5, 3.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dotted {
+      stroke: var(--geom-fg);
+      stroke-width: 1.4;
+      stroke-dasharray: 2, 3.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-circle, .geom-ellipse, .geom-curve {
+      stroke: var(--geom-fg);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-ang-arc {
+      fill: none;
+      stroke: var(--geom-assert);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 11px;
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, [data-id]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text[data-id]:hover, text.highlight, text.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, polygon.geom-highlight-active, path.geom-polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-point:hover, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon data-id="Delta" data-ref="Delta" data-type="polygon" points="67.00,481.00 440.00,498.00 120.00,14.00" class="geom-polygon" />
+    <polygon data-id="Dt1" data-ref="Dt1" data-type="polygon" points="67.00,481.00 219.20,164.04 120.00,14.00" class="geom-polygon" />
+    <polygon data-id="Dt2" data-ref="Dt2" data-type="polygon" points="67.00,481.00 287.13,266.79 219.20,164.04" class="geom-polygon" />
+    <polygon data-id="Dt3" data-ref="Dt3" data-type="polygon" points="67.00,481.00 334.55,338.50 287.13,266.79" class="geom-polygon" />
+    <polygon data-id="Dt4" data-ref="Dt4" data-type="polygon" points="67.00,481.00 382.40,410.88 334.55,338.50" class="geom-polygon" />
+    <polygon data-id="Dt5" data-ref="Dt5" data-type="polygon" points="67.00,481.00 440.00,498.00 382.40,410.88" class="geom-polygon" />
+    <path data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 67.00 481.00 L 93.50 247.50 L 120.00 14.00" />
+    <path data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 120.00 14.00 L 280.00 256.00 L 440.00 498.00" />
+    <path data-id="/ C A /" data-ref="/ C A /" data-type="segment" class="geom-bold" d="M 440.00 498.00 L 253.50 489.50 L 67.00 481.00" />
+    <path data-id="/ B I1 /" data-ref="/ B I1 /" data-type="segment" class="geom-line" d="M 120.00 14.00 L 134.59 161.92 L 149.19 309.84" />
+    <path data-id="/ I1 I2 /" data-ref="/ I1 I2 /" data-type="segment" class="geom-line" d="M 149.19 309.84 L 151.30 353.38 L 153.40 396.92" />
+    <path data-id="/ I1 R1 /" data-ref="/ I1 R1 /" data-type="segment" class="geom-line" d="M 149.19 309.84 L 184.19 236.94 L 219.20 164.04" />
+    <path data-id="/ L1 I1 /" data-ref="/ L1 I1 /" data-type="segment" class="geom-line" d="M 77.07 392.27 L 113.13 351.06 L 149.19 309.84" />
+    <path data-id="/ I1 R2 /" data-ref="/ I1 R2 /" data-type="segment" class="geom-line" d="M 149.19 309.84 L 265.79 360.36 L 382.40 410.88" />
+    <path data-id="/ I1 I3 /" data-ref="/ I1 I3 /" data-type="segment" class="geom-line" d="M 149.19 309.84 L 183.35 355.34 L 217.52 400.83" />
+    <path data-id="/ L1 R2 /" data-ref="/ L1 R2 /" data-type="segment" class="geom-line" d="M 77.07 392.27 L 229.73 401.57 L 382.40 410.88" />
+    <path data-id="/ I3 C /" data-ref="/ I3 C /" data-type="segment" class="geom-line" d="M 217.52 400.83 L 328.76 449.42 L 440.00 498.00" />
+    <path data-id="/ I3 B1 /" data-ref="/ I3 B1 /" data-type="segment" class="geom-line" d="M 217.52 400.83 L 207.54 443.89 L 197.55 486.95" />
+    <path data-id="/ L1 B1 /" data-ref="/ L1 B1 /" data-type="segment" class="geom-line" d="M 77.07 392.27 L 137.31 439.61 L 197.55 486.95" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon data-id="Delta" data-ref="Delta" points="67.00,481.00 440.00,498.00 120.00,14.00" class="geom-polygon geom-overlay" />
+    <polygon data-id="Dt1" data-ref="Dt1" points="67.00,481.00 219.20,164.04 120.00,14.00" class="geom-polygon geom-overlay" />
+    <polygon data-id="Dt2" data-ref="Dt2" points="67.00,481.00 287.13,266.79 219.20,164.04" class="geom-polygon geom-overlay" />
+    <polygon data-id="Dt3" data-ref="Dt3" points="67.00,481.00 334.55,338.50 287.13,266.79" class="geom-polygon geom-overlay" />
+    <polygon data-id="Dt4" data-ref="Dt4" points="67.00,481.00 382.40,410.88 334.55,338.50" class="geom-polygon geom-overlay" />
+    <polygon data-id="Dt5" data-ref="Dt5" points="67.00,481.00 440.00,498.00 382.40,410.88" class="geom-polygon geom-overlay" />
+    <path data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 67.00 481.00 L 93.50 247.50 L 120.00 14.00" />
+    <path data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 120.00 14.00 L 280.00 256.00 L 440.00 498.00" />
+    <path data-id="/ C A /" data-ref="/ C A /" class="geom-line geom-overlay" d="M 440.00 498.00 L 253.50 489.50 L 67.00 481.00" />
+    <path data-id="/ B I1 /" data-ref="/ B I1 /" class="geom-line geom-overlay" d="M 120.00 14.00 L 134.59 161.92 L 149.19 309.84" />
+    <path data-id="/ I1 I2 /" data-ref="/ I1 I2 /" class="geom-line geom-overlay" d="M 149.19 309.84 L 151.30 353.38 L 153.40 396.92" />
+    <path data-id="/ I1 R1 /" data-ref="/ I1 R1 /" class="geom-line geom-overlay" d="M 149.19 309.84 L 184.19 236.94 L 219.20 164.04" />
+    <path data-id="/ L1 I1 /" data-ref="/ L1 I1 /" class="geom-line geom-overlay" d="M 77.07 392.27 L 113.13 351.06 L 149.19 309.84" />
+    <path data-id="/ I1 R2 /" data-ref="/ I1 R2 /" class="geom-line geom-overlay" d="M 149.19 309.84 L 265.79 360.36 L 382.40 410.88" />
+    <path data-id="/ I1 I3 /" data-ref="/ I1 I3 /" class="geom-line geom-overlay" d="M 149.19 309.84 L 183.35 355.34 L 217.52 400.83" />
+    <path data-id="/ L1 R2 /" data-ref="/ L1 R2 /" class="geom-line geom-overlay" d="M 77.07 392.27 L 229.73 401.57 L 382.40 410.88" />
+    <path data-id="/ I3 C /" data-ref="/ I3 C /" class="geom-line geom-overlay" d="M 217.52 400.83 L 328.76 449.42 L 440.00 498.00" />
+    <path data-id="/ I3 B1 /" data-ref="/ I3 B1 /" class="geom-line geom-overlay" d="M 217.52 400.83 L 207.54 443.89 L 197.55 486.95" />
+    <path data-id="/ L1 B1 /" data-ref="/ L1 B1 /" class="geom-line geom-overlay" d="M 77.07 392.27 L 137.31 439.61 L 197.55 486.95" />
+    <path data-id="ray1" data-ref="ray1" class="geom-line geom-overlay" d="M 67.00 481.00 L 108.09 395.42 L 149.19 309.84" />
+    <path data-id="ray2" data-ref="ray2" class="geom-line geom-overlay" d="M 67.00 481.00 L 177.07 373.89 L 287.13 266.79" />
+    <path data-id="ray3" data-ref="ray3" class="geom-line geom-overlay" d="M 67.00 481.00 L 200.77 409.75 L 334.55 338.50" />
+    <path data-id="ray4" data-ref="ray4" class="geom-line geom-overlay" d="M 67.00 481.00 L 224.70 445.94 L 382.40 410.88" />
+    <path data-id="diag1" data-ref="diag1" class="geom-line geom-overlay" d="M 219.20 164.04 L 216.61 250.99 L 214.02 337.93" />
+    <path data-id="diag2" data-ref="diag2" class="geom-line geom-overlay" d="M 287.13 266.79 L 284.10 316.89 L 281.08 366.98" />
+    <path data-id="diag3" data-ref="diag3" class="geom-line geom-overlay" d="M 188.75 362.52 L 234.91 364.75 L 281.08 366.98" />
+    <path data-id="diag4" data-ref="diag4" class="geom-line geom-overlay" d="M 153.40 396.92 L 146.85 419.44 L 140.30 441.96" />
+    <path data-id="diag5" data-ref="diag5" class="geom-line geom-overlay" d="M 140.30 441.96 L 173.20 446.02 L 206.10 450.07" />
+    <path data-id="diag6" data-ref="diag6" class="geom-line geom-overlay" d="M 197.55 486.95 L 242.97 459.37 L 288.39 431.78" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <path data-id="ray1" data-ref="ray1" data-type="segment" class="geom-dashed" d="M 67.00 481.00 L 108.09 395.42 L 149.19 309.84" />
+    <path data-id="ray2" data-ref="ray2" data-type="segment" class="geom-dashed" d="M 67.00 481.00 L 177.07 373.89 L 287.13 266.79" />
+    <path data-id="ray3" data-ref="ray3" data-type="segment" class="geom-dashed" d="M 67.00 481.00 L 200.77 409.75 L 334.55 338.50" />
+    <path data-id="ray4" data-ref="ray4" data-type="segment" class="geom-dashed" d="M 67.00 481.00 L 224.70 445.94 L 382.40 410.88" />
+    <path data-id="diag1" data-ref="diag1" data-type="segment" class="geom-dotted" d="M 219.20 164.04 L 216.61 250.99 L 214.02 337.93" />
+    <path data-id="diag2" data-ref="diag2" data-type="segment" class="geom-dotted" d="M 287.13 266.79 L 284.10 316.89 L 281.08 366.98" />
+    <path data-id="diag3" data-ref="diag3" data-type="segment" class="geom-dotted" d="M 188.75 362.52 L 234.91 364.75 L 281.08 366.98" />
+    <path data-id="diag4" data-ref="diag4" data-type="segment" class="geom-dotted" d="M 153.40 396.92 L 146.85 419.44 L 140.30 441.96" />
+    <path data-id="diag5" data-ref="diag5" data-type="segment" class="geom-dotted" d="M 140.30 441.96 L 173.20 446.02 L 206.10 450.07" />
+    <path data-id="diag6" data-ref="diag6" data-type="segment" class="geom-dotted" d="M 197.55 486.95 L 242.97 459.37 L 288.39 431.78" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle data-id="A" data-ref="A" data-type="point" cx="67.00" cy="481.00" r="3.2" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text data-id="A" data-ref="A" x="47.00" y="491.00" text-anchor="end" class="geom-label">A</text>
+  </g>
+</svg>

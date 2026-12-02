@@ -1,8 +1,7 @@
 :layout: book
 :type: summary
-:canonical_id: Chapter V (Summary)
-:breadcrumb_title: Summary
-:order: 6
+:tracks: English: index | Summary: summary
+:folios: 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 
 .. _grundlagen-chapter-5-summary:
 

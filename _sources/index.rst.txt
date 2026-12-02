@@ -14,7 +14,7 @@ David Hilbert
    :alt: David Hilbert Medallion
    :class: repo-medallion-hero
 
-:person:`David Hilbert <hilbert>` (1862–1943) inaugurated modern axiomatic geometry in 1899 by stripping away unstated spatial assumptions and rebuilding Euclidean and non-Euclidean geometry from five explicit axiom groups—proving their consistency, mutual independence, and structural connection to algebraic coordinate fields. This synchronized four-track German–English edition pairs the 1899 Leipzig *Festschrift* with Edgar Jerome Townsend's 1902 authorized English translation, calibrated Teubner diagrams, and cross-corpus concordances.
+:person:`David Hilbert <hilbert>` (1862–1943) inaugurated modern axiomatic geometry in 1899 by stripping away unstated spatial assumptions and rebuilding Euclidean and non-Euclidean geometry from five explicit axiom groups—proving their consistency, mutual independence, and structural connection to algebraic coordinate fields. This synchronized five-track Digital Scriptorium edition pairs our GEOMETOR semantic English translation with the 1899 Leipzig *Festschrift* German witness (all 102 archival scans), Edgar Jerome Townsend's 1902 Open Court companion translation, all 52 calibrated original Teubner diagrams, and cross-corpus concordances.
 
 Books in This Collection
 ------------------------
@@ -42,9 +42,9 @@ Key Features
 
    .. container:: home-feature-card
 
-      **Eleven Calibrated Vector Diagrams**
+      **Fifty-Two Calibrated 1899 Vector Diagrams**
 
-      Inspect interactive reconstructions of Pasch's betweenness axiom, segment multiplication, Desargues's configuration, and gauge constructions across all four reading tracks.
+      Inspect interactive ``.euclid-graphic`` vector reconstructions of all 50 numbered figures (plus 2 unnumbered figures) from the 1899 B. G. Teubner *Festschrift*, calibrated directly against 300-DPI paper scans.
 
 Reference & Project
 -------------------

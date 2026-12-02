@@ -2,32 +2,33 @@
 :canonical_id: § 11
 :breadcrumb_title: § 11
 :order: 11
-:folio: § 11
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0029, 0030
+:page: 23–24
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
+:excerpt: Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles and linear segment addition.
+:card_image: 0030.g1.svg
+:media_style: vector
 
 .. _grundlagen-en-s11:
-
-.. folio:: § 11
-   :page: 32
 
 § 11: Independence of the Axioms of Congruence
 ==============================================
 
-.. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
+.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
-We shall show the independence of the axioms of congruence by demonstrating that axiom IV, 6, or what amounts to the same thing, that the first theorem of congruence for triangles (theorem 10) cannot be deduced from the remaining axioms I, II, III, IV 1–5, V by any logical process of reasoning.
+We shall recognize the :term:`independence <unabhaengigkeit>` of the :term:`axioms of congruence <congruenz>` by carrying out the proof that Axiom IV 6—or, what comes to the same thing, the first congruence theorem for triangles, namely Theorem 10—cannot be derived by logical inference from the remaining axioms I, II, III, IV 1–5, and V.
 
-Select, as the points, straight lines, and planes of our new geometry of space, the points, straight lines, and planes of ordinary geometry, and define the laying off of an angle as in ordinary geometry, for example, as explained in § 9. We will, however, define the laying off of segments in another manner. Let :math:`A_1`, :math:`A_2` be two points which, in ordinary geometry, have the co-ordinates :math:`x_1`, :math:`y_1`, :math:`z_1` and :math:`x_2`, :math:`y_2`, :math:`z_2`, respectively. We will now define the length of the segment :math:`A_1 A_2` as the positive value of the expression
+We select the points, straight lines, and planes of ordinary geometry also as the elements of the new spatial geometry, and we define the laying off of angles likewise as in ordinary geometry—for instance, in the manner set forth in § 9; by contrast, we define the laying off of :term:`segments <strecke>` in a different way. Let two points :math:`A_1, A_2` have in ordinary geometry the coordinates :math:`x_1, y_1, z_1` and :math:`x_2, y_2, z_2`, respectively; we then designate the positive value of
 
 .. math::
 
-   \sqrt{(x_1-x_2+y_1-y_2)^2 + (y_1-y_2)^2 + (z_1-z_2)^2}
+   \sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}
 
-and call the two segments :math:`A_1A_2` and :math:`A'_1A'_2` congruent when they have equal lengths in the sense just defined.
+as the *length* of the segment :math:`A_1 A_2`, and we now call any two segments :math:`A_1 A_2` and :math:`A'_1 A'_2` congruent to each other if they have equal lengths in the sense just stipulated.
 
-It is at once evident that, in the geometry of space thus defined, the axioms I, II, III, IV 1–2, 4–5, V are all fulfilled.
+It is immediately evident that in the spatial geometry thus constructed the axioms I, II, III, IV 1–2, 4–5, and V are valid.
 
-In order to show that axiom IV, 3 also holds, we select an arbitrary straight line :math:`a` and upon it three points :math:`A_1`, :math:`A_2`, :math:`A_3` so that :math:`A_2` shall lie between :math:`A_1` and :math:`A_3`. Let the points :math:`x`, :math:`y`, :math:`z` of the straight line :math:`a` be given by means of the equations
+To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line :math:`a` and upon it three points :math:`A_1, A_2, A_3` such that :math:`A_2` lies :term:`between <zwischen>` :math:`A_1` and :math:`A_3`. Let the points :math:`(x, y, z)` of the straight line :math:`a` be given by the equations
 
 .. math::
 
@@ -37,40 +38,37 @@ In order to show that axiom IV, 3 also holds, we select an arbitrary straight li
    z &= \nu t + \nu',
    \end{aligned}
 
-where :math:`\lambda`, :math:`\lambda'`, :math:`\mu`, :math:`\mu'`, :math:`\nu`, :math:`\nu'` represent certain constants and :math:`T` is a parameter. If :math:`t_1`, :math:`t_2\ (<t_1)`, :math:`t_3\ (<t_2)` are the values of the parameter corresponding to the points :math:`A_1`, :math:`A_2`, :math:`A_3` we have as the lengths of the three segments :math:`A_1A_2` :math:`A_2A_3` and :math:`A_1A_3` respectively, the following values:
+in which :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` denote certain constants and :math:`t` a parameter. If :math:`t_1`, :math:`t_2 \; (< t_1)`, and :math:`t_3 \; (< t_2)` are the parameter values corresponding to the points :math:`A_1, A_2, A_3`, then we find for the lengths of the three segments :math:`A_1 A_2`, :math:`A_2 A_3`, and :math:`A_1 A_3`, respectively, the expressions
 
 .. math::
 
-   (t_1-t_2) \left| \sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2} \right|
+   \begin{aligned}
+   &(t_1 - t_2)\left|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}\right|, \\
+   &(t_2 - t_3)\left|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}\right|, \\
+   &(t_1 - t_3)\left|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}\right|,
+   \end{aligned}
 
-.. math::
+and consequently the sum of the lengths of the segments :math:`A_1 A_2` and :math:`A_2 A_3` is equal to the length of the segment :math:`A_1 A_3`; this circumstance ensures the validity of Axiom IV 3.
 
-   (t_2-t_3) \left| \sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2} \right|
+Axiom IV 6, or rather the first congruence theorem for triangles, is not always fulfilled in our geometry. For if we consider in the plane :math:`z = 0` the four points
 
-.. math::
+| :g:`O <0030.g1:O>` with the coordinates :math:`x = 0, \quad y = 0`,
+| :g:`A <0030.g1:A>` with the coordinates :math:`x = 1, \quad y = 0`,
+| :g:`B <0030.g1:B>` with the coordinates :math:`x = 0, \quad y = 1`,
+| :g:`C <0030.g1:C>` with the coordinates :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
 
-   (t_1-t_3) \left| \sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2} \right|
+.. picture:: 0030.g1.svg
+   :alt: Fig. 15 — Right isosceles counterexample triangle OAB with midpoint C(1/2, 1/2) on hypotenuse AB, where OA has length 1 and OB has length √2 under the anisotropic norm
+   :caption: **Fig. 15.** Counterexample triangles :g:`OAC <0030.g1:< O A C >>` and :g:`OBC <0030.g1:< O B C >>` in the plane :math:`z = 0` demonstrating the independence of Axiom IV 6.
 
-Consequently, the length of :math:`A_1A_3` is equal to the sum of the lengths of the segments :math:`A_1A_2` and :math:`A_2A_3`. But this result is equivalent to the existence of axiom IV, 3.
+then in the two (right-angled) triangles :g:`OAC <0030.g1:< O A C >>` and :g:`OBC <0030.g1:< O B C >>`, the angles at :g:`C <0030.g1:C>` (:g:`∠OCA <0030.g1:< O C A )>` and :g:`∠OCB <0030.g1:< O C B )>`) and the adjacent sides are correspondingly congruent, since the side :g:`OC <0030.g1:/ O C />` is common to both triangles and the segments :g:`AC <0030.g1:/ A C />` and :g:`BC <0030.g1:/ B C />` possess the same length :math:`\frac{1}{2}`. On the other hand, the third sides :g:`OA <0030.g1:/ O A />` and :g:`OB <0030.g1:/ O B />` have the lengths :math:`1` and :math:`\sqrt{2}`, respectively, and are therefore not congruent to each other.
 
-Axiom IV, 6, or rather the first theorem of congruence for triangles, is not always fulfilled in this geometry. Consider, for example, in the plane :math:`z = 0`, the four points
-
-| :math:`O`, having the co-ordinates :math:`x = 0`, :math:`y = 0`
-| :math:`A`, having the co-ordinates :math:`x = 1`, :math:`y = 0`
-| :math:`B`, having the co-ordinates :math:`x = 0`, :math:`y = 1`
-| :math:`C`, having the co-ordinates :math:`x = \frac{1}{2}`, :math:`y = \frac{1}{2}`
-
-Then, in the right triangles :math:`OAC` and :math:`OBC`, the angles at :math:`C` as also the adjacent sides :math:`AC` and :math:`BC` are respectively congruent; for, the side :math:`OC` is common to the two triangles and the sides :math:`AC` and :math:`BC` have the same length, namely, :math:`\frac{1}{2}`. However, the third sides :math:`OA` and :math:`OB` have the lengths :math:`1` and :math:`\sqrt{2}`, respectively, and are not, therefore, congruent.
-
-It is not difficult to find in this geometry two triangles for which axiom IV, 6, itself is not valid.
-
-.. picture:: /_static/figures/fig_non_congruence_model.svg
-   :alt: Hilbert's § 11 analytic geometry where segment congruence obeys IV 1–5 yet fails SAS (IV 6).
-   :caption: **Anisotropic Countermodel to Congruence Axiom IV 6 (§ 11).** Hilbert's § 11 analytic geometry where segment congruence obeys IV 1–5 yet fails SAS (IV 6).
+It is also not difficult to find in this geometry two triangles for which Axiom IV 6 itself is not fulfilled.
 
 .. toctree::
    :hidden:
 
    de
+   townsend
    summary
    notes

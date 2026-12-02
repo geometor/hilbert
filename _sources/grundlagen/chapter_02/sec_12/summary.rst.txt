@@ -1,8 +1,10 @@
 :layout: book
+:type: summary
 :canonical_id: § 12 (Summary)
 :breadcrumb_title: Summary
 :order: 12
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0030, 0031, 0032
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-summary-s12:
 

@@ -1,8 +1,10 @@
 :layout: book
+:type: summary
 :canonical_id: Introduction (Summary)
 :breadcrumb_title: Summary
 :order: 1
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0009
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-introduction-summary:
 

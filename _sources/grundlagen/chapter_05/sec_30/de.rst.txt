@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 30
 :breadcrumb_title: § 30
 :order: 30
-:folio: § 30
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0076
+:page: 70
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s30:
-
-.. folio:: § 30
-   :page: 70
 
 § 30: Die Bedeutung des Desarguesschen Satzes
 =============================================

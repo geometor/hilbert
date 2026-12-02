@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 17: Equations of Straight Lines and of Planes — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/" />
-  <meta name="description" content="To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will…" />
+  <meta name="description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 17: Equations of Straight Lines and of Planes — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will…" />
+  <meta property="og:title" content="§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 17: Equations of Straight Lines and of Planes — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will…" />
+  <meta name="twitter:title" content="§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 17">
+<body class="is-book-page book-theme-classical-serif" data-folio="0043">
   <header>
     <div class="logo">
       <a href="../../../index.html" title="Home">
@@ -86,7 +86,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_03/sec_17/index" data-folio="§ 17" data-canonical-id="§ 17" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_03/sec_17/index" data-folio="0043" data-canonical-id="§ 17" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -99,14 +99,16 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportion and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="de.html">German</a>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
                 <span class="book-track-sep">&middot;</span>
@@ -122,38 +124,121 @@
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <span class="folio-anchor" id="folio-§ 17" data-folio="§ 17" data-page="53"></span><section class="level-1" id="equations-of-straight-lines-and-of-planes">
-        <h1>§ 17: Equations of Straight Lines and of Planes<a class="headerlink" href="#equations-of-straight-lines-and-of-planes" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>The Foundations of Geometry</em> (Authorized Translation by E. J. Townsend, 1902)</p>
-        <p>To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will call them “<em>negative</em>” segments in contradistinction to the “<em>positive</em>” segments already considered. If we introduce also the segment <span class="math notranslate nohighlight">\(O\)</span>, which is determined by a single point, and make other appropriate conventions, then all of the rules deduced in § 13 for calculating with real numbers will hold equally well here for calculating with segments. We call special attention to the following particular propositions:</p>
+        <section class="level-1" id="the-equations-of-straight-lines-and-planes">
+        <span id="grundlagen-en-s17"></span><h1>§ 17: The Equations of Straight Lines and Planes<a class="headerlink" href="#the-equations-of-straight-lines-and-planes" title="Link to this heading">¶</a></h1>
+        <p class="rubric">David Hilbert — <em>Foundations of Geometry</em> (GEOMETOR Semantic Translation from the 1899 Teubner Witness)</p>
+        <p>To the system of <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> considered hitherto we now adjoin a second system of segments of the same kind; we conceive of the segments of the new system as distinguished by a special sign and call them “<em>negative</em>” segments, in contradistinction to the “<em>positive</em>” segments considered heretofore. If we further introduce the segment <span class="math notranslate nohighlight">\(0\)</span> determined by a single point, then under suitable stipulations all the rules of calculation for real numbers compiled in § 13 hold in this extended <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">calculus of segments</a>. We highlight the following special facts:</p>
         <ul class="simple">
-        <li><p>We have always <span class="math notranslate nohighlight">\(a\cdot 1 = 1\cdot a=a\)</span>.</p></li>
-        <li><p>If <span class="math notranslate nohighlight">\(a\cdot b=0\)</span>, then either <span class="math notranslate nohighlight">\(a=0\)</span>, or <span class="math notranslate nohighlight">\(b=0\)</span>.</p></li>
-        <li><p>If <span class="math notranslate nohighlight">\(a&gt;b\)</span> and <span class="math notranslate nohighlight">\(c&gt;0\)</span>, then <span class="math notranslate nohighlight">\(ac&gt;bc\)</span>.</p></li>
+        <li><p>It is always the case that <span class="math notranslate nohighlight">\(a \cdot 1 = 1 \cdot a = a\)</span>.</p></li>
+        <li><p>If <span class="math notranslate nohighlight">\(ab = 0\)</span>, then either <span class="math notranslate nohighlight">\(a = 0\)</span> or <span class="math notranslate nohighlight">\(b = 0\)</span>.</p></li>
+        <li><p>If <span class="math notranslate nohighlight">\(a &gt; b\)</span> and <span class="math notranslate nohighlight">\(c &gt; 0\)</span>, then <span class="math notranslate nohighlight">\(ac &gt; bc\)</span> always follows.</p></li>
         </ul>
-        <p>In a plane <span class="math notranslate nohighlight">\(\alpha\)</span>, we now take two straight lines cutting each other in <span class="math notranslate nohighlight">\(O\)</span> at right angles as the fixed axes of rectangular co-ordinates, and lay off from <span class="math notranslate nohighlight">\(O\)</span> upon these two straight lines the arbitrary segments <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>. We lay off these segments upon the one side or upon the other side of <span class="math notranslate nohighlight">\(O\)</span>, according as they are positive or negative. At the extremities of <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>, erect perpendiculars and determine the point <span class="math notranslate nohighlight">\(P\)</span> of their intersection. The segments <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> are called the co-ordinates of <span class="math notranslate nohighlight">\(P\)</span>. Every point of the plane <span class="math notranslate nohighlight">\(\alpha\)</span> is uniquely determined by its co-ordinates <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(y\)</span>, which may be positive, negative, or zero.</p>
-        <p>Let <span class="math notranslate nohighlight">\(l\)</span> be a straight line in the plane <span class="math notranslate nohighlight">\(\alpha\)</span>, such that it shall pass through <span class="math notranslate nohighlight">\(O\)</span> and also through a point <span class="math notranslate nohighlight">\(C\)</span> having the co-ordinates <span class="math notranslate nohighlight">\(a,b\)</span>. If <span class="math notranslate nohighlight">\(x,y\)</span> are the co-ordinates</p>
-        <p>of any point on <span class="math notranslate nohighlight">\(l\)</span>, it follows at once from theorem 22 that</p>
+        <p>In a plane <span class="math notranslate nohighlight">\(\alpha\)</span>, we now adopt two straight lines perpendicular to each other through a point <span class="geom-ref" data-ref="0044.g1:O" title="O">O</span> as a fixed rectangular coordinate frame (<span class="geom-ref" data-ref="0044.g1:OX" title="OX">OX</span> and <span class="geom-ref" data-ref="0044.g1:OY" title="OY">OY</span>), and lay off arbitrary segments <span class="geom-ref" data-ref="0044.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0044.g1:y" title="y">y</span> from <span class="geom-ref" data-ref="0044.g1:O" title="O">O</span> along the two straight lines—namely toward the one side or toward the other side according as the segment <span class="geom-ref" data-ref="0044.g1:x" title="x">x</span> or <span class="geom-ref" data-ref="0044.g1:y" title="y">y</span> to be laid off is positive or negative; next we erect the perpendiculars <span class="geom-ref" data-ref="0044.g1:/ P x /" title="/ P x /">Px</span> and <span class="geom-ref" data-ref="0044.g1:/ P y /" title="/ P y /">Py</span> at the endpoints of the segments <span class="geom-ref" data-ref="0044.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0044.g1:y" title="y">y</span> and determine the intersection point <span class="geom-ref" data-ref="0044.g1:P" title="P">P</span> of these perpendiculars: the segments <span class="geom-ref" data-ref="0044.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0044.g1:y" title="y">y</span> are called the <em>coordinates</em> of the point <span class="geom-ref" data-ref="0044.g1:P" title="P">P</span>; every point of the plane <span class="math notranslate nohighlight">\(\alpha\)</span> is uniquely determined by its coordinates <span class="math notranslate nohighlight">\(x, y\)</span>, which may be positive or negative segments or <span class="math notranslate nohighlight">\(0\)</span>.</p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 913 605" width="913" height="605" data-coord-space="pixel" data-graphic-id="0044.g1" data-folio="0044" data-graphic="g1" data-svg-scope="s-988c01b5">
+          <style>
+            svg[data-svg-scope="s-988c01b5"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-988c01b5"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-bold { stroke: var(--geom-fg); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-dashed { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 5, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-dotted { stroke: var(--geom-fg); stroke-width: 1.4; stroke-dasharray: 2, 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-circle, svg[data-svg-scope="s-988c01b5"] .geom-ellipse, svg[data-svg-scope="s-988c01b5"] .geom-curve { stroke: var(--geom-fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-arc { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
+            svg[data-svg-scope="s-988c01b5"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
+            svg[data-svg-scope="s-988c01b5"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-988c01b5"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-988c01b5"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
+            svg[data-svg-scope="s-988c01b5"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
+            svg[data-svg-scope="s-988c01b5"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+            svg[data-svg-scope="s-988c01b5"] [data-ref]:hover, svg[data-svg-scope="s-988c01b5"] [data-id]:hover, svg[data-svg-scope="s-988c01b5"] .highlight, svg[data-svg-scope="s-988c01b5"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+            svg[data-svg-scope="s-988c01b5"] text[data-ref]:hover, svg[data-svg-scope="s-988c01b5"] text[data-id]:hover, svg[data-svg-scope="s-988c01b5"] text.highlight, svg[data-svg-scope="s-988c01b5"] text.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-988c01b5"] .geom-polygon:hover, svg[data-svg-scope="s-988c01b5"] polygon.geom-highlight-active, svg[data-svg-scope="s-988c01b5"] path.geom-polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+            svg[data-svg-scope="s-988c01b5"] .geom-point:hover, svg[data-svg-scope="s-988c01b5"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+            svg[data-svg-scope="s-988c01b5"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+            svg[data-svg-scope="s-988c01b5"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+            svg[data-svg-scope="s-988c01b5"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+            svg[data-svg-scope="s-988c01b5"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
+          </style>
+          <defs>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+              <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+            </marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+              <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+              <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+              <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <path data-id="/ C a /" data-ref="/ C a /" data-type="segment" class="geom-line" d="M 312.00 325.00 L 312.00 372.50 L 312.00 420.00" />
+            <path data-id="/ C b /" data-ref="/ C b /" data-type="segment" class="geom-line" d="M 312.00 325.00 L 242.50 325.00 L 173.00 325.00" />
+            <path data-id="/ P x /" data-ref="/ P x /" data-type="segment" class="geom-line" d="M 394.00 268.96 L 394.00 344.48 L 394.00 420.00" />
+            <path data-id="/ P y /" data-ref="/ P y /" data-type="segment" class="geom-line" d="M 394.00 268.96 L 283.50 268.96 L 173.00 268.96" />
+          </g>
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path data-id="OX" data-ref="OX" class="geom-line geom-overlay" d="M 14.00 420.00 L 403.50 420.00 L 793.00 420.00" />
+            <path data-id="OY" data-ref="OY" class="geom-line geom-overlay" d="M 173.00 426.00 L 173.00 240.50 L 173.00 55.00" />
+            <path data-id="l" data-ref="l" class="geom-line geom-overlay" d="M 44.00 508.17 L 361.00 291.51 L 678.00 74.86" />
+            <path data-id="l1" data-ref="l1" class="geom-line geom-overlay" d="M 350.06 587.00 L 622.53 400.78 L 895.00 214.56" />
+            <path data-id="/ C a /" data-ref="/ C a /" class="geom-line geom-overlay" d="M 312.00 325.00 L 312.00 372.50 L 312.00 420.00" />
+            <path data-id="/ C b /" data-ref="/ C b /" class="geom-line geom-overlay" d="M 312.00 325.00 L 242.50 325.00 L 173.00 325.00" />
+            <path data-id="/ P x /" data-ref="/ P x /" class="geom-line geom-overlay" d="M 394.00 268.96 L 394.00 344.48 L 394.00 420.00" />
+            <path data-id="/ P y /" data-ref="/ P y /" class="geom-line geom-overlay" d="M 394.00 268.96 L 283.50 268.96 L 173.00 268.96" />
+          </g>
+          <g data-layer="elements" id="elements">
+            <path data-id="OX" data-ref="OX" data-type="line" class="geom-bold" d="M 14.00 420.00 L 403.50 420.00 L 793.00 420.00" />
+            <path data-id="OY" data-ref="OY" data-type="line" class="geom-bold" d="M 173.00 426.00 L 173.00 240.50 L 173.00 55.00" />
+            <path d="M 775.00 412.00 L 793.00 420.00 L 775.00 428.00" class="geom-bold" />
+            <path d="M 165.00 73.00 L 173.00 55.00 L 181.00 73.00" class="geom-bold" />
+            <path data-id="l" data-ref="l" data-type="line" class="geom-bold" d="M 44.00 508.17 L 361.00 291.51 L 678.00 74.86" />
+            <path data-id="l1" data-ref="l1" data-type="line" class="geom-bold" d="M 350.06 587.00 L 622.53 400.78 L 895.00 214.56" />
+          </g>
+          <g data-layer="points" id="points">
+            <circle data-id="O" data-ref="O" data-type="point" cx="173.00" cy="420.00" r="3.2" class="geom-point" />
+            <circle data-id="a" data-ref="a" data-type="point" cx="312.00" cy="420.00" r="3.2" class="geom-point" />
+            <circle data-id="x" data-ref="x" data-type="point" cx="394.00" cy="420.00" r="3.2" class="geom-point" />
+            <circle data-id="c" data-ref="c" data-type="point" cx="594.41" cy="420.00" r="3.2" class="geom-point" />
+            <circle data-id="b" data-ref="b" data-type="point" cx="173.00" cy="325.00" r="3.2" class="geom-point" />
+            <circle data-id="y" data-ref="y" data-type="point" cx="173.00" cy="268.96" r="3.2" class="geom-point" />
+            <circle data-id="C" data-ref="C" data-type="point" cx="312.00" cy="325.00" r="3.2" class="geom-point" />
+            <circle data-id="P" data-ref="P" data-type="point" cx="394.00" cy="268.96" r="3.2" class="geom-point" />
+          </g>
+          <g data-layer="labels" id="labels">
+            <text data-id="OY" data-ref="OY" x="173.00" y="41.00" text-anchor="middle" class="geom-label">Y</text>
+            <text data-id="OX" data-ref="OX" x="817.00" y="427.00" text-anchor="start" class="geom-label">X</text>
+            <text data-id="O" data-ref="O" x="161.00" y="442.00" text-anchor="end" class="geom-label">O</text>
+            <text data-id="a" data-ref="a" x="312.00" y="446.00" text-anchor="middle" class="geom-label">a</text>
+            <text data-id="x" data-ref="x" x="394.00" y="446.00" text-anchor="middle" class="geom-label">x</text>
+            <text data-id="c" data-ref="c" x="602.41" y="446.00" text-anchor="middle" class="geom-label">c</text>
+            <text data-id="b" data-ref="b" x="155.00" y="331.00" text-anchor="end" class="geom-label">b</text>
+            <text data-id="y" data-ref="y" x="155.00" y="274.96" text-anchor="end" class="geom-label">y</text>
+            <text data-id="C" data-ref="C" x="326.00" y="347.00" text-anchor="start" class="geom-label">C</text>
+            <text data-id="P" data-ref="P" x="408.00" y="290.96" text-anchor="start" class="geom-label">P</text>
+            <text data-id="l" data-ref="l" x="618.00" y="84.86" text-anchor="end" class="geom-label">l</text>
+            <text data-id="l1" data-ref="l1" x="847.00" y="272.56" text-anchor="start" class="geom-label">l′</text>
+          </g>
+        </svg>
+        <figcaption><strong>Fig. 27.</strong> Coordinate derivation of the linear equations of <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span> (<span class="math notranslate nohighlight">\(bx - ay = 0\)</span>) and its parallel <span class="geom-ref" data-ref="0044.g1:l1" title="l1">l′</span> (<span class="math notranslate nohighlight">\(bx - ay - bc = 0\)</span>).</figcaption>
+        </figure>
+        <p>Let <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span> be any straight line in the plane <span class="math notranslate nohighlight">\(\alpha\)</span> that passes through <span class="geom-ref" data-ref="0044.g1:O" title="O">O</span> and through a point <span class="geom-ref" data-ref="0044.g1:C" title="C">C</span> with the coordinates <span class="geom-ref" data-ref="0044.g1:a" title="a">a</span>, <span class="geom-ref" data-ref="0044.g1:b" title="b">b</span> (projected by <span class="geom-ref" data-ref="0044.g1:/ C a /" title="/ C a /">Ca</span> and <span class="geom-ref" data-ref="0044.g1:/ C b /" title="/ C b /">Cb</span>). If then <span class="geom-ref" data-ref="0044.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0044.g1:y" title="y">y</span> are the coordinates of any point <span class="geom-ref" data-ref="0044.g1:P" title="P">P</span> of <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span>, we find easily from Theorem 22</p>
         <div class="math notranslate nohighlight">
-        \[a: b = x: y,\]</div>
-        <p>or</p>
+        \[a : b = x : y \quad \text{or} \quad bx - ay = 0\]</div>
+        <p>as the equation of the straight line <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span>. If <span class="geom-ref" data-ref="0044.g1:l1" title="l1">l′</span> is a straight line parallel to <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span> that cuts off the segment <span class="geom-ref" data-ref="0044.g1:c" title="c">c</span> on the <span class="geom-ref" data-ref="0044.g1:OX" title="OX">x-axis</span>, we arrive at the equation of the straight line <span class="geom-ref" data-ref="0044.g1:l1" title="l1">l′</span> by replacing in the equation of the straight line <span class="geom-ref" data-ref="0044.g1:l" title="l">l</span> the segment <span class="math notranslate nohighlight">\(x\)</span> by the segment <span class="math notranslate nohighlight">\(x - c\)</span>; the desired equation therefore reads</p>
         <div class="math notranslate nohighlight">
-        \[bx-ay = 0,\]</div>
-        <p>is the equation of the straight line <span class="math notranslate nohighlight">\(l\)</span>. If <span class="math notranslate nohighlight">\(l'\)</span> is a straight line parallel to <span class="math notranslate nohighlight">\(l\)</span> and cutting off from the <span class="math notranslate nohighlight">\(x\)</span>-axis the segment <span class="math notranslate nohighlight">\(c\)</span>, then we may obtain the equation of the straight line <span class="math notranslate nohighlight">\(l'\)</span> by replacing, in the equation for <span class="math notranslate nohighlight">\(l\)</span>, the segment <span class="math notranslate nohighlight">\(x\)</span> by the segment <span class="math notranslate nohighlight">\(x-c\)</span>. The desired equation will then be of the form</p>
-        <div class="math notranslate nohighlight">
-        \[bx-ay-bc=0.\]</div>
-        <p>From these considerations, we may easily conclude, independently of the axiom of Archimedes, that every straight line of a plane is represented by an equation which is linear in the co-ordinates <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(y\)</span>, and, conversely, every such linear equation represents a straight line when the co-ordinates are segments appertaining to the geometry in question. The corresponding results for the geometry of space may be easily deduced.</p>
-        <p>The remaining parts of geometry may now be developed by the usual methods of analytic geometry.</p>
-        <p>So far in this chapter, we have made absolutely no use of the axiom of Archimedes. If now we assume the validity of this axiom, we can arrange a definite correspondence between the points on any straight line in space and the real numbers. This may be accomplished in the following manner.</p>
-        <p>We first select on a straight line any two points, and assign to these points the numbers <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span>. Then, bisect the segment <span class="math notranslate nohighlight">\((0,1)\)</span> thus determined and denote the middle point by the number <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span>. In the same way, we denote the middle of <span class="math notranslate nohighlight">\((0, \frac{1}{2})\)</span> by <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span>, etc. After applying this process <span class="math notranslate nohighlight">\(n\)</span> times, we obtain a point which corresponds to <span class="math notranslate nohighlight">\(\frac{1}{2^n}\)</span>.  Now, lay off <span class="math notranslate nohighlight">\(m\)</span> times in both directions from the point <span class="math notranslate nohighlight">\(O\)</span> the segment <span class="math notranslate nohighlight">\((O,\frac{1}{2^n})\)</span>. We obtain in this manner a point corresponding to the numbers <span class="math notranslate nohighlight">\(\frac{m}{2^n})\)</span> and <span class="math notranslate nohighlight">\(-\frac{m}{2^n})\)</span>. From the axiom of Archimedes, we now easily see that, upon the basis of this association, to each arbitrary point of a straight line there corresponds a single, definite, real number, and, indeed, such that this correspondence possesses the following property: If <span class="math notranslate nohighlight">\(A\)</span>, <span class="math notranslate nohighlight">\(B\)</span>, <span class="math notranslate nohighlight">\(C\)</span> are any three points on a straight line and <span class="math notranslate nohighlight">\(\alpha\)</span>, <span class="math notranslate nohighlight">\(\beta\)</span>, <span class="math notranslate nohighlight">\(\gamma\)</span> are the corresponding real numbers, and, if <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then one of the inequalities,</p>
-        <div class="math notranslate nohighlight">
-        \[\alpha&lt;\beta&lt;\gamma\ \text{or} \quad \ \alpha&gt;\beta&gt;\gamma,\]</div>
-        <p>is always fulfilled.</p>
-        <p>From the development given in § 9, p. 27, it is evident, that to every number belonging to the field of</p>
-        <p>algebraic numbers <span class="math notranslate nohighlight">\(\Omega\)</span>, there must exist a corresponding point upon the straight line. Whether to every real number there corresponds a point cannot in general be established, but depends upon the geometry to which we have reference.</p>
-        <p>However, it is always possible to generalize the original system of points, straight lines, and planes by the addition of “ideal” or “irrational” elements, so that, upon any straight line of the corresponding geometry, a point corresponds without exception to every system of three real numbers. By the adoption of suitable conventions, it may also be seen that, in this generalized geometry, all of the axioms I–V are valid. This geometry, generalized by the addition of irrational elements, is nothing else than the ordinary analytic geometry of space.</p>
-        <hr class="docutils" />
-        <p class="rubric">Footnotes</p>
+        \[bx - ay - bc = 0.\]</div>
+        <p>From these developments we easily infer, in a manner independent of the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-1" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>, that every straight line in a plane is represented by a linear equation in the coordinates <span class="math notranslate nohighlight">\(x, y\)</span>, and conversely every such linear equation represents a straight line whenever its coefficients are segments occurring in the geometry in question.</p>
+        <p>The corresponding results are proved just as easily in spatial geometry.</p>
+        <p>The further development of geometry can from this point on proceed by the methods customarily employed in analytic geometry.</p>
+        <p>Hitherto in this Chapter III we have nowhere used the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-2" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>; if we now assume its validity, we can assign real numbers to the points of any straight line in space, and indeed in the following manner.</p>
+        <p>We select two arbitrary points on the straight line and assign to them the numbers <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span>; then we bisect the segment <span class="math notranslate nohighlight">\(01\)</span> determined by them and denote the resulting midpoint by <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span>, further the midpoint of the segment <span class="math notranslate nohighlight">\(0\frac{1}{2}\)</span> by <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span>, and so forth; after executing this procedure <span class="math notranslate nohighlight">\(n\)</span> times, we arrive at a point to which the number <span class="math notranslate nohighlight">\(\frac{1}{2^n}\)</span> is to be assigned. Now we lay off the segment <span class="math notranslate nohighlight">\(0\frac{1}{2^n}\)</span> from the point <span class="math notranslate nohighlight">\(0\)</span>—both toward the side of the point <span class="math notranslate nohighlight">\(1\)</span> and toward the other side—say <span class="math notranslate nohighlight">\(m\)</span> times in succession, and assign to the points thus obtained the numerical values <span class="math notranslate nohighlight">\(\frac{m}{2^n}\)</span> and <span class="math notranslate nohighlight">\(-\frac{m}{2^n}\)</span>, respectively. From the Axiom of <a class="person-ref" id="occ-person-archimedes-1" href="../../people/archimedes.html" data-person="archimedes" title="Archimedes (c. 287 – c. 212 BC): Archimedes of Syracuse (c. 287 – c. 212 BC) — Ancient Greek Mathematician, Physicist &amp; Engineer">Archimedes</a> it can easily be inferred that, on the basis of this assignment, a uniquely determined real number can be associated with every arbitrary point of the straight line, and indeed in such a way that this correspondence possesses the following property: if <span class="math notranslate nohighlight">\(A, B, C\)</span> are any three points of the straight line, and <span class="math notranslate nohighlight">\(\alpha, \beta, \gamma\)</span> are respectively the associated real numbers, and <span class="math notranslate nohighlight">\(B\)</span> lies <a class="term-ref glossary-term" id="occ-term-zwischen-1" href="../../glossary.html#term-zwischen" data-term="zwischen" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">between</a> <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then they always satisfy either the inequality <span class="math notranslate nohighlight">\(\alpha &lt; \beta &lt; \gamma\)</span> or <span class="math notranslate nohighlight">\(\alpha &gt; \beta &gt; \gamma\)</span>.</p>
+        <p>From the developments in Chapter II, § 9, it is evident that for every number belonging to the algebraic number field <span class="math notranslate nohighlight">\(\Omega\)</span>, there must necessarily exist a point of the straight line to which it is assigned. Whether a point also corresponds to every other real number cannot be decided in general, but depends upon the geometry presented.</p>
+        <p>On the other hand, it is always possible to extend the original system of points, straight lines, and planes by <em>“ideal”</em> or <em>“irrational”</em> elements in such a way that upon any straight line of the resulting geometry a point is assigned without exception to every system of three real numbers. By suitable stipulations it can at the same time be achieved that in the extended geometry all the axioms I–V hold. This geometry (extended by the adjunction of the irrational elements) is none other than the ordinary analytic geometry of space.</p>
         <div class="toctree-wrapper compound">
         </div>
         </section>
@@ -163,7 +248,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportion and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -176,8 +261,10 @@
             <a class="book-nav-btn" href="../../chapter_04/index.html" title="Chapter IV: The Theory of Plane Areas"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://github.com/geometor/hilbert/blob/main/resources/grundlagen/sources/ia_grundlagendergeo00hilb_teubner_1899.txt#L2061" target="_blank" rel="noopener" title="View Folio § 17 (p. 53)" data-folio="§ 17">§ 17</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0043.png" target="_blank" rel="noopener" title="View Folio 0043 PNG" data-folio="0043">0043</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0044.png" target="_blank" rel="noopener" title="View Folio 0044 PNG" data-folio="0044">0044</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0045.png" target="_blank" rel="noopener" title="View Folio 0045 PNG" data-folio="0045">0045</a>
           </nav>
         </div>
       </footer>
@@ -229,10 +316,14 @@
         <li><a href="../../../types/book.html">book</a></li>
         <li><a href="../../../types/book_title.html">book_title</a></li>
         <li><a href="../../../types/chapter.html">chapter</a></li>
+        <li><a href="../../../types/contents.html">contents</a></li>
+        <li><a href="../../../types/de.html">de</a></li>
+        <li><a href="../../../types/notes.html">notes</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
         <li><a href="../../../types/summary.html">summary</a></li>
+        <li><a href="../../../types/translation.html">translation</a></li>
       </ul>
     </aside>
   </div>
@@ -254,7 +345,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

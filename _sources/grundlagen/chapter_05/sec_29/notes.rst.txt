@@ -1,8 +1,10 @@
 :layout: book
+:type: notes
 :canonical_id: § 29 (Notes)
 :breadcrumb_title: Notes
 :order: 29
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0073, 0074, 0075, 0076
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-notes-s29:
 
@@ -40,3 +42,33 @@ Cross-Repository Concordance Links
   - :external+elements:doc:`Euclid — Book XI (Spatial Incidence vs. Book I Planar Congruence) <index>`: Reveals that a 2D affine plane satisfying I 1–2, II, III can be embedded into a 3D incidence space satisfying I 3–7 if and only if Desargues's Theorem holds.
   - :external+hoenen:doc:`Hoenen — Caput II & Caput VI (Dimensionality of Intelligible Space) <de_noetica_geometriae/caput-6/index>`: Illustrates the structural constraint exerted by three-dimensional spatial incidence upon two-dimensional planar geometry.
   - :external+pappus:doc:`Pappus — Desargues–Pappus Projective Hierarchy <theorems/collection-book-vii/index>`: Establishes the first rung of projective coordinatization: planar Incidence + Order + Parallels + Desargues (without Congruence IV!) generates an associative division ring (skew-field, Desarguessches Zahlensystem), whereas dropping Congruence in 2D allows Hilbert's ellipse-arc non-Desarguesian plane (§ 23).
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0073 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.png>`__
+     - 67
+     - —
+     - Philological Notes — Folio 0073 (Printed Page 67) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.notes.rst>`__)
+   * - `0074 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.png>`__
+     - 68
+     - —
+     - Philological Notes — Folio 0074 (Printed Page 68) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.notes.rst>`__)
+   * - `0075 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.png>`__
+     - 69
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.notes.rst>`__)
+   * - `0076 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.png>`__
+     - 70
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.notes.rst>`__)

@@ -1,14 +1,14 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: § 7
 :breadcrumb_title: § 7
 :order: 7
-:folio: § 7
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0018, 0019, 0020, 0021, 0022, 0023, 0024
+:page: 12–18
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s7:
-
-.. folio:: § 7
-   :page: 12
 
 § 7: Folgerungen aus den Axiomen der Congruenz
 ==============================================
@@ -29,7 +29,7 @@ Aus den linearen Axiomen IV 1–3 schliessen wir leicht folgende Sätze:
 
 **Erklärung.** Es sei Winkel :math:`(h, k)` congruent dem Winkel :math:`(h', k')`. Da nach Axiom IV 4 der Winkel :math:`(h, k)` congruent :math:`\angle(h, k)` ist, so folgt aus Axiom IV 5, dass :math:`\angle(h', k')` congruent :math:`\angle(h, k)` ist; wir sagen: die beiden Winkel :math:`(h, k)` und :math:`(h', k')` sind *unter einander congruent*.
 
-**Definition.** Zwei Winkel, die den Scheitel und einen Schenkel gemein haben und deren nicht gemeinsame Schenkel eine gerade Linie bilden, heissen Nebemvinkel. Zwei Winkel mit gemeinsamem Scheitel, deren Schenkel je eine Grerade bilden, heissen Scheitelwinkel. Ein Winkel, welcher einem seiner Nebenwinkel congruent ist, heisst ein rechter Winkel.
+**Definition.** Zwei Winkel, die den Scheitel und einen Schenkel gemein haben und deren nicht gemeinsame Schenkel eine gerade Linie bilden, heissen *Nebenwinkel*. Zwei Winkel mit gemeinsamem Scheitel, deren Schenkel je eine Gerade bilden, heissen *Scheitelwinkel*. Ein Winkel, welcher einem seiner Nebenwinkel congruent ist, heisst ein *rechter Winkel*.
 
 **Erklärung.** Zwei Dreiecke :math:`ABC` und :math:`A'B'C'` heissen einander *congruent*, wenn sämtliche Congruenzen
 
@@ -58,7 +58,13 @@ gelten, so sind die beiden Dreiecke einander congruent.
 
    \angle B \equiv \angle B' \quad \text{und} \quad \angle C \equiv \angle C'
 
-erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :math:`BC` und :math:`B'C'` einander congruent sind. Nehmen wir nun im Gegenteil an, es wäre etwa :math:`BC` nicht congruent :math:`B'C'` und bestimmen auf :math:`B'C'` den Punkt :math:`D'`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :math:`ABC` und :math:`A'B'D'` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :math:`\angle BAC` und :math:`\angle B'A'D'` einander congruent. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :math:`\angle B'A'C'` und :math:`\angle B'A'D'` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
+erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :math:`BC` und :math:`B'C'` einander congruent sind.
+
+.. picture:: 0020.g1.svg
+   :alt: Fig. 9 — Dreiecke ABC und A'B'C' mit Hilfspunkt D' auf B'C' (Beweis zu Satz 10).
+   :caption: **Fig. 9.**
+
+Nehmen wir nun im Gegenteil an, es wäre etwa :math:`BC` nicht congruent :math:`B'C'` und bestimmen auf :math:`B'C'` den Punkt :math:`D'`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :math:`ABC` und :math:`A'B'D'` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :math:`\angle BAC` und :math:`\angle B'A'D'` einander congruent. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :math:`\angle B'A'C'` und :math:`\angle B'A'D'` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
 
 Ebenso leicht beweisen wir die weitere Thatsache:
 
@@ -71,6 +77,10 @@ Wir sind nunmehr im Stande, die folgenden wichtigen Thatsachen zu beweisen:
 .. _grundlagen-de-thm-12:
 
 **Satz 12.** Wenn zwei Winkel :math:`\angle ABC` und :math:`\angle A'B'C'` einander congruent sind, so sind auch ihre Nebenwinkel :math:`\angle CBD` und :math:`\angle C'B'D'` einander congruent.
+
+.. picture:: 0020.g2.svg
+   :alt: Fig. 10 — Congruente Winkel ABC, A'B'C' und ihre Nebenwinkel CBD, C'B'D' (Satz 12).
+   :caption: **Fig. 10.**
 
 **Beweis.** Wir wählen die Punkte :math:`A', C', D'` auf den durch :math:`B'` gehenden Schenkeln derart, dass
 
@@ -104,6 +114,10 @@ Eine unmittelbare Folgerung aus Satz 12 ist der Satz von der Congruenz der Schei
 
 wird.
 
+.. picture:: 0021.g1.svg
+   :alt: Fig. 11 — Congruente Winkel (h, k) und (h', k') mit inneren Halbstrahlen l und l' (Satz 13).
+   :caption: **Fig. 11.**
+
 **Beweis.** Wir bezeichnen die Scheitel der Winkel :math:`(h, k)` und :math:`(h', k')` bez. mit :math:`O, O'` und bestimmen dann auf den Schenkeln :math:`h, k, h', k'` die Punkte :math:`A, B, A', B'` derart, dass die Congruenzen
 
 .. math::
@@ -134,11 +148,15 @@ erfüllt sind, so ist stets auch
 
    \angle(h, k) \equiv \angle(h', k').
 
-Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den Euklid — meiner Meinung nach mit Unrecht — unter die Axiome gestellt hat:
+Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den :ref:`Euklid <euclid:book-i>` — meiner Meinung nach mit Unrecht — unter die :ref:`Axiome <euclid:i.post.4>` gestellt hat:
 
 .. _grundlagen-de-thm-15:
 
 **Satz 15.** Alle rechten Winkel sind einander congruent.
+
+.. picture:: 0022.g1.svg
+   :alt: Fig. 12 — Rechte Winkel BAD, CAD und B'A'D', C'A'D' mit Hilfsstrahlen AD'', AD''' (Satz 15).
+   :caption: **Fig. 12.**
 
 **Beweis.** Der Winkel :math:`BAD` sei seinem Nebenwinkel :math:`CAD` congruent und desgleichen sei der Winkel :math:`B'A'D'` seinem Nebenwinkel :math:`C'A'D'` congruent; es sind dann :math:`\angle BAD, \angle CAD, \angle B'A'D', \angle C'A'D'` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :math:`B'A'D'` nicht congruent dem rechten Winkel :math:`BAD` und tragen dann :math:`\angle B'A'D'` an den Halbstrahl :math:`AB` an, so dass der entstehende Schenkel :math:`AD''` entweder in das Innere des Winkels :math:`BAD` oder des Winkels :math:`CAD` fällt; es treffe etwa die erstere Möglichkeit zu. Wegen der Congruenz der Winkel :math:`B'A'D'` und :math:`BAD''` folgt nach Satz 12, dass auch der Winkel :math:`C'A'D'` dem Winkel :math:`CAD''` congruent ist, und da die Winkel :math:`B'A'D'` und :math:`C'A'D'` einander congruent sein sollen, so lehrt Axiom IV 5, dass auch der Winkel :math:`BAD''` dem Winkel :math:`CAD''` congruent sein muss. Da ferner :math:`\angle BAD` congruent :math:`\angle CAD` ist, so können wir nach Satz 13 innerhalb des Winkels :math:`CAD` einen von :math:`A` ausgehenden Halbstrahl :math:`AD'''` finden, so dass :math:`\angle BAD''` congruent :math:`\angle CAD'''` und zugleich :math:`\angle DAD''` congruent :math:`\angle DAD'''` wird. Nun war aber :math:`\angle BAD''` congruent :math:`\angle CAD''` und somit müsste nach Axiom IV 5 auch :math:`\angle CAD''` congruent :math:`\angle CAD'''` sein; das ist nicht möglich, weil nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann; hiermit ist der Beweis für Satz 15 erbracht.
 
@@ -185,7 +203,3 @@ Nehmen wir zu den Congruenzaxiomen noch das Parallelenaxiom III hinzu, so gelang
 Strecken MA einander congruent sind, ein Kreis; M heisst der Mittelpunkt des Kreises.
 
 Auf Grund dieser Definition folgen mit Hülfe der Axiomgruppen III — IV leicht die bekannten Sätze über den Kreis, insbesondere die Möglichkeit der Konstruktion eines Kreises durch irgend drei nicht in einer Geraden gelegene Punkte sowie der Satz über die Congruenz aller Peripheriewinkel über der nämlichen Sehne und der Satz von den Winkeln im Kreisviereck.
-
-.. picture:: /_static/figures/fig_sas_supplementary.svg
-   :alt: Eliminating Euclidean superposition: SAS congruence (Theorem 10) via Axiom IV 6 and supplementary angles (Theorem 12; cf. Heath on Euclid C.N. 4, folios 0243–0244).
-   :caption: **Hilbert's SAS Reductio (Theorem 10) and Supplementary Angle Congruence (Theorem 12).** Eliminating Euclidean superposition: SAS congruence (Theorem 10) via Axiom IV 6 and supplementary angles (Theorem 12; cf. Heath on Euclid C.N. 4, folios 0243–0244).

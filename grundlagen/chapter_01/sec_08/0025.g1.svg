@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 60" width="638" height="60" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0025.g1" data-folio="0025" data-graphic="g1" data-figure="Fig. 13">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: transparent;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #18181b;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6e2da;
+        --geom-bg: transparent;
+        --geom-point-stroke: #18181b;
+        --geom-poly-fill: #e6e2da;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line {
+      stroke: var(--geom-fg);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg);
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed, .geom-aux {
+      stroke: var(--geom-fg);
+      stroke-width: 1.7;
+      stroke-dasharray: 6, 4.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dotted {
+      stroke: var(--geom-fg);
+      stroke-width: 1.7;
+      stroke-dasharray: 2.2, 4.2;
+      stroke-linecap: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-circle, .geom-arc, .geom-curve {
+      stroke: var(--geom-fg);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-tick {
+      stroke: var(--geom-fg);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-ang-arc {
+      fill: none;
+      stroke: var(--geom-assert);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-polygon-stroked {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: var(--geom-fg);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .wedge, .angle {
+      fill: var(--geom-accent);
+      fill-opacity: 0.22;
+      stroke: var(--geom-accent);
+      stroke-width: 1.8;
+      stroke-linejoin: round;
+      transition: opacity 0.12s ease, fill-opacity 0.12s ease;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
+      font-size: 19px;
+      font-weight: 400;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
+      font-size: 17px;
+      font-weight: 400;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 13px;
+      font-style: normal;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-active * {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active,
+    .wedge:hover, .wedge.highlight, path.wedge.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.24 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    text.geom-assert-active, text.geom-assert-active * {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    polygon.geom-assert-active, path.wedge.geom-assert-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-assert) !important;
+      stroke: var(--geom-assert) !important;
+    }
+    path.geom-ang-arc.geom-assert-active {
+      opacity: 1 !important;
+      fill: none !important;
+      stroke: var(--geom-assert) !important;
+    }
+    circle.geom-point.geom-assert-active {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path data-ref="[ A An ]" data-id="[ A An ]" data-aliases="a|[ A B ]|[ A A1 ]" class="geom-line geom-overlay" d="M 6 44 L 317 44 L 628 44" />
+    <path data-ref="/ A A1 /" data-id="/ A A1 /" class="geom-line geom-overlay" d="M 30.38 44 L 64.91 44 L 99.45 44" />
+    <path data-ref="/ A1 A2 /" data-id="/ A1 A2 /" class="geom-line geom-overlay" d="M 99.45 44 L 133.99 44 L 168.53 44" />
+    <path data-ref="/ A2 A3 /" data-id="/ A2 A3 /" class="geom-line geom-overlay" d="M 168.53 44 L 203.06 44 L 237.6 44" />
+    <path data-ref="/ A3 A4 /" data-id="/ A3 A4 /" class="geom-line geom-overlay" d="M 237.6 44 L 272.14 44 L 306.68 44" />
+    <path data-ref="/ A B /" data-id="/ A B /" class="geom-line geom-overlay" d="M 30.38 44 L 294.86 44 L 559.35 44" />
+    <path data-ref="/ A An /" data-id="/ A An /" class="geom-line geom-overlay" d="M 30.38 44 L 305.66 44 L 580.95 44" />
+    <path data-ref="/ An1 An /" data-id="/ An1 An /" class="geom-line geom-overlay" d="M 511.88 44 L 546.41 44 L 580.95 44" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <path data-ref="[ A An ]" data-id="[ A An ]" data-aliases="a|[ A B ]|[ A A1 ]" data-type="line" class="geom-line" d="M 6 44 L 317 44 L 628 44" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle data-ref="A" data-id="A" data-type="point" cx="30.38" cy="44" r="3" class="geom-point" />
+    <path data-ref="A1" data-id="A1" data-type="point-tick" class="geom-tick" d="M 99.45 40 L 99.45 44 L 99.45 48" />
+    <circle data-ref="A1" data-id="A1" data-type="point" cx="99.45" cy="44" r="2.3" class="geom-point" />
+    <path data-ref="A2" data-id="A2" data-type="point-tick" class="geom-tick" d="M 168.53 40 L 168.53 44 L 168.53 48" />
+    <circle data-ref="A2" data-id="A2" data-type="point" cx="168.53" cy="44" r="2.3" class="geom-point" />
+    <path data-ref="A3" data-id="A3" data-type="point-tick" class="geom-tick" d="M 237.6 40 L 237.6 44 L 237.6 48" />
+    <circle data-ref="A3" data-id="A3" data-type="point" cx="237.6" cy="44" r="2.3" class="geom-point" />
+    <path data-ref="A4" data-id="A4" data-type="point-tick" class="geom-tick" d="M 306.68 40 L 306.68 44 L 306.68 48" />
+    <circle data-ref="A4" data-id="A4" data-type="point" cx="306.68" cy="44" r="2.3" class="geom-point" />
+    <path data-ref="An1" data-id="An1" data-type="point-tick" class="geom-tick" d="M 511.88 40 L 511.88 44 L 511.88 48" />
+    <circle data-ref="An1" data-id="An1" data-type="point" cx="511.88" cy="44" r="2.3" class="geom-point" />
+    <circle data-ref="B" data-id="B" data-type="point" cx="559.35" cy="44" r="2.8" class="geom-point" />
+    <path data-ref="An" data-id="An" data-type="point-tick" class="geom-tick" d="M 580.95 40 L 580.95 44 L 580.95 48" />
+    <circle data-ref="An" data-id="An" data-type="point" cx="580.95" cy="44" r="2.3" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text data-ref="A" data-id="A" x="30.38" y="26" text-anchor="middle" class="geom-label">A</text>
+    <text data-ref="A1" data-id="A1" x="99.45" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">1</tspan></text>
+    <text data-ref="A2" data-id="A2" x="168.53" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">2</tspan></text>
+    <text data-ref="A3" data-id="A3" x="237.6" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">3</tspan></text>
+    <text data-ref="A4" data-id="A4" x="306.68" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">4</tspan></text>
+    <text data-ref="An1" data-id="An1" x="509.88" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">n−1</tspan></text>
+    <text data-ref="B" data-id="B" x="557.35" y="26" text-anchor="middle" class="geom-label">B</text>
+    <text data-ref="An" data-id="An" x="586.95" y="26" text-anchor="middle" class="geom-label">A<tspan dy="5" class="geom-label-sub">n</tspan></text>
+  </g>
+</svg>
