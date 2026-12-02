@@ -7226,7 +7226,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/hilbert/sources/",
       "kicker": "GEOMETOR • hilbert",
-      "description_source": "empty",
+      "description": "Foundations of Geometry is transcribed directly from Public Domain archival scans indexed in resources/grundlagen/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
