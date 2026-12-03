@@ -4,10 +4,45 @@
 :language: de
 :status: verified
 
-Folio 0037 (p. 31)
-==================
+oder
 
-.. rubric:: § 14. Beweis des Pascalschen Satzes
+.. math::
+
+   \nu\mu'\lambda' c \equiv \nu'\lambda\mu c'.
+
+Hierin berücksichtigen wir links die Congruenz (1) und rechts (5); dann wird
+
+.. math::
+
+   \nu\mu'\lambda b' \equiv \nu'\lambda\mu' a
+
+oder
+
+.. math::
+
+   \lambda\mu'\nu b' \equiv \lambda\mu'\nu' a.
+
+Wegen der Bedeutung unserer Symbole schliessen wir aus der letzten Congruenz sofort
+
+.. math::
+
+   \mu'\nu b' \equiv \mu'\nu' a
+
+und hieraus
+
+.. math::
+
+   (6)\quad \nu b' \equiv \nu' a.
+
+Fassen wir nun das von :math:`O` auf :math:`n` gefällte Lot in's Auge und fällen auf dasselbe Lote von :math:`A` und :math:`B'` aus, so zeigt die Congruenz (6), dass die Fusspunkte der letzteren beiden Lote zusammenfallen, d. h. die Gerade :math:`n^* = AB'` steht zu dem Lote auf :math:`n` senkrecht und ist mithin zu :math:`n` parallel. Damit ist der Beweis für den Pascalschen Satz erbracht.
+
+Wenn irgend eine Gerade, ein Punkt ausserhalb derselben und irgend ein Winkel gegeben ist, so kann man offenbar durch Abtragen dieses Winkels und Ziehen einer Parallelen eine Gerade finden, die durch den gegebenen Punkt geht und die gegebene Gerade unter dem gegebenen Winkel schneidet. Im Hinblick auf diesen Umstand dürfen wir uns zum Beweise des Pascalschen Satzes auch des folgenden einfachen Schlussverfahrens bedienen, das ich einer Mittheilung von anderer Seite verdanke.
+
+Man ziehe durch :math:`B` eine Gerade, die :math:`OA'` im Punkte :math:`D'` unter dem Winkel :math:`OCA'` trifft, so dass die Congruenz
+
+.. math::
+
+   (1^*)\quad \angle OCA' \equiv \angle OD'B
 
 .. picture:: 0037.g1.svg
    :alt: Fig. 20 — Fig. 20

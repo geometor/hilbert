@@ -2,8 +2,10 @@
 :page: 46
 :chapter: IV
 :section: § 20, § 21
+:unit: chapter_04/sec_20
 :title: Die Inhaltsgleichheit und das Flächenmass
 :language: de
+:status: verified
 
 dem aus :math:`Q` und :math:`Q'` zusammengesetzten Polygon flächengleich ausfällt. Aus den beiden Gleichungen:
 
@@ -33,6 +35,8 @@ und mithin nach Division durch :math:`\tfrac{1}{2} g`
    h = h';
 
 dies ist die Aussage des Satzes 28.
+
+.. unit-break:: grundlagen/chapter_04/sec_21
 
 § 21. Die Inhaltsgleichheit und das Flächenmass.
 ================================================

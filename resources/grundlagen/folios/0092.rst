@@ -4,7 +4,22 @@
 :language: de
 :status: verified
 
-Folio 0092 (p. 86)
-==================
+tischen Natur der Aufgabe und ihrer Lösungen beurteilen lässt, ob die Konstruktion auch allein mittelst Lineals und Streckenübertragers ausführbar ist. Wir werden bei dieser Untersuchung auf den folgenden Satz geführt:
 
-.. rubric:: § 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers
+Satz 44. *Es sei eine geometrische Konstruktionsaufgabe vorgelegt von der Art, dass man bei analytischer Behandlung derselben die Coordinaten der gesuchten Punkte aus den Coordinaten der gegebenen Punkte lediglich durch rationale Operationen und durch Ziehen von Quadratwurzeln finden kann; es sei* :math:`n` *die kleinste Anzahl der Quadratwurzeln, die hierbei zur Berechnung der Coordinaten der Punkte ausreichen: soll dann die vorgelegte Konstruktionsaufgabe sich auch allein durch Ziehen von Geraden und Abtragen von Strecken ausführen lassen, so ist dafür notwendig und hinreichend, dass die geometrische Aufgabe genau* :math:`2^n` *reelle Lösungen besitzt und zwar für alle Lagen der gegebenen Punkte, d. h. für alle Werte der in den Coordinaten der gegebenen Punkte auftretenden willkürlichen Parameter.*
+
+Beweis. Wir beweisen diesen Satz 44 ausschliesslich für den Fall, dass die Coordinaten der gegebenen Punkte rationale Funktionen *eines* Parameters :math:`p` mit rationalen Coefficienten sind.
+
+Die Notwendigkeit des aufgestellten Kriteriums leuchtet ein. Um zu zeigen, dass dasselbe auch hinreicht, setzen wir dieses Kriterium als erfüllt voraus und betrachten zunächst eine solche von jenen :math:`n` Quadratwurzeln, die bei der Berechnung der Coordinaten der gesuchten Punkte *zuerst* zu ziehen ist. Der Ausdruck unter dieser Quadratwurzel ist eine rationale Funktion :math:`f_1(p)` des Parameters :math:`p` mit rationalen Coefficienten; diese rationale Funktion darf für beliebige reelle Parameterwerte :math:`p` niemals negative Werte annehmen, da sonst entgegen der Voraussetzung die vorgelegte Aufgabe für gewisse Werte :math:`p` imaginäre Lösungen haben müsste. Aus Satz 43 schliessen wir daher, dass :math:`f_1(p)` als Quotient von Summen von Quadraten ganzer rationaler Funktionen darstellbar ist.
+
+Nunmehr zeigen die Formeln
+
+.. math::
+
+   \begin{aligned}
+   \sqrt{a^2 + b^2 + c^2} &= \sqrt{(\sqrt{a^2 + b^2})^2 + c^2}, \\
+   \sqrt{a^2 + b^2 + c^2 + d^2} &= \sqrt{(\sqrt{a^2 + b^2 + c^2})^2 + d^2}, \\
+   &\;\;\vdots
+   \end{aligned}
+
+dass allgemein das Ziehen der Quadratwurzel aus einer Summe von beliebig vielen Quadraten sich stets zurückführen lässt auf

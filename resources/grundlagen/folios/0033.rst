@@ -4,7 +4,69 @@
 :language: de
 :status: verified
 
-Folio 0033 (p. 27)
-==================
+Zeichen
 
-.. rubric:: § 13. Complexe Zahlensysteme
+.. math::
+
+   ab = c \quad \text{oder} \quad c = ab.
+
+**5.** Es giebt eine bestimmte Zahl — sie heisse :math:`1` —, so dass für jedes :math:`a` zugleich
+
+.. math::
+
+   a \cdot 1 = a \quad \text{und} \quad 1 \cdot a = a
+
+ist.
+
+**6.** Wenn :math:`a` und :math:`b` beliebig gegebene Zahlen sind und :math:`a` nicht :math:`0` ist, so existirt stets eine und nur eine Zahl :math:`x` und auch eine und nur eine Zahl :math:`y`, so dass
+
+.. math::
+
+   ax = b \quad \text{bez.} \quad ya = b
+
+wird.
+
+Wenn :math:`a, b, c` beliebige Zahlen sind, so gelten stets folgende Rechnungsgesetze:
+
+.. math::
+
+   \begin{aligned}
+   \mathbf{7.}\quad a + (b + c) &= (a + b) + c \\
+   \mathbf{8.}\quad a + b &= b + a \\
+   \mathbf{9.}\quad a(bc) &= (ab)c \\
+   \mathbf{10.}\quad a(b + c) &= ab + ac \\
+   \mathbf{11.}\quad (a + b)c &= ac + bc \\
+   \mathbf{12.}\quad ab &= ba.
+   \end{aligned}
+
+**Sätze der Anordnung (13—16):**
+
+**13.** Wenn :math:`a, b` irgend zwei verschiedene Zahlen sind, so ist stets eine bestimmte von ihnen (etwa :math:`a`) grösser (:math:`>`) als die andere; die letztere heisst dann die kleinere, in Zeichen:
+
+.. math::
+
+   a > b \quad \text{und} \quad b < a.
+
+**14.** Wenn :math:`a > b` und :math:`b > c`, so ist auch :math:`a > c`.
+
+**15.** Wenn :math:`a > b` ist, so ist auch stets
+
+.. math::
+
+   a + c > b + c \quad \text{und} \quad c + a > c + b.
+
+**16.** Wenn :math:`a > b` und :math:`c > 0` ist, so ist auch stets
+
+.. math::
+
+   ac > bc \quad \text{und} \quad ca > cb.
+
+**Archimedischer Satz (17):**
+
+**17.** Wenn :math:`a > 0` und :math:`b > 0` zwei beliebige Zahlen sind, so ist es stets möglich, :math:`a` zu sich selbst so oft zu addiren, dass die entstehende Summe die Eigenschaft hat
+
+.. math::
+
+   a + a + \dots + a > b.
+
+Ein System von Dingen, das nur einen Teil der Eigenschaften 1—17 besitzt, heisse ein *complexes Zahlensystem* oder auch ein *Zahlensystem* schlechthin. Ein Zahlensystem heisse ein *Archi-*

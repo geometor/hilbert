@@ -19,7 +19,7 @@
      - EN · DE · Summary · Notes
      - 52
      - 1
-     - 1209
+     - 1212
 
 **Folio Breakdown:** 90 body · 10 blank/archive · 1 half title · 1 title page (92 transcribed)
 

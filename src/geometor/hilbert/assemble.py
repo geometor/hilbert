@@ -1,16 +1,19 @@
-"""Deterministic source-first Book Codex & Collection assembler for David Hilbert's *Grundlagen der Geometrie* (1899).
+"""Deterministic source-first Book Codex assembler for Hilbert's *Grundlagen der Geometrie* (1899).
 
-Assembles 100% of ``docsrc/grundlagen/`` straight from ``resources/grundlagen/`` on every
+Assembles 100% of ``docsrc/grundlagen/`` directly from ``resources/grundlagen/`` on every
 ``publish assemble`` invocation:
 
-- All 8 ``.. collection::`` container pages (Book Root + Chapters I–VII) from ``structure_map.json["collections"]``
-- The 1899 German title page (``title-de.rst``) with inverted Teubner publisher monogram (``0005.g1.png``)
-- All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed *Inhalt*) across
-  up to 5 synchronized tracks (``index.rst`` GEOMETOR semantic English, ``de.rst`` 1899 German,
-  ``townsend.rst`` 1902 Townsend historical companion, ``summary.rst``, and ``notes.rst`` with
-  deterministic GitHub PR folio provenance tables)
-- All 52 calibrated ``.euclid-graphic`` ``.g*.svg`` diagrams copied from ``resources/grundlagen/folios/``
-  (zero routine diagram PNGs copied into ``docsrc/``).
+- All 8 ``.. collection::`` container pages (Book Root + Chapters I–VII) from
+  ``structure_map.json["collections"]``
+- The 1899 German title page (``title-de.rst``) with inverted Teubner monogram (``0005.g1.png``)
+- All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed *Inhalt*)
+  across up to 5 synchronized tracks: ``index.rst`` (GEOMETOR semantic English), ``de.rst``
+  (verbatim 1899 German compiled straight from ``folios/0009.rst``–``0098.rst`` via
+  ``assemble_unit_folios`` with ``.. unit-break::`` splitting and cross-folio hyphenation healing),
+  ``townsend.rst`` (1902 Townsend historical companion), ``summary.rst``, and ``notes.rst``
+  (with deterministic GitHub folio provenance tables)
+- All 52 calibrated ``.euclid-graphic`` ``.g*.svg`` diagrams copied from
+  ``resources/grundlagen/folios/`` (zero routine diagram PNGs copied into ``docsrc/``).
 """
 
 from __future__ import annotations
@@ -19,13 +22,18 @@ import json
 import re
 import shutil
 import sys
+import tempfile
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
+        assemble_unit_folios,
         audit_edition_structure,
         invert_archival_plate,
+        parse_folio_rst,
         sync_collection_containers,
     )
 except ModuleNotFoundError:
@@ -33,15 +41,19 @@ except ModuleNotFoundError:
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
+        assemble_unit_folios,
         audit_edition_structure,
         invert_archival_plate,
+        parse_folio_rst,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "grundlagen"
 GITHUB_BLOB_BASE = "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios"
+_UNIT_BREAK_RE = re.compile(r"^\.\.\s+unit-break::\s*(\S+)\s*$")
 
-# Chapter fallback iconic SVGs (relative to `<book>/chapter_XX/sec_YY/`) when a section has no own figure
+# Chapter fallback iconic SVGs (relative to `<book>/chapter_XX/sec_YY/`) when a section has no figure
 _CHAPTER_FALLBACK_SVG: dict[str, str] = {
     "introduction": "chapter_01/sec_03/0013.g1.svg",
     "chapter_01": "../sec_03/0013.g1.svg",
@@ -54,6 +66,8 @@ _CHAPTER_FALLBACK_SVG: dict[str, str] = {
     "conclusion": "chapter_07/sec_36/0085.g2.svg",
     "contents": "chapter_01/sec_03/0012.g1.svg",
 }
+
+__all__ = ["EDITION_SLUG", "assemble_edition"]
 
 
 def _write_if_changed(path: Path, content: str, *, write: bool) -> bool:
@@ -74,6 +88,21 @@ def _copy_if_changed(src: Path, dst: Path, *, write: bool) -> bool:
     if write:
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dst)
+    return True
+
+
+def _invert_plate_if_changed(src: Path, dst: Path, *, write: bool) -> bool:
+    if not src.is_file():
+        return False
+    with tempfile.TemporaryDirectory() as td:
+        tmp_out = Path(td) / dst.name
+        invert_archival_plate(src, tmp_out)
+        new_bytes = tmp_out.read_bytes()
+    if dst.is_file() and dst.read_bytes() == new_bytes:
+        return False
+    if write:
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_bytes(new_bytes)
     return True
 
 
@@ -98,12 +127,135 @@ def _split_source_meta_and_body(text: str) -> tuple[dict[str, str], str]:
     return meta, body
 
 
+def _demote_top_headings(blocks: list[str]) -> list[str]:
+    """Demote ``===`` title underlines inside folio bodies to ``---`` beneath the unit title."""
+    out: list[str] = []
+    for blk in blocks:
+        lines = blk.splitlines()
+        if len(lines) == 2 and re.fullmatch(r"={3,}", lines[1].strip()):
+            out.append(f"{lines[0]}\n{'-' * len(lines[1].strip())}")
+        elif (
+            len(lines) == 3
+            and re.fullmatch(r"={3,}", lines[0].strip())
+            and re.fullmatch(r"={3,}", lines[2].strip())
+        ):
+            out.append(f"{lines[1]}\n{'-' * max(3, len(lines[1].strip()))}")
+        else:
+            out.append(blk)
+    return out
+
+
+def _normalize_unit_key(raw: str) -> str:
+    prefix = f"{EDITION_SLUG}/"
+    return raw.removeprefix(prefix)
+
+
+_SATZ_PARA_RE = re.compile(r"^(?:\*\*)?Satz\s+(\d+)\b")
+
+
+def _de_section_anchor(unit_path: str) -> str | None:
+    if unit_path == "introduction":
+        return "grundlagen-de-s0"
+    if unit_path == "conclusion":
+        return "grundlagen-de-s40"
+    m = re.search(r"sec_(\d+)$", unit_path)
+    if m:
+        return f"grundlagen-de-s{int(m.group(1))}"
+    return None
+
+
+def _inject_de_anchors(unit_path: str, de_body: str) -> str:
+    """Inject canonical section (``grundlagen-de-sN``) and theorem (``grundlagen-de-thm-N``) anchors."""
+    seen_thms: set[int] = set()
+    out_blocks: list[str] = []
+    for blk in re.split(r"\n{2,}", de_body.strip()):
+        m = _SATZ_PARA_RE.match(blk.strip())
+        if m:
+            thm_num = int(m.group(1))
+            if 1 <= thm_num <= 44 and thm_num not in seen_thms:
+                seen_thms.add(thm_num)
+                out_blocks.append(f".. _grundlagen-de-thm-{thm_num}:")
+        out_blocks.append(blk)
+    body = "\n\n".join(out_blocks)
+    sec_anchor = _de_section_anchor(unit_path)
+    if sec_anchor and f".. _{sec_anchor}:" not in body:
+        body = f".. _{sec_anchor}:\n\n{body}"
+    return body
+
+
+def _route_footnotes(
+    segments: list[tuple[str, list[str]]],
+    footnote_blocks: list[str],
+) -> list[list[str]]:
+    """Assign each folio footnote block to the segment that references its ``[#label]_``."""
+    routed: list[list[str]] = [[] for _ in segments]
+    if not footnote_blocks or not segments:
+        return routed
+    seg_texts = ["\n\n".join(blks) for _, blks in segments]
+    for fn in footnote_blocks:
+        m_lbl = re.match(r"^\.\.\s+\[(#[^\]]+)\]", fn.strip())
+        placed = False
+        if m_lbl:
+            ref_tok = f"[{m_lbl.group(1)}]_"
+            for idx, txt in enumerate(seg_texts):
+                if ref_tok in txt:
+                    routed[idx].append(fn)
+                    placed = True
+                    break
+        if not placed:
+            routed[-1].append(fn)
+    return routed
+
+
+def _partition_folios_by_unit(
+    folios_dir: Path,
+    smap_folios: dict[str, Any],
+) -> dict[str, list[FolioRecord]]:
+    """Parse ``0009.rst``–``0098.rst`` and split mid-folio ``.. unit-break::`` segments."""
+    by_unit: dict[str, list[FolioRecord]] = {}
+    for fid in sorted(smap_folios.keys()):
+        fmeta = smap_folios[fid]
+        kind = str(fmeta.get("kind") or "body")
+        if kind in ("blank", "archive_boilerplate", "title_page", "frontmatter"):
+            continue
+        rst_path = folios_dir / f"{fid}.rst"
+        if not rst_path.is_file():
+            continue
+        rec = parse_folio_rst(rst_path, structure_entry=fmeta)
+        current_unit = _normalize_unit_key(str(rec.unit or fmeta.get("unit") or ""))
+        if not current_unit or current_unit in ("title-de", "half-title"):
+            continue
+        segments: list[tuple[str, list[str]]] = []
+        buf: list[str] = []
+        for blk in rec.body_blocks:
+            m_brk = _UNIT_BREAK_RE.match(blk.strip())
+            if m_brk:
+                if buf:
+                    segments.append((current_unit, buf))
+                    buf = []
+                current_unit = _normalize_unit_key(m_brk.group(1))
+            else:
+                buf.append(blk)
+        if buf:
+            segments.append((current_unit, buf))
+
+        routed_fns = _route_footnotes(segments, rec.footnote_blocks)
+        for seg_idx, (ukey, seg_blocks) in enumerate(segments):
+            seg_rec = replace(
+                rec,
+                unit=ukey,
+                body_blocks=_demote_top_headings(seg_blocks),
+                footnote_blocks=routed_fns[seg_idx],
+            )
+            by_unit.setdefault(ukey, []).append(seg_rec)
+    return by_unit
+
+
 def _summarize_folio_note(notes_path: Path) -> str:
-    """Extract a crisp 1-line summary from `<NNNN>.notes.rst` for the provenance table."""
+    """Extract a crisp 1-line summary from ``<NNNN>.notes.rst`` for the provenance table."""
     if not notes_path.is_file():
         return "Visually verified 1899 Teubner Festschrift scan."
     txt = notes_path.read_text(encoding="utf-8", errors="ignore")
-    # Prefer rubric or first bullet/paragraph after title
     m_rub = re.search(r"^\.\.\s+rubric::\s*(.+)$", txt, re.MULTILINE)
     if m_rub:
         cand = m_rub.group(1).strip()
@@ -163,13 +315,14 @@ def _render_provenance_table(
         note_summary = _summarize_folio_note(folios_dir / f"{fid}.notes.rst")
         note_summary = note_summary.replace("\n", " ").strip()
         scan_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
+        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
         notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
         lines.extend(
             [
                 f"   * - `{fid} <{scan_url}>`__",
                 f"     - {pp}",
                 f"     - {fig_cell}",
-                f"     - {note_summary} (`notes <{notes_url}>`__)",
+                f"     - {note_summary} (`folio <{rst_url}>`__ · `notes <{notes_url}>`__)",
             ]
         )
     lines.append("")
@@ -191,13 +344,13 @@ def _canonical_id_and_crumb(unit_path: str, umeta: dict[str, Any]) -> tuple[str,
     return title, title
 
 
-def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> bool:
+def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> list[str]:
     """Assemble ``docsrc/grundlagen/title-de.rst`` with inverted 1899 Teubner monogram plate."""
-    monogram_src = folios_dir / "0005.g1.png"
-    monogram_dst = book_docsrc / "0005.g1.png"
-    if monogram_src.is_file() and write:
-        monogram_dst.parent.mkdir(parents=True, exist_ok=True)
-        invert_archival_plate(monogram_src, monogram_dst)
+    changed: list[str] = []
+    if _invert_plate_if_changed(
+        folios_dir / "0005.g1.png", book_docsrc / "0005.g1.png", write=write
+    ):
+        changed.append("0005.g1.png")
 
     content = (
         ":layout: book\n"
@@ -206,11 +359,13 @@ def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> boo
         ":folios: 0005, 0007\n"
         ":page: Title, 1\n"
         ":tracks: English: index | German (1899): title-de | Summary: summary\n"
-        ":excerpt: Original 1899 B. G. Teubner Festschrift title page and half-title for David Hilbert's Grundlagen der Geometrie.\n\n"
+        ":excerpt: Original 1899 B. G. Teubner Festschrift title page and half-title "
+        "for David Hilbert's Grundlagen der Geometrie.\n\n"
         ".. _grundlagen-title-de:\n\n"
         "Grundlagen der Geometrie (1899)\n"
         "===============================\n\n"
-        ".. rubric:: *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen* — I. Theil (Leipzig, 1899)\n\n"
+        ".. rubric:: *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in "
+        "Göttingen* — I. Theil (Leipzig, 1899)\n\n"
         ".. container:: title-page\n\n"
         "   | **FESTSCHRIFT**\n"
         "   | *ZUR FEIER DER ENTHÜLLUNG DES GAUSS-WEBER-DENKMALS IN GÖTTINGEN.*\n"
@@ -226,10 +381,14 @@ def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> boo
         "   | **LEIPZIG, VERLAG VON B. G. TEUBNER, 1899.**\n\n"
         ".. picture:: 0005.g1.png\n"
         "   :class: archival-plate\n"
-        "   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.\n"
-        "   :caption: **B. G. Teubner Monogram (1899 Title Page, Folio 0005).** Archival publisher emblem inverted for the Nocturnal Codex.\n"
+        "   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page "
+        "of Hilbert's Grundlagen der Geometrie.\n"
+        "   :caption: **B. G. Teubner Monogram (1899 Title Page, Folio 0005).** Archival "
+        "publisher emblem inverted for the Nocturnal Codex.\n"
     )
-    return _write_if_changed(book_docsrc / "title-de.rst", content, write=write)
+    if _write_if_changed(book_docsrc / "title-de.rst", content, write=write):
+        changed.append("title-de.rst")
+    return changed
 
 
 def assemble_edition(
@@ -237,8 +396,12 @@ def assemble_edition(
     *,
     write: bool = True,
 ) -> dict[str, Any]:
-    """Assemble 100% of ``docsrc/grundlagen/`` (collections, tracks, figures, provenance) from ``resources/grundlagen/``."""
-    root = Path(repo_root).expanduser().resolve() if repo_root else Path(__file__).resolve().parents[3]
+    """Assemble ``docsrc/grundlagen/`` deterministically from ``resources/grundlagen/``."""
+    root = (
+        Path(repo_root).expanduser().resolve()
+        if repo_root
+        else Path(__file__).resolve().parents[3]
+    )
     ed_dir = root / "resources" / EDITION_SLUG
     folios_dir = ed_dir / "folios"
     book_docsrc = root / "docsrc" / EDITION_SLUG
@@ -249,21 +412,33 @@ def assemble_edition(
     smap_units: dict[str, Any] = smap.get("units") or {}
     containers: list[dict[str, Any]] = smap.get("collections") or []
 
+    diffs: list[str] = []
+
     # 1. Build all declarative .. collection:: containers (Book Root + Chapters I-VII)
     coll_results = sync_collection_containers(book_docsrc, containers, write=write)
+    for cr in coll_results:
+        if cr.get("changed"):
+            diffs.append(str(cr.get("path") or "index.rst"))
 
     # 2. Build Book Root & Chapter summaries + 1899 German title page
-    _render_title_de(folios_dir, book_docsrc, write=write)
+    diffs.extend(_render_title_de(folios_dir, book_docsrc, write=write))
     sum_dir = ed_dir / "summaries"
     for cname, sfile, tracks_str, f_list in [
-        ("", "book_root.rst", "English: index | German (1899): title-de | Summary: summary", "0005, 0007"),
-        *[(f"chapter_0{i}", f"chapter_0{i}.rst", "English: index | Summary: summary", "") for i in range(1, 8)],
+        (
+            "",
+            "book_root.rst",
+            "English: index | German (1899): title-de | Summary: summary",
+            "0005, 0007",
+        ),
+        *[
+            (f"chapter_0{i}", f"chapter_0{i}.rst", "English: index | Summary: summary", "")
+            for i in range(1, 8)
+        ],
     ]:
         src_s = sum_dir / sfile
         if not src_s.is_file():
             continue
         _, sbody = _split_source_meta_and_body(src_s.read_text(encoding="utf-8"))
-        # Look up folios from container spec if chapter
         if not f_list and cname:
             for cspec in containers:
                 if cspec.get("path") == cname:
@@ -278,11 +453,13 @@ def assemble_edition(
             hdr.append(f":folios: {f_list}")
         rendered_s = "\n".join(hdr) + "\n\n" + sbody.strip() + "\n"
         dst_s = (book_docsrc / cname / "summary.rst") if cname else (book_docsrc / "summary.rst")
-        _write_if_changed(dst_s, rendered_s, write=write)
+        if _write_if_changed(dst_s, rendered_s, write=write):
+            diffs.append(dst_s.relative_to(book_docsrc).as_posix())
 
-    # 3. Assemble every treatise unit (Introduction, §§ 1-39, Conclusion, 1899 Contents)
+    # 3. Partition full diplomatic 1899 German folios across all 42 units
+    folios_by_unit = _partition_folios_by_unit(folios_dir, smap_folios)
+
     en_dir = ed_dir / "en"
-    de_dir = ed_dir / "de"
     tw_dir = ed_dir / "townsend"
     notes_dir = ed_dir / "notes"
 
@@ -296,15 +473,18 @@ def assemble_edition(
         pages_str = str(umeta.get("pages") or "")
         order_val = umeta.get("order", 1)
         canon_id, crumb = _canonical_id_and_crumb(unit_path, umeta)
+        title_de = str(umeta.get("title_de") or umeta.get("title_en") or unit_path)
         unit_figures: list[dict[str, Any]] = list(umeta.get("figures") or [])
 
-        # Sync calibrated 1899 SVGs directly into unit_dir (prune any stray diagram PNGs)
+        changed_files: list[str] = []
+
+        # Sync calibrated 1899 SVGs directly into unit_dir
         for fg in unit_figures:
             svg_name = str(fg.get("svg") or "")
             if svg_name and _copy_if_changed(folios_dir / svg_name, unit_dir / svg_name, write=write):
                 svg_copied += 1
+                changed_files.append(svg_name)
 
-        # Pick representative card image (first own calibrated 1899 SVG, or chapter fallback)
         if unit_figures and unit_figures[0].get("svg"):
             card_img = str(unit_figures[0]["svg"])
         else:
@@ -314,19 +494,23 @@ def assemble_edition(
         has_townsend = (tw_dir / slug_fn).is_file()
         is_contents = unit_path == "contents"
         if has_townsend:
-            tracks_val = "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes"
+            tracks_val = (
+                "English: index | German (1899): de | Townsend (1902): townsend "
+                "| Summary: summary | Notes: notes"
+            )
             toctree_entries = ["de", "townsend", "summary", "notes"]
         else:
             tracks_val = "English: index | German (1899): de | Summary: summary | Notes: notes"
             toctree_entries = ["de", "summary", "notes"]
 
-        changed_files: list[str] = []
-
         # Track 1: Primary English (GEOMETOR Semantic Translation) -> index.rst
         en_src = en_dir / slug_fn
         if en_src.is_file():
             en_meta, en_body = _split_source_meta_and_body(en_src.read_text(encoding="utf-8"))
-            excerpt = en_meta.get("excerpt") or f"{umeta.get('title_en', unit_path)} in David Hilbert's 1899 Foundations of Geometry."
+            excerpt = (
+                en_meta.get("excerpt")
+                or f"{umeta.get('title_en', unit_path)} in David Hilbert's 1899 Foundations of Geometry."
+            )
             fm = [
                 ":layout: book",
                 f":canonical_id: {canon_id}",
@@ -345,15 +529,32 @@ def assemble_edition(
             if card_img:
                 fm.append(f":card_image: {card_img}")
                 fm.append(":media_style: vector")
-            toc_block = "\n\n.. toctree::\n   :hidden:\n\n" + "\n".join(f"   {t}" for t in toctree_entries) + "\n"
+            toc_block = (
+                "\n\n.. toctree::\n   :hidden:\n\n"
+                + "\n".join(f"   {t}" for t in toctree_entries)
+                + "\n"
+            )
             rendered_en = "\n".join(fm) + "\n\n" + en_body.strip() + toc_block
             if _write_if_changed(unit_dir / "index.rst", rendered_en, write=write):
                 changed_files.append("index.rst")
 
-        # Track 2: 1899 German Original -> de.rst
-        de_src = de_dir / slug_fn
-        if de_src.is_file():
-            _, de_body = _split_source_meta_and_body(de_src.read_text(encoding="utf-8"))
+        # Track 2: 1899 German Original compiled straight from folios/<NNNN>.rst -> de.rst
+        u_recs = folios_by_unit.get(unit_path) or []
+        if u_recs:
+            raw_de = assemble_unit_folios(
+                u_recs,
+                edition_slug="",
+                heading=title_de,
+                canonical_id=canon_id,
+                order=int(order_val),
+                track_type="de",
+                rst_class="german-source",
+                skip_leading_headings=False,
+                strip_superseded_pngs=True,
+                emit_inline_folios=False,
+            )
+            _, de_body = _split_source_meta_and_body(raw_de)
+            de_body = _inject_de_anchors(unit_path, de_body)
             fm_de = [
                 ":layout: book",
                 ":type: de",
@@ -362,6 +563,8 @@ def assemble_edition(
                 f":breadcrumb_title: {crumb}",
                 f":order: {order_val}",
             ]
+            if is_contents:
+                fm_de.append(":historical_toc: true")
             if folios_csv:
                 fm_de.append(f":folios: {folios_csv}")
             if pages_str:
@@ -410,16 +613,13 @@ def assemble_edition(
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=write):
                 changed_files.append("summary.rst")
 
-        # Track 5: Notes + deterministic GitHub PR provenance table -> notes.rst
+        # Track 5: Notes + deterministic GitHub provenance table -> notes.rst
         not_src = notes_dir / slug_fn
         if not_src.is_file():
             _, not_body = _split_source_meta_and_body(not_src.read_text(encoding="utf-8"))
         else:
-            not_body = (
-                f"{umeta.get('title_en', unit_path)} — Notes\n"
-                f"{'=' * len(f'{umeta.get('title_en', unit_path)} — Notes')}\n"
-            )
-        # Strip any prior provenance block so assembly stays 100% idempotent
+            not_title = f"{umeta.get('title_en', unit_path)} — Notes"
+            not_body = f"{not_title}\n{'=' * len(not_title)}"
         not_body = re.split(r"\n+Folio Audit Trail & Scholarly Provenance\n-+", not_body)[0].strip()
         prov_table = _render_provenance_table(folios, smap_folios, folios_dir, unit_figures)
         fm_not = [
@@ -435,6 +635,9 @@ def assemble_edition(
         rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_table
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=write):
             changed_files.append("notes.rst")
+
+        for cf in changed_files:
+            diffs.append(f"{unit_path}/{cf}")
 
         units_out.append(
             {
@@ -452,4 +655,5 @@ def assemble_edition(
         "collections_count": len(coll_results),
         "units": units_out,
         "svg_copied": svg_copied,
+        "diffs": [] if write else diffs,
     }

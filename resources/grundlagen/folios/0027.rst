@@ -1,14 +1,45 @@
 :folio: 0027
 :page: 21
-:unit: chapter_02/sec_10
+:unit: chapter_02/sec_09
 :language: de
 :status: verified
 
-Folio 0027 (p. 21)
-==================
+ist, aus dem beliebigen Punkte :math:`(x, y)` der Punkt :math:`(x', y')`, wobei
 
-.. rubric:: § 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)
+.. math::
+
+   \begin{aligned}
+   x' &= \frac{a}{\sqrt{a^2 + b^2}} x - \frac{b}{\sqrt{a^2 + b^2}} y, \\
+   y' &= \frac{b}{\sqrt{a^2 + b^2}} x + \frac{a}{\sqrt{a^2 + b^2}} y
+   \end{aligned}
+
+zu setzen ist.
 
 .. picture:: 0027.g1.svg
    :alt: Fig. 14 — Fig. 14.
    :caption: **Fig. 14.** Fig. 14.
+
+Da die Zahl
+
+.. math::
+
+   \sqrt{a^2 + b^2} = a\sqrt{1 + \left(\frac{b}{a}\right)^2}
+
+wiederum dem Bereiche :math:`\Omega` angehört, so gelten bei unseren Festsetzungen auch die Congruenzaxiome IV und offenbar ist auch das Archimedische Axiom V erfüllt.
+
+Wir schliessen hieraus, dass jeder Widerspruch in den Folgerungen aus unseren Axiomen auch in der Arithmetik des Bereiches :math:`\Omega` erkennbar sein müsste.
+
+Die entsprechende Betrachtungsweise für die räumliche Geometrie bietet keine Schwierigkeit.
+
+Wählen wir in der obigen Entwickelung statt des Bereiches :math:`\Omega` den Bereich aller reellen Zahlen, so erhalten wir ebenfalls eine Geometrie, in der sämtliche Axiome I—V gültig sind. Für unseren Beweis genügte die Zuhülfenahme des Bereiches :math:`\Omega`, der nur eine abzählbare Menge von Elementen enthält.
+
+.. unit-break:: grundlagen/chapter_02/sec_10
+
+§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie).
+============================================================================
+
+Nachdem wir die Widerspruchslosigkeit der Axiome erkannt haben, ist es von Interesse zu untersuchen, ob sie sämtlich von einander unabhängig sind. In der That zeigt sich, dass keines der Axiome durch logische Schlüsse aus den übrigen abgeleitet werden kann.
+
+Was zunächst die einzelnen Axiome der Gruppen I, II und IV betrifft, so ist der Nachweis dafür leicht zu führen, dass die Axiome ein und derselben Gruppe je unter sich unabhängig sind [#f0027-1]_.
+
+.. [#f0027-1] Vergl. meine Vorlesung über Euklidische Geometrie (Wintersemester 1898/99), die nach einer Ausarbeitung des Herrn Dr. *von Schaper* für meine Zuhörer autographirt worden ist.

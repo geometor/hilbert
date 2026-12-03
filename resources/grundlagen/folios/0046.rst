@@ -4,7 +4,22 @@
 :language: de
 :status: verified
 
-Folio 0046 (p. 40)
-==================
+Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene.
+===========================================================
 
-.. rubric:: § 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen
+§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen.
+----------------------------------------------------------------
+
+Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome I 1—2 und II—IV.
+
+Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, die Euklidische Lehre von den Flächeninhalten mittelst der genannten Axiome, d. h. *in der Ebene und unabhängig vom Archimedischen Axiom* zu begründen.
+
+Da nach den Entwickelungen im Kapitel III die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.
+
+**Erklärung.** Verbindet man zwei Punkte eines Polygons :math:`P` durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone :math:`P_1` und :math:`P_2`, deren innere Punkte alle im Inneren von :math:`P` liegen; wir sagen: :math:`P` *zerfällt* in :math:`P_1` und :math:`P_2`, oder :math:`P_1` und :math:`P_2` *setzen* :math:`P` *zusammen*.
+
+**Definition.** Zwei Polygone heissen *flächengleich*, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.
+
+**Definition.** Zwei Polygone heissen *inhaltsgleich* oder *von gleichem Inhalte*, wenn es möglich ist, zu denselben flächengleiche Polygone hinzuzufügen, so dass die beiden zusammengesetzten Polygone einander flächengleich sind.
+
+Aus diesen Definitionen folgt sofort: durch Zusammenfügung flächengleicher Polygone entstehen wieder flächengleiche Polygone, und wenn man flächengleiche Polygone von flächengleichen Polygonen wegnimmt, so sind die übrigbleibenden Polygone inhaltsgleich.

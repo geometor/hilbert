@@ -10,14 +10,17 @@
 
 .. _grundlagen-de-s11:
 
-§ 11: Die Unabhängigkeit der Congruenzaxiome
+§ 11. Die Unabhängigkeit der Congruenzaxiome
 ============================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+§ 11. Die Unabhängigkeit der Congruenzaxiome.
+---------------------------------------------
 
 Wir werden die Unabhängigkeit der Congruenzaxiome erkennen, indem wir den Nachweis führen, dass das Axiom IV 6 oder, was auf das nämliche hinausläuft, der erste Congruenzsatz für Dreiecke, d. i. Satz 10 durch logische Schlüsse nicht aus den übrigen Axiomen I, II, III, IV 1—5, V abgeleitet werden kann.
 
-Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Elemente der neuen räumlichen Geometrie und definiren das Abtragen der Winkel ebenfalls wie in der gewöhnlichen Geometrie, etwa in der Weise, wie in § 9 auseinandergesetzt worden ist ; dagegen definiren wir das Abtragen der Strecken auf andere Art. Die zwei Punkte :math:`A_1, A_2` mögen in der gewöhnlichen Geometrie die Coordinaten :math:`x_1, y_1, z_1` bez. :math:`x_2, y_2, z_2` haben; dann bezeichnen wir den positiven Wert von
+Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Elemente der neuen räumlichen Geometrie und definiren das Abtragen der Winkel ebenfalls wie in der gewöhnlichen Geometrie, etwa in der Weise, wie in § 9 auseinandergesetzt worden ist; dagegen definiren wir das Abtragen der Strecken auf andere Art. Die zwei Punkte :math:`A_1, A_2` mögen in der gewöhnlichen Geometrie die Coordinaten :math:`x_1, y_1, z_1` bez. :math:`x_2, y_2, z_2` haben; dann bezeichnen wir den positiven Wert von
 
 .. math::
 
@@ -25,7 +28,7 @@ Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Ele
 
 als die *Länge* der Strecke :math:`A_1A_2` und nun sollen zwei beliebige Strecken :math:`A_1A_2` und :math:`A'_1A'_2` einander congruent heissen, wenn sie im eben festgesetzten Sinne gleiche Längen haben.
 
-Es leuchtet unmittelbar ein, dass in der so hergestellten räumlichen Geometrie die Axiome I, II, III, IV 1–2, 4–5, V gültig sind.
+Es leuchtet unmittelbar ein, dass in der so hergestellten räumlichen Geometrie die Axiome I, II, III, IV 1—2, 4—5, V gültig sind.
 
 Um zu zeigen, dass auch das Axiom IV 3 erfüllt ist, wählen wir eine beliebige Gerade :math:`a` und auf ihr drei Punkte :math:`A_1, A_2, A_3`, sodass :math:`A_2` zwischen :math:`A_1` und :math:`A_3` liegt. Die Punkte :math:`x, y, z` der Geraden :math:`a` seien durch die Gleichungen
 
@@ -49,8 +52,8 @@ Das Axiom IV 6 oder vielmehr der erste Congruenzsatz für Dreiecke ist in unsere
 | :math:`C` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
 
 .. picture:: 0030.g1.svg
-   :alt: Fig. 15 — Rechtwinkliges Gegendreieck OAB mit Mittelpunkt C(1/2, 1/2) in der Ebene z = 0
-   :caption: **Fig. 15.**
+   :alt: Fig. 15 — Fig. 15
+   :caption: **Fig. 15.** Fig. 15
 
 so sind in den beiden (rechtwinkligen) Dreiecken :math:`OAC` und :math:`OBC` die Winkel bei :math:`C` und die anliegenden Seiten entsprechend congruent, da die Seite :math:`OC` beiden Dreiecken gemeinsam ist und die Strecken :math:`AC` und :math:`BC` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :math:`OA` und :math:`OB` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
 

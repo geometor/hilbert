@@ -4,7 +4,14 @@
 :language: de
 :status: verified
 
-Folio 0051 (p. 45)
-==================
+Zerlegungen bewirkt werden kann, wenn bei der Zerlegung im Inneren des Dreiecks keine Teilpunkte liegen und überdies wenigstens eine Seite des Dreiecks von Teilpunkten frei bleibt.
 
-.. rubric:: § 20. Das Flächenmass von Dreiecken und Polygonen
+Nun ist für die Dreiecke :math:`\Delta_t` unsere Behauptung aus dem Umstande ersichtlich, dass für jedes derselben das Innere sowie eine Seite, nämlich die dem Punkte :math:`A` gegenüberliegende Seite von weiteren Teilpunkten frei ist.
+
+Aber auch für jedes :math:`\Delta_k` ist die Zerlegung in :math:`\Delta_{ts}` auf transversale Zerlegungen zurückführbar. Betrachten wir nämlich ein Dreieck :math:`\Delta_k`, so wird es unter den von :math:`A` ausgehenden Transversalen im Dreieck :math:`\Delta` eine bestimmte Transversale geben, in welche entweder eine Seite von :math:`\Delta_k` hineinfällt oder welche selbst das Dreieck :math:`\Delta_k` in zwei Dreiecke zerlegt. Im ersten Fall bleibt die betreffende Seite des Dreiecks :math:`\Delta_k` überhaupt frei von weiteren Teilpunkten bei der Zerlegung in Dreiecke :math:`\Delta_{ts}`; im letzteren Falle ist die im Inneren des Dreiecks :math:`\Delta_k` verlaufende Strecke jener Transversale in den beiden entstehenden Dreiecken eine Seite, die bei der Teilung in Dreiecke :math:`\Delta_{ts}` von weiteren Teilpunkten gewiss frei bleibt.
+
+Nach der am Anfang dieses Beweises angestellten Betrachtung ist das Flächenmass :math:`F(\Delta)` des Dreiecks :math:`\Delta` gleich der Summe aller Flächenmasse :math:`F(\Delta_t)` der Dreiecke :math:`\Delta_t`, und diese Summe ist gleich der Summe aller Flächenmasse :math:`F(\Delta_{ts})`. Andererseits ist auch die Summe über die Flächenmasse :math:`F(\Delta_k)` aller Dreiecke :math:`\Delta_k` gleich der Summe aller Flächenmasse :math:`F(\Delta_{ts})`, und hieraus folgt endlich, dass das Flächenmass :math:`F(\Delta)` auch gleich der Summe aller Flächenmasse :math:`F(\Delta_k)` ist. Damit ist der Beweis des Satzes 29 vollständig erbracht.
+
+**Definition.** Definiren wir das Flächenmass :math:`F(P)` eines Polygons als die Summe der Flächenmasse aller Dreiecke, in die dasselbe bei einer bestimmten Zerlegung zerfällt, so erkennen wir auf Grund des Satzes 29 durch eine ähnliche Schlussweise, wie wir sie in § 18 beim Beweise des Satzes 24 angewandt haben, dass das Flächenmass eines Polygons von der Art der Zerlegung in Dreiecke unabhängig ist und mithin allein durch das Polygon sich eindeutig bestimmt. Aus dieser Definition entnehmen wir vermittels des Satzes 29 die Thatsache, dass *flächengleiche Polygone gleiches Flächenmass haben*.
+
+Sind ferner :math:`P` und :math:`Q` zwei inhaltsgleiche Polygone, so muss es nach der Definition zwei flächengleiche Polygone :math:`P'` und :math:`Q'` geben, so dass das aus :math:`P` und :math:`P'` zusammengesetzte Polygon mit

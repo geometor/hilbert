@@ -10,16 +10,22 @@
 
 .. _grundlagen-de-s13:
 
-§ 13: Complexe Zahlensysteme
+§ 13. Complexe Zahlensysteme
 ============================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+Kapitel III. Die Lehre von den Proportionen.
+--------------------------------------------
+
+§ 13. Complexe Zahlensysteme.
+-----------------------------
 
 Am Anfang dieses Kapitels wollen wir einige kurze Auseinandersetzungen über complexe Zahlensysteme vorausschicken, die uns später insbesondere zur Erleichterung der Darstellung nützlich sein werden.
 
 Die reellen Zahlen bilden in ihrer Gesamtheit ein System von Dingen mit folgenden Eigenschaften:
 
-**Sätze der Verknüpfung (1–12):**
+**Sätze der Verknüpfung (1—12):**
 
 **1.** Aus der Zahl :math:`a` und der Zahl :math:`b` entsteht durch „Addition“ eine bestimmte Zahl :math:`c`, in Zeichen
 
@@ -78,7 +84,7 @@ Wenn :math:`a, b, c` beliebige Zahlen sind, so gelten stets folgende Rechnungsge
    \mathbf{12.}\quad ab &= ba.
    \end{aligned}
 
-**Sätze der Anordnung (13–16):**
+**Sätze der Anordnung (13—16):**
 
 **13.** Wenn :math:`a, b` irgend zwei verschiedene Zahlen sind, so ist stets eine bestimmte von ihnen (etwa :math:`a`) grösser (:math:`>`) als die andere; die letztere heisst dann die kleinere, in Zeichen:
 
@@ -108,6 +114,6 @@ Wenn :math:`a, b, c` beliebige Zahlen sind, so gelten stets folgende Rechnungsge
 
    a + a + \dots + a > b.
 
-Ein System von Dingen, das nur einen Teil der Eigenschaften 1–17 besitzt, heisse ein *complexes Zahlensystem* oder auch ein *Zahlensystem* schlechthin. Ein Zahlensystem heisse ein *Archimedisches* oder ein *Nicht-Archimedisches*, jenachdem dasselbe der Forderung 17 genügt oder nicht.
+Ein System von Dingen, das nur einen Teil der Eigenschaften 1—17 besitzt, heisse ein *complexes Zahlensystem* oder auch ein *Zahlensystem* schlechthin. Ein Zahlensystem heisse ein *Archimedisches* oder ein *Nicht-Archimedisches*, jenachdem dasselbe der Forderung 17 genügt oder nicht.
 
-Von den aufgestellten Eigenschaften 1–17 sind einige Folgen der übrigen. Es entsteht die Aufgabe, die logische Abhängigkeit dieser Eigenschaften zu untersuchen. Wir werden in Kapitel VI § 32 und § 33 zwei bestimmte Fragen der angedeuteten Art wegen ihrer geometrischen Bedeutung beantworten und wollen hier nur darauf hinweisen, dass jedenfalls die letzte Forderung 17 keine logische Folge der übrigen Eigenschaften ist, da ja beispielsweise das in § 12 betrachtete complexe Zahlensystem :math:`\Omega(t)` sämtliche Eigenschaften 1–16 besitzt, aber nicht die Forderung 17 erfüllt.
+Von den aufgestellten Eigenschaften 1—17 sind einige Folgen der übrigen. Es entsteht die Aufgabe, die logische Abhängigkeit dieser Eigenschaften zu untersuchen. Wir werden in Kapitel VI § 32 und § 33 zwei bestimmte Fragen der angedeuteten Art wegen ihrer geometrischen Bedeutung beantworten und wollen hier nur darauf hinweisen, dass jedenfalls die letzte Forderung 17 keine logische Folge der übrigen Eigenschaften ist, da ja beispielsweise das in § 12 betrachtete complexe Zahlensystem :math:`\Omega(t)` sämtliche Eigenschaften 1—16 besitzt, aber nicht die Forderung 17 erfüllt.

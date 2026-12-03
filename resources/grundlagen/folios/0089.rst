@@ -4,7 +4,22 @@
 :language: de
 :status: verified
 
-Folio 0089 (p. 83)
-==================
+Körper selbst reell; es seien diese Körper etwa :math:`k, k', \dots, k^{(s-1)}`. Eine Zahl :math:`\alpha` des Körpers :math:`k` heisst in diesem Falle *total positiv in* :math:`k`, falls die :math:`s` zu :math:`\alpha` konjugirten bez. in :math:`k, k', \dots, k^{(s-1)}` gelegenen Zahlen sämtlich positiv sind. Kommen dagegen in jedem der :math:`m` Körper :math:`k, k', \dots, k^{(m-1)}` auch imaginäre Zahlen vor, so heisst eine jede Zahl :math:`\alpha` in :math:`k` stets *total positiv*.
 
-.. rubric:: § 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
+Satz 42. *Jede total positive Zahl in* :math:`k` *lässt sich als Summe von vier Quadraten darstellen, deren Basen ganze oder gebrochene Zahlen des Körpers* :math:`k` *sind.*
+
+Der Beweis dieses Satzes bietet erhebliche Schwierigkeiten dar; er beruht wesentlich auf der Theorie der relativquadratischen Zahlkörper, die ich unlängst in mehreren Arbeiten [#f0089-1]_ entwickelt habe. Es sei hier nur auf denjenigen Satz aus dieser Theorie hingewiesen, der die Bedingungen für die Lösbarkeit einer ternären Diophantischen Gleichung von der Gestalt
+
+.. math::
+
+   \alpha\xi^2 + \beta\eta^2 + \gamma\zeta^2 = 0
+
+angiebt, worin die Coefficienten :math:`\alpha, \beta, \gamma` gegebene Zahlen in :math:`k` und :math:`\xi, \eta, \zeta` gesuchte Zahlen in :math:`k` bedeuten. Der Beweis des Satzes 42 wird durch wiederholte Anwendung des eben genannten Satzes erbracht.
+
+Aus dem Satze 42 folgen eine Reihe von Sätzen über die Darstellung solcher rationaler Funktionen einer Veränderlichen mit rationalen Coefficienten, die niemals negative Werte haben; ich hebe nur den folgenden Satz hervor, der uns im nächsten Paragraphen von Nutzen sein wird.
+
+Satz 43. Es bedeute :math:`f(x)` eine solche ganze rationale Funktion von :math:`x` mit rationalen Zahlencoefficienten, die niemals negative Werte annimmt, wenn man für :math:`x` beliebige reelle Werte einsetzt: dann lässt sich :math:`f(x)` stets als Quotient zweier Summen von Quadraten darstellen, so dass die sämtlichen Basen dieser Quadrate ganze rationale Funktionen von :math:`x` mit rationalen Coefficienten sind.
+
+Beweis. Den Grad der vorgelegten Funktion :math:`f(x)` wollen wir mit :math:`m` bezeichnen; offenbar muss derselbe jedenfalls gerade sein. Für den Fall :math:`m = 0`, d. h. wenn :math:`f(x)` eine rationale Zahl ist, folgt die Richtigkeit des Satzes 43 unmittelbar aus dem Fermatschen Satze von der Darstellung einer positiven Zahl als Summe von vier Quadratzahlen. Wir nehmen nun an, der Satz sei
+
+.. [#f0089-1] Ueber die Theorie der relativquadratischen Zahlkörper, Jahresber. d. Deutschen Math.-Vereinigung Bd. 6, 1899 und Math. Ann. Bd. 51; ferner: Ueber die Theorie der relativ-Abelschen Zahlkörper, Nachr. d. K. Ges. d. Wiss. zu Göttingen 1898.

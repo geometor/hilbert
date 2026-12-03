@@ -1,14 +1,43 @@
 :folio: 0041
 :page: 35
-:unit: chapter_03/sec_16
+:unit: chapter_03/sec_15
 :language: de
 :status: verified
+:signature: 3*
 
-Folio 0041 (p. 35)
-==================
+Satzes aus der Figur 23 unmittelbar ersichtlich und mit Benutzung des bereits bewiesenen commutativen Gesetzes folgt hieraus die obige Formel für das associative Gesetz der Streckenmultiplikation.
 
-.. rubric:: § 16. Die Proportionen und die Aehnlichkeitssätze
+Endlich gilt in unserer Streckenrechnung auch das distributive Gesetz
+
+.. math::
+
+   a(b + c) = ab + ac.
+
+Um dasselbe zu beweisen, construiren wir die Strecken :math:`ab`, :math:`ac` und :math:`a(b + c)` und ziehen dann durch den Endpunkt der Strecke :math:`c` (s. Figur 24) eine Parallele zu dem anderen Schenkel des rechten Winkels. Die Congruenz der beiden rechtwinkligen in der Figur 24 schraffirten Dreiecke und die Anwendung des Satzes von der Gleichheit der Gegenseiten im Parallelogramm liefert dann den gewünschten Nachweis.
 
 .. picture:: 0041.g1.svg
    :alt: Fig. 24 — Fig. 24
    :caption: **Fig. 24.** Fig. 24
+
+Sind :math:`b` und :math:`c` zwei beliebige Strecken, so giebt es stets eine Strecke :math:`a`, sodass :math:`c = ab` wird; diese Strecke :math:`a` wird mit :math:`\frac{c}{b}` bezeichnet und der *Quotient* von :math:`c` durch :math:`b` genannt.
+
+.. unit-break:: grundlagen/chapter_03/sec_16
+
+§ 16. Die Proportionen und die Aehnlichkeitssätze.
+==================================================
+
+Mit Hülfe der eben dargelegten Streckenrechnung lässt sich *Euklids* Lehre von den Proportionen einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
+
+**Erklärung.** Sind :math:`a, b, a', b'` irgend vier Strecken, so soll die *Proportion*
+
+.. math::
+
+   a : b = a' : b'
+
+nichts anderes bedeuten als die Streckengleichung
+
+.. math::
+
+   ab' = ba'.
+
+**Definition.** Zwei Dreiecke heissen *ähnlich*, wenn entsprechende Winkel in ihnen congruent sind.

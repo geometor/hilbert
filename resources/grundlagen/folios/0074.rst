@@ -4,7 +4,44 @@
 :language: de
 :status: verified
 
-Folio 0074 (p. 68)
-==================
+*lichen Geometrie, in der die Axiome* I, II, III *sämtlich erfüllt sind.*
 
-.. rubric:: § 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
+Um dies einzusehen, denken wir uns das System von irgend drei Zahlen :math:`(x, y, z)` des Desarguesschen Zahlensystems :math:`D` als einen Punkt und das System von irgend vier Zahlen :math:`(u : v : w : r)` in :math:`D`, von denen die ersten drei Zahlen nicht zugleich :math:`0` sind, als eine Ebene; doch sollen die Systeme :math:`(u : v : w : r)` und :math:`(au : av : aw : ar)`, wo :math:`a` irgend eine von :math:`0` verschiedene Zahl in :math:`D` bedeutet, die nämliche Ebene darstellen. Das Bestehen der Gleichung
+
+.. math::
+
+   ux + vy + wz + r = 0
+
+möge ausdrücken, dass der Punkt :math:`(x, y, z)` auf der Ebene :math:`(u : v : w : r)` liegt. Die Gerade endlich definiren wir mit Hülfe eines Systems zweier Ebenen :math:`(u' : v' : w' : r')` und :math:`(u'' : v'' : w'' : r'')`, wenn es nicht möglich ist, zwei von :math:`0` verschiedene Zahlen :math:`a', a''` in :math:`D` zu finden, sodass gleichzeitig
+
+.. math::
+
+   a'u' = a''u'', \quad a'v' = a''v'', \quad a'w' = a''w''
+
+wird. Ein Punkt :math:`(x, y, z)` heisst auf dieser Geraden :math:`[(u' : v' : w' : r'), (u'' : v'' : w'' : r'')]` gelegen, wenn er den beiden Ebenen :math:`(u' : v' : w' : r')` und :math:`(u'' : v'' : w'' : r'')` gemeinsam ist. Zwei Gerade, welche dieselben Punkte enthalten, gelten als nicht verschieden.
+
+Indem wir die Rechnungsgesetze 1—11 in § 13 anwenden, die nach Voraussetzung für die Zahlen in :math:`D` gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und III sämtlich erfüllt sind.
+
+Damit auch den Axiomen II der Anordnung Genüge geschehe, treffen wir folgende Festsetzungen. Es seien
+
+.. math::
+
+   (x_1, y_1, z_1), \quad (x_2, y_2, z_2), \quad (x_3, y_3, z_3)
+
+irgend drei Punkte einer Geraden
+
+.. math::
+
+   [(u' : v' : w' : r'), \quad (u'' : v'' : w'' : r'')];
+
+dann heisse der Punkt :math:`(x_2, y_2, z_2)` zwischen den beiden anderen gelegen, wenn wenigstens eine der sechs Doppelungleichungen
+
+.. math::
+
+   \begin{aligned}
+   (1)\quad x_1 &< x_2 < x_3, & x_1 &> x_2 > x_3, \\
+   (2)\quad y_1 &< y_2 < y_3, & y_1 &> y_2 > y_3, \\
+   (3)\quad z_1 &< z_2 < z_3, & z_1 &> z_2 > z_3
+   \end{aligned}
+
+erfüllt ist. Besteht nun etwa eine der beiden Doppelungleichungen (1), so schliessen wir leicht, dass entweder :math:`y_1 = y_2 = y_3` oder

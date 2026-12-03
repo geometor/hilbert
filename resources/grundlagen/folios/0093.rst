@@ -4,7 +4,26 @@
 :language: de
 :status: verified
 
-Folio 0093 (p. 87)
-==================
+wiederholtes Ziehen der Quadratwurzel aus der Summe zweier Quadrate.
 
-.. rubric:: § 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers
+Nehmen wir diese Bemerkung mit dem vorigen Ergebnisse zusammen, so erkennen wir, dass der Ausdruck :math:`\sqrt{f_1(p)}` gewiss mittelst Lineals und Streckenübertragers construirt werden kann.
+
+Wir betrachten ferner eine solche von den :math:`n` Quadratwurzeln, die bei der Berechnung der Coordinaten der gesuchten Punkte *an zweiter Stelle* zu ziehen ist. Der Ausdruck unter dieser Quadratwurzel ist eine rationale Funktion :math:`f_2(p, \sqrt{f_1})` des Parameters :math:`p` und der zuerst betrachteten Quadratwurzel; auch diese Funktion :math:`f_2` ist bei beliebigen reellen Parameterwerten :math:`p` und für jedes Vorzeichen von :math:`\sqrt{f_1}` niemals negativer Werte fähig, da sonst entgegen der Voraussetzung die vorgelegte Aufgabe unter ihren :math:`2^n` Lösungen für gewisse Werte :math:`p` auch imaginäre Lösungen haben müsste. Aus diesem Umstande folgt, dass :math:`f_2` einer quadratischen Gleichung von der Gestalt
+
+.. math::
+
+   f_2^2 - \varphi_1(p) f_2 + \psi_1(p) = 0
+
+genügen muss, worin :math:`\varphi_1(p)` und :math:`\psi_1(p)` notwendig solche rationale Funktionen von :math:`p` mit rationalen Coefficienten sind, die für reelle Werte von :math:`p` niemals negative Werte besitzen. Aus der letzteren quadratischen Gleichung entnehmen wir
+
+.. math::
+
+   f_2 = \frac{f_2^2 + \psi_1(p)}{\varphi_1(p)}.
+
+Nun müssen wiederum nach Satz 43 die Funktionen :math:`\varphi_1(p)` und :math:`\psi_1(p)` Quotienten von Summen von Quadraten rationaler Funktionen sein und andererseits ist nach dem Vorigen der Ausdruck :math:`f_2` mittelst Lineals und Streckenübertragers construirbar; der gefundene Ausdruck für :math:`f_2` zeigt somit, dass :math:`f_2` ein Quotient von Summen von Quadraten construirbarer Funktionen ist. Also lässt sich auch der Ausdruck :math:`\sqrt{f_2}` mittelst Lineals und Streckenübertragers construiren.
+
+Ebenso wie der Ausdruck :math:`f_2` erweist sich auch jede andere rationale Funktion :math:`\varphi_2(p, \sqrt{f_1})` von :math:`p` und :math:`\sqrt{f_1}` als Quotient zweier Summen von Quadraten construirbarer Funktionen, sobald diese rationale Funktion :math:`\varphi_2` die Eigenschaft besitzt, niemals negative Werte anzunehmen bei reellem Parameter :math:`p` und für beiderlei Vorzeichen von :math:`\sqrt{f_1}`.
+
+Diese Bemerkung gestattet uns, das eben begonnene Schlussverfahren in folgender Weise fortzusetzen.
+
+Es sei :math:`f_3(p, \sqrt{f_1}, \sqrt{f_2})` ein solcher Ausdruck, der von den drei

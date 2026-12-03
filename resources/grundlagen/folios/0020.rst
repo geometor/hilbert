@@ -4,15 +4,30 @@
 :language: de
 :status: verified
 
-Folio 0020 (p. 14)
-==================
+**Beweis.** Nach Axiom IV 6 sind die Congruenzen
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+.. math::
+
+   \angle B \equiv \angle B' \quad \text{und} \quad \angle C \equiv \angle C'
+
+erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :math:`BC` und :math:`B'C'` einander congruent sind.
 
 .. picture:: 0020.g1.svg
    :alt: Fig. 9 — Fig. 9.
    :caption: **Fig. 9.** Fig. 9.
 
+Nehmen wir nun im Gegenteil an, es wäre etwa :math:`BC` nicht congruent :math:`B'C'` und bestimmen auf :math:`B'C'` den Punkt :math:`D'`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :math:`ABC` und :math:`A'B'D'` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :math:`\angle BAC` und :math:`\angle B'A'D'` einander congruent. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :math:`\angle B'A'C'` und :math:`\angle B'A'D'` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
+
+Ebenso leicht beweisen wir die weitere Thatsache:
+
+**Satz 11 (Zweiter Congruenzsatz für Dreiecke).** Wenn in zwei Dreiecken je eine Seite und die beiden anliegenden Winkel congruent ausfallen, so sind die Dreiecke stets congruent.
+
+Wir sind nunmehr im Stande, die folgenden wichtigen Thatsachen zu beweisen:
+
+**Satz 12.** Wenn zwei Winkel :math:`\angle ABC` und :math:`\angle A'B'C'` einander congruent sind, so sind auch ihre Nebenwinkel :math:`\angle CBD` und :math:`\angle C'B'D'` einander congruent.
+
 .. picture:: 0020.g2.svg
    :alt: Fig. 10 — Fig. 10.
    :caption: **Fig. 10.** Fig. 10.
+
+**Beweis.** Wir wählen die Punkte :math:`A', C', D'` auf den durch :math:`B'` gehenden Schenkeln derart, dass

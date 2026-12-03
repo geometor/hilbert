@@ -4,11 +4,41 @@
 :language: de
 :status: verified
 
-Folio 0036 (p. 30)
-==================
+und hieraus folgt die Richtigkeit der vorhin behaupteten Congruenz.
 
-.. rubric:: § 14. Beweis des Pascalschen Satzes
+Wir kehren nun zur Figur des Pascalschen Satzes zurück und bezeichnen den Schnittpunkt der beiden Geraden mit :math:`O` und die Strecken :math:`OA, OB, OC, OA', OB', OC', CB', BC', CA', AC', BA', AB'` bez. mit :math:`a, b, c, a', b', c', l, l^*, m, m^*, n, n^*`.
 
 .. picture:: 0036.g1.svg
    :alt: Fig. 19 — Fig. 19
    :caption: **Fig. 19.** Fig. 19
+
+Sodann fällen wir von :math:`O` Lote auf :math:`l, m, n`; das Lot auf :math:`l` schliesse mit den beiden Geraden :math:`OA, OA'` die spitzen Winkel :math:`\lambda', \lambda` ein und die Lote auf :math:`m` bez. :math:`n` mögen mit den Geraden :math:`OA` und :math:`OA'` die spitzen Winkel :math:`\mu', \mu` bez. :math:`\nu', \nu` bilden. Drücken wir nun diese drei Lote in der vorhin angegebenen Weise mit Hülfe der Hypotenusen und Basiswinkel in den betreffenden rechtwinkligen Dreiecken auf doppelte Weise aus, so erhalten wir folgende drei Streckencongruenzen
+
+.. math::
+
+   \begin{aligned}
+   (1)\quad \lambda b' &\equiv \lambda' c, \\
+   (2)\quad \mu a' &\equiv \mu' c, \\
+   (3)\quad \nu a' &\equiv \nu' b.
+   \end{aligned}
+
+Da nach Voraussetzung :math:`l` parallel :math:`l^*` und :math:`m` parallel :math:`m^*` sein soll, so stimmen die von :math:`O` auf :math:`l^*` bez. :math:`m^*` zu fällenden Lote mit den Loten auf :math:`l` bez. :math:`m` überein und wir erhalten somit
+
+.. math::
+
+   \begin{aligned}
+   (4)\quad \lambda c' &\equiv \lambda' b, \\
+   (5)\quad \mu c' &\equiv \mu' a.
+   \end{aligned}
+
+Wenn wir auf die Congruenz (3) links und rechts das Symbol :math:`\lambda'\mu` anwenden und bedenken, dass nach dem vorhin Bewiesenen die in Rede stehenden Symbole mit einander vertauschbar sind, so finden wir
+
+.. math::
+
+   \nu\lambda'\mu a' \equiv \nu'\mu\lambda' b.
+
+In dieser Congruenz berücksichtigen wir links die Congruenz (2) und rechts (4); dann wird
+
+.. math::
+
+   \nu\lambda'\mu' c \equiv \nu'\mu\lambda c'

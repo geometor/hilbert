@@ -1,10 +1,22 @@
 :folio: 0088
 :page: 82
-:unit: chapter_07/sec_38
+:unit: chapter_07/sec_37
 :language: de
 :status: verified
 
-Folio 0088 (p. 82)
-==================
+legen wir diejenige Geometrie zu Grunde, die in § 9 mit Hilfe des algebraischen Zahlenbereichs :math:`\Omega` aufgebaut worden ist; in dieser Geometrie giebt es lediglich solche Strecken, die mittelst Lineals und Streckenübertragers konstruirbar sind, nämlich die durch Zahlen des Bereichs :math:`\Omega` bestimmten Strecken.
 
-.. rubric:: § 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
+Ist nun :math:`\omega` irgend eine Zahl in :math:`\Omega`, so erkennen wir aus der Definition des Bereichs :math:`\Omega` leicht, dass auch jede zu :math:`\omega` conjugirte algebraische Zahl in :math:`\Omega` liegen muss, und da die Zahlen des Bereichs :math:`\Omega` offenbar sämtlich reell sind, so folgt hieraus, dass der Bereich :math:`\Omega` nur solche reelle algebraische Zahlen enthalten kann, deren Conjugirte ebenfalls reell sind.
+
+Wir stellen jetzt die Aufgabe, ein rechtwinkliges Dreieck mit der Hypotenuse :math:`1` und einer Kathete :math:`|\sqrt{2}| - 1` zu konstruiren. Nun kommt die algebraische Zahl :math:`\sqrt{2|\sqrt{2}| - 2}`, die den Zahlenwert der anderen Kathete ausdrückt, im Zahlenbereich :math:`\Omega` nicht vor, da die zu ihr konjugirte Zahl :math:`\sqrt{-2|\sqrt{2}| - 2}` imaginär ausfällt. Die gestellte Aufgabe ist mithin in der zu Grunde gelegten Geometrie nicht lösbar, und kann daher überhaupt nicht mittelst Lineals und Streckenübertragers lösbar sein, obwohl die Konstruktion mittelst des Zirkels sofort ausführbar ist.
+
+.. unit-break:: grundlagen/chapter_07/sec_38
+
+§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten.
+----------------------------------------------------------------------------------------------------
+
+Die Frage nach der Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers erfordert zu ihrer weiteren Behandlung einige Sätze zahlentheoretischen und algebraischen Charakters, die, wie mir scheint, auch an sich von Interesse sind.
+
+Nach *Fermat* ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
+
+Definition. Es sei :math:`k` ein beliebiger Zahlkörper; der Grad dieses Körpers :math:`k` heisse :math:`m`, und die :math:`m - 1` zu :math:`k` konjugirten Zahlkörper mögen mit :math:`k', k'', \dots, k^{(m-1)}` bezeichnet werden. Trifft es sich, dass unter den :math:`m` Körpern :math:`k, k', \dots, k^{(m-1)}` einer oder mehrere aus lauter reellen Zahlen gebildet sind, so nennen wir diese

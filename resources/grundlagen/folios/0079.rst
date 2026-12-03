@@ -1,10 +1,67 @@
 :folio: 0079
 :page: 73
-:unit: chapter_06/sec_33
+:unit: chapter_06/sec_32
 :language: de
 :status: verified
 
-Folio 0079 (p. 73)
-==================
+Zahlen :math:`\geqq 0`, für die
 
-.. rubric:: § 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem
+.. math::
+
+   md < a \leqq (m + 1)d \quad \text{bez.} \quad nd < b \leqq (n + 1)d
+
+wird. Das Vorhandensein solcher Zahlen :math:`m, n` ist eine unmittelbare Folgerung des Archimedischen Satzes (Satz 17 in § 13). Mit Rücksicht auf die Bemerkung zu Anfang dieses Beweises erhalten wir aus den letzteren Ungleichungen durch Multiplikation
+
+.. math::
+
+   \begin{aligned}
+   ab &\leqq mnd^2 + (m + n + 1)d^2, \\
+   ba &> mnd^2,
+   \end{aligned}
+
+also durch Subtraktion
+
+.. math::
+
+   ab - ba \leqq (m + n + 1)d^2.
+
+Nun ist
+
+.. math::
+
+   md < a, \quad nd < b, \quad d < 1
+
+und folglich
+
+.. math::
+
+   (m + n + 1)d < a + b + 1,
+
+d. h.
+
+.. math::
+
+   ab - ba < (a + b + 1)d
+
+oder wegen :math:`d < c`
+
+.. math::
+
+   ab - ba < (a + b + 1)c.
+
+Diese Ungleichung widerspricht der Bestimmung der Zahl :math:`c`, und damit ist der Beweis für den Satz 38 erbracht.
+
+.. unit-break:: grundlagen/chapter_06/sec_33
+
+§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem.
+-------------------------------------------------------------------------------------
+
+Satz 39. *Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation* **nicht** *eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in* § 13 *aufgezählten Eigenschaften* 1—11, 13—16 *besitzt — ein Desarguessches Zahlensystem nach* § 28 *—, in welchem* **nicht** *das commutative Gesetz* (12) *der Multiplikation besteht.*
+
+Beweis. Es sei :math:`t` ein Parameter und :math:`T` irgend ein Ausdruck mit einer endlichen oder unendlichen Gliederzahl von der Gestalt
+
+.. math::
+
+   T = r_0 t^n + r_1 t^{n+1} + r_2 t^{n+2} + r_3 t^{n+3} + \cdots;
+
+darin mögen :math:`r_0 \; (\neq 0), r_1, r_2, \dots` beliebige rationale Zahlen bedeuten und :math:`n` sei eine beliebige ganze rationale Zahl :math:`\gtreqqless 0`. Ferner sei :math:`s` ein anderer Parameter und :math:`S` irgend ein Ausdruck mit einer

@@ -3,8 +3,20 @@
 :unit: chapter_01/sec_07
 :language: de
 :status: verified
+:signature: 2
 
-Folio 0023 (p. 17)
-==================
+fällt; es treffe etwa die erstere Möglichkeit zu. Wegen der Congruenz der Winkel :math:`B'A'D'` und :math:`BAD''` folgt nach Satz 12, dass auch der Winkel :math:`C'A'D'` dem Winkel :math:`CAD''` congruent ist, und da die Winkel :math:`B'A'D'` und :math:`C'A'D'` einander congruent sein sollen, so lehrt Axiom IV 5, dass auch der Winkel :math:`BAD''` dem Winkel :math:`CAD''` congruent sein muss. Da ferner :math:`\angle BAD` congruent :math:`\angle CAD` ist, so können wir nach Satz 13 innerhalb des Winkels :math:`CAD` einen von :math:`A` ausgehenden Halbstrahl :math:`AD'''` finden, so dass :math:`\angle BAD''` congruent :math:`\angle CAD'''` und zugleich :math:`\angle DAD''` congruent :math:`\angle DAD'''` wird. Nun war aber :math:`\angle BAD''` congruent :math:`\angle CAD''` und somit müsste nach Axiom IV 5 auch :math:`\angle CAD''` congruent :math:`\angle CAD'''` sein; das ist nicht möglich, weil nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann; hiermit ist der Beweis für Satz 15 erbracht.
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+Wir können jetzt die Bezeichnungen „*spitzer Winkel*“ und „*stumpfer Winkel*“ in bekannter Weise einführen.
+
+Der Satz von der Congruenz der Basiswinkel :math:`\angle A` und :math:`\angle B` im gleichschenkligen Dreiecke ABC folgt unmittelbar durch Anwendung des Axioms IV 6 auf Dreieck ABC und Dreieck BAC. Mit Hülfe dieses Satzes und unter Hinzuziehung des Satzes 14 beweisen wir dann leicht in bekannter Weise die folgende Thatsache:
+
+**Satz 16 (Dritter Congruenzsatz für Dreiecke).** Wenn in zwei Dreiecken die drei Seiten entsprechend congruent ausfallen, so sind die Dreiecke congruent.
+
+**Erklärung.** Irgend eine endliche Anzahl von Punkten heisst eine *Figur*; liegen alle Punkte der Figur in einer Ebene, so heisst sie eine *ebene Figur*.
+
+Zwei Figuren heissen *congruent*, wenn ihre Punkte sich paarweise einander so zuordnen lassen, dass die auf diese Weise einander zugeordneten Strecken und Winkel sämtlich einander congruent sind.
+
+Congruente Figuren haben, wie man aus den Sätzen 12 und 9 erkennt, folgende Eigenschaften: Drei Punkte einer Geraden liegen auch in jeder congruenten Figur auf einer Geraden. Die Anordnung der Punkte in entsprechenden Ebenen in Bezug auf entsprechende Gerade ist in congruenten Figuren die nämliche; das Gleiche gilt von der Reihenfolge entsprechender Punkte in entsprechenden Geraden.
+
+Der allgemeinste Congruenzsatz für die Ebene und für den Raum drückt sich, wie folgt, aus:

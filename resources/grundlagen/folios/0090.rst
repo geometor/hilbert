@@ -4,7 +4,23 @@
 :language: de
 :status: verified
 
-Folio 0090 (p. 84)
-==================
+bereits für die Funktionen vom Grade :math:`2, 4, 6, \dots, m - 2` bewiesen, und zeigen dann seine Richtigkeit für den vorliegenden Fall einer Funktion :math:`m`-ten Grades auf folgende Weise.
 
-.. rubric:: § 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
+Zunächst behandeln wir kurz die Annahme, dass :math:`f(x)` in das Produkt von zwei oder mehreren ganzen Funktionen von :math:`x` mit rationalen Coefficienten zerfällt. Ist :math:`p(x)` eine solche in :math:`f(x)` aufgehende Funktion, die selbst nicht mehr in ein Produkt von ganzen Funktionen mit rationalen Coefficienten zerlegt werden kann, so folgt aus dem vorausgesetzten definiten Charakter der Funktion :math:`f(x)` leicht, dass der Faktor :math:`p(x)` entweder in :math:`f(x)` zu einer geraden Potenz erhoben vorkommen muss oder dass :math:`p(x)` selbst definit, d. h. eine solche Funktion ist, die für reelle Werthe von :math:`x` niemals negativ ausfällt. Im ersteren Falle ist der Quotient :math:`\frac{f(x)}{\{p(x)\}^2}`, im letzteren Falle sind sowohl :math:`p(x)` als auch :math:`\frac{f(x)}{p(x)}` wiederum definite Funktionen und diese Funktionen besitzen einen geraden Grad :math:`< m`. Zufolge unserer Annahme sind daher im ersteren Falle :math:`\frac{f(x)}{\{p(x)\}^2}`, im letzteren Falle sowohl :math:`p(x)` wie auch :math:`\frac{f(x)}{p(x)}` als Quotienten von Quadratsummen von der im Satze 43 angegebenen Art darstellbar, und daher gestattet notwendig in beiden Fällen auch die Funktion :math:`f(x)` die verlangte Darstellung.
+
+Wir behandeln nunmehr die Annahme, dass :math:`f(x)` nicht in das Produkt von zwei ganzen Funktionen mit rationalen Coefficienten zerlegt werden kann. Die Gleichung :math:`f(\vartheta) = 0` definirt dann einen algebraischen Zahlkörper :math:`k(\vartheta)` vom :math:`m`-ten Grade, der nebst seinen sämtlichen conjugirten Körpern imaginär ausfällt. Da somit nach der Definition, die wir dem Satze 42 vorangestellt haben, jede in :math:`k(\vartheta)` gelegene Zahl, also auch insbesondere die Zahl :math:`-1` total positiv in :math:`k(\vartheta)` ist, so giebt es nach diesem Satz 42 eine Darstellung der Zahl :math:`-1` als Summe von :math:`4` Quadraten gewisser Zahlen in :math:`k(\vartheta)`; es sei
+
+.. math::
+
+   (1)\quad -1 = \alpha^2 + \beta^2 + \gamma^2 + \delta^2,
+
+wobei :math:`\alpha, \beta, \gamma, \delta` ganze oder gebrochene Zahlen in :math:`k(\vartheta)` sind. Wir setzen
+
+.. math::
+
+   \begin{aligned}
+   \alpha &= a_1 \vartheta^{m-1} + a_2 \vartheta^{m-2} + \cdots + a_m = \varphi(\vartheta), \\
+   \beta &= b_1 \vartheta^{m-1} + b_2 \vartheta^{m-2} + \cdots + b_m = \psi(\vartheta), \\
+   \gamma &= c_1 \vartheta^{m-1} + c_2 \vartheta^{m-2} + \cdots + c_m = \chi(\vartheta), \\
+   \delta &= d_1 \vartheta^{m-1} + d_2 \vartheta^{m-2} + \cdots + d_m = \varrho(\vartheta);
+   \end{aligned}

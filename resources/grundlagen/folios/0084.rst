@@ -4,7 +4,30 @@
 :language: de
 :status: verified
 
-Folio 0084 (p. 78)
-==================
+Kapitel VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V.
+=======================================================================
 
-.. rubric:: § 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers
+§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers.
+--------------------------------------------------------------------------------
+
+Es sei eine räumliche Geometrie vorgelegt, in der die sämtlichen Axiome I—V gelten; wir fassen der Einfachheit wegen in diesem Kapitel eine ebene Geometrie ins Auge, die in dieser räumlichen Geometrie enthalten ist, und untersuchen dann die Frage, welche elementaren Konstruktionsaufgaben in einer solchen Geometrie notwendig ausführbar sind.
+
+Auf Grund der Axiome I ist die Ausführung der folgenden Aufgabe stets möglich:
+
+*Aufgabe* 1. Zwei Punkte durch eine Gerade zu verbinden und den Schnittpunkt zweier Geraden zu finden, falls die Geraden nicht parallel sind.
+
+Das Axiom III ermöglicht die Ausführung der folgenden Aufgabe:
+
+*Aufgabe* 2. Durch einen gegebenen Punkt zu einer Geraden eine Parallele zu ziehen.
+
+Auf Grund der Congruenzaxiome IV ist das Abtragen von Strecken und Winkeln möglich, d. h. es lassen sich in der vorgelegten Geometrie folgende Aufgaben lösen:
+
+*Aufgabe* 3. Eine gegebene Strecke auf einer gegebenen Geraden von einem Punkte aus abzutragen.
+
+*Aufgabe* 4. Einen gegebenen Winkel an eine gegebene Gerade anzutragen oder eine Gerade zu konstruiren, die eine gegebene Gerade unter einem gegebenen Winkel schneidet.
+
+Auf Grund der Axiome der Gruppen II und V werden keine neuen Aufgaben lösbar; wir sehen somit, dass unter ausschliesslicher Benutzung der Axiome I—V alle und nur diejenigen Konstruktionsaufgaben lösbar sind, die sich auf die eben genannten Aufgaben 1—4 zurückführen lassen.
+
+Wir fügen den fundamentalen Aufgaben 1—4 noch die folgende hinzu:
+
+*Aufgabe* 5. Zu einer gegebenen Geraden eine Senkrechte zu ziehen.

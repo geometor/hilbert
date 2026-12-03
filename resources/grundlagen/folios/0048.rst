@@ -4,15 +4,26 @@
 :language: de
 :status: verified
 
-Folio 0048 (p. 42)
-==================
-
-.. rubric:: § 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe
+**Satz 25.** Zwei Parallelogramme mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
 
 .. picture:: 0048.g1.svg
    :alt: Fig. 29 — Fig. 29
    :caption: **Fig. 29.** Fig. 29
 
+Ferner gilt die bekannte Thatsache:
+
 .. picture:: 0048.g2.svg
    :alt: Fig. 30 — Fig. 30
    :caption: **Fig. 30.** Fig. 30
+
+**Satz 26.** Ein jedes Dreieck ABC ist stets einem gewissen Parallelogramm mit gleicher Grundlinie und halber Höhe flächengleich.
+
+**Beweis:** Halbirt man AC in D und BC in E und verlängert dann DE um sich selbst bis F, so sind die Dreiecke DEC und FBE einander congruent und folglich sind Dreieck ABC und Parallelogramm ABFD einander inhaltsgleich.
+
+Aus Satz 25 und Satz 26 folgt mit Hinzuziehung von Satz 24 unmittelbar:
+
+**Satz 27.** Zwei Dreiecke mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
+
+Bekanntlich zeigt man gewöhnlich, dass zwei Dreiecke mit gleicher Grundlinie und Höhe auch stets flächengleich sind. Wir bemerken jedoch, dass *dieser Nachweis ohne Benutzung des Archimedischen Axioms nicht möglich ist*; in der That lassen sich in unserer Nicht-Archimedischen Geometrie (vgl. Kap. II § 12) ohne Schwierigkeit solche zwei Dreiecke angeben, die gleiche Grundlinie und Höhe besitzen und folglich dem Satze 27 entsprechend inhaltsgleich, aber die dennoch nicht flächengleich sind. Als Beispiel mögen zwei Dreiecke :math:`ABC` und :math:`ABD` mit der gemeinsamen Grundlinie AB = 1 und der gleichen Höhe 1 dienen, wenn die Spitze C des ersteren Dreiecks senkrecht über A und im zweiten Dreiecke der Fusspunkt F der von der Spitze D gefällten Höhe so gelegen ist, dass AF = t wird.
+
+Die übrigen Sätze aus der elementaren Geometrie über die Inhaltsgleichheit von Polygonen, insbesondere der Pythagoräische Lehrsatz sind leichte Folgerungen der eben aufgestellten Sätze. Wir begegnen aber dennoch bei der weiteren Durchführung der Theorie der Flächeninhalte einer wesentlichen Schwierigkeit. Ins-

@@ -1,10 +1,20 @@
 :folio: 0082
 :page: 76
-:unit: chapter_06/sec_35
+:unit: chapter_06/sec_34
 :language: de
 :status: verified
 
-Folio 0082 (p. 76)
-==================
+offenbar für die Streckenrechnung der Archimedische Satz (Satz 17 in § 13) und mithin nach Satz 38 auch das commutative Gesetz der Multiplikation. Da aber die hier in Rede stehende in § 24 (Fig. 40) eingeführte Definition des Streckenproduktes mit der in § 15 (Fig. 21) angewandten Definition übereinstimmt, so bedeutet gemäss der in § 15 ausgeführten Construktion das commutative Gesetz der Multiplikation zweier Strecken auch hier nichts anderes als den Pascalschen Satz. Damit ist die Richtigkeit des Satzes 36 erkannt.
 
-.. rubric:: § 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes
+Um den Satz 37 zu beweisen, fassen wir das in § 33 aufgestellte Desarguessche Zahlensystem :math:`\Omega(s, t)` ins Auge und construiren mit Hülfe desselben auf die in § 29 beschriebene Art eine räumliche Geometrie, in der die sämtlichen Axiome I, II, III erfüllt sind. Trotzdem gilt der Pascalsche Satz in dieser Geometrie nicht, da das commutative Gesetz der Multiplikation in dem Desarguesschen Zahlensystem :math:`\Omega(s, t)` nicht besteht. Die so aufgebaute *„Nicht-Pascalsche“ Geometrie* ist in Uebereinstimmung mit dem vorhin bewiesenen Satz 36 notwendig zugleich auch eine *„Nicht-Archimedische“ Geometrie*.
+
+Es ist offenbar, dass der Pascalsche Satz sich bei unseren Annahmen auch dann nicht beweisen lässt, wenn man die räumliche Geometrie als einen Teil einer Geometrie von beliebig vielen Dimensionen auffasst, in welcher neben den Punkten, Geraden und Ebenen noch weitere lineare Elemente vorhanden sind und für diese ein entsprechendes System von Axiomen der Verknüpfung und Anordnung, sowie das Parallelenaxiom zu Grunde gelegt wird.
+
+.. unit-break:: grundlagen/chapter_06/sec_35
+
+§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes.
+--------------------------------------------------------------------------------------------------------
+
+Ein jeder ebener Schnittpunktsatz hat notwendig diese Form: Man wähle zunächst ein System von Punkten und Geraden willkürlich, bez. mit der Bedingung, dass für gewisse von diesen Punkten und Geraden die vereinigte Lage vorgeschrieben ist; wenn man dann in bekannter Weise Verbindungsgerade und Schnittpunkte construirt, so gelangt man schliesslich zu einem bestimmten System von drei Geraden, von denen der Satz aussagt, dass sie durch den nämlichen Punkt hindurchlaufen.
+
+Es sei nun eine ebene Geometrie vorgelegt, in der sämtliche Axiome I 1—2, II—V gültig sind; nach Kap. III § 17 können wir dann vermittelst eines rechtwinkligen Axenkreuzes jedem Punkte ein Zahlenpaar :math:`(x, y)` und jeder Geraden ein Verhältnis

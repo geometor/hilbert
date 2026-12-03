@@ -1,10 +1,25 @@
 :folio: 0055
 :page: 49
-:unit: chapter_05/sec_22
+:unit: chapter_04/sec_21
 :language: de
 :status: verified
 
-Folio 0055 (p. 49)
-==================
+dass ein Polygon, welches ganz im Inneren eines anderen Polygons liegt, stets inhaltskleiner als dieses sein muss.
 
-.. rubric:: § 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome
+Hiermit haben wir die wesentlichen Sätze der Lehre von den Flächeninhalten begründet.
+
+.. unit-break:: grundlagen/chapter_05/sec_22
+
+Kapitel V. Der Desarguessche Satz.
+==================================
+
+§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome.
+-------------------------------------------------------------------------------------------------
+
+Von den im Kapitel I aufgestellten Axiomen sind diejenigen der Gruppen II—V sämtlich teils lineare, teils ebene Axiome; die Axiome 3—7 der Gruppe I sind die einzigen räumlichen Axiome. Um die Bedeutung dieser räumlichen Axiome klar zu erkennen, denken wir uns irgend eine *ebene* Geometrie vorgelegt und untersuchen allgemein die Bedingungen dafür, dass diese ebene Geometrie sich als Teil einer räumlichen Geometrie auffassen lässt, in welcher wenigstens die Axiome der Gruppen I—III sämtlich erfüllt sind.
+
+Auf Grund der Axiome der Gruppen I—III ist es bekanntlich leicht möglich, den sogenannten Desarguesschen Satz zu beweisen; derselbe ist ein ebener Schnittpunktsatz. Wir nehmen insbesondere die Gerade, auf der die Schnittpunkte entsprechender Seiten der beiden Dreiecke liegen sollen, zur „Unendlichfernen“, wie man sagt, und bezeichnen den so entstehenden Satz nebst seiner Umkehrung schlechthin als Desarguesschen Satz; dieser Satz lautet, wie folgt:
+
+Satz 32. (Desarguesscher Satz.) Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass je zwei entsprechende Seiten einander parallel sind, so laufen die Verbindungslinien der entsprechenden Ecken durch ein und denselben Punkt oder sind einander parallel, und umgekehrt:
+
+Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass die Verbindungslinien der entsprechenden Ecken durch einen Punkt

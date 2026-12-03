@@ -4,11 +4,38 @@
 :language: de
 :status: verified
 
-Folio 0071 (p. 65)
-==================
+ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade :math:`g` stets parallel zu :math:`AB` läuft. Da somit auch :math:`g` stets zu :math:`h` parallel ist, so folgt für die Coordinaten :math:`x, y` des beliebigen Punktes :math:`P` auf :math:`l` die Streckengleichung
 
-.. rubric:: § 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
+.. math::
+
+   ex = y.
+
+Nunmehr sei :math:`l'` eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der :math:`X`-Axe die Strecke :math:`c = OO'` ab. Wir ziehen ferner die Gerade :math:`l` durch :math:`O` parallel zu :math:`l'`. Es sei :math:`P'` ein beliebiger Punkt auf :math:`l'`; die Parallele durch :math:`P'` zur :math:`X`-Axe treffe die Gerade :math:`l` in :math:`P` und schneide auf der :math:`Y`-Axe die Strecke :math:`y = OB` ab; ferner mögen die Parallelen durch :math:`P` und :math:`P'` zur :math:`Y`-Axe auf der :math:`X`-Axe die Strecken :math:`x = OA` und :math:`x' = OA'` abschneiden.
+
+Wir wollen nun beweisen, dass die Streckengleichung
+
+.. math::
+
+   x' = x + c
+
+besteht. Zu diesem Zwecke ziehen wir :math:`O'C` parallel zur Einheitsgeraden, ferner :math:`CD` parallel zur :math:`X`-Axe und :math:`AD` parallel zur :math:`Y`-Axe; dann läuft unsere Behauptung darauf hinaus, dass
+
+.. math::
+
+   A'D \;\text{parallel}\; O'C
+
+sein muss.
 
 .. picture:: 0071.g1.svg
-   :alt: Fig. 47 — Fig. 47.
-   :caption: **Fig. 47.** Fig. 47.
+   :alt: Fig. 47 — Beweis von x' = x + c für eine beliebige Gerade l' parallel l nach Dr. von Schaper
+   :caption: **Fig. 47.**
+
+Wir construiren noch :math:`D'` als Schnittpunkt der Geraden :math:`CD` und :math:`A'P'` und ziehen :math:`O'C'` parallel zur :math:`Y`-Axe.
+
+Da in den Dreiecken :math:`OCP` und :math:`O'C'P'` die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
+
+.. math::
+
+   CP \;\text{parallel}\; C'P'
+
+sein muss; auf gleiche Weise lehrt die Betrachtung der Dreiecke

@@ -10,12 +10,15 @@
 
 .. _grundlagen-de-s24:
 
-§ 24: Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
+§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
 ==========================================================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
 
-Um die Bedeutung des Desarguesschen Satzes (Satz 32) vollständig zu erkennen, legen wir eine ebene Geometrie zu Grunde, in welcher die Axiome I 1 — 2, II — III, d. h. die sämtlichen ebenen Axiome der ersten drei Axiomgruppen gültig sind, und führen in diese Geometrie unabhängig von den Congruenzaxiomen auf folgende Weise eine neue Streckenrechnung ein.
+§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes.
+-----------------------------------------------------------------------------------------------------------
+
+Um die Bedeutung des Desarguesschen Satzes (Satz 32) vollständig zu erkennen, legen wir eine ebene Geometrie zu Grunde, in welcher die Axiome I 1—2, II—III, d. h. die sämtlichen ebenen Axiome der ersten drei Axiomgruppen gültig sind, und führen in diese Geometrie *unabhängig* von den Congruenzaxiomen auf folgende Weise eine neue Streckenrechnung ein.
 
 Wir nehmen in der Ebene zwei feste Geraden an, die sich in dem Punkte :math:`O` schneiden mögen, und rechnen im Folgenden nur mit solchen Strecken, deren Anfangspunkt :math:`O` ist und deren Endpunkte auf einer dieser beiden festen Geraden liegen. Auch den Punkt :math:`O` allein bezeichnen wir als Strecke und nennen ihn dann die Strecke :math:`0`, in Zeichen
 

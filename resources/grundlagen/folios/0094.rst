@@ -4,7 +4,24 @@
 :language: de
 :status: verified
 
-Folio 0094 (p. 88)
-==================
+Argumenten :math:`p, \sqrt{f_1}, \sqrt{f_2}` in rationaler Weise abhängt und aus dem bei der analytischen Berechnung der Coordinaten der gesuchten Punkte *an dritter Stelle* die Quadratwurzel zu ziehen ist. Wie vorhin schliessen wir, dass :math:`f_3` bei beliebigen reellen Werten :math:`p` und für beiderlei Vorzeichen von :math:`\sqrt{f_1}` und :math:`\sqrt{f_2}` niemals negative Werte annehmen darf; dieser Umstand wiederum zeigt, dass :math:`f_3` einer quadratischen Gleichung von der Gestalt
 
-.. rubric:: § 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers
+.. math::
+
+   f_3^2 - \varphi_2(p, \sqrt{f_1}) f_3 + \psi_2(p, \sqrt{f_1}) = 0
+
+genügen muss, worin :math:`\varphi_2` und :math:`\psi_2` solche rationale Funktionen von :math:`p` und :math:`\sqrt{f_1}` bedeuten, die für reelle Werte :math:`p` und beiderlei Vorzeichen von :math:`\sqrt{f_1}` negativer Werte nicht fähig sind. Da mithin :math:`\varphi_2` und :math:`\psi_2` nach der vorigen Bemerkung Quotienten zweier Summen von Quadraten construirbarer Ausdrücke sind, so folgt das gleiche auch für den Ausdruck
+
+.. math::
+
+   f_3 = \frac{f_3^2 + \psi_2(p, \sqrt{f_1})}{\varphi_2(p, \sqrt{f_1})}
+
+und mithin ist auch :math:`\sqrt{f_3}` mittelst Lineals und Streckenübertragers construirbar.
+
+Die Fortsetzung dieser Schlussweise führt zum Beweise des Satzes 44 in dem betrachteten Falle *eines* Parameters :math:`p`.
+
+Die allgemeine Richtigkeit des Satzes 44 hängt davon ab, ob der Satz 43 in entsprechender Weise sich auf den Fall mehrerer Veränderlicher verallgemeinern lässt.
+
+Als Beispiel für die Anwendung des Satzes 44 mögen die regulären mittelst Zirkels construirbaren Polygone dienen; in diesem Falle kommt ein willkürlicher Parameter :math:`p` nicht vor, sondern die zu construirenden Ausdrücke stellen sämtlich algebraische Zahlen dar. Man sieht leicht, dass das Kriterium des Satzes 44 erfüllt ist, und somit ergiebt sich, dass man jene regulären Polygone auch allein mittelst Ziehens von Geraden und Abtragens von Strecken construiren kann — ein Resultat, welches sich auch aus der Theorie der Kreisteilung direkt entnehmen lässt.
+
+Was weitere aus der Elementargeometrie bekannte Konstruktionsaufgaben anbetrifft, so sei hier nur erwähnt, dass das Malfattische Problem, nicht aber die Apollonische Berührungsaufgabe allein mittelst Lineals und Streckenübertragers gelöst werden kann.

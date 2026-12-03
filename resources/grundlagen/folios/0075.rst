@@ -3,6 +3,7 @@
 :section: § 29
 :unit: chapter_05/sec_29
 :language: de
+:status: verified
 
 notwendig eine der beiden Doppelungleichungen (2) und ebenso
 dass entweder :math:`z_1 = z_2 = z_3` oder eine der Doppelungleichungen (3)
@@ -21,7 +22,6 @@ Zahlen aus :math:`D` und durch nachherige Addition der entstehenden
 Gleichungen ein Gleichungssystem von der Gestalt
 
 .. math::
-   :label: eq-0075-4
 
    u''' x_i + v''' y_i + r''' = 0 \qquad (i = 1, 2, 3) \tag{4}
 

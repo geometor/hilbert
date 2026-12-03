@@ -1,10 +1,46 @@
 :folio: 0018
 :page: 12
-:unit: chapter_01/sec_07
+:unit: chapter_01/sec_06
 :language: de
 :status: verified
 
-Folio 0018 (p. 12)
-==================
+dem Winkel :math:`(h', k')` ist und zugleich alle inneren Punkte des Winkels :math:`(h', k')` auf der gegebenen Seite von :math:`a'` liegen, in Zeichen:
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+.. math::
+
+   \angle(h, k) \equiv \angle(h', k').
+
+Jeder Winkel ist sich selbst congruent, d. h. es ist stets
+
+.. math::
+
+   \angle(h, k) \equiv \angle(h, k).
+
+Wir sagen auch kurz, dass ein jeder Winkel in einer gegebenen Ebene nach einer gegebenen Seite an einen gegebenen Halbstrahl auf eine eindeutig bestimmte Weise *abgetragen* werden kann.
+
+**IV 5.** Wenn ein Winkel :math:`(h, k)` sowohl dem Winkel :math:`(h', k')` als auch dem Winkel :math:`(h'', k'')` congruent ist, so ist auch der Winkel :math:`(h', k')` dem Winkel :math:`(h'', k'')` congruent, d. h. wenn :math:`\angle(h, k) \equiv \angle(h', k')` und :math:`\angle(h, k) \equiv \angle(h'', k'')` ist, so ist auch stets :math:`\angle(h', k') \equiv \angle(h'', k'')`.
+
+**Erklärung.** Es sei ein Dreieck :math:`ABC` vorgelegt; wir bezeichnen die beiden von :math:`A` ausgehenden durch :math:`B` und :math:`C` laufenden Halbstrahlen mit :math:`h` bez. :math:`k`. Der Winkel :math:`(h, k)` heisst dann der von den Seiten :math:`AB` und :math:`AC` eingeschlossene oder der der Seite :math:`BC` gegenüberliegende Winkel des Dreieckes :math:`ABC`; er enthält in seinem Inneren sämtliche innere Punkte des Dreieckes :math:`ABC` und wird mit :math:`\angle BAC` oder :math:`\angle A` bezeichnet.
+
+**IV 6.** Wenn für zwei Dreiecke :math:`ABC` und :math:`A'B'C'` die Congruenzen
+
+.. math::
+
+   AB \equiv A'B', \quad AC \equiv A'C', \quad \angle BAC \equiv \angle B'A'C'
+
+gelten, so sind auch stets die Congruenzen
+
+.. math::
+
+   \angle ABC \equiv \angle A'B'C' \quad \text{und} \quad \angle ACB \equiv \angle A'C'B'
+
+erfüllt.
+
+Die Axiome IV 1—3 enthalten nur Aussagen über die Congruenz von Strecken auf Geraden; sie mögen daher die *linearen* Axiome der Gruppe IV heissen. Die Axiome IV 4, 5 enthalten Aussagen über die Congruenz von Winkeln. Das Axiom IV 6 knüpft das Band zwischen den Begriffen der Congruenz von Strecken und von Winkeln. Die Axiome IV 3—6 enthalten Aussagen über die Elemente der ebenen Geometrie und mögen daher die *ebenen* Axiome der Gruppe IV heissen.
+
+.. unit-break:: grundlagen/chapter_01/sec_07
+
+§ 7. Folgerungen aus den Axiomen der Congruenz.
+===============================================
+
+**Erklärung.** Es sei die Strecke AB congruent der Strecke A'B'. Da nach Axiom IV 1 auch die Strecke AB congruent AB

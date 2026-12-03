@@ -4,15 +4,55 @@
 :language: de
 :status: verified
 
-Folio 0042 (p. 36)
-==================
+**Satz 22.** Wenn :math:`a, b` und :math:`a', b'` entsprechende Seiten in zwei ähnlichen Dreiecken sind, so gilt die Proportion
 
-.. rubric:: § 16. Die Proportionen und die Aehnlichkeitssätze
+.. math::
+
+   a : b = a' : b'.
+
+**Beweis.** Wir betrachten zunächst den besonderen Fall, wo die von :math:`a, b` und :math:`a', b'` eingeschlossenen Winkel in beiden Dreiecken Rechte sind, und denken uns die beiden Dreiecke in ein und denselben rechten Winkel eingetragen. Wir tragen sodann vom Scheitel aus auf einem Schenkel die Strecke :math:`1` ab und ziehen durch den Endpunkt dieser Strecke :math:`1` die Parallele zu den beiden Hypotenusen; dieselbe schneide auf dem anderen Schenkel die Strecke :math:`e` ab; dann ist nach unserer Definition des Streckenproduktes
+
+.. math::
+
+   b = ea, \quad b' = ea';
+
+mithin haben wir
+
+.. math::
+
+   ab' = ba',
+
+d. h.
+
+.. math::
+
+   a : b = a' : b'.
 
 .. picture:: 0042.g1.svg
    :alt: Fig. 25 — Fig. 25
    :caption: **Fig. 25.** Fig. 25
 
+Nunmehr kehren wir zu dem allgemeinen Falle zurück. Wir construiren in jedem der beiden ähnlichen Dreiecke den Schnittpunkt :math:`S` bez. :math:`S'` der drei Winkelhalbirenden und fällen von diesem die drei Lote :math:`r` bez. :math:`r'` auf die Dreiecksseiten; die auf diesen entstehenden Abschnitte bezeichnen wir mit
+
+.. math::
+
+   a_b, \; a_c, \; b_c, \; b_a, \; c_a, \; c_b
+
+bez.
+
+.. math::
+
+   a'_b, \; a'_c, \; b'_c, \; b'_a, \; c'_a, \; c'_b.
+
 .. picture:: 0042.g2.svg
    :alt: Fig. 26 — Fig. 26
    :caption: **Fig. 26.** Fig. 26
+
+Der vorhin bewiesene spezielle Fall unseres Satzes liefert dann die Proportionen
+
+.. math::
+
+   \begin{aligned}
+   a_b : r &= a'_b : r', & b_c : r &= b'_c : r', \\
+   a_c : r &= a'_c : r', & b_a : r &= b'_a : r';
+   \end{aligned}

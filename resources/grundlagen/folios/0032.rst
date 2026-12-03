@@ -1,10 +1,45 @@
 :folio: 0032
 :page: 26
-:unit: chapter_03/sec_13
+:unit: chapter_02/sec_12
 :language: de
 :status: verified
 
-Folio 0032 (p. 26)
-==================
+setzungen über die Anordnung der Elemente und über Abtragen von Strecken und Winkeln, wie in § 9, so entsteht eine „*Nicht-Archimedische*“ Geometrie, in welcher, wie die zuvor erörterten Eigenschaften des complexen Zahlensystems :math:`\Omega(t)` zeigen, sämtliche Axiome mit Ausnahme des Archimedischen Axioms erfüllt sind. In der That können wir die Strecke 1 auf der Strecke t beliebig oft hinter einander abtragen, ohne dass der Endpunkt der Strecke t bedeckt wird; dies widerspricht der Forderung des Archimedischen Axioms.
 
-.. rubric:: § 13. Complexe Zahlensysteme
+.. unit-break:: grundlagen/chapter_03/sec_13
+
+Kapitel III. Die Lehre von den Proportionen.
+============================================
+
+§ 13. Complexe Zahlensysteme.
+-----------------------------
+
+Am Anfang dieses Kapitels wollen wir einige kurze Auseinandersetzungen über complexe Zahlensysteme vorausschicken, die uns später insbesondere zur Erleichterung der Darstellung nützlich sein werden.
+
+Die reellen Zahlen bilden in ihrer Gesamtheit ein System von Dingen mit folgenden Eigenschaften:
+
+**Sätze der Verknüpfung (1—12):**
+
+**1.** Aus der Zahl :math:`a` und der Zahl :math:`b` entsteht durch „Addition“ eine bestimmte Zahl :math:`c`, in Zeichen
+
+.. math::
+
+   a + b = c \quad \text{oder} \quad c = a + b.
+
+**2.** Es giebt eine bestimmte Zahl — sie heisse :math:`0` —, so dass für jedes :math:`a` zugleich
+
+.. math::
+
+   a + 0 = a \quad \text{und} \quad 0 + a = a
+
+ist.
+
+**3.** Wenn :math:`a` und :math:`b` gegebene Zahlen sind, so existirt stets eine und nur eine Zahl :math:`x` und auch eine und nur eine Zahl :math:`y`, so dass
+
+.. math::
+
+   a + x = b \quad \text{bez.} \quad y + a = b
+
+wird.
+
+**4.** Aus der Zahl :math:`a` und der Zahl :math:`b` entsteht noch auf eine andere Art durch „Multiplikation“ eine bestimmte Zahl :math:`c`, in
