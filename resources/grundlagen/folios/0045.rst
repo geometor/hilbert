@@ -4,7 +4,8 @@
 :language: de
 :status: verified
 
-Folio 0045 (p. 39)
-==================
+Wir wählen auf der Geraden zwei beliebige Punkte aus und ordnen diesen die Zahlen :math:`0` und :math:`1` zu; sodann halbiren wir die durch sie bestimmte Strecke :math:`01` und bezeichnen den entstehenden Mittelpunkt mit :math:`\frac{1}{2}`, ferner den Mittelpunkt der Strecke :math:`0\frac{1}{2}` mit :math:`\frac{1}{4}` u. s. w.; nach :math:`n`-maliger Ausführung dieses Verfahrens gelangen wir zu einem Punkte, dem die Zahl :math:`\frac{1}{2^n}` zuzuordnen ist. Nun tragen wir die Strecke :math:`0\frac{1}{2^n}` an den Punkt :math:`0` sowohl nach der Seite des Punktes :math:`1` als auch nach der anderen Seite hin etwa :math:`m`-mal hintereinander ab und erteilen den so entstehenden Punkten die Zahlenwerte :math:`\frac{m}{2^n}` bez. :math:`-\frac{m}{2^n}`. Aus dem Archimedischen Axiom kann leicht geschlossen werden, dass auf Grund dieser Zuordnung sich jedem beliebigen Punkte der Geraden in eindeutig bestimmter Weise eine reelle Zahl zuordnen lässt und zwar so dass dieser Zuordnung folgende Eigenschaft zukommt: wenn :math:`A, B, C` irgend drei Punkte der Geraden und bez. :math:`\alpha, \beta, \gamma` die zugehörigen reellen Zahlen sind und :math:`B` zwischen :math:`A` und :math:`C` liegt, so erfüllen dieselben stets entweder die Ungleichung :math:`\alpha < \beta < \gamma` oder :math:`\alpha > \beta > \gamma`.
 
-.. rubric:: § 17. Die Gleichungen der Geraden und Ebenen
+Aus den Entwicklungen in Kap. II § 9 leuchtet ein, dass dort für jede Zahl, die dem algebraischen Zahlkörper :math:`\Omega` angehört, notwendig ein Punkt der Geraden existiren muss, dem sie zugeordnet ist. Ob auch jeder anderen reellen Zahl ein Punkt entspricht, lässt sich im allgemeinen nicht entscheiden, sondern hängt von der vorgelegten Geometrie ab.
+
+Dagegen ist es stets möglich, das ursprüngliche System von Punkten, Geraden und Ebenen so durch „ideale“ oder „irrationale“ Elemente zu erweitern, dass auf irgend einer Geraden der entstehenden Geometrie jedem System von drei reellen Zahlen ohne Ausnahme ein Punkt zugeordnet ist. Durch gehörige Festsetzung kann zugleich erreicht werden, dass in der erweiterten Geometrie sämtliche Axiome I—V gültig sind. Diese (durch Hinzufügung der irrationalen Elemente) erweiterte Geometrie ist keine andere als die gewöhnliche analytische Geometrie des Raumes.

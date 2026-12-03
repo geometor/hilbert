@@ -4,15 +4,20 @@
 :language: de
 :status: verified
 
-Folio 0085 (p. 79)
-==================
+Wir erkennen unmittelbar, dass diese Aufgabe 5 auf verschiedene Arten durch die Aufgaben 1—4 gelöst werden kann.
 
-.. rubric:: § 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers
+Zur Ausführung der Aufgabe 1 bedürfen wir des *Lineals*. Ein Instrument, welches zur Ausführung der Aufgabe 3 dient d. h. das Abtragen einer Strecke auf einer gegebenen Geraden ermöglicht, nennen wir einen *Streckenübertrager*. Wir wollen nunmehr zeigen, dass die Aufgaben 2, 4 und 5 auf die Lösung der Aufgaben 1 und 3 zurückgeführt werden können, und mithin die sämtlichen Aufgaben 1—5 lediglich mittelst Lineals und Streckenübertragers lösbar sind. Wir finden damit folgendes Resultat:
+
+Satz 40. *Diejenigen geometrischen Konstruktionsaufgaben, die unter ausschliesslicher Benutzung der Axiome* I—V *lösbar sind, lassen sich notwendig mittelst Lineals und Streckenübertragers ausführen.*
+
+Beweis. Um die Aufgabe 2 auf die Aufgaben 1 und 3 zurückzuführen, verbinden wir den gegebenen Punkt :g:`P <0085.g1:P>` mit irgend einem Punkte :g:`A <0085.g1:A>` der gegebenen Geraden :g:`AB <0085.g1:[ A B ]>` und verlängern :g:`PA <0085.g1:/ P A />` über :g:`A <0085.g1:A>` hinaus um sich selbst bis :g:`C <0085.g1:C>`. Sodann verbinden wir :g:`C <0085.g1:C>` mit irgend einem andern Punkte :g:`B <0085.g1:B>` der gegebenen Geraden und verlängern :g:`CB <0085.g1:/ B C />` über :g:`B <0085.g1:B>` hinaus um sich selbst bis :g:`Q <0085.g1:Q>`; die Gerade :g:`PQ <0085.g1:[ P Q ]>` ist die gesuchte Parallele.
 
 .. picture:: 0085.g1.svg
-   :alt: Fig. 48 — Fig. 48.
-   :caption: **Fig. 48.** Fig. 48.
+   :alt: Fig. 48 — Parallelenkonstruktion mittelst Lineals und Streckenübertragers (PA = AC, CB = BQ, PQ parallel AB)
+   :caption: **Fig. 48.** Parallelenkonstruktion (Aufgabe 2): :g:`PQ <0085.g1:[ P Q ]>` parallel zu :g:`AB <0085.g1:[ A B ]>`.
 
 .. picture:: 0085.g2.svg
-   :alt: Fig. 49 — Fig. 49.
-   :caption: **Fig. 49.** Fig. 49.
+   :alt: Fig. 49 — Konstruktion der Senkrechten FH auf BC mittelst Lineals und Streckenübertragers über den Höhenschnittpunkt H des Dreiecks BCF
+   :caption: **Fig. 49.** Konstruktion der Senkrechten (Aufgabe 5): :g:`FH <0085.g2:[ F H ]>` senkrecht auf :g:`BC <0085.g2:[ B C ]>`.
+
+Die Aufgabe 5 lösen wir auf folgende Weise. Es sei :g:`A <0085.g2:A>` ein beliebiger Punkt der gegebenen Geraden; dann tragen wir von :g:`A <0085.g2:A>` aus auf dieser Geraden nach beiden Seiten hin zwei gleiche Strecken :g:`AB <0085.g2:/ A B />` und :g:`AC <0085.g2:/ A C />` ab und bestimmen dann auf zwei beliebigen anderen

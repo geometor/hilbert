@@ -10,18 +10,19 @@
 
 .. _grundlagen-de-s7:
 
-§ 7: Folgerungen aus den Axiomen der Congruenz
+§ 7. Folgerungen aus den Axiomen der Congruenz
 ==============================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
 
-**Erklärung.** Es sei die Strecke AB congruent der Strecke A'B'. Da nach Axiom IV 1 auch die Strecke AB congruent AB
+§ 7. Folgerungen aus den Axiomen der Congruenz.
+-----------------------------------------------
 
-ist, so folgt aus Axiom IV 2 A'B' congruent AB ; wir sagen : die beiden Strecken AB und A'B' sind unter einander congruent.
+**Erklärung.** Es sei die Strecke AB congruent der Strecke A'B'. Da nach Axiom IV 1 auch die Strecke AB congruent AB ist, so folgt aus Axiom IV 2 A'B' congruent AB; wir sagen: die beiden Strecken AB und A'B' sind unter einander congruent.
 
 **Erklärung.** Sind :math:`A, B, C, D, \dots, K, L` auf :math:`a` und :math:`A', B', C', D', \dots, K', L'` auf :math:`a'` zwei Reihen von Punkten, so dass die sämtlichen entsprechenden Strecken :math:`AB` und :math:`A'B'`, :math:`AC` und :math:`A'C'`, :math:`BC` und :math:`B'C'`, :math:`\dots`, :math:`KL` und :math:`K'L'` bez. einander congruent sind, so heissen die beiden Reihen von Punkten *unter einander congruent*; :math:`A` und :math:`A'`, :math:`B` und :math:`B'`, :math:`\dots`, :math:`L` und :math:`L'` heissen die *entsprechenden Punkte* der congruenten Punktreihen.
 
-Aus den linearen Axiomen IV 1–3 schliessen wir leicht folgende Sätze:
+Aus den linearen Axiomen IV 1—3 schliessen wir leicht folgende Sätze:
 
 .. _grundlagen-de-thm-9:
 
@@ -61,8 +62,8 @@ gelten, so sind die beiden Dreiecke einander congruent.
 erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :math:`BC` und :math:`B'C'` einander congruent sind.
 
 .. picture:: 0020.g1.svg
-   :alt: Fig. 9 — Dreiecke ABC und A'B'C' mit Hilfspunkt D' auf B'C' (Beweis zu Satz 10).
-   :caption: **Fig. 9.**
+   :alt: Fig. 9 — Fig. 9.
+   :caption: **Fig. 9.** Fig. 9.
 
 Nehmen wir nun im Gegenteil an, es wäre etwa :math:`BC` nicht congruent :math:`B'C'` und bestimmen auf :math:`B'C'` den Punkt :math:`D'`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :math:`ABC` und :math:`A'B'D'` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :math:`\angle BAC` und :math:`\angle B'A'D'` einander congruent. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :math:`\angle B'A'C'` und :math:`\angle B'A'D'` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
 
@@ -79,8 +80,8 @@ Wir sind nunmehr im Stande, die folgenden wichtigen Thatsachen zu beweisen:
 **Satz 12.** Wenn zwei Winkel :math:`\angle ABC` und :math:`\angle A'B'C'` einander congruent sind, so sind auch ihre Nebenwinkel :math:`\angle CBD` und :math:`\angle C'B'D'` einander congruent.
 
 .. picture:: 0020.g2.svg
-   :alt: Fig. 10 — Congruente Winkel ABC, A'B'C' und ihre Nebenwinkel CBD, C'B'D' (Satz 12).
-   :caption: **Fig. 10.**
+   :alt: Fig. 10 — Fig. 10.
+   :caption: **Fig. 10.** Fig. 10.
 
 **Beweis.** Wir wählen die Punkte :math:`A', C', D'` auf den durch :math:`B'` gehenden Schenkeln derart, dass
 
@@ -115,8 +116,8 @@ Eine unmittelbare Folgerung aus Satz 12 ist der Satz von der Congruenz der Schei
 wird.
 
 .. picture:: 0021.g1.svg
-   :alt: Fig. 11 — Congruente Winkel (h, k) und (h', k') mit inneren Halbstrahlen l und l' (Satz 13).
-   :caption: **Fig. 11.**
+   :alt: Fig. 11 — Fig. 11.
+   :caption: **Fig. 11.** Fig. 11.
 
 **Beweis.** Wir bezeichnen die Scheitel der Winkel :math:`(h, k)` und :math:`(h', k')` bez. mit :math:`O, O'` und bestimmen dann auf den Schenkeln :math:`h, k, h', k'` die Punkte :math:`A, B, A', B'` derart, dass die Congruenzen
 
@@ -148,35 +149,33 @@ erfüllt sind, so ist stets auch
 
    \angle(h, k) \equiv \angle(h', k').
 
-Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den :ref:`Euklid <euclid:book-i>` — meiner Meinung nach mit Unrecht — unter die :ref:`Axiome <euclid:i.post.4>` gestellt hat:
+Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den *Euklid* — meiner Meinung nach mit Unrecht — unter die Axiome gestellt hat:
 
 .. _grundlagen-de-thm-15:
 
 **Satz 15.** Alle rechten Winkel sind einander congruent.
 
 .. picture:: 0022.g1.svg
-   :alt: Fig. 12 — Rechte Winkel BAD, CAD und B'A'D', C'A'D' mit Hilfsstrahlen AD'', AD''' (Satz 15).
-   :caption: **Fig. 12.**
+   :alt: Fig. 12 — Fig. 12.
+   :caption: **Fig. 12.** Fig. 12.
 
-**Beweis.** Der Winkel :math:`BAD` sei seinem Nebenwinkel :math:`CAD` congruent und desgleichen sei der Winkel :math:`B'A'D'` seinem Nebenwinkel :math:`C'A'D'` congruent; es sind dann :math:`\angle BAD, \angle CAD, \angle B'A'D', \angle C'A'D'` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :math:`B'A'D'` nicht congruent dem rechten Winkel :math:`BAD` und tragen dann :math:`\angle B'A'D'` an den Halbstrahl :math:`AB` an, so dass der entstehende Schenkel :math:`AD''` entweder in das Innere des Winkels :math:`BAD` oder des Winkels :math:`CAD` fällt; es treffe etwa die erstere Möglichkeit zu. Wegen der Congruenz der Winkel :math:`B'A'D'` und :math:`BAD''` folgt nach Satz 12, dass auch der Winkel :math:`C'A'D'` dem Winkel :math:`CAD''` congruent ist, und da die Winkel :math:`B'A'D'` und :math:`C'A'D'` einander congruent sein sollen, so lehrt Axiom IV 5, dass auch der Winkel :math:`BAD''` dem Winkel :math:`CAD''` congruent sein muss. Da ferner :math:`\angle BAD` congruent :math:`\angle CAD` ist, so können wir nach Satz 13 innerhalb des Winkels :math:`CAD` einen von :math:`A` ausgehenden Halbstrahl :math:`AD'''` finden, so dass :math:`\angle BAD''` congruent :math:`\angle CAD'''` und zugleich :math:`\angle DAD''` congruent :math:`\angle DAD'''` wird. Nun war aber :math:`\angle BAD''` congruent :math:`\angle CAD''` und somit müsste nach Axiom IV 5 auch :math:`\angle CAD''` congruent :math:`\angle CAD'''` sein; das ist nicht möglich, weil nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann; hiermit ist der Beweis für Satz 15 erbracht.
+**Beweis:** Der Winkel :math:`BAD` sei seinem Nebenwinkel :math:`CAD` congruent und desgleichen sei der Winkel :math:`B'A'D'` seinem Nebenwinkel :math:`C'A'D'` congruent; es sind dann :math:`\angle BAD, \angle CAD, \angle B'A'D', \angle C'A'D'` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :math:`B'A'D'` nicht congruent dem rechten Winkel :math:`BAD` und tragen dann :math:`\angle B'A'D'` an den Halbstrahl :math:`AB` an, so dass der entstehende Schenkel :math:`AD''` entweder in das Innere des Winkels :math:`BAD` oder des Winkels :math:`CAD` fällt; es treffe etwa die erstere Möglichkeit zu. Wegen der Congruenz der Winkel :math:`B'A'D'` und :math:`BAD''` folgt nach Satz 12, dass auch der Winkel :math:`C'A'D'` dem Winkel :math:`CAD''` congruent ist, und da die Winkel :math:`B'A'D'` und :math:`C'A'D'` einander congruent sein sollen, so lehrt Axiom IV 5, dass auch der Winkel :math:`BAD''` dem Winkel :math:`CAD''` congruent sein muss. Da ferner :math:`\angle BAD` congruent :math:`\angle CAD` ist, so können wir nach Satz 13 innerhalb des Winkels :math:`CAD` einen von :math:`A` ausgehenden Halbstrahl :math:`AD'''` finden, so dass :math:`\angle BAD''` congruent :math:`\angle CAD'''` und zugleich :math:`\angle DAD''` congruent :math:`\angle DAD'''` wird. Nun war aber :math:`\angle BAD''` congruent :math:`\angle CAD''` und somit müsste nach Axiom IV 5 auch :math:`\angle CAD''` congruent :math:`\angle CAD'''` sein; das ist nicht möglich, weil nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann; hiermit ist der Beweis für Satz 15 erbracht.
 
-Wir können jetzt die Bezeichnungen „spitzer Winkel“ und „stumpfer Winkel“ in bekannter Weise einführen.
+Wir können jetzt die Bezeichnungen „*spitzer Winkel*“ und „*stumpfer Winkel*“ in bekannter Weise einführen.
 
-Der Satz von der Congruenz der Basiswinkel :math:`\angle A` und :math:`\angle B`
-
-im gleichschenkligen Dreiecke ABC folgt unmittelbar durch Anwendung des Axioms IV 6 auf Dreieck ABC und Dreieck BAC. Mit Hülfe dieses Satzes und unter Hinzuziehung des Satzes 14 beweisen wir dann leicht in bekannter Weise die folgende Thatsache :
+Der Satz von der Congruenz der Basiswinkel :math:`\angle A` und :math:`\angle B` im gleichschenkligen Dreiecke ABC folgt unmittelbar durch Anwendung des Axioms IV 6 auf Dreieck ABC und Dreieck BAC. Mit Hülfe dieses Satzes und unter Hinzuziehung des Satzes 14 beweisen wir dann leicht in bekannter Weise die folgende Thatsache:
 
 .. _grundlagen-de-thm-16:
 
 **Satz 16 (Dritter Congruenzsatz für Dreiecke).** Wenn in zwei Dreiecken die drei Seiten entsprechend congruent ausfallen, so sind die Dreiecke congruent.
 
-**Erklärung.** Irgend eine endliche Anzahl von Punkten heisst eine Figur; liegen alle Punkte der Figur in einer Ebene, so heisst sie eine ebene Figur.
+**Erklärung.** Irgend eine endliche Anzahl von Punkten heisst eine *Figur*; liegen alle Punkte der Figur in einer Ebene, so heisst sie eine *ebene Figur*.
 
-Zwei Figuren heissen congruent, wenn ihre Punkte sich paarweise einander so zuordnen lassen, dass die auf diese Weise einander zugeordneten Strecken und Winkel sämtlich einander congruent sind.
+Zwei Figuren heissen *congruent*, wenn ihre Punkte sich paarweise einander so zuordnen lassen, dass die auf diese Weise einander zugeordneten Strecken und Winkel sämtlich einander congruent sind.
 
-Congruente Figuren haben, wie man aus den Sätzen 12 und 9 erkennt, folgende Eigenschaften : Drei Punkte einer Geraden liegen auch in jeder congruenten Figur auf einer Geraden. Die Anordnung der Punkte in entsprechenden Ebenen in Bezug auf entsprechende Gerade ist in congruenten Figuren die nämliche; das Gleiche gilt von der Reihenfolge entsprechender Punkte in entsprechenden Geraden.
+Congruente Figuren haben, wie man aus den Sätzen 12 und 9 erkennt, folgende Eigenschaften: Drei Punkte einer Geraden liegen auch in jeder congruenten Figur auf einer Geraden. Die Anordnung der Punkte in entsprechenden Ebenen in Bezug auf entsprechende Gerade ist in congruenten Figuren die nämliche; das Gleiche gilt von der Reihenfolge entsprechender Punkte in entsprechenden Geraden.
 
-Der allgemeinste Congruenzsatz für die Ebene und für den Raum drückt sich, wie folgt, aus :
+Der allgemeinste Congruenzsatz für die Ebene und für den Raum drückt sich, wie folgt, aus:
 
 .. _grundlagen-de-thm-17:
 
@@ -188,18 +187,16 @@ Der allgemeinste Congruenzsatz für die Ebene und für den Raum drückt sich, wi
 
 Dieser Satz enthält das wichtige Resultat, dass die sämtlichen räumlichen Thatsachen der Congruenz, d. h. der Bewegung im Raume — mit Hinzuziehung der Axiomgruppen I und II — lediglich Folgerungen aus den sechs oben aufgestellten linearen und ebenen Axiomen der Congruenz sind, also das Parallelenaxiom zu ihrer Feststellung nicht notwendig ist.
 
-Nehmen wir zu den Congruenzaxiomen noch das Parallelenaxiom III hinzu, so gelangen wir leicht zu den bekannten Thatsachen :
+Nehmen wir zu den Congruenzaxiomen noch das Parallelenaxiom III hinzu, so gelangen wir leicht zu den bekannten Thatsachen:
 
 .. _grundlagen-de-thm-19:
 
-**Satz 19.** Wenn zwei Parallelen von einer dritten Geraden geschnitten werden , so sind die Gegenwinkel und Wechselwinkel congruent, und umgekehrt : die Congruenz der Gegen- und Wechselwinkel hat zur Folge, dass die Geraden parallel sind.
+**Satz 19.** Wenn zwei Parallelen von einer dritten Geraden geschnitten werden, so sind die Gegenwinkel und Wechselwinkel congruent, und umgekehrt: die Congruenz der Gegen- und Wechselwinkel hat zur Folge, dass die Geraden parallel sind.
 
 .. _grundlagen-de-thm-20:
 
 **Satz 20.** Die Winkel eines Dreiecks machen zusammen zwei Rechte aus.
 
-**Definition.** Wenn :math:`M` ein beliebiger Punkt in einer Ebene :math:`\alpha` ist, so heisst die Gesamtheit aller Punkte A, für welche die
+**Definition.** Wenn :math:`M` ein beliebiger Punkt in einer Ebene :math:`\alpha` ist, so heisst die Gesamtheit aller Punkte A, für welche die Strecken MA einander congruent sind, ein *Kreis*; :math:`M` heisst der *Mittelpunkt des Kreises*.
 
-Strecken MA einander congruent sind, ein Kreis; M heisst der Mittelpunkt des Kreises.
-
-Auf Grund dieser Definition folgen mit Hülfe der Axiomgruppen III — IV leicht die bekannten Sätze über den Kreis, insbesondere die Möglichkeit der Konstruktion eines Kreises durch irgend drei nicht in einer Geraden gelegene Punkte sowie der Satz über die Congruenz aller Peripheriewinkel über der nämlichen Sehne und der Satz von den Winkeln im Kreisviereck.
+Auf Grund dieser Definition folgen mit Hülfe der Axiomgruppen III—IV leicht die bekannten Sätze über den Kreis, insbesondere die Möglichkeit der Konstruktion eines Kreises durch irgend drei nicht in einer Geraden gelegene Punkte sowie der Satz über die Congruenz aller Peripheriewinkel über der nämlichen Sehne und der Satz von den Winkeln im Kreisviereck.

@@ -67,4 +67,4 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0010 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.png>`__
      - 4
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.notes.rst>`__)

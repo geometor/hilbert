@@ -4,7 +4,66 @@
 :language: de
 :status: verified
 
-Folio 0068 (p. 62)
-==================
+:math:`P`, und mithin folgt, dass
 
-.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+.. math::
+
+   H_1H_2 \;\text{parallel}\; A'A''
+
+sein muss; mithin ist auch
+
+.. math::
+
+   H_1H_2 \;\text{parallel}\; C'C''.
+
+Endlich betrachten wir die Figur :math:`F''H_2C'C''H_1F'F''`. Da in derselben
+
+| :math:`F''H_2` parallel :math:`C'F'` parallel :math:`C''H_1`,
+| :math:`H_2C'` parallel :math:`F''C''` parallel :math:`H_1F'`,
+| :math:`C'C''` parallel :math:`H_1H_2`
+
+ausfällt, so erkennen wir hierin die Figur 41 wieder, die wir in § 25 zum Beweise für das commutative Gesetz der Addition benutzt haben. Die entsprechenden Schlüsse wie dort zeigen dann, dass
+
+.. math::
+
+   F'F'' \;\text{parallel}\; H_1H_2
+
+sein muss und da mithin auch
+
+.. math::
+
+   F'F'' \;\text{parallel}\; A'A''
+
+ausfällt, so ist der Beweis unserer Behauptung vollständig erbracht.
+
+Zum Beweise der *zweiten* Formel des distributiven Gesetzes dient die völlig verschiedene Figur 45. In derselben ist
+
+.. math::
+
+   1 = OD, \quad a = OA, \quad a = OB, \quad b = OG, \quad c = OD'
+
+.. math::
+
+   ac = OA', \quad ac = OB', \quad bc = OG' \;\text{u. s. f.}
+
+und es läuft
+
+| :math:`GH` parallel :math:`G'H'` parallel zur festen Geraden :math:`OA`,
+| :math:`AH` parallel :math:`A'H'` parallel zur festen Geraden :math:`OB`
+
+und ferner
+
+| :math:`AB` parallel :math:`A'B'`,
+| :math:`BD` parallel :math:`B'D'`,
+| :math:`DG` parallel :math:`D'G'`,
+| :math:`HJ` parallel :math:`H'J'`.
+
+Die Behauptung läuft darauf hinaus, dass dann auch
+
+.. math::
+
+   DJ \;\text{parallel}\; D'J'
+
+sein muss.
+
+Wir bezeichnen die Punkte, in denen :math:`BD` und :math:`GD` die Gerade :math:`AH` treffen, bez. mit :math:`C` und :math:`F` und ferner die Punkte, in denen :math:`B'D'` und :math:`G'D'` die Gerade :math:`A'H'` treffen, bez. mit :math:`C'` und :math:`F'`;

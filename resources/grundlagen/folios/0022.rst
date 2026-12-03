@@ -4,11 +4,34 @@
 :language: de
 :status: verified
 
-Folio 0022 (p. 16)
-==================
+erfüllt sind. Wegen der Congruenz der Dreiecke :math:`OAB` und :math:`O'A'B'` wird
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+.. math::
+
+   AB \equiv A'B', \quad \angle OAB \equiv \angle O'A'B', \quad \angle OBA \equiv \angle O'B'A'.
+
+Die Gerade :math:`AB` schneide :math:`l` in :math:`C`; bestimmen wir dann auf der Strecke :math:`A'B'` den Punkt :math:`C'`, so dass :math:`A'C' \equiv AC` wird, so ist :math:`O'C'` der gesuchte Halbstrahl :math:`l'`. In der That, aus :math:`AC \equiv A'C'` und :math:`AB \equiv A'B'` kann mittelst Axiom IV 3 leicht die Congruenz :math:`BC \equiv B'C'` geschlossen werden; nunmehr erweisen sich die Dreiecke :math:`OAC` und :math:`O'A'C'`, sowie ferner die Dreiecke :math:`OBC` und :math:`O'B'C'` unter einander congruent; hieraus ergeben sich die Behauptungen des Satzes 13.
+
+Auf ähnliche Art gelangen wir zu folgender Thatsache:
+
+**Satz 14.** Es seien einerseits :math:`h, k, l` und andererseits :math:`h', k', l'` je drei von einem Punkte ausgehende und je in einer Ebene gelegene Halbstrahlen: wenn dann die Congruenzen
+
+.. math::
+
+   \angle(h, l) \equiv \angle(h', l') \quad \text{und} \quad \angle(k, l) \equiv \angle(k', l')
+
+erfüllt sind, so ist stets auch
+
+.. math::
+
+   \angle(h, k) \equiv \angle(h', k').
+
+Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den *Euklid* — meiner Meinung nach mit Unrecht — unter die Axiome gestellt hat:
+
+**Satz 15.** Alle rechten Winkel sind einander congruent.
 
 .. picture:: 0022.g1.svg
    :alt: Fig. 12 — Fig. 12.
    :caption: **Fig. 12.** Fig. 12.
+
+**Beweis:** Der Winkel :math:`BAD` sei seinem Nebenwinkel :math:`CAD` congruent und desgleichen sei der Winkel :math:`B'A'D'` seinem Nebenwinkel :math:`C'A'D'` congruent; es sind dann :math:`\angle BAD, \angle CAD, \angle B'A'D', \angle C'A'D'` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :math:`B'A'D'` nicht congruent dem rechten Winkel :math:`BAD` und tragen dann :math:`\angle B'A'D'` an den Halbstrahl :math:`AB` an, so dass der entstehende Schenkel :math:`AD''` entweder in das Innere des Winkels :math:`BAD` oder des Winkels :math:`CAD`

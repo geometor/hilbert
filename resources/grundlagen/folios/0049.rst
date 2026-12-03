@@ -1,14 +1,32 @@
 :folio: 0049
 :page: 43
-:unit: chapter_04/sec_20
+:unit: chapter_04/sec_19
 :language: de
 :status: verified
 
-Folio 0049 (p. 43)
-==================
+besondere lassen es unsere bisherigen Betrachtungen dahingestellt, ob nicht etwa alle Polygone stets einander inhaltsgleich sind. In diesem Falle wären die sämtlichen vorhin aufgestellten Sätze nichtssagend und ohne Bedeutung. Weiter entsteht die allgemeinere Frage, ob zwei inhaltsgleiche Rechtecke mit einer gemeinschaftlichen Seite auch notwendig in der anderen Seite übereinstimmen, d. h., ob ein Rechteck durch eine Seite und den Flächeninhalt eindeutig bestimmt ist.
 
-.. rubric:: § 20. Das Flächenmass von Dreiecken und Polygonen
+Wie die nähere Ueberlegung zeigt, bedarf man zur Beantwortung der aufgeworfenen Fragen der Umkehrung des Satzes 27, die folgendermassen lautet:
+
+**Satz 28.** Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe.
+
+Dieser fundamentale Satz 28 findet sich im ersten Buch der Elemente des *Euklid* als 39ster Satz; beim Beweise desselben beruft sich jedoch Euklid auf den allgemeinen Grössensatz: „*Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν*“ — ein Verfahren, welches auf die Einführung eines neuen geometrischen Axioms über Flächeninhalte hinausläuft.
+
+Es gelingt nun, den Satz 28 und damit die Lehre von den Flächeninhalten auf dem hier von uns in Aussicht genommenen Wege, d. h. lediglich mit Hülfe der ebenen Axiome ohne Benutzung des Archimedischen Axioms zu begründen. Um dies einzusehen, haben wir den Begriff des Flächenmasses nöthig.
+
+.. unit-break:: grundlagen/chapter_04/sec_20
+
+§ 20. Das Flächenmass von Dreiecken und Polygonen.
+==================================================
+
+**Definition.** Wenn wir in einem Dreieck :math:`ABC` mit den Seiten :math:`a, b, c` die beiden Höhen :math:`h_a = AD`, :math:`h_b = BE` construiren, so folgt aus der Aehnlichkeit der Dreiecke :math:`BCE` und :math:`ACD` nach Satz 22 die Proportion
+
+.. math::
+
+   a : h_b = b : h_a, \quad \text{d. h.} \quad ah_a = bh_b;
 
 .. picture:: 0049.g1.svg
    :alt: Fig. 31 — Fig. 31
    :caption: **Fig. 31.** Fig. 31
+
+mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks :math:`\Delta` heisse das *Flächenmass* des Dreiecks :math:`\Delta` und werde mit :math:`F(\Delta)` bezeichnet.

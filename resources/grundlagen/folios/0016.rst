@@ -1,10 +1,40 @@
 :folio: 0016
 :page: 10
-:unit: chapter_01/sec_06
+:unit: chapter_01/sec_05
 :language: de
 :status: verified
 
-Folio 0016 (p. 10)
-==================
+**III.** In einer Ebene :math:`\alpha` lässt sich durch einen Punkt :math:`A` ausserhalb einer Geraden :math:`a` stets eine und nur eine Gerade ziehen, welche jene Gerade :math:`a` nicht schneidet; dieselbe heisst die Parallele zu :math:`a` durch den Punkt :math:`A`.
 
-.. rubric:: § 6. Die Axiomgruppe IV: Axiome der Congruenz
+Diese Fassung des Parallelenaxioms enthält zwei Aussagen; nach der *ersteren* giebt es in der Ebene :math:`\alpha` durch :math:`A` stets eine Gerade, die :math:`a` nicht trifft, und *zweitens* wird ausgesprochen, dass keine andere solche Gerade möglich ist.
+
+Die zweite Aussage unseres Axioms ist die wesentliche; sie nimmt auch folgende Fassung an:
+
+**Satz 8.** Wenn zwei Geraden a, b in einer Ebene eine dritte Gerade c derselben Ebene nicht treffen, so treffen sie sich auch einander nicht.
+
+In der That hätten a, b einen Punkt A gemein, so würden durch A in derselben Ebene die beiden Geraden a, b möglich sein, die c nicht treffen; dieser Umstand widerspräche der zweiten Aussage des Parallelenaxioms in unserer ursprünglichen Fassung. Auch folgt umgekehrt aus Satz 8 die zweite Aussage des Parallelenaxioms in unserer ursprünglichen Fassung.
+
+Das Parallelenaxiom III ist ein *ebenes Axiom*.
+
+.. unit-break:: grundlagen/chapter_01/sec_06
+
+§ 6. Die Axiomgruppe IV: Axiome der Congruenz.
+==============================================
+
+Die Axiome dieser Gruppe definieren den Begriff der Congruenz oder der Bewegung.
+
+**Erklärung.** Die Strecken stehen in gewissen Beziehungen zu einander, zu deren Beschreibung uns insbesondere das Wort „*congruent*“ dient.
+
+**IV 1.** Wenn :math:`A, B` zwei Punkte auf einer Geraden :math:`a` und ferner :math:`A'` ein Punkt auf derselben oder einer anderen Geraden :math:`a'` ist, so kann man auf einer gegebenen Seite der Geraden :math:`a'` von :math:`A'` stets einen und nur einen Punkt :math:`B'` finden, so dass die Strecke :math:`AB` (oder :math:`BA`) der Strecke :math:`A'B'` congruent ist, in Zeichen:
+
+.. math::
+
+   AB \equiv A'B'.
+
+Jede Strecke ist sich selbst congruent, d. h. es ist stets:
+
+.. math::
+
+   AB \equiv AB.
+
+Wir sagen auch kürzer, dass eine jede Strecke auf einer gegebenen Seite einer gegebenen Geraden von einem gegebenen Punkte in eindeutig bestimmter Weise *abgetragen* werden kann.

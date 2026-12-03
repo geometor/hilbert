@@ -1,10 +1,64 @@
 :folio: 0038
 :page: 32
-:unit: chapter_03/sec_15
+:unit: chapter_03/sec_14
 :language: de
 :status: verified
 
-Folio 0038 (p. 32)
-==================
+gilt; dann ist nach einem bekannten Satze aus der Lehre vom Kreise :math:`CBD'A'` ein Kreisviereck und mithin gilt nach dem Satze von der Congruenz der Peripheriewinkel auf der nämlichen Sehne die Congruenz
 
-.. rubric:: § 15. Die Streckenrechnung auf Grund des Pascalschen Satzes
+.. math::
+
+   (2^*)\quad \angle OBA' \equiv \angle OD'C.
+
+Da :math:`CA'` und :math:`AC'` nach Voraussetzung einander parallel sind, so ist
+
+.. math::
+
+   (3^*)\quad \angle OCA' \equiv \angle OAC';
+
+aus :math:`(1^*)` und :math:`(3^*)` folgern wir die Congruenz
+
+.. math::
+
+   \angle OD'B \equiv \angle OAC';
+
+dann aber ist auch :math:`BAD'C'` ein Kreisviereck und mithin gilt nach dem Satze von den Winkeln im Kreisviereck die Congruenz
+
+.. math::
+
+   (4^*)\quad \angle OAD' \equiv \angle OC'B.
+
+Da ferner nach Voraussetzung :math:`CB'` parallel :math:`BC'` ist, so haben wir auch
+
+.. math::
+
+   (5^*)\quad \angle OB'C \equiv \angle OC'B;
+
+aus :math:`(4^*)` und :math:`(5^*)` folgern wir die Congruenz
+
+.. math::
+
+   \angle OAD' \equiv \angle OB'C;
+
+diese endlich lehrt, dass :math:`CAD'B'` ein Kreisviereck ist, und mithin gilt auch die Congruenz
+
+.. math::
+
+   (6^*)\quad \angle OAB' \equiv \angle OD'C.
+
+Aus :math:`(2^*)` und :math:`(6^*)` folgt
+
+.. math::
+
+   \angle OBA' \equiv \angle OAB'
+
+und die Congruenz lehrt, dass :math:`BA'` und :math:`AB'` einander parallel sind, wie es der Pascalsche Satz verlangt.
+
+Fällt :math:`D'` mit einem der Punkte :math:`A', B', C'` zusammen, so wird eine Abänderung dieses Schlussverfahrens nothwendig, die leicht ersichtlich ist.
+
+.. unit-break:: grundlagen/chapter_03/sec_15
+
+§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes.
+============================================================
+
+Der im vorigen Paragraph bewiesene Pascalsche Satz setzt uns in den Stand, in die Geometrie eine Rechnung mit Strecken einzuführen, in der die Rechnungsregeln für reelle Zahlen sämtlich unverändert gültig sind.

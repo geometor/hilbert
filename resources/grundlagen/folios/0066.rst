@@ -4,7 +4,62 @@
 :language: de
 :status: verified
 
-Folio 0066 (p. 60)
-==================
+Geraden :math:`A'D'` und :math:`B'C'` mit :math:`F'`, so sind in den Dreiecken :math:`ABF` und :math:`A'B'F'` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :math:`O, F, F'` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :math:`CDF` und :math:`C'D'F'` anwenden und erkennen hieraus, dass in der That :math:`CD` parallel :math:`C'D'` ist.
 
-.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Satzes die beiden distributiven Gesetze:
+
+.. math::
+
+   a(b + c) = ab + ac
+
+und
+
+.. math::
+
+   (a + b)c = ac + bc.
+
+Zum Beweise des *ersteren* Gesetzes dient die Figur 44 [#f0066-1]_. In derselben ist
+
+.. math::
+
+   b = OA', \quad c = OC'
+
+.. math::
+
+   ab = OB', \quad ab = OA'', \quad ac = OC'' \;\text{u. s. f.}
+
+und es läuft
+
+| :math:`B''D_2` parallel :math:`C''D_1` parallel zur festen Geraden :math:`OA'`,
+| :math:`B'D_1` parallel :math:`C'D_2` parallel zur festen Geraden :math:`OA''`;
+
+ferner ist
+
+.. math::
+
+   A'A'' \;\text{parallel}\; C'C''
+
+und
+
+.. math::
+
+   A'B'' \;\text{parallel}\; B'A'' \;\text{parallel}\; F'D_2 \;\text{parallel}\; F''D_1.
+
+Die Behauptung läuft darauf hinaus, dass dann auch
+
+.. math::
+
+   F'F'' \;\text{parallel}\; A'A'' \;\text{und}\; C'C''
+
+sein muss.
+
+Wir construiren folgende Hülfslinien:
+
+| :math:`F''J` parallel der festen Geraden :math:`OA'`,
+| :math:`F'J` parallel der festen Geraden :math:`OA''`;
+
+die Schnittpunkte der Geraden :math:`C''D_1` und :math:`C'D_2`, :math:`C''D_1` und :math:`F'J`, :math:`C'D_2` und :math:`F''J` heissen :math:`G, H_1, H_2`; endlich erhalten wir noch die weiteren in der Figur 44 punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
+
+In den beiden Dreiecken :math:`A'B''C''` und :math:`F'D_2G` laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach
+
+.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. *von Schaper* entworfen und auch die zugehörigen Beweise ausgeführt.

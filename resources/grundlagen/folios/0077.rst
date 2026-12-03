@@ -1,14 +1,17 @@
 :folio: 0077
 :page: 71
 :section: § 30, § 31
-:unit: chapter_06/sec_31
+:unit: chapter_05/sec_30
 :language: de
+:status: verified
 
 unter einer Geometrie von beliebig vielen Dimensionen eine Gesamtheit
 von Punkten, Geraden, Ebenen und noch weiteren linearen
 Elementen zu verstehen, für welche die entsprechenden Axiome
 der Verknüpfung und Anordnung sowie das Parallelenaxiom erfüllt
 sind.
+
+.. unit-break:: grundlagen/chapter_06/sec_31
 
 Kapitel VI. Der Pascalsche Satz.
 ================================

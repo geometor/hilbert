@@ -1,14 +1,26 @@
 :folio: 0015
 :page: 9
-:unit: chapter_01/sec_05
+:unit: chapter_01/sec_04
 :language: de
 :status: verified
 
-Folio 0015 (p. 9)
-=================
+Mit Zuhülfenahme des Satzes 5 gelangen wir jetzt ohne erhebliche Schwierigkeit zu folgenden Sätzen:
 
-.. rubric:: § 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)
+**Satz 6.** Ein jedes einfache Polygon, dessen Ecken sämtlich in einer Ebene :math:`\alpha` liegen, trennt die Punkte dieser Ebene :math:`\alpha`, die nicht dem Streckenzuge des Polygons angehören, in zwei Gebiete, ein Inneres und ein Aeusseres, von folgender Beschaffenheit: ist :math:`A` ein Punkt des Inneren (innerer Punkt) und :math:`B` ein Punkt des Aeusseren (äusserer Punkt), so hat jeder Streckenzug, der :math:`A` mit :math:`B` verbindet, mindestens einen Punkt mit dem Polygon gemein; sind dagegen :math:`A, A'` zwei Punkte des Inneren und :math:`B, B'` zwei Punkte des Aeusseren, so giebt es stets Streckenzüge, die :math:`A` mit :math:`A'` und :math:`B` mit :math:`B'` verbinden und keinen Punkt mit dem Polygon gemein haben. Es giebt Gerade in :math:`\alpha`, die ganz im Aeusseren des Polygons verlaufen, dagegen keine solche Gerade, die ganz im Inneren des Polygons verläuft.
 
 .. picture:: 0015.g1.svg
    :alt: Fig. 7 — Fig. 7.
    :caption: **Fig. 7.** Fig. 7.
+
+**Satz 7.** Jede Ebene :math:`\alpha` trennt die übrigen Punkte des Raumes in zwei Gebiete von folgender Beschaffenheit: jeder Punkt :math:`A` des einen Gebietes bestimmt mit jedem Punkt :math:`B` des andern Gebietes eine Strecke :math:`AB`, innerhalb derer ein Punkt von :math:`\alpha` liegt; dagegen bestimmen irgend zwei Punkte :math:`A` und :math:`A'` eines und desselben Gebietes stets eine Strecke :math:`AA'`, die keinen Punkt von :math:`\alpha` enthält.
+
+**Erklärung.** Indem wir die Bezeichnungen dieses Satzes 7 benutzen, sagen wir: die Punkte :math:`A, A'` liegen im Raume auf ein und derselben Seite von der Ebene :math:`\alpha` und die Punkte :math:`A, B` liegen im Raume auf verschiedenen Seiten von der Ebene :math:`\alpha`.
+
+Der Satz 7 bringt die wichtigsten Thatsachen betreffs der Anordnung der Elemente im Raume zum Ausdruck; diese Thatsachen sind daher lediglich Folgerungen aus den bisher behandelten Axiomen und es bedurfte in der Gruppe II keines neuen räumlichen Axioms.
+
+.. unit-break:: grundlagen/chapter_01/sec_05
+
+§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom).
+====================================================================
+
+Die Einführung dieses Axioms vereinfacht die Grundlagen und erleichtert den Aufbau der Geometrie in erheblichem Masse; wir sprechen dasselbe wie folgt aus:

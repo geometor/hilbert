@@ -4,7 +4,64 @@
 :language: de
 :status: verified
 
-Folio 0098 (p. 92)
-==================
+.. list-table:: Inhalt (S. 92)
+   :header-rows: 1
+   :widths: 14 74 12
 
-.. rubric:: Inhalt (Printed Table of Contents, 1899)
+   * - Abschnitt
+     - Titel
+     - Seite
+   * - § 25.
+     - :doc:`Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung <../chapter_05/sec_25/de>`
+     - 57
+   * - § 26.
+     - :doc:`Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung <../chapter_05/sec_26/de>`
+     - 59
+   * - § 27.
+     - :doc:`Die Gleichung der Geraden auf Grund der neuen Streckenrechnung <../chapter_05/sec_27/de>`
+     - 63
+   * - § 28.
+     - :doc:`Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem. <../chapter_05/sec_28/de>`
+     - 66
+   * - § 29.
+     - :doc:`Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems <../chapter_05/sec_29/de>`
+     - 67
+   * - § 30.
+     - :doc:`Die Bedeutung des Desarguesschen Satzes <../chapter_05/sec_30/de>`
+     - 70
+   * - **Kapitel VI.**
+     - **Der Pascalsche Satz.**
+     - —
+   * - § 31.
+     - :doc:`Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes <../chapter_06/sec_31/de>`
+     - 71
+   * - § 32.
+     - :doc:`Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem. <../chapter_06/sec_32/de>`
+     - 72
+   * - § 33.
+     - :doc:`Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem <../chapter_06/sec_33/de>`
+     - 73
+   * - § 34.
+     - :doc:`Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie) <../chapter_06/sec_34/de>`
+     - 75
+   * - § 35.
+     - :doc:`Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes <../chapter_06/sec_35/de>`
+     - 76
+   * - **Kapitel VII.**
+     - **Die geometrischen Konstruktionen auf Grund der Axiome I—V.**
+     - —
+   * - § 36.
+     - :doc:`Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers <../chapter_07/sec_36/de>`
+     - 78
+   * - § 37.
+     - :doc:`Analytische Darstellung der Coordinaten konstruirbarer Punkte. <../chapter_07/sec_37/de>`
+     - 80
+   * - § 38.
+     - :doc:`Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten. <../chapter_07/sec_38/de>`
+     - 82
+   * - § 39.
+     - :doc:`Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers <../chapter_07/sec_39/de>`
+     - 85
+   * - —
+     - :doc:`Schlusswort <../conclusion/de>`
+     - 89

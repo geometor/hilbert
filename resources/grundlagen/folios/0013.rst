@@ -1,18 +1,32 @@
 :folio: 0013
 :page: 7
-:unit: chapter_01/sec_04
+:unit: chapter_01/sec_03
 :language: de
 :status: verified
 
-Folio 0013 (p. 7)
-=================
+legen; alle übrigen Punkte der Geraden a heissen *ausserhalb* der Strecke :math:`AB` gelegen. Die Punkte A, B heissen *Endpunkte* der Strecke :math:`AB`.
 
-.. rubric:: § 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung
+**II 5.** Es seien A, B, C drei nicht in gerader Linie gelegene Punkte und a eine Gerade in der Ebene ABC, die keinen der Punkte A, B, C trifft: wenn dann die Gerade a durch einen Punkt innerhalb der Strecke AB geht, so geht sie stets entweder durch einen Punkt der Strecke BC oder durch einen Punkt der Strecke :math:`AC`.
 
 .. picture:: 0013.g1.svg
    :alt: Fig. 3 — Fig. 3.
    :caption: **Fig. 3.** Fig. 3.
 
+Die Axiome II 1—4 enthalten nur Aussagen über die Punkte auf einer Geraden und mögen daher die *linearen Axiome der Gruppe II* heissen; das Axiom II 5 enthält eine Aussage über die Elemente der ebenen Geometrie und heisse daher das *ebene Axiom der Gruppe II*.
+
+.. unit-break:: grundlagen/chapter_01/sec_04
+
+§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung.
+===================================================================
+
+Zunächst leiten wir aus den linearen Axiomen II 1—4 ohne Mühe folgende Sätze ab:
+
+**Satz 3.** Zwischen irgend zwei Punkten einer Geraden giebt es stets unbegrenzt viele Punkte.
+
+**Satz 4.** Sind irgend eine endliche Anzahl von Punkten einer Geraden gegeben, so lassen sich dieselben stets in einer Reihe :math:`A, B, C, D, E, \dots, K` anordnen, sodass :math:`B` zwischen :math:`A` einerseits und :math:`C, D, E, \dots, K` andererseits, ferner :math:`C` zwischen :math:`A, B` einerseits und :math:`D, E, \dots, K` andererseits, sodann :math:`D` zwischen :math:`A, B, C` einerseits und :math:`E, \dots, K` andererseits u. s. w. liegt. Ausser dieser Anordnung giebt es nur noch die umgekehrte Anordnung :math:`K, \dots, E, D, C, B, A`, die von der nämlichen Beschaffenheit ist.
+
 .. picture:: 0013.g2.svg
    :alt: Fig. 4 — Fig. 4.
    :caption: **Fig. 4.** Fig. 4.
+
+**Satz 5.** Jede Gerade :math:`a`, welche in einer Ebene :math:`\alpha` liegt, trennt die übrigen Punkte dieser Ebene :math:`\alpha` in zwei Gebiete, von folgender

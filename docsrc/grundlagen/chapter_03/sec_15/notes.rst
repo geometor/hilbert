@@ -64,16 +64,16 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0038 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.png>`__
      - 32
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0038.notes.rst>`__)
    * - `0039 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.png>`__
      - 33
      - Streckenaddition (c = a + b) (``0039.g1.svg``); Fig 21. (``0039.g2.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0039.notes.rst>`__)
    * - `0040 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.png>`__
      - 34
      - Fig. 22 (``0040.g1.svg``); Fig. 23 (``0040.g2.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0040.notes.rst>`__)
    * - `0041 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.png>`__
      - 35
      - Fig. 24 (``0041.g1.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0041.notes.rst>`__)

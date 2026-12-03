@@ -4,11 +4,40 @@
 :language: de
 :status: verified
 
-Folio 0021 (p. 15)
-==================
+.. math::
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+   A'B' \equiv AB, \quad C'B' \equiv CB, \quad D'B' \equiv DB
+
+wird. In den beiden Dreiecken :math:`ABC` und :math:`A'B'C'` sind dann die Seiten :math:`AB` und :math:`CB` bez. den Seiten :math:`A'B'` und :math:`C'B'` congruent und, da überdies die von diesen Seiten eingeschlossenen Winkel nach Voraussetzung einander congruent sein sollen, so folgt nach Satz 10 die Congruenz jener Dreiecke, d. h. es gelten die Congruenzen
+
+.. math::
+
+   AC \equiv A'C' \quad \text{und} \quad \angle BAC \equiv \angle B'A'C'.
+
+Da andererseits nach Axiom IV 3 die Strecken :math:`AD` und :math:`A'D'` einander congruent sind, so folgt wiederum aus Satz 10 die Congruenz der Dreiecke :math:`CAD` und :math:`C'A'D'`, d. h. es gelten die Congruenzen
+
+.. math::
+
+   CD \equiv C'D' \quad \text{und} \quad \angle ADC \equiv \angle A'D'C'
+
+und hieraus folgt mittels Betrachtung der Dreiecke :math:`BCD` und :math:`B'C'D'` nach Axiom IV 6 die Congruenz der Winkel :math:`\angle CBD` und :math:`\angle C'B'D'`.
+
+Eine unmittelbare Folgerung aus Satz 12 ist der Satz von der Congruenz der Scheitelwinkel.
+
+**Satz 13.** Es sei der Winkel :math:`(h, k)` in der Ebene :math:`\alpha` dem Winkel :math:`(h', k')` in der Ebene :math:`\alpha'` congruent und ferner sei :math:`l` ein Halbstrahl der Ebene :math:`\alpha`, der vom Scheitel des Winkels :math:`(h, k)` ausgeht und im Inneren dieses Winkels verläuft: dann giebt es stets einen Halbstrahl :math:`l'` in der Ebene :math:`\alpha'`, der vom Scheitel des Winkels :math:`(h', k')` ausgeht, und im Inneren dieses Winkels :math:`(h', k')` verläuft, so dass
+
+.. math::
+
+   \angle(h, l) \equiv \angle(h', l') \quad \text{und} \quad \angle(k, l) \equiv \angle(k', l')
+
+wird.
 
 .. picture:: 0021.g1.svg
    :alt: Fig. 11 — Fig. 11.
    :caption: **Fig. 11.** Fig. 11.
+
+**Beweis.** Wir bezeichnen die Scheitel der Winkel :math:`(h, k)` und :math:`(h', k')` bez. mit :math:`O, O'` und bestimmen dann auf den Schenkeln :math:`h, k, h', k'` die Punkte :math:`A, B, A', B'` derart, dass die Congruenzen
+
+.. math::
+
+   OA \equiv O'A' \quad \text{und} \quad OB \equiv O'B'

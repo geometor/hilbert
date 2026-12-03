@@ -4,11 +4,22 @@
 :language: de
 :status: verified
 
-Folio 0070 (p. 64)
-==================
+zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine analytische Darstellung der Punkte und Geraden in der Ebene möglich ist.
 
-.. rubric:: § 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
+Definition. Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt :math:`O` als die :math:`X`- und :math:`Y`-Axe und denken uns irgend einen Punkt :math:`P` der Ebene durch die Strecken :math:`x, y` bestimmt, die man auf der :math:`X`- bez. :math:`Y`-Axe erhält, wenn man durch :math:`P` zu diesen Axen Parallelen zieht. Diese Strecken :math:`x, y` heissen *Coordinaten* des Punktes :math:`P`. Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
+
+Satz 34. *Die Coordinaten* :math:`x, y` *der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:*
+
+.. math::
+
+   ax + by + c = 0;
+
+*in dieser Gleichung stehen die Strecken* :math:`a, b` *notwendig* **linksseitig** *von den Coordinaten* :math:`x, y`; *die Strecken* :math:`a, b` *sind niemals beide Null und* :math:`c` *ist eine beliebige Strecke.*
+
+*Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.*
 
 .. picture:: 0070.g1.svg
-   :alt: Fig. 46 — Fig. 46.
-   :caption: **Fig. 46.** Fig. 46.
+   :alt: Fig. 46 — Gleichung ex = y einer Geraden l durch den Nullpunkt O in den Coordinatenaxen X, Y
+   :caption: **Fig. 46.**
+
+Beweis. Wir nehmen zunächst an, die Gerade :math:`l` gehe durch :math:`O`. Ferner sei :math:`C` ein bestimmter von :math:`O` verschiedener Punkt auf :math:`l` und :math:`P` ein beliebiger Punkt auf :math:`l`; :math:`C` habe die Coordinaten :math:`OA, OB` und :math:`P` habe die Coordinaten :math:`x, y`; wir bezeichnen die Verbindungsgerade der Endpunkte von :math:`x, y` mit :math:`g`. Endlich ziehen wir durch den Endpunkt der Strecke :math:`1` auf der :math:`X`-Axe eine Parallele :math:`h` zu :math:`AB`; diese Parallele schneide auf der :math:`Y`-Axe die Strecke :math:`e`

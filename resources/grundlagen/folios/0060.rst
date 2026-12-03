@@ -4,11 +4,22 @@
 :language: de
 :status: verified
 
-Folio 0060 (p. 54)
-==================
+mögen die Punkte :math:`A, B, C` in dieser Reihenfolge und die Punkte :math:`A', B', C'` in dieser Reihenfolge je auf einer Geraden unserer neuen Geometrie liegen; :math:`D` sei ein Punkt ausserhalb der Geraden :math:`ABC` und :math:`D'` ein Punkt ausserhalb der Geraden :math:`A'B'C'`: dann mögen für die Winkel zwischen diesen Geraden in unserer neuen Geometrie die Congruenzen
 
-.. rubric:: § 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
+.. math::
+
+   \sphericalangle ABD \equiv \sphericalangle A'B'D' \quad \text{und} \quad \sphericalangle CBD \equiv \sphericalangle C'B'D'
+
+gelten, sobald für die natürlichen Winkel zwischen den entsprechenden Linienzügen in der gewöhnlichen Geometrie die Proportion
+
+.. math::
+
+   \sphericalangle ABD : \sphericalangle CBD = \sphericalangle A'B'D' : \sphericalangle C'B'D'
+
+erfüllt ist. Bei diesen Festsetzungen sind auch die Axiome IV 1—5 und V gültig.
 
 .. picture:: 0060.g1.svg
-   :alt: Fig. 37 — Fig. 37.
-   :caption: **Fig. 37.** Fig. 37.
+   :alt: Fig. 37 — Winkelcongruenz am Scheitel B im Inneren und am Ellipsenrandpunkt B'
+   :caption: **Fig. 37.**
+
+Um einzusehen, dass in unserer neu hergestellten Geometrie der Desarguessche Satz nicht gilt, betrachten wir folgende drei gewöhnliche gerade Linien in der :math:`XY`-Ebene: die :math:`X`-Axe, die :math:`Y`-Axe und die Gerade, welche die beiden Ellipsenpunkte :math:`x = \tfrac{3}{5}, y = \tfrac{2}{5}` und :math:`x = -\tfrac{3}{5}, y = -\tfrac{2}{5}` mit einander verbindet. Da diese drei gewöhnlichen geraden Linien durch den Nullpunkt :math:`O` laufen, so können wir leicht zwei solche Dreiecke angeben, deren Ecken bez. auf jenen drei Geraden liegen, deren entsprechende Seiten paarweise einander parallel laufen und die sämtlich ausserhalb der Ellipse gelegen sind. Da die Linienzüge, welche aus den genannten drei geraden Linien entspringen, sich, wie Figur 38

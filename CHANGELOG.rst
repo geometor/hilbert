@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.1 (2026-12-03)
+------------------
+
+- **Full Page-by-Page Diplomatic Folio Transcriptions (`0005`–`0098`) & Folio-Compiled Assembly**: Replaced all 86 metadata/figure stub ``<NNNN>.rst`` files inside ``resources/grundlagen/folios/`` with full verbatim 1899 B. G. Teubner diplomatic German page transcriptions (averaging ~2.2 KB/folio, with 32 mid-page ``.. unit-break::`` boundaries, folio-scoped footnotes, and all 52 calibrated SVG embeds) so every folio renders complete text alongside its scan and graphics in ``publish folio``. Switched ``src/geometor/hilbert/assemble.py`` to compile every unit's ``de.rst`` directly from ``folios/<NNNN>.rst`` via ``assemble_unit_folios()`` and retired the redundant ``resources/grundlagen/de/`` directory (``0`` stub folios under ``publish v0.12.6``).
+
 0.2.0 (2026-12-01)
 ------------------
 

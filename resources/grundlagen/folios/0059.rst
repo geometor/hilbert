@@ -4,11 +4,14 @@
 :language: de
 :status: verified
 
-Folio 0059 (p. 53)
-==================
-
-.. rubric:: § 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
+von :math:`P` und :math:`Q` ausgehenden unendlichen Stücken der Geraden :math:`g` und dem eben construirten Kreisbogen :math:`PQ` besteht, nehmen wir als Gerade der neu herzustellenden Geometrie.
 
 .. picture:: 0059.g1.svg
-   :alt: Fig. 36 — Fig. 36.
-   :caption: **Fig. 36.** Fig. 36.
+   :alt: Fig. 36 — Hilberts Nicht-Desarguessche Ellipsen-Brechungsgeometrie mit Ellipse x² + 4y² = 1, Punkt F = (3/2, 0) und Kreisbogen PQ
+   :caption: **Fig. 36.**
+
+Denken wir uns für alle Geraden der :math:`XY`-Ebene die entsprechenden Linienzüge construirt, so entsteht ein System von Linienzügen, welche, als Gerade einer Geometrie aufgefasst, offenbar den Axiomen I 1—2 und III genügen. Bei Festsetzung der natürlichen Anordnung für die Punkte und Geraden in unserer neuen Geometrie erkennen wir unmittelbar, dass auch die Axiome II gültig sind.
+
+Ferner nennen wir zwei Strecken :math:`AB` und :math:`A'B'` in unserer neuen Geometrie congruent, wenn der zwischen :math:`A` und :math:`B` verlaufende Linienzug die gleiche natürliche Länge hat, wie der zwischen :math:`A'` und :math:`B'` verlaufende Linienzug.
+
+Endlich bedürfen wir einer Festsetzung betreffs der Congruenz der Winkel. Sobald keiner von den Scheiteln der zu vergleichenden Winkel auf der Ellipse liegt, nennen wir zwei Winkel einander congruent, wenn sie im gewöhnlichen Sinne einander gleich sind. Im anderen Falle treffen wir folgende Festsetzung. Es

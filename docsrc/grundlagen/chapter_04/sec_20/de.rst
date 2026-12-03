@@ -10,10 +10,13 @@
 
 .. _grundlagen-de-s20:
 
-§ 20: Das Flächenmass von Dreiecken und Polygonen
+§ 20. Das Flächenmass von Dreiecken und Polygonen
 =================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+§ 20. Das Flächenmass von Dreiecken und Polygonen.
+--------------------------------------------------
 
 **Definition.** Wenn wir in einem Dreieck :math:`ABC` mit den Seiten :math:`a, b, c` die beiden Höhen :math:`h_a = AD`, :math:`h_b = BE` construiren, so folgt aus der Aehnlichkeit der Dreiecke :math:`BCE` und :math:`ACD` nach Satz 22 die Proportion
 
@@ -22,8 +25,8 @@
    a : h_b = b : h_a, \quad \text{d. h.} \quad ah_a = bh_b;
 
 .. picture:: 0049.g1.svg
-   :alt: Fig. 31 — Dreieck ABC mit den Höhen ha = AD und hb = BE
-   :caption: **Fig. 31.**
+   :alt: Fig. 31 — Fig. 31
+   :caption: **Fig. 31.** Fig. 31
 
 mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks :math:`\Delta` heisse das *Flächenmass* des Dreiecks :math:`\Delta` und werde mit :math:`F(\Delta)` bezeichnet.
 
@@ -31,19 +34,19 @@ mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr geh
 
 .. _grundlagen-de-thm-29:
 
-**Satz 29.** Wenn ein Dreieck :math:`\Delta` durch beliebige Gerade irgendwie in eine gewisse endliche Anzahl von Dreiecken :math:`\Delta_k` zerlegt wird, so ist stets das Flächenmass des Dreiecks :math:`\Delta` gleich der Summe der Flächenmasse der sämtlichen Dreiecken :math:`\Delta_k`.
+**Satz 29.** Wenn ein Dreieck :math:`\Delta` durch beliebige Gerade irgendwie in eine gewisse endliche Anzahl von Dreiecken :math:`\Delta_k` zerlegt wird, so ist stets das Flächenmass des Dreiecks :math:`\Delta` gleich der Summe der Flächenmasse der sämtlichen Dreiecke :math:`\Delta_k`.
 
 **Beweis.** Aus dem distributiven Gesetze in unserer Streckenrechnung folgt unmittelbar, dass das Flächenmass eines beliebigen Dreiecks gleich der Summe der Flächenmasse zweier solcher Dreiecke ist, die durch irgendwelche transversale Zerlegung aus jenem Dreieck hervorgehen. Die wiederholte Anwendung dieser Thatsache zeigt, dass das Flächenmass eines beliebigen Dreiecks auch gleich der Summe der Flächenmasse der sämtlichen Dreiecke ist, die aus dem vorgelegten Dreiecke entstehen, wenn man nach einander beliebig viele transversale Zerlegungen ausführt.
 
 .. picture:: 0050.g1.svg
-   :alt: Fig. 32 — Folge transversaler Zerlegungen eines Dreiecks
-   :caption: **Fig. 32.**
+   :alt: Fig. 32 — Fig. 32
+   :caption: **Fig. 32.** Fig. 32
 
 Um nun den entsprechenden Nachweis für die beliebige Zerlegung des Dreiecks :math:`\Delta` in Dreiecke :math:`\Delta_k` zu erbringen, ziehen wir von der einen Ecke :math:`A` des Dreieckes :math:`\Delta` durch jeden Teilpunkt der Zerlegung, d. h. durch jeden Eckpunkt der Dreiecke :math:`\Delta_k` eine Transversale; durch diese Transversalen zerfällt das Dreieck :math:`\Delta` in gewisse Dreiecke :math:`\Delta_t`. Jedes dieser Dreiecke :math:`\Delta_t` zerfällt durch die Teilstrecken der gegebenen Zerlegung in gewisse Dreiecke und Vierecke. Wenn wir in den Vierecken noch je eine Diagonale construiren, so zerfällt jedes Dreieck :math:`\Delta_t` in gewisse Dreiecke :math:`\Delta_{ts}`. Wir wollen nun zeigen, dass die Zerlegung in Dreiecke :math:`\Delta_{ts}` sowohl für die Dreiecke :math:`\Delta_t` als auch für die Dreiecke :math:`\Delta_k` nichts anderes als eine Kette von transversalen Zerlegungen bedeutet.
 
 .. picture:: 0050.g2.svg
-   :alt: Fig. 33 — Transversalenbüschel von Ecke A aus über eine beliebige Dreieckszerlegung
-   :caption: **Fig. 33.**
+   :alt: Fig. 33 — Fig. 33
+   :caption: **Fig. 33.** Fig. 33
 
 In der That, zunächst ist klar, dass jede Zerlegung eines Dreiecks in Teildreiecke stets durch eine Reihe von transversalen Zerlegungen bewirkt werden kann, wenn bei der Zerlegung im Inneren des Dreiecks keine Teilpunkte liegen und überdies wenigstens eine Seite des Dreiecks von Teilpunkten frei bleibt.
 
@@ -59,7 +62,8 @@ Sind ferner :math:`P` und :math:`Q` zwei inhaltsgleiche Polygone, so muss es nac
 
 .. math::
 
-   F(P + P') = F(Q + Q'), \quad F(P') = F(Q')
+   F(P + P') &= F(Q + Q'), \\
+   F(P') &= F(Q')
 
 schliessen wir leicht
 
@@ -67,15 +71,15 @@ schliessen wir leicht
 
    F(P) = F(Q),
 
-d. h. *inhaltsgleiche Polygone haben gleiches Flächenmass*.
+d. h. *inhaltsgleiche Polygone haben gleiches Flächenmass.*
 
 Aus der letzteren Thatsache entnehmen wir unmittelbar den Beweis des Satzes 28. Bezeichnen wir nämlich die gleiche Grundlinie der beiden Dreiecke mit :math:`g`, die zugehörigen Höhen mit :math:`h` und :math:`h'`, so schliessen wir aus der angenommenen Inhaltsgleichheit der beiden Dreiecke, dass dieselben auch gleiches Flächenmass haben müssen, d. h. es folgt:
 
 .. math::
 
-   \frac{1}{2}gh = \frac{1}{2}gh'
+   \tfrac{1}{2} g h = \tfrac{1}{2} g h'
 
-und mithin nach Division durch :math:`\frac{1}{2}g`
+und mithin nach Division durch :math:`\tfrac{1}{2} g`
 
 .. math::
 

@@ -60,12 +60,12 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0086 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.png>`__
      - 80
      - —
-     - 1. **Fig. 50.** (``0086.g1.png`` / ``0086.g1.svg``, ``bbox: [353, 949, 635, 481]``, left-aligned beside proof of *Aufgabe 4*): (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.notes.rst>`__)
+     - 1. **Fig. 50.** (``0086.g1.png`` / ``0086.g1.svg``, ``bbox: [353, 949, 635, 481]``, left-aligned beside proof of *Aufgabe 4*): (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.notes.rst>`__)
    * - `0087 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.png>`__
      - 81
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0087.notes.rst>`__)
    * - `0088 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.png>`__
      - 82
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.notes.rst>`__)

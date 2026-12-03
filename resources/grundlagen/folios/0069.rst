@@ -1,14 +1,20 @@
 :folio: 0069
 :page: 63
-:unit: chapter_05/sec_27
+:unit: chapter_05/sec_26
 :language: de
 :status: verified
 
-Folio 0069 (p. 63)
-==================
-
-.. rubric:: § 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
+endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :math:`FJ` und :math:`F'J'`.
 
 .. picture:: 0069.g1.svg
-   :alt: Fig. 45 — Fig. 45. (a + b)c = ac + bc
-   :caption: **Fig. 45.** Fig. 45. (a + b)c = ac + bc
+   :alt: Fig. 45 — Beweis des zweiten distributiven Gesetzes (a + b)c = ac + bc nach Dr. von Schaper
+   :caption: **Fig. 45.** :math:`(a + b)c = ac + bc`.
+
+In den Dreiecken :math:`ABC` und :math:`A'B'C'` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :math:`O, C, C'` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :math:`CDF` und :math:`C'D'F'`, dass :math:`O, F, F'` auf einer Geraden liegen, und die Betrachtung der Dreiecke :math:`FGH` und :math:`F'G'H'` lehrt, dass :math:`O, H, H'` Punkte einer Geraden sind. Nun laufen in den Dreiecken :math:`FHJ` und :math:`F'H'J'` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`O`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :math:`FJ` und :math:`F'J'` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :math:`DFJ` und :math:`D'F'J'`, dass die Geraden :math:`DJ` und :math:`D'J'` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
+
+.. unit-break:: grundlagen/chapter_05/sec_27
+
+§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung.
+---------------------------------------------------------------------
+
+Wir haben in § 24 bis § 26 mittelst der in § 24 angeführten Axiome und unter Voraussetzung der Gültigkeit des Desarguesschen Satzes in der Ebene eine Streckenrechnung eingeführt, in welcher das commutative Gesetz der Addition, die associativen Gesetze der Addition und Multiplikation, sowie die beiden distributiven Gesetze gültig sind. Wir wollen in diesem Paragraphen

@@ -10,12 +10,15 @@
 
 .. _grundlagen-de-s29:
 
-§ 29: Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
+§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
 ====================================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
 
-Es sei nun irgend ein Desarguessches Zahlensystem :math:`D` vorgelegt; dasselbe ermöglicht uns den Aufbau einer räumlichen Geometrie, in der die Axiome I, II, III sämtlich erfüllt sind.
+§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems.
+-------------------------------------------------------------------------------------
+
+Es sei nun irgend ein Desarguessches Zahlensystem :math:`D` vorgelegt; *dasselbe ermöglicht uns den Aufbau einer räumlichen Geometrie, in der die Axiome* I, II, III *sämtlich erfüllt sind.*
 
 Um dies einzusehen, denken wir uns das System von irgend drei Zahlen :math:`(x, y, z)` des Desarguesschen Zahlensystems :math:`D` als einen Punkt und das System von irgend vier Zahlen :math:`(u : v : w : r)` in :math:`D`, von denen die ersten drei Zahlen nicht zugleich :math:`0` sind, als eine Ebene; doch sollen die Systeme :math:`(u : v : w : r)` und :math:`(au : av : aw : ar)`, wo :math:`a` irgend eine von :math:`0` verschiedene Zahl in :math:`D` bedeutet, die nämliche Ebene darstellen. Das Bestehen der Gleichung
 
@@ -31,7 +34,7 @@ möge ausdrücken, dass der Punkt :math:`(x, y, z)` auf der Ebene :math:`(u : v 
 
 wird. Ein Punkt :math:`(x, y, z)` heisst auf dieser Geraden :math:`[(u' : v' : w' : r'), (u'' : v'' : w'' : r'')]` gelegen, wenn er den beiden Ebenen :math:`(u' : v' : w' : r')` und :math:`(u'' : v'' : w'' : r'')` gemeinsam ist. Zwei Gerade, welche dieselben Punkte enthalten, gelten als nicht verschieden.
 
-Indem wir die Rechnungsgesetze 1–11 in § 13 anwenden, die nach Voraussetzung für die Zahlen in :math:`D` gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und III sämtlich erfüllt sind.
+Indem wir die Rechnungsgesetze 1—11 in § 13 anwenden, die nach Voraussetzung für die Zahlen in :math:`D` gelten sollen, gelangen wir ohne Schwierigkeit zu dem Resultate, dass in der soeben aufgestellten räumlichen Geometrie die Axiome I und III sämtlich erfüllt sind.
 
 Damit auch den Axiomen II der Anordnung Genüge geschehe, treffen wir folgende Festsetzungen. Es seien
 
@@ -43,7 +46,7 @@ irgend drei Punkte einer Geraden
 
 .. math::
 
-   [(u' : v' : w' : r'), \; (u'' : v'' : w'' : r'')];
+   [(u' : v' : w' : r'), \quad (u'' : v'' : w'' : r'')];
 
 dann heisse der Punkt :math:`(x_2, y_2, z_2)` zwischen den beiden anderen gelegen, wenn wenigstens eine der sechs Doppelungleichungen
 
@@ -55,22 +58,28 @@ dann heisse der Punkt :math:`(x_2, y_2, z_2)` zwischen den beiden anderen gelege
    (3)\quad z_1 &< z_2 < z_3, & z_1 &> z_2 > z_3
    \end{aligned}
 
-erfüllt ist. Besteht nun etwa eine der beiden Doppelungleichungen (1), so schliessen wir leicht, dass entweder :math:`y_1 = y_2 = y_3` oder notwendig eine der beiden Doppelungleichungen (2) und ebenso dass entweder :math:`z_1 = z_2 = z_3` oder eine der Doppelungleichungen (3) gelten muss. In der That, aus den Gleichungen
+erfüllt ist. Besteht nun etwa eine der beiden Doppelungleichungen (1), so schliessen wir leicht, dass entweder :math:`y_1 = y_2 = y_3` oder notwendig eine der beiden Doppelungleichungen (2) und ebenso
+dass entweder :math:`z_1 = z_2 = z_3` oder eine der Doppelungleichungen (3)
+gelten muss. In der That, aus den Gleichungen
 
 .. math::
 
    \begin{aligned}
-   u'x_i + v'y_i + w'z_i + r' &= 0, \\
-   u''x_i + v''y_i + w''z_i + r'' &= 0 \qquad (i = 1, 2, 3)
+   u' x_i + v' y_i + w' z_i + r' &= 0, \\
+   u'' x_i + v'' y_i + w'' z_i + r'' &= 0,
    \end{aligned}
+   \qquad (i = 1, 2, 3)
 
-leiten wir durch linksseitige Multiplikation derselben mit geeigneten Zahlen aus :math:`D` und durch nachherige Addition der entstehenden Gleichungen ein Gleichungssystem von der Gestalt
+leiten wir durch linksseitige Multiplikation derselben mit geeigneten
+Zahlen aus :math:`D` und durch nachherige Addition der entstehenden
+Gleichungen ein Gleichungssystem von der Gestalt
 
 .. math::
 
-   u'''x_i + v'''y_i + r''' = 0 \qquad (i = 1, 2, 3) \tag{4}
+   u''' x_i + v''' y_i + r''' = 0 \qquad (i = 1, 2, 3) \tag{4}
 
-ab. Hierin ist der Coefficient :math:`v'''` sicher nicht :math:`0`, da sonst die Gleichheit der drei Zahlen :math:`x_1, x_2, x_3` folgen würde. Aus
+ab. Hierin ist der Coefficient :math:`v'''` sicher nicht :math:`0`, da sonst die
+Gleichheit der drei Zahlen :math:`x_1, x_2, x_3` folgen würde. Aus
 
 .. math::
 
@@ -80,19 +89,19 @@ schliessen wir
 
 .. math::
 
-   u'''x_1 \lesseqqgtr u'''x_2 \lesseqqgtr u'''x_3
+   u''' x_1 \lesseqqgtr u''' x_2 \lesseqqgtr u''' x_3
 
 und mithin wegen (4)
 
 .. math::
 
-   v'''y_1 + r''' \lesseqqgtr v'''y_2 + r''' \lesseqqgtr v'''y_3 + r'''
+   v''' y_1 + r''' \lesseqqgtr v''' y_2 + r''' \lesseqqgtr v''' y_3 + r'''
 
 und daher
 
 .. math::
 
-   v'''y_1 \lesseqqgtr v'''y_2 \lesseqqgtr v'''y_3,
+   v''' y_1 \lesseqqgtr v''' y_2 \lesseqqgtr v''' y_3,
 
 und da :math:`v'''` nicht :math:`0` ist, so haben wir
 
@@ -100,10 +109,27 @@ und da :math:`v'''` nicht :math:`0` ist, so haben wir
 
    y_1 \lesseqqgtr y_2 \lesseqqgtr y_3;
 
-in jeder dieser Doppelungleichungen soll stets entweder durchweg das obere oder durchweg das mittlere oder durchweg das untere Zeichen gelten.
+in jeder dieser Doppelungleichungen soll stets entweder durchweg
+das obere oder durchweg das mittlere oder durchweg das untere
+Zeichen gelten.
 
-Die angestellten Ueberlegungen lassen erkennen, dass in unserer Geometrie die linearen Axiome II 1–4 der Anordnung zutreffen. Es bleibt noch zu zeigen übrig, dass in unserer Geometrie auch das ebene Axiom II 5 gültig ist.
+Die angestellten Ueberlegungen lassen erkennen, dass in unserer
+Geometrie die linearen Axiome II 1—4 der Anordnung zutreffen.
+Es bleibt noch zu zeigen übrig, dass in unserer Geometrie
+auch das ebene Axiom II 5 gültig ist.
 
-Zu dem Zwecke sei eine Ebene :math:`(u : v : w : r)` und in ihr eine Gerade :math:`[(u : v : w : r), (u' : v' : w' : r')]` gegeben. Wir setzen fest, dass alle in der Ebene :math:`(u : v : w : r)` gelegenen Punkte :math:`(x, y, z)`, für die der Ausdruck :math:`u'x + v'y + w'z + r'` kleiner oder grösser als :math:`0` ausfällt, auf der einen bez. auf der anderen Seite von jener Geraden gelegen sein sollen, und haben dann zu beweisen, dass diese Festsetzung sich mit der vorigen in Uebereinstimmung befindet, was leicht geschehen kann.
+Zu dem Zwecke sei eine Ebene :math:`(u : v : w : r)` und in ihr eine
+Gerade :math:`[(u : v : w : r), (u' : v' : w' : r')]` gegeben. Wir setzen fest, dass
+alle in der Ebene :math:`(u : v : w : r)` gelegenen Punkte :math:`(x, y, z)`, für die der
+Ausdruck :math:`u' x + v' y + w' z + r'` kleiner oder grösser als :math:`0` ausfällt,
+auf der einen bez. auf der anderen Seite von jener Geraden gelegen
+sein sollen, und haben dann zu beweisen, dass diese Festsetzung sich mit der vorigen in Uebereinstimmung befindet, was
+leicht geschehen kann.
 
-Damit haben wir erkannt, dass die sämtlichen Axiome I, II, III in derjenigen räumlichen Geometrie erfüllt sind, die in der oben geschilderten Weise aus dem Desarguesschen Zahlensystem D entspringt. Bedenken wir, dass der Desarguessche Satz eine Folge der Axiome I, II, III ist, so sehen wir, dass die eben gefundene Thatsache die genaue Umkehrung desjenigen Ergebnisses darstellt, zu dem wir in § 28 gelangt sind.
+Damit haben wir erkannt, dass die sämtlichen Axiome I, II, III
+in derjenigen räumlichen Geometrie erfüllt sind, die in der oben
+geschilderten Weise aus dem Desarguesschen Zahlensystem :math:`D`
+entspringt. Bedenken wir, dass der Desarguessche Satz eine Folge
+der Axiome I, II, III ist, so sehen wir, dass die eben gefundene
+Thatsache die genaue Umkehrung desjenigen Ergebnisses darstellt,
+zu dem wir in § 28 gelangt sind.

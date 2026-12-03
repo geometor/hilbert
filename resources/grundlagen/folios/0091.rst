@@ -1,10 +1,32 @@
 :folio: 0091
 :page: 85
-:unit: chapter_07/sec_39
+:unit: chapter_07/sec_38
 :language: de
 :status: verified
 
-Folio 0091 (p. 85)
-==================
+hierin bedeuten :math:`a_1, a_2, \dots, a_m, \dots, d_1, d_2, \dots, d_m` rationale Zahlencoefficienten und :math:`\varphi(\vartheta), \psi(\vartheta), \chi(\vartheta), \varrho(\vartheta)` die betreffenden ganzen rationalen Funktionen vom :math:`(m - 1)`-ten Grade in :math:`\vartheta`.
 
-.. rubric:: § 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers
+Wegen (1) ist
+
+.. math::
+
+   1 + \{\varphi(\vartheta)\}^2 + \{\psi(\vartheta)\}^2 + \{\chi(\vartheta)\}^2 + \{\varrho(\vartheta)\}^2 = 0,
+
+und mit Rücksicht auf die Irreducibilität der Gleichung :math:`f(x) = 0` stellt daher der Ausdruck
+
+.. math::
+
+   F(x) = 1 + \{\varphi(x)\}^2 + \{\psi(x)\}^2 + \{\chi(x)\}^2 + \{\varrho(x)\}^2
+
+notwendig eine solche ganze rationale Funktion von :math:`x` dar, die durch :math:`f(x)` teilbar ist. :math:`F(x)` ist offenbar eine definite Funktion vom :math:`(2m - 2)`-ten oder von niederem Grade und daher wird der Quotient :math:`\frac{F(x)}{f(x)}` eine definite Funktion vom :math:`(m - 2)`-ten oder von niederem Grade in :math:`x` mit rationalen Coefficienten. Infolgedessen lässt sich im Hinblick auf unsere Annahme :math:`\frac{F(x)}{f(x)}` als Quotient zweier Summen von Quadraten von der im Satze 43 angegebenen Art darstellen, und da :math:`F(x)` selbst eine solche Summe von Quadraten ist, so folgt, dass auch :math:`f(x)` ein Quotient zweier Summen von Quadraten von der im Satze 43 angegebenen Art sein muss. Damit ist der Beweis des Satzes 43 vollständig erbracht.
+
+Es dürfte sehr schwierig sein, die entsprechenden Thatsachen für ganze rationale Funktionen von zwei oder mehr Veränderlichen aufzustellen und zu beweisen, doch sei hier darauf hingewiesen, dass die Darstellbarkeit einer beliebigen definiten ganzen rationalen Funktion zweier Veränderlicher als Quotient von Quadratsummen ganzer Funktionen auf einem völlig anderen Wege von mir bewiesen worden ist — unter der Voraussetzung, dass für die darstellenden Funktionen nicht blos rationale, sondern beliebige reelle Coefficienten zulässig sind [#f0091-1]_.
+
+.. unit-break:: grundlagen/chapter_07/sec_39
+
+§ 39. Kriterium für die Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers.
+-------------------------------------------------------------------------------------------------------------
+
+Es sei eine geometrische Konstruktionsaufgabe vorgelegt, die mittelst des Zirkels ausführbar ist; wir wollen dann ein Kriterium aufzustellen versuchen, welches unmittelbar aus der analy-
+
+.. [#f0091-1] Ueber ternäre definite Formen, Acta Mathematica Bd. 17.

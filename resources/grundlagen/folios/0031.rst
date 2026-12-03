@@ -4,7 +4,18 @@
 :language: de
 :status: verified
 
-Folio 0031 (p. 25)
-==================
+der Bereich :math:`\Omega(t)` enthält daher nur eindeutige und reelle Funktionen von :math:`t`.
 
-.. rubric:: § 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
+Es sei :math:`c` irgend eine Funktion des Bereiches :math:`\Omega(t)`; da die Funktion :math:`c` eine algebraische Funktion von :math:`t` ist, so kann sie jedenfalls nur für eine endliche Anzahl von Werten :math:`t` verschwinden und es wird daher die Funktion :math:`c` für genügend grosse positive Werte von :math:`t` entweder stets positiv oder stets negativ ausfallen.
+
+Wir sehen jetzt die Funktionen des Bereiches :math:`\Omega(t)` als eine Art complexer Zahlen an; offenbar sind in dem so definirten complexen Zahlensystem die gewöhnlichen Rechnungsregeln sämtlich gültig. Ferner möge, wenn :math:`a, b` irgend zwei verschiedene Zahlen dieses complexen Zahlensystems sind, die Zahl :math:`a` grösser oder kleiner als :math:`b`, in Zeichen: :math:`a > b` oder :math:`a < b`, heissen, je nachdem die Differenz :math:`c = a - b` als Funktion von :math:`t` für genügend grosse positive Werte von :math:`t` stets positiv oder stets negativ ausfällt. Bei dieser Festsetzung ist für die Zahlen unseres complexen Zahlensystems eine Anordnung ihrer Grösse nach möglich, die von der gewöhnlichen Art wie bei reellen Zahlen ist; auch gelten, wie man leicht erkennt, für unsere complexen Zahlen die Sätze, wonach Ungleichungen richtig bleiben, wenn man auf beiden Seiten die gleiche Zahl addirt oder beide Seiten mit der gleichen Zahl :math:`> 0` multiplicirt.
+
+Bedeutet :math:`n` eine beliebige positive ganze rationale Zahl, so gilt für die beiden Zahlen :math:`n` und :math:`t` des Bereiches :math:`\Omega(t)` gewiss die Ungleichung :math:`n < t`, da die Differenz :math:`n - t`, als Funktion von :math:`t` betrachtet, für genügend grosse positive Werte von :math:`t` offenbar stets negativ ausfällt. Wir sprechen diese Thatsache in folgender Weise aus: die beiden Zahlen :math:`1` und :math:`t` des Bereiches :math:`\Omega(t)`, die beide :math:`> 0` sind, besitzen die Eigenschaft, dass ein beliebiges Vielfaches der ersteren stets kleiner als die letztere Zahl bleibt.
+
+Wir bauen nun aus den complexen Zahlen des Bereiches :math:`\Omega(t)` eine Geometrie genau auf dieselbe Art auf, wie dies in § 9 unter Zugrundelegung des Bereiches :math:`\Omega` von algebraischen Zahlen geschehen ist: wir denken uns ein System von drei Zahlen :math:`(x, y, z)` des Bereiches :math:`\Omega(t)` als einen Punkt und die Verhältnisse von irgend vier Zahlen :math:`(u: v: w: r)` aus :math:`\Omega(t)`, falls :math:`u, v, w` nicht sämtlich Null sind, als eine Ebene; ferner möge das Bestehen der Gleichung
+
+.. math::
+
+   ux + vy + wz + r = 0
+
+ausdrücken, dass der Punkt :math:`(x, y, z)` in der Ebene :math:`(u: v: w: r)` liegt und die Gerade sei die Gesammtheit aller in zwei Ebenen gelegenen Punkte. Treffen wir sodann die entsprechenden Fest-

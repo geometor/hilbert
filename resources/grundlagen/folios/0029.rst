@@ -4,7 +4,31 @@
 :language: de
 :status: verified
 
-Folio 0029 (p. 23)
-==================
+§ 11. Die Unabhängigkeit der Congruenzaxiome.
+=============================================
 
-.. rubric:: § 11. Die Unabhängigkeit der Congruenzaxiome
+Wir werden die Unabhängigkeit der Congruenzaxiome erkennen, indem wir den Nachweis führen, dass das Axiom IV 6 oder, was auf das nämliche hinausläuft, der erste Congruenzsatz für Dreiecke, d. i. Satz 10 durch logische Schlüsse nicht aus den übrigen Axiomen I, II, III, IV 1—5, V abgeleitet werden kann.
+
+Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Elemente der neuen räumlichen Geometrie und definiren das Abtragen der Winkel ebenfalls wie in der gewöhnlichen Geometrie, etwa in der Weise, wie in § 9 auseinandergesetzt worden ist; dagegen definiren wir das Abtragen der Strecken auf andere Art. Die zwei Punkte :math:`A_1, A_2` mögen in der gewöhnlichen Geometrie die Coordinaten :math:`x_1, y_1, z_1` bez. :math:`x_2, y_2, z_2` haben; dann bezeichnen wir den positiven Wert von
+
+.. math::
+
+   \sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}
+
+als die *Länge* der Strecke :math:`A_1A_2` und nun sollen zwei beliebige Strecken :math:`A_1A_2` und :math:`A'_1A'_2` einander congruent heissen, wenn sie im eben festgesetzten Sinne gleiche Längen haben.
+
+Es leuchtet unmittelbar ein, dass in der so hergestellten räumlichen Geometrie die Axiome I, II, III, IV 1—2, 4—5, V gültig sind.
+
+Um zu zeigen, dass auch das Axiom IV 3 erfüllt ist, wählen wir eine beliebige Gerade :math:`a` und auf ihr drei Punkte :math:`A_1, A_2, A_3`, sodass :math:`A_2` zwischen :math:`A_1` und :math:`A_3` liegt. Die Punkte :math:`x, y, z` der Geraden :math:`a` seien durch die Gleichungen
+
+.. math::
+
+   x = \lambda t + \lambda', \quad y = \mu t + \mu', \quad z = \nu t + \nu'
+
+gegeben, worin :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` gewisse Constante und :math:`t` einen Parameter bedeutet. Sind :math:`t_1, t_2 \; (< t_1), t_3 \; (< t_2)` die Parameterwerte, die den Punkten :math:`A_1, A_2, A_3` entsprechen, so finden wir für die Längen der drei Strecken :math:`A_1A_2`, :math:`A_2A_3` und :math:`A_1A_3` bez. die Ausdrücke:
+
+.. math::
+
+   (t_1 - t_2)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|, \quad (t_2 - t_3)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|, \quad (t_1 - t_3)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|,
+
+und mithin ist die Summe der Längen der Strecken :math:`A_1A_2` und

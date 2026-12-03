@@ -1,10 +1,40 @@
 :folio: 0081
 :page: 75
-:unit: chapter_06/sec_34
+:unit: chapter_06/sec_33
 :language: de
 :status: verified
 
-Folio 0081 (p. 75)
-==================
+tenzen von :math:`s` auf beiden Seiten einer Gleichung
 
-.. rubric:: § 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)
+.. math::
+
+   (2)\quad S'S'' = S'''
+
+vergleichen, finden wir in eindeutig bestimmter Weise zunächst eine ganze Zahl :math:`m''` als Exponenten und sodann der Reihe nach gewisse Ausdrücke
+
+.. math::
+
+   T''_0, \; T''_1, \; T''_2, \; \dots
+
+derart, dass der Ausdruck
+
+.. math::
+
+   S'' = s^{m''} T''_0 + s^{m''+1} T''_1 + s^{m''+2} T''_2 + \cdots
+
+bei Benutzung der Formel (1) der Gleichung (2) genügt; hiermit ist der gewünschte Nachweis erbracht.
+
+Um endlich die Anordnung der Zahlen unseres Zahlensystems :math:`\Omega(s, t)` zu ermöglichen, treffen wir folgende Festsetzungen. Eine Zahl des Systems heisse :math:`<` oder :math:`> 0`, jenachdem in dem Ausdrucke :math:`S`, der sie darstellt, der erste Coefficient :math:`r_0` von :math:`T_0` :math:`<` oder :math:`> 0` ausfällt. Sind irgend zwei Zahlen :math:`a` und :math:`b` des complexen Zahlensystems vorgelegt, so heisse :math:`a < b` bez. :math:`a > b`, jenachdem :math:`a - b < 0` oder :math:`> 0` wird. Es leuchtet unmittelbar ein, dass bei diesen Festsetzungen die Regeln 13—16 in § 13 gültig sind, d. h. :math:`\Omega(s, t)` ist ein Desarguessches Zahlensystem (vgl. § 28).
+
+Die Vorschrift 12 in § 13 ist, wie Gleichung (1) zeigt, für unser complexes Zahlensystem :math:`\Omega(s, t)` *nicht* erfüllt und damit ist die Richtigkeit des Satzes 39 vollständig erkannt.
+
+In Uebereinstimmung mit Satz 38 gilt der Archimedische Satz (Satz 17 in § 13) für das soeben aufgestellte Zahlensystem :math:`\Omega(s, t)` nicht.
+
+Es werde noch hervorgehoben, dass das Zahlensystem :math:`\Omega(s, t)` — ebenso wie die in § 9 und § 12 benutzten Zahlensysteme :math:`\Omega` und :math:`\Omega(t)` — nur eine abzählbare Menge von Zahlen enthält.
+
+.. unit-break:: grundlagen/chapter_06/sec_34
+
+§ 34. Beweis der beiden Sätze über den Pascalschen Satz. (Nicht-Pascalsche Geometrie.)
+--------------------------------------------------------------------------------------
+
+Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, III erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32) und mithin ist nach Kapitel V § 24 bis § 26 in dieser Geometrie die Einführung einer Streckenrechnung möglich, für welche die Vorschriften 1—11, 13—16 in § 13 gültig sind. Setzen wir nun das Archimedische Axiom V in unserer Geometrie voraus, so gilt

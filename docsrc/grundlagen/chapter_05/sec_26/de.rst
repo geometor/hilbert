@@ -10,12 +10,15 @@
 
 .. _grundlagen-de-s26:
 
-§ 26: Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
 ==================================================================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
 
-Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das associative Gesetz:
+§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung.
+-------------------------------------------------------------------------------------------------------------------
+
+Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das *associative* Gesetz:
 
 .. math::
 
@@ -37,7 +40,9 @@ gegeben. Um gemäss der Vorschrift in § 24 der Reihe nach die Strecken
 
 .. math::
 
-   bc = OB' \; \text{und} \quad bc = OC', \quad ab = OD, \quad (ab)c = OD'
+   bc &= OB' \;\text{und}\; bc = OC', \\
+   ab &= OD, \\
+   (ab)c &= OD'
 
 zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss.
 
@@ -51,30 +56,46 @@ Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Sa
 
 .. math::
 
-   a(b + c) = ab + ac \quad \text{und} \quad (a + b)c = ac + bc.
+   a(b + c) = ab + ac
 
-Zum Beweise des ersteren Gesetzes dient die Figur 44 [#fn1]_. In derselben ist
+und
 
 .. math::
 
-   b = OA', \quad c = OC', \quad ab = OB', \quad ab = OA'', \quad ac = OC'' \; \text{u. s. f.}
+   (a + b)c = ac + bc.
+
+Zum Beweise des *ersteren* Gesetzes dient die Figur 44 [#f0066-1]_. In derselben ist
+
+.. math::
+
+   b = OA', \quad c = OC'
+
+.. math::
+
+   ab = OB', \quad ab = OA'', \quad ac = OC'' \;\text{u. s. f.}
 
 und es läuft
 
 | :math:`B''D_2` parallel :math:`C''D_1` parallel zur festen Geraden :math:`OA'`,
 | :math:`B'D_1` parallel :math:`C'D_2` parallel zur festen Geraden :math:`OA''`;
 
-ferner ist :math:`A'A''` parallel :math:`C'C''` und
+ferner ist
 
 .. math::
 
-   A'B'' \; \text{parallel} \; B'A'' \; \text{parallel} \; F'D_2 \; \text{parallel} \; F''D_1.
+   A'A'' \;\text{parallel}\; C'C''
+
+und
+
+.. math::
+
+   A'B'' \;\text{parallel}\; B'A'' \;\text{parallel}\; F'D_2 \;\text{parallel}\; F''D_1.
 
 Die Behauptung läuft darauf hinaus, dass dann auch
 
 .. math::
 
-   F'F'' \; \text{parallel} \; A'A'' \; \text{und} \quad C'C''
+   F'F'' \;\text{parallel}\; A'A'' \;\text{und}\; C'C''
 
 sein muss.
 
@@ -89,7 +110,7 @@ In den beiden Dreiecken :math:`A'B''C''` und :math:`F'D_2G` laufen die Verbindun
 
 .. math::
 
-   A'C'' \; \text{parallel} \; F'G
+   A'C'' \;\text{parallel}\; F'G
 
 sein muss.
 
@@ -101,7 +122,7 @@ In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die
 
 .. math::
 
-   A'F'' \; \text{parallel} \; F'H_2
+   A'F'' \;\text{parallel}\; F'H_2
 
 sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :math:`OA'F''` und :math:`JH_2F'` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
 
@@ -115,7 +136,7 @@ Auf dieselbe Weise finden wir, dass auch
 
 .. math::
 
-   A''F' \; \text{parallel} \; F''H_1
+   A''F' \;\text{parallel}\; F''H_1
 
 sein muss und da somit in den beiden schräg schraffierten Dreiecken :math:`OA''F'` und :math:`JH_1F''` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
 
@@ -129,13 +150,13 @@ Nunmehr laufen für die Dreiecke :math:`OA'A''` und :math:`JH_2H_1` die Verbindu
 
 .. math::
 
-   H_1H_2 \; \text{parallel} \; A'A''
+   H_1H_2 \;\text{parallel}\; A'A''
 
 sein muss; mithin ist auch
 
 .. math::
 
-   H_1H_2 \; \text{parallel} \; C'C''.
+   H_1H_2 \;\text{parallel}\; C'C''.
 
 Endlich betrachten wir die Figur :math:`F''H_2C'C''H_1F'F''`. Da in derselben
 
@@ -147,25 +168,25 @@ ausfällt, so erkennen wir hierin die Figur 41 wieder, die wir in § 25 zum Bewe
 
 .. math::
 
-   F'F'' \; \text{parallel} \; H_1H_2
+   F'F'' \;\text{parallel}\; H_1H_2
 
 sein muss und da mithin auch
 
 .. math::
 
-   F'F'' \; \text{parallel} \; A'A''
+   F'F'' \;\text{parallel}\; A'A''
 
 ausfällt, so ist der Beweis unserer Behauptung vollständig erbracht.
 
-Zum Beweise der zweiten Formel des distributiven Gesetzes dient die völlig verschiedene Figur 45. In derselben ist
+Zum Beweise der *zweiten* Formel des distributiven Gesetzes dient die völlig verschiedene Figur 45. In derselben ist
 
 .. math::
 
-   1 = OD, \quad a = OA, \quad a = OB, \quad b = OG, \quad c = OD',
+   1 = OD, \quad a = OA, \quad a = OB, \quad b = OG, \quad c = OD'
 
 .. math::
 
-   ac = OA', \quad ac = OB', \quad bc = OG' \; \text{u. s. f.}
+   ac = OA', \quad ac = OB', \quad bc = OG' \;\text{u. s. f.}
 
 und es läuft
 
@@ -183,7 +204,7 @@ Die Behauptung läuft darauf hinaus, dass dann auch
 
 .. math::
 
-   DJ \; \text{parallel} \; D'J'
+   DJ \;\text{parallel}\; D'J'
 
 sein muss.
 
@@ -195,4 +216,6 @@ Wir bezeichnen die Punkte, in denen :math:`BD` und :math:`GD` die Gerade :math:`
 
 In den Dreiecken :math:`ABC` und :math:`A'B'C'` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :math:`O, C, C'` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :math:`CDF` und :math:`C'D'F'`, dass :math:`O, F, F'` auf einer Geraden liegen, und die Betrachtung der Dreiecke :math:`FGH` und :math:`F'G'H'` lehrt, dass :math:`O, H, H'` Punkte einer Geraden sind. Nun laufen in den Dreiecken :math:`FHJ` und :math:`F'H'J'` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`O`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :math:`FJ` und :math:`F'J'` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :math:`DFJ` und :math:`D'F'J'`, dass die Geraden :math:`DJ` und :math:`D'J'` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
 
-.. [#fn1] Die Figuren 44, 45 und 47 hat Herr Dr. von Schaper entworfen und auch die zugehörigen Beweise ausgeführt.
+----
+
+.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. *von Schaper* entworfen und auch die zugehörigen Beweise ausgeführt.

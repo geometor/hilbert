@@ -1,10 +1,64 @@
 :folio: 0072
 :page: 66
-:unit: chapter_05/sec_28
+:unit: chapter_05/sec_27
 :language: de
 :status: verified
 
-Folio 0072 (p. 66)
-==================
+:math:`ACP` und :math:`A'C'P'`, dass
 
-.. rubric:: § 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem
+.. math::
+
+   AC \;\text{parallel}\; A'C'
+
+ist. Da somit in den Dreiecken :math:`ACD` und :math:`C'A'O'` die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden :math:`AC', CA', DO'` in einem Punkte und die Betrachtung der beiden Dreiecke :math:`C'A'D` und :math:`ACO'` zeigt dann, dass :math:`A'D` und :math:`CO'` einander parallel sind.
+
+Aus den beiden bisher gefundenen Streckengleichungen
+
+.. math::
+
+   ex = y \quad \text{und} \quad x' = x + c
+
+folgt sofort die weitere Gleichung
+
+.. math::
+
+   ex' = y + ec.
+
+Bezeichnen wir schliesslich mit :math:`n` die Strecke, die zur Strecke :math:`1` addirt die Strecke :math:`0` liefert, so folgt, wie man leicht beweist, aus der letzten Gleichung
+
+.. math::
+
+   ex' + ny + nec = 0
+
+und diese Gleichung ist von der Gestalt, wie der Satz 34 behauptet.
+
+Die zweite Aussage des Satzes 34 erkennen wir nun ohne Mühe als richtig; denn eine jede vorgelegte Streckengleichung
+
+.. math::
+
+   ax + by + c = 0
+
+lässt sich offenbar durch linksseitige Multiplikation mit einer geeigneten Strecke in die vorhin gefundene Gestalt
+
+.. math::
+
+   ex + ny + nec = 0
+
+bringen.
+
+Es sei noch ausdrücklich bemerkt, dass bei unseren Annahmen eine Streckengleichung von der Gestalt
+
+.. math::
+
+   xa + yb + c = 0,
+
+in der die Strecken :math:`a, b` *rechtsseitig* von den Coordinaten :math:`x, y` stehen, im Allgemeinen *nicht* eine Gerade darstellt.
+
+Wir werden in § 30 eine wichtige Anwendung von dem Satze 34 machen.
+
+.. unit-break:: grundlagen/chapter_05/sec_28
+
+§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem.
+-----------------------------------------------------------------------
+
+Wir sehen unmittelbar ein, dass für unsere neue in § 24 begründete Streckenrechnung die Sätze 1—6 in § 13 erfüllt sind.

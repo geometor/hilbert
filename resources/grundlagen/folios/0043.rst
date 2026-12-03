@@ -1,10 +1,40 @@
 :folio: 0043
 :page: 37
-:unit: chapter_03/sec_17
+:unit: chapter_03/sec_16
 :language: de
 :status: verified
 
-Folio 0043 (p. 37)
-==================
+aus diesen schliessen wir mittelst des distributiven Gesetzes
 
-.. rubric:: § 17. Die Gleichungen der Geraden und Ebenen
+.. math::
+
+   a : r = a' : r', \quad b : r = b' : r'
+
+und folglich mit Rücksicht auf das commutative Gesetz der Multiplikation
+
+.. math::
+
+   a : b = a' : b'.
+
+Aus dem eben bewiesenen Satze 22 entnehmen wir leicht den Fundamentalsatz in der Lehre von den Proportionen, der wie folgt lautet:
+
+**Satz 23.** Schneiden zwei Parallele auf den Schenkeln eines beliebigen Winkels die Strecken :math:`a, b` bez. :math:`a', b'` ab, so gilt die Proportion
+
+.. math::
+
+   a : b = a' : b'.
+
+Umgekehrt, wenn vier Strecken :math:`a, b, a', b'` diese Proportion erfüllen und :math:`a, a'` und :math:`b, b'` je auf einem Schenkel eines beliebigen Winkels abgetragen werden, so sind die Verbindungsgeraden der Endpunkte von :math:`a, b` bez. von :math:`a', b'` einander parallel.
+
+.. unit-break:: grundlagen/chapter_03/sec_17
+
+§ 17. Die Gleichungen der Geraden und Ebenen.
+=============================================
+
+Zu dem bisherigen System von Strecken fügen wir noch ein zweites ebensolches System von Strecken hinzu; die Strecken des neuen Systems denken wir uns durch ein Merkzeichen kenntlich gemacht und nennen sie dann „*negative*“ Strecken zum Unterschiede von den bisher betrachteten „*positiven*“ Strecken. Führen wir noch die durch einen einzigen Punkt bestimmte Strecke 0 ein, so gelten bei gehörigen Festsetzungen in dieser erweiterten Streckenrechnung sämtliche Rechnungsregeln für reelle Zahlen, die in § 13 zusammengestellt worden sind. Wir heben folgende specielle Thatsachen hervor:
+
+* Es ist stets :math:`a \cdot 1 = 1 \cdot a = a`.
+* Wenn :math:`ab = 0`, so ist entweder :math:`a = 0` oder :math:`b = 0`.
+* Wenn :math:`a > b` und :math:`c > 0`, so folgt stets :math:`ac > bc`.
+
+Wir nehmen nun in einer Ebene :math:`\alpha` durch einen Punkt :math:`O` zwei zu einander senkrechte Gerade als festes rechtwinkliges Axenkreuz an und tragen dann die beliebigen Strecken :math:`x, y` von :math:`O` aus auf den beiden Geraden ab, und zwar nach der einen oder nach der anderen Seite hin, jenachdem die abzutragende Strecke :math:`x` bez. :math:`y` positiv oder negativ ist; sodann errichten wir die Lote

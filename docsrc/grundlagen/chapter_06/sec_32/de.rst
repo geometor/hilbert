@@ -10,38 +10,37 @@
 
 .. _grundlagen-de-s32:
 
-§ 32: Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem
+§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem
 ==============================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem.
+-------------------------------------------------------------------------------
 
 Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen Beziehungen, welche für die Rechnungsregeln und Grundthatsachen der Arithmetik bestehen und deren Kenntnis auch an sich von Interesse erscheint. Wir stellen die folgenden zwei Sätze auf:
 
 .. _grundlagen-de-thm-38:
 
-**Satz 38.** Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze ; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1 — 11, 13 — 17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.
+Satz 38. *Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1—11, 13—17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.*
 
-**Beweis.** Zunächst bemerken wir: wenn :math:`a` eine beliebige Zahl des Zahlensystems und
+Beweis. Zunächst bemerken wir: wenn :math:`a` eine beliebige Zahl des Zahlensystems und
 
 .. math::
 
-   n = 1 + 1 + \dots + 1
+   n = 1 + 1 + \cdots + 1
 
 eine ganze rationale positive Zahl ist, so gilt für :math:`a` und :math:`n` stets das commutative Gesetz der Multiplikation; es ist nämlich
 
 .. math::
 
-   \begin{aligned}
-   an &= a(1 + 1 + \dots + 1) = a \cdot 1 + a \cdot 1 + \dots + a \cdot 1 = a + a + \dots + a
-   \end{aligned}
+   an = a(1 + 1 + \cdots + 1) = a \cdot 1 + a \cdot 1 + \cdots + a \cdot 1 = a + a + \cdots + a
 
 und ebenso
 
 .. math::
 
-   \begin{aligned}
-   na &= (1 + 1 + \dots + 1)a = 1 \cdot a + 1 \cdot a + \dots + 1 \cdot a = a + a + \dots + a.
-   \end{aligned}
+   na = (1 + 1 + \cdots + 1)a = 1 \cdot a + 1 \cdot a + \cdots + 1 \cdot a = a + a + \cdots + a.
 
 Es seien nun im Gegensatz zu unserer Behauptung :math:`a, b` solche zwei Zahlen des Zahlensystems, für welche das commutative Gesetz der Multiplikation nicht gültig ist. Wir dürfen dann, wie leicht ersichtlich, die Annahmen
 
@@ -53,7 +52,7 @@ machen. Wegen der Forderung 6 in § 13 giebt es eine Zahl :math:`c \; (> 0)`, so
 
 .. math::
 
-   (a + b + 1)c = ab - ba
+   (a + b + 1) c = ab - ba
 
 ist. Endlich wählen wir eine Zahl :math:`d`, die zugleich den Ungleichungen
 

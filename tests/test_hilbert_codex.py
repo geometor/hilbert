@@ -22,7 +22,7 @@ FOLIOS_DIR = REPO_ROOT / "resources" / "grundlagen" / "folios"
 
 def test_package_version() -> None:
     """Package exposes a semantic version string."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
 
 
 def test_sources_manifest_sha256_integrity() -> None:

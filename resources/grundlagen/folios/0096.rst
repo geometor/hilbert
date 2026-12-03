@@ -4,7 +4,8 @@
 :language: de
 :status: verified
 
-Folio 0096 (p. 90)
-==================
+metrischen Wahrheit nötig sind, und es bleibt dann dem jedesmaligen Ermessen anheim gestellt, welche Beweismethode von dem gerade eingenommenen Standpunkte aus zu bevorzugen ist.
 
-.. rubric:: Schlusswort (Conclusion & Acknowledgments)
+----
+
+Bei der Anfertigung der Figuren sowie bei der Durchsicht der Correcturbogen habe ich mich der Hülfe des Herrn Dr. *Hans von Schaper* erfreut; ich spreche ihm hierfür meinen Dank aus. Desgleichen danke ich meinem Freunde *Hermann Minkowski* und Herrn Dr. *Julius Sommer* für ihre Unterstützung beim Lesen der Correctur.

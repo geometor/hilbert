@@ -65,8 +65,8 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0029 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.png>`__
      - 23
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.notes.rst>`__)
    * - `0030 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.png>`__
      - 24
      - Fig. 15 (``0030.g1.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.notes.rst>`__)

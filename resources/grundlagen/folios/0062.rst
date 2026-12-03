@@ -4,11 +4,32 @@
 :language: de
 :status: verified
 
-Folio 0062 (p. 56)
-==================
+den Punkt :math:`O` allein bezeichnen wir als Strecke und nennen ihn dann die Strecke :math:`0`, in Zeichen
 
-.. rubric:: § 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
+.. math::
+
+   OO = 0 \quad \text{oder} \quad 0 = OO.
+
+Es seien :math:`E` und :math:`E'` je ein bestimmter Punkt auf den festen Geraden durch :math:`O`; dann bezeichnen wir die beiden Strecken :math:`OE` und :math:`OE'` als die Strecken :math:`1`, in Zeichen:
+
+.. math::
+
+   OE = OE' = 1 \quad \text{oder} \quad 1 = OE = OE'.
+
+Die Gerade :math:`EE'` nennen wir kurz die Einheitsgerade. Sind ferner :math:`A` und :math:`A'` Punkte auf den Geraden :math:`OE` bez. :math:`OE'` und läuft die Verbindungsgerade :math:`AA'` parallel zu :math:`EE'`, so nennen wir die Strecken :math:`OA` und :math:`OA'` einander gleich, in Zeichen:
+
+.. math::
+
+   OA = OA' \quad \text{oder} \quad OA' = OA.
+
+Um zunächst die Summe der Strecken :math:`a = OA` und :math:`b = OB` zu definiren, construire man :math:`AA'` parallel zur Einheitsgeraden :math:`EE'` und ziehe sodann durch :math:`A'` eine Parallele zu :math:`OE` und durch :math:`B` eine Parallele zu :math:`OE'`. Diese beiden Parallelen mögen sich in :math:`A''` schneiden. Endlich ziehe man durch :math:`A''` zur Einheitsgeraden :math:`EE'` eine Parallele; dieselbe treffe die festen Geraden :math:`OE` und :math:`OE'` in :math:`C` und :math:`C'`: dann heisse :math:`c = OC = OC'` die *Summe* der Strecke :math:`a = OA` mit der Strecke :math:`b = OB`, in Zeichen:
+
+.. math::
+
+   c = a + b \quad \text{oder} \quad a + b = c.
 
 .. picture:: 0062.g1.svg
-   :alt: Fig. 39 — Fig. 39.
-   :caption: **Fig. 39.** Fig. 39.
+   :alt: Fig. 39 — Streckenaddition c = a + b auf den festen Geraden OE und OE' mit Einheitsgerade EE'
+   :caption: **Fig. 39.**
+
+Um das Produkt einer Strecke :math:`a = OA` in eine Strecke :math:`b = OB` zu definiren, bedienen wir uns genau der in § 15 angegebenen Konstruktion, nur dass an Stelle der Schenkel des rechten Winkels hier die beiden festen Geraden :math:`OE` und :math:`OE'` treten. Die Konstruktion ist demnach folgende. Man bestimme auf :math:`OE'` den Punkt :math:`A'`, sodass :math:`AA'` parallel der Einheitsgeraden :math:`EE'` wird, ver-

@@ -4,7 +4,14 @@
 :language: de
 :status: verified
 
-Folio 0087 (p. 81)
-==================
+willkürlichen Parametern. Um die Frage nach der Gesamtheit aller konstruirbaren Punkte zu beantworten, stellen wir folgende Betrachtung an:
 
-.. rubric:: § 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte
+Es sei ein System von bestimmten Punkten gegeben; wir setzen aus den Coordinaten dieser Punkte einen Bereich :math:`R` zusammen; derselbe enthält gewisse reelle Zahlen und gewisse willkürliche Parameter :math:`p`. Nunmehr denken wir uns die Gesamtheit aller derjenigen Punkte, die durch Ziehen von Geraden und Abtragen von Strecken aus dem vorgelegten System von Punkten konstruirbar sind. Der Bereich, der von den Coordinaten dieser Punkte gebildet wird, heisse :math:`\Omega(R)`; derselbe enthält gewisse reelle Zahlen und Funktionen der willkürlichen Parameter :math:`p`.
+
+Unsere Betrachtungen in § 17 zeigen, dass das Ziehen von Geraden und Parallelen analytisch auf die Anwendung der Addition, Multiplikation, Subtraktion, Division von Strecken hinausläuft; ferner lehrt die bekannte in § 9 aufgestellte Formel für die Drehung, dass das Abtragen von Strecken auf einer beliebigen Geraden keine andere analytische Operation erfordert, als die Quadratwurzel zu ziehen aus einer Summe von zwei Quadraten, deren Basen man bereits konstruirt hat. Umgekehrt kann man zufolge des :ref:`Pythagoräischen Lehrsatzes <euclid:i.47>` vermöge eines rechtwinkligen Dreiecks die Quadratwurzel aus der Summe zweier Streckenquadrate durch Abtragen von Strecken stets konstruiren.
+
+Aus diesen Betrachtungen geht hervor, dass der Bereich :math:`\Omega(R)` alle diejenigen und nur solche reellen Zahlen und Funktionen der Parameter :math:`p` enthält, die aus den Zahlen und Parametern in :math:`R` vermöge einer endlichen Anzahl von Anwendungen von fünf Rechnungsoperationen, nämlich der vier elementaren Rechnungsoperationen hervorgehen, wenn man noch das Ziehen der Quadratwurzel aus einer Summe zweier Quadrate als fünfte Rechnungsoperation zulässt. Wir sprechen dieses Resultat wie folgt aus:
+
+Satz 41. Eine geometrische Konstruktionsaufgabe ist dann und nur dann durch Ziehen von Geraden und Abtragen von Strecken, d. h. mittels Lineals und Streckenübertragers lösbar, wenn bei der analytischen Behandlung der Aufgabe die Coordinaten der gesuchten Punkte solche Funktionen der Coordinaten der gegebenen Punkte sind, deren Herstellung nur rationale Operationen und die Operation des Ziehens der Quadratwurzel aus der Summe zweier Quadrate erfordert.
+
+Wir können aus diesem Satze sofort erkennen, dass nicht jede mittelst Zirkels lösbare Aufgabe auch allein mittelst Lineals und Streckenübertragers gelöst werden kann. Zu dem Zwecke

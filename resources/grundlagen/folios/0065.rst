@@ -4,11 +4,39 @@
 :language: de
 :status: verified
 
-Folio 0065 (p. 59)
-==================
+§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung.
+-------------------------------------------------------------------------------------------------------------------
 
-.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das *associative* Gesetz:
+
+.. math::
+
+   a(bc) = (ab)c.
+
+Es seien auf der ersteren der beiden festen Geraden durch :math:`O` die Strecken
+
+.. math::
+
+   1 = OA, \quad b = OC, \quad c = OA'
+
+und auf der anderen Geraden die Strecken
+
+.. math::
+
+   a = OG \quad \text{und} \quad b = OB
+
+gegeben. Um gemäss der Vorschrift in § 24 der Reihe nach die Strecken
+
+.. math::
+
+   bc &= OB' \;\text{und}\; bc = OC', \\
+   ab &= OD, \\
+   (ab)c &= OD'
+
+zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss.
 
 .. picture:: 0065.g1.svg
-   :alt: Fig. 43 — Fig. 43. a(bc) = (ab)c
-   :caption: **Fig. 43.** Fig. 43. a(bc) = (ab)c
+   :alt: Fig. 43 — Beweis des associativen Gesetzes der Multiplikation a(bc) = (ab)c
+   :caption: **Fig. 43.** :math:`a(bc) = (ab)c`.
+
+Bezeichnen wir nun den Schnittpunkt der Geraden :math:`AD` und :math:`BC` mit :math:`F` und den Schnittpunkt der

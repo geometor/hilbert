@@ -59,16 +59,16 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0073 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.png>`__
      - 67
      - —
-     - Philological Notes — Folio 0073 (Printed Page 67) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.notes.rst>`__)
+     - Philological Notes — Folio 0073 (Printed Page 67) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.notes.rst>`__)
    * - `0074 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.png>`__
      - 68
      - —
-     - Philological Notes — Folio 0074 (Printed Page 68) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.notes.rst>`__)
+     - Philological Notes — Folio 0074 (Printed Page 68) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0074.notes.rst>`__)
    * - `0075 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.png>`__
      - 69
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0075.notes.rst>`__)
    * - `0076 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.png>`__
      - 70
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.notes.rst>`__)

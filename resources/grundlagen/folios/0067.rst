@@ -4,11 +4,44 @@
 :language: de
 :status: verified
 
-Folio 0067 (p. 61)
-==================
+der zweiten Aussage des Desarguesschen Satzes folgt daher, dass
 
-.. rubric:: § 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
+.. math::
+
+   A'C'' \;\text{parallel}\; F'G
+
+sein muss.
 
 .. picture:: 0067.g1.svg
-   :alt: Fig. 44 — Fig. 44. a(b + c) = ab + ac
-   :caption: **Fig. 44.** Fig. 44. a(b + c) = ab + ac
+   :alt: Fig. 44 — Beweis des ersten distributiven Gesetzes a(b + c) = ab + ac nach Dr. von Schaper
+   :caption: **Fig. 44.** :math:`a(b + c) = ab + ac`.
+
+In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
+
+.. math::
+
+   A'F'' \;\text{parallel}\; F'H_2
+
+sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :math:`OA'F''` und :math:`JH_2F'` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
+
+.. math::
+
+   OJ, \quad A'H_2, \quad F''F'
+
+sich in einem und demselben Punkte, etwa in :math:`P`, treffen.
+
+Auf dieselbe Weise finden wir, dass auch
+
+.. math::
+
+   A''F' \;\text{parallel}\; F''H_1
+
+sein muss und da somit in den beiden schräg schraffierten Dreiecken :math:`OA''F'` und :math:`JH_1F''` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
+
+.. math::
+
+   OJ, \quad A''H_1, \quad F'F''
+
+ebenfalls in einem Punkte — dem Punkte :math:`P`.
+
+Nunmehr laufen für die Dreiecke :math:`OA'A''` und :math:`JH_2H_1` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt

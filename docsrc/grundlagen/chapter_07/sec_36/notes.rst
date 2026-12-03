@@ -59,12 +59,12 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0084 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.png>`__
      - 78
      - —
-     - Visually verified 1899 Teubner Festschrift scan. (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.notes.rst>`__)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0084.notes.rst>`__)
    * - `0085 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.png>`__
      - 79
      - Fig. 48 (``0085.g1.svg``); Fig. 49 (``0085.g2.svg``)
-     - 1. **Fig. 48.** (``0085.g1.png`` / ``0085.g1.svg``, ``bbox: [968, 958, 508, 444]``, right-aligned beside proof of *Aufgabe 2*): (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.notes.rst>`__)
+     - 1. **Fig. 48.** (``0085.g1.png`` / ``0085.g1.svg``, ``bbox: [968, 958, 508, 444]``, right-aligned beside proof of *Aufgabe 2*): (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0085.notes.rst>`__)
    * - `0086 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.png>`__
      - 80
      - Fig. 50 (``0086.g1.svg``)
-     - 1. **Fig. 50.** (``0086.g1.png`` / ``0086.g1.svg``, ``bbox: [353, 949, 635, 481]``, left-aligned beside proof of *Aufgabe 4*): (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.notes.rst>`__)
+     - 1. **Fig. 50.** (``0086.g1.png`` / ``0086.g1.svg``, ``bbox: [353, 949, 635, 481]``, left-aligned beside proof of *Aufgabe 4*): (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0086.notes.rst>`__)

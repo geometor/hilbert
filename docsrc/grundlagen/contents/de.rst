@@ -4,18 +4,20 @@
 :canonical_id: Inhalt (1899)
 :breadcrumb_title: 1899 Contents
 :order: 10
+:historical_toc: true
 :folios: 0097, 0098
 :page: 91–92
 :tracks: English: index | German (1899): de | Summary: summary | Notes: notes
 
-.. _grundlagen-de-contents:
-
 Inhalt (1899)
 =============
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, B. G. Teubner, Leipzig 1899, S. 91–92)
+.. rst-class:: german-source
 
-.. list-table:: Inhalt (Leipzig 1899, S. 91–92)
+Inhalt.
+-------
+
+.. list-table:: Inhalt (S. 91)
    :header-rows: 1
    :widths: 14 74 12
 
@@ -112,6 +114,14 @@ Inhalt (1899)
    * - § 24.
      - :doc:`Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes <../chapter_05/sec_24/de>`
      - 55
+
+.. list-table:: Inhalt (S. 92)
+   :header-rows: 1
+   :widths: 14 74 12
+
+   * - Abschnitt
+     - Titel
+     - Seite
    * - § 25.
      - :doc:`Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung <../chapter_05/sec_25/de>`
      - 57

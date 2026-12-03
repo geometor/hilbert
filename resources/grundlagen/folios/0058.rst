@@ -4,7 +4,12 @@
 :language: de
 :status: verified
 
-Folio 0058 (p. 52)
-==================
+ist. Zu dem Zwecke gehen wir von einem beliebigen Kreise aus, der die Ellipse in vier Punkten schneidet und die positive :math:`X`-Axe im Punkte :math:`C` treffen möge. Diesen Kreis denken wir uns dann um den Punkt :math:`C` derart gedreht, dass zwei von den vier Schnittpunkten oder mehr in einen einzigen Punkt :math:`A` zusammenfallen, während die übrigen reell bleiben. Der so entstehende Berührungskreis werde alsdann vergrössert derart, dass stets der Punkt :math:`A` Berührungspunkt mit der Ellipse bleibt; hierdurch gelangen wir notwendig zu einem Kreise, der die Ellipse entweder noch in einem anderen Punkte :math:`B` berührt oder in :math:`A` mit der Ellipse eine vierpunktige Berührung aufweist und der überdies die positive :math:`X`-Axe in einem entfernteren Punkte als :math:`C` trifft. Der gesuchte entfernteste Punkt wird sich demnach unter denjenigen Punkten befinden, die von den doppeltberührenden ausserhalb der Ellipse verlaufenden Kreisen auf der positiven :math:`X`-Axe ausgeschnitten werden. Die doppeltberührenden ausserhalb der Ellipse verlaufenden Kreise liegen nun, wie man leicht sieht, sämtlich zur :math:`Y`-Axe symmetrisch. Es seien :math:`a, b` die Coordinaten irgend eines Punktes der Ellipse: dann lehrt eine leichte Rechnung, dass der in diesem Punkte berührende zur :math:`Y`-Axe symmetrische Kreis auf der positiven :math:`X`-Axe die Strecke
 
-.. rubric:: § 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
+.. math::
+
+   x = |\sqrt{1 + 3b^2}|
+
+abschneidet. Der grösstmögliche Wert dieses Ausdrucks tritt für :math:`b = \tfrac{1}{2}` ein und wird somit gleich :math:`\tfrac{1}{2}|\sqrt{7}|`. Da der vorhin mit :math:`F` bezeichnete Punkt auf der :math:`X`-Axe die Abscisse :math:`\tfrac{3}{2} > \tfrac{1}{2}|\sqrt{7}|` aufweist, so folgt, *dass unter den die Ellipse viermal treffenden Kreisen sich gewiss keiner befindet, der durch den Punkt* :math:`F` *läuft.*
+
+Nunmehr stellen wir uns eine neue ebene Geometrie in folgender Weise her. Als Punkte der neuen Geometrie nehmen wir die Punkte der :math:`XY`-Ebene; als Gerade der neuen Geometrie nehmen wir diejenigen Geraden der :math:`XY`-Ebene unverändert, welche die feste Ellipse berühren oder gar nicht treffen; ist dagegen :math:`g` eine Gerade der :math:`XY`-Ebene, die die Ellipse in zwei Punkten :math:`P` und :math:`Q` trifft, so construiren wir durch :math:`P, Q` und den festen Punkt :math:`F` einen Kreis; dieser Kreis hat, wie aus dem oben Bewiesenen hervorgeht, keinen weiteren Punkt mit der Ellipse gemein. Wir denken uns nun an Stelle des zwischen :math:`P` und :math:`Q` innerhalb der Ellipse gelegenen Stückes der Geraden :math:`g` denjenigen Bogen des eben construirten Kreises gesetzt, der zwischen :math:`P` und :math:`Q` innerhalb der Ellipse verläuft. Den Linienzug, welcher aus den beiden

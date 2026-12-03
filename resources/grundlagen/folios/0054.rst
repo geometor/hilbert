@@ -4,7 +4,24 @@
 :language: de
 :status: verified
 
-Folio 0054 (p. 48)
-==================
+gleichen Flächenmasse besitzen, wie die Dreiecke :math:`AA_1C, A_1A_2C, \dots, A_{n-2}A_{n-1}C, A_{n-1}BC`, so sind sie nach dem vorhin Bewiesenen diesen auch inhaltsgleich; folglich ist das Polygon :math:`P` einem Dreiecke mit der Grundlinie :math:`g` und der Höhe :math:`h = 1` inhaltsgleich. Hieraus folgt mit Hülfe von Satz 24, dass zwei Polygone mit gleichem Flächenmass einander stets inhaltsgleich sind.
 
-.. rubric:: § 21. Die Inhaltsgleichheit und das Flächenmass
+Die beiden in diesem und dem vorigen Paragraph gefundenen Thatsachen fassen wir in den folgenden Satz zusammen:
+
+Satz 30. *Zwei inhaltsgleiche Polygone haben stets das gleiche Flächenmass;* und umgekehrt: *Zwei Polygone mit gleichem Flächenmass sind stets einander inhaltsgleich.*
+
+Insbesondere müssen zwei inhaltsgleiche Rechtecke mit einer gemeinsamen Seite auch in den anderen Seiten übereinstimmen. Auch folgt der Satz:
+
+Satz 31. Zerlegt man ein Rechteck durch Gerade in mehrere Dreiecke und lässt auch nur eines dieser Dreiecke fort, so kann man mit den übrigen Dreiecken das Rechteck nicht mehr ausfüllen.
+
+Dieser Satz 31 ist von *F. Schur* [#f0054-1]_ und *W. Killing* [#f0054-2]_ mit Hülfe des Archimedischen Axioms bewiesen und von *O. Stolz* [#f0054-3]_ als Axiom hingestellt worden. Im Vorstehenden ist gezeigt, dass derselbe völlig unabhängig von dem Archimedischen Axiom gilt. Der Satz 31 reicht übrigens zur Begründung :ref:`des Euklidischen Satzes von der Gleichheit der Höhen in inhaltsgleichen Dreiecken auf gleicher Grundlinie <euclid:i.39>` (Satz 28) an sich nicht aus, wenn man von der Anwendung des Archimedischen Axioms absieht.
+
+Zum Beweise der Sätze 28, 29, 30 haben wir wesentlich die in Kapitel III § 15 eingeführte Streckenrechnung benutzt, und da diese im Wesentlichen auf dem Pascalschen Satze (Satz 21) beruht, so erweist sich für die Lehre von den Flächeninhalten der Pascalsche Satz als der wichtigste Baustein. Wir erkennen leicht, dass auch umgekehrt aus den Sätzen 27 und 28 der Pascalsche Satz wieder gewonnen werden kann.
+
+Von zwei Polygonen :math:`P` und :math:`Q` nennen wir :math:`P` *inhaltskleiner* bez. *inhaltsgrösser* als :math:`Q`, je nachdem das Flächenmass :math:`F(P)` kleiner oder grösser als :math:`F(Q)` ausfällt. Es ist nach dem Vorstehenden klar, dass die Begriffe inhaltsgleich, inhaltskleiner und inhaltsgrösser sich gegenseitig ausschliessen. Ferner erkennen wir leicht,
+
+.. [#f0054-1] Sitzungsberichte der Dorpater Naturf. Ges. 1892.
+
+.. [#f0054-2] Grundlagen der Geometrie, Bd. 2, Absch. 5, § 5, 1898.
+
+.. [#f0054-3] Monatshefte für Math. und Phys., Jahrgang 5, 1894.

@@ -1,8 +1,9 @@
 :folio: 0076
 :page: 70
 :section: § 29, § 30
-:unit: chapter_05/sec_30
+:unit: chapter_05/sec_29
 :language: de
+:status: verified
 
 setzung sich mit der vorigen in Uebereinstimmung befindet, was
 leicht geschehen kann.
@@ -14,6 +15,8 @@ entspringt. Bedenken wir, dass der Desarguessche Satz eine Folge
 der Axiome I, II, III ist, so sehen wir, dass die eben gefundene
 Thatsache die genaue Umkehrung desjenigen Ergebnisses darstellt,
 zu dem wir in § 28 gelangt sind.
+
+.. unit-break:: grundlagen/chapter_05/sec_30
 
 § 30. Die Bedeutung des Desarguesschen Satzes.
 ----------------------------------------------

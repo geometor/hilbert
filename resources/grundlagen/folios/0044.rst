@@ -4,11 +4,28 @@
 :language: de
 :status: verified
 
-Folio 0044 (p. 38)
-==================
-
-.. rubric:: § 17. Die Gleichungen der Geraden und Ebenen
+in den Endpunkten der Strecken :math:`x, y` und bestimmen den Schnittpunkt :math:`P` dieser Lote: die Strecken :math:`x, y` heissen die *Coordinaten* des Punktes :math:`P`; jeder Punkt der Ebene :math:`\alpha` ist durch seine Coordinaten :math:`x, y`, die positive oder negative Strecken oder :math:`0` sein können, eindeutig bestimmt.
 
 .. picture:: 0044.g1.svg
    :alt: Fig. 27 — Fig. 27
    :caption: **Fig. 27.** Fig. 27
+
+Es sei :math:`l` irgend eine Gerade in der Ebene :math:`\alpha`, die durch :math:`O` und durch einen Punkt :math:`C` mit den Coordinaten :math:`a, b` gehe. Sind dann :math:`x, y` die Coordinaten irgend eines Punktes von :math:`l`, so finden wir leicht aus Satz 22
+
+.. math::
+
+   a : b = x : y \quad \text{oder} \quad bx - ay = 0
+
+als die Gleichung der Geraden :math:`l`. Ist :math:`l'` eine zu :math:`l` parallele Gerade, die auf der :math:`x`-Axe die Strecke :math:`c` abschneidet, so gelangen wir zu der Gleichung der Geraden :math:`l'`, indem wir in der Gleichung der Geraden :math:`l` die Strecke :math:`x` durch die Strecke :math:`x - c` ersetzen; die gewünschte Gleichung lautet also
+
+.. math::
+
+   bx - ay - bc = 0.
+
+Aus diesen Entwickelungen schliessen wir leicht auf eine Weise, die von dem Archimedischen Axiom unabhängig ist, dass jede Gerade in einer Ebene durch eine lineare Gleichung in den Coordinaten x, y dargestellt wird und umgekehrt jede solche lineare Gleichung eine Gerade darstellt, wenn die Coefficienten derselben in der betreffenden Geometrie vorkommende Strecken sind.
+
+Die entsprechenden Resultate beweist man ebenso leicht in der räumlichen Geometrie.
+
+Der weitere Aufbau der Geometrie kann von nun an nach den Methoden geschehen, die man in der analytischen Geometrie gemeinhin anwendet.
+
+Wir haben bisher in diesem Kapitel III das Archimedische Axiom nirgends benutzt; setzen wir jetzt die Gültigkeit desselben voraus, so können wir den Punkten einer beliebigen Geraden im Raume reelle Zahlen zuordnen und zwar auf folgende Art.

@@ -4,7 +4,33 @@
 :language: de
 :status: verified
 
-Folio 0019 (p. 13)
-==================
+ist, so folgt aus Axiom IV 2 A'B' congruent AB; wir sagen: die beiden Strecken AB und A'B' sind unter einander congruent.
 
-.. rubric:: § 7. Folgerungen aus den Axiomen der Congruenz
+**Erklärung.** Sind :math:`A, B, C, D, \dots, K, L` auf :math:`a` und :math:`A', B', C', D', \dots, K', L'` auf :math:`a'` zwei Reihen von Punkten, so dass die sämtlichen entsprechenden Strecken :math:`AB` und :math:`A'B'`, :math:`AC` und :math:`A'C'`, :math:`BC` und :math:`B'C'`, :math:`\dots`, :math:`KL` und :math:`K'L'` bez. einander congruent sind, so heissen die beiden Reihen von Punkten *unter einander congruent*; :math:`A` und :math:`A'`, :math:`B` und :math:`B'`, :math:`\dots`, :math:`L` und :math:`L'` heissen die *entsprechenden Punkte* der congruenten Punktreihen.
+
+Aus den linearen Axiomen IV 1—3 schliessen wir leicht folgende Sätze:
+
+**Satz 9.** Ist von zwei congruenten Punktreihen :math:`A, B, \dots, K, L` und :math:`A', B', \dots, K', L'` die erste so geordnet, dass :math:`B` zwischen :math:`A` einerseits und :math:`C, D, \dots, K, L` andererseits, :math:`C` zwischen :math:`A, B` einerseits und :math:`D, \dots, K, L` andererseits, u. s. w. liegt, so sind die Punkte :math:`A', B', \dots, K', L'` auf die gleiche Weise geordnet, d. h. :math:`B'` liegt zwischen :math:`A'` einerseits und :math:`C', D', \dots, K', L'` andererseits, :math:`C'` zwischen :math:`A', B'` einerseits und :math:`D', \dots, K', L'` andererseits u. s. w.
+
+**Erklärung.** Es sei Winkel :math:`(h, k)` congruent dem Winkel :math:`(h', k')`. Da nach Axiom IV 4 der Winkel :math:`(h, k)` congruent :math:`\angle(h, k)` ist, so folgt aus Axiom IV 5, dass :math:`\angle(h', k')` congruent :math:`\angle(h, k)` ist; wir sagen: die beiden Winkel :math:`(h, k)` und :math:`(h', k')` sind *unter einander congruent*.
+
+**Definition.** Zwei Winkel, die den Scheitel und einen Schenkel gemein haben und deren nicht gemeinsame Schenkel eine gerade Linie bilden, heissen *Nebenwinkel*. Zwei Winkel mit gemeinsamem Scheitel, deren Schenkel je eine Gerade bilden, heissen *Scheitelwinkel*. Ein Winkel, welcher einem seiner Nebenwinkel congruent ist, heisst ein *rechter Winkel*.
+
+**Erklärung.** Zwei Dreiecke :math:`ABC` und :math:`A'B'C'` heissen einander *congruent*, wenn sämtliche Congruenzen
+
+.. math::
+
+   \begin{aligned}
+   AB &\equiv A'B', & AC &\equiv A'C', & BC &\equiv B'C', \\
+   \angle A &\equiv \angle A', & \angle B &\equiv \angle B', & \angle C &\equiv \angle C'
+   \end{aligned}
+
+erfüllt sind.
+
+**Satz 10 (Erster Congruenzsatz für Dreiecke).** Wenn für zwei Dreiecke :math:`ABC` und :math:`A'B'C'` die Congruenzen
+
+.. math::
+
+   AB \equiv A'B', \quad AC \equiv A'C', \quad \angle A \equiv \angle A'
+
+gelten, so sind die beiden Dreiecke einander congruent.

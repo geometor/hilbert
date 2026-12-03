@@ -1,14 +1,22 @@
 :folio: 0086
 :page: 80
-:unit: chapter_07/sec_37
+:unit: chapter_07/sec_36
 :language: de
 :status: verified
 
-Folio 0086 (p. 80)
-==================
+durch :g:`A <0085.g2:A>` gehenden Geraden die Punkte :g:`E <0085.g2:E>` und :g:`D <0085.g2:D>`, so dass auch die Strecken :g:`AD <0085.g2:/ A D />` und :g:`AE <0085.g2:/ A E />` den Strecken :g:`AB <0085.g2:/ A B />` und :g:`AC <0085.g2:/ A C />` gleich werden. Die Geraden :g:`BD <0085.g2:/ B D />` und :g:`CE <0085.g2:/ C E />` mögen sich in :g:`F <0085.g2:F>`, die Geraden :g:`BE <0085.g2:/ B E />` und :g:`CD <0085.g2:/ C D />` in :g:`H <0085.g2:H>` schneiden: dann ist :g:`FH <0085.g2:[ F H ]>` die gesuchte Senkrechte. In der That: die Winkel :g:`∠BDC <0085.g2:< B D C >>` und :g:`∠BEC <0085.g2:< B E C >>` sind als :ref:`Winkel im Halbkreise <euclid:iii.31>` über :g:`BC <0085.g2:/ B C />` Rechte und daher steht nach dem Satze vom Höhenschnittpunkt eines Dreieckes, auf das Dreieck :g:`BCF <0085.g2:< B C F >>` angewandt, auch :g:`FH <0085.g2:[ F H ]>` auf :g:`BC <0085.g2:[ B C ]>` senkrecht.
 
-.. rubric:: § 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte
+Wir können nunmehr leicht auch die Aufgabe 4 allein mittelst Ziehens von Geraden und Abtragens von Strecken lösen; wir schlagen etwa folgendes Verfahren ein, welches nur das Ziehen von Parallelen und Fällen von Loten erfordert. Es sei :g:`β <0086.g1:< D A B )>` der abzutragende Winkel und :g:`A <0086.g1:A>` der Scheitel dieses Winkels. Wir ziehen die Gerade :g:`l <0086.g1:[ A C ]>` durch :g:`A <0086.g1:A>` parallel zu der gegebenen Geraden, an welche der gegebene Winkel :g:`β <0086.g1:< D A B )>` angetragen werden soll. Von einem beliebigen Punkte :g:`B <0086.g1:B>` eines Schenkels von :g:`β <0086.g1:< D A B )>` fällen wir Lote auf den anderen Schenkel des Winkels :g:`β <0086.g1:< D A B )>` und auf :g:`l <0086.g1:[ A C ]>`. Die Fusspunkte dieser Lote seien :g:`D <0086.g1:D>` und :g:`C <0086.g1:C>`. Das Fällen von Loten geschieht vermöge der Aufgaben 2 und 5. Sodann fällen wir von :g:`A <0086.g1:A>` eine Senkrechte auf :g:`CD <0086.g1:/ C D />`, ihr Fusspunkt sei :g:`E <0086.g1:E>`.
 
 .. picture:: 0086.g1.svg
-   :alt: Fig. 50 — Fig. 50.
-   :caption: **Fig. 50.** Fig. 50.
+   :alt: Fig. 50 — Antragen des Winkels β an die Gerade l mittelst Parallelen und Loten (BD ⊥ AD, BC ⊥ AC, AE ⊥ CD)
+   :caption: **Fig. 50.** Antragen eines Winkels (Aufgabe 4): :g:`∠CAE <0086.g1:< C A E )>` :math:`=` :g:`β <0086.g1:< D A B )>`.
+
+Nach dem in § 14 ausgeführten Beweise ist :g:`∠CAE <0086.g1:< C A E )>` :math:`=` :g:`β <0086.g1:< D A B )>`; die Aufgabe 4 ist somit ebenfalls auf die Aufgaben 1 und 3 zurückgeführt und damit der Satz 40 vollständig bewiesen.
+
+.. unit-break:: grundlagen/chapter_07/sec_37
+
+§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte.
+--------------------------------------------------------------------
+
+Ausser den in § 36 behandelten elementargeometrischen Aufgaben giebt es noch eine grosse Reihe weiterer Aufgaben, zu deren Lösung man lediglich das Ziehen von Geraden und das Abtragen von Strecken nötig hat. Um den Bereich aller auf diese Weise lösbaren Aufgaben überblicken zu können, legen wir bei der weiteren Betrachtung ein rechtwinkliges Coordinatensystem zu Grunde und denken uns die Coordinaten der Punkte in der üblichen Weise als reelle Zahlen oder Funktionen von gewissen
