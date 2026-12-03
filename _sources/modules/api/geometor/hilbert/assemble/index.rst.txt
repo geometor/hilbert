@@ -5,19 +5,22 @@ geometor.hilbert.assemble
 
 .. autoapi-nested-parse::
 
-   Deterministic source-first Book Codex & Collection assembler for David Hilbert's *Grundlagen der Geometrie* (1899).
+   Deterministic source-first Book Codex assembler for Hilbert's *Grundlagen der Geometrie* (1899).
 
-   Assembles 100% of ``docsrc/grundlagen/`` straight from ``resources/grundlagen/`` on every
+   Assembles 100% of ``docsrc/grundlagen/`` directly from ``resources/grundlagen/`` on every
    ``publish assemble`` invocation:
 
-   - All 8 ``.. collection::`` container pages (Book Root + Chapters I–VII) from ``structure_map.json["collections"]``
-   - The 1899 German title page (``title-de.rst``) with inverted Teubner publisher monogram (``0005.g1.png``)
-   - All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed *Inhalt*) across
-     up to 5 synchronized tracks (``index.rst`` GEOMETOR semantic English, ``de.rst`` 1899 German,
-     ``townsend.rst`` 1902 Townsend historical companion, ``summary.rst``, and ``notes.rst`` with
-     deterministic GitHub PR folio provenance tables)
-   - All 52 calibrated ``.euclid-graphic`` ``.g*.svg`` diagrams copied from ``resources/grundlagen/folios/``
-     (zero routine diagram PNGs copied into ``docsrc/``).
+   - All 8 ``.. collection::`` container pages (Book Root + Chapters I–VII) from
+     ``structure_map.json["collections"]``
+   - The 1899 German title page (``title-de.rst``) with inverted Teubner monogram (``0005.g1.png``)
+   - All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed *Inhalt*)
+     across up to 5 synchronized tracks: ``index.rst`` (GEOMETOR semantic English), ``de.rst``
+     (verbatim 1899 German compiled straight from ``folios/0009.rst``–``0098.rst`` via
+     ``assemble_unit_folios`` with ``.. unit-break::`` splitting and cross-folio hyphenation healing),
+     ``townsend.rst`` (1902 Townsend historical companion), ``summary.rst``, and ``notes.rst``
+     (with deterministic GitHub folio provenance tables)
+   - All 52 calibrated ``.euclid-graphic`` ``.g*.svg`` diagrams copied from
+     ``resources/grundlagen/folios/`` (zero routine diagram PNGs copied into ``docsrc/``).
 
 
 
@@ -27,7 +30,6 @@ Attributes
 .. autoapisummary::
 
    geometor.hilbert.assemble.EDITION_SLUG
-   geometor.hilbert.assemble.GITHUB_BLOB_BASE
 
 
 Functions
@@ -45,12 +47,8 @@ Module Contents
    :value: 'grundlagen'
 
 
-.. py:data:: GITHUB_BLOB_BASE
-   :value: 'https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios'
-
-
 .. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True) -> dict[str, Any]
 
-   Assemble 100% of ``docsrc/grundlagen/`` (collections, tracks, figures, provenance) from ``resources/grundlagen/``.
+   Assemble ``docsrc/grundlagen/`` deterministically from ``resources/grundlagen/``.
 
 

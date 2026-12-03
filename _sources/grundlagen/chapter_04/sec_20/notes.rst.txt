@@ -74,16 +74,16 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0049 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.png>`__
      - 43
      - Fig. 31 (``0049.g1.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0049.notes.rst>`__)
    * - `0050 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.png>`__
      - 44
      - Fig. 32 (``0050.g1.svg``); Fig. 33 (``0050.g2.svg``)
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0050.notes.rst>`__)
    * - `0051 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.png>`__
      - 45
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0051.notes.rst>`__)
    * - `0052 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.png>`__
      - 46
      - —
-     - Philological Notes — Folio 0052 (Printed Page 46) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.notes.rst>`__)
+     - Philological Notes — Folio 0052 (Printed Page 46) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.notes.rst>`__)

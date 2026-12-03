@@ -65,12 +65,12 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0030 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.png>`__
      - 24
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.notes.rst>`__)
    * - `0031 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.png>`__
      - 25
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0031.notes.rst>`__)
    * - `0032 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.png>`__
      - 26
      - —
-     - Text Split Anchors (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.notes.rst>`__)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0032.notes.rst>`__)

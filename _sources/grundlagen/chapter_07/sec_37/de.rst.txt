@@ -10,10 +10,13 @@
 
 .. _grundlagen-de-s37:
 
-§ 37: Analytische Darstellung der Coordinaten konstruirbarer Punkte
+§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte
 ===================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte.
+--------------------------------------------------------------------
 
 Ausser den in § 36 behandelten elementargeometrischen Aufgaben giebt es noch eine grosse Reihe weiterer Aufgaben, zu deren Lösung man lediglich das Ziehen von Geraden und das Abtragen von Strecken nötig hat. Um den Bereich aller auf diese Weise lösbaren Aufgaben überblicken zu können, legen wir bei der weiteren Betrachtung ein rechtwinkliges Coordinatensystem zu Grunde und denken uns die Coordinaten der Punkte in der üblichen Weise als reelle Zahlen oder Funktionen von gewissen willkürlichen Parametern. Um die Frage nach der Gesamtheit aller konstruirbaren Punkte zu beantworten, stellen wir folgende Betrachtung an:
 
@@ -25,7 +28,7 @@ Aus diesen Betrachtungen geht hervor, dass der Bereich :math:`\Omega(R)` alle di
 
 .. _grundlagen-de-thm-41:
 
-**Satz 41.** Eine geometrische Konstruktionsaufgabe ist dann und nur dann durch Ziehen von Geraden und Abtragen von Strecken, d. h. mittels Lineals und Streckenübertragers lösbar, wenn bei der analytischen Behandlung der Aufgabe die Coordinaten der gesuchten Punkte solche Funktionen der Coordinaten der gegebenen Punkte sind, deren Herstellung nur rationale Operationen und die Operation des Ziehens der Quadratwurzel aus der Summe zweier Quadrate erfordert.
+Satz 41. Eine geometrische Konstruktionsaufgabe ist dann und nur dann durch Ziehen von Geraden und Abtragen von Strecken, d. h. mittels Lineals und Streckenübertragers lösbar, wenn bei der analytischen Behandlung der Aufgabe die Coordinaten der gesuchten Punkte solche Funktionen der Coordinaten der gegebenen Punkte sind, deren Herstellung nur rationale Operationen und die Operation des Ziehens der Quadratwurzel aus der Summe zweier Quadrate erfordert.
 
 Wir können aus diesem Satze sofort erkennen, dass nicht jede mittelst Zirkels lösbare Aufgabe auch allein mittelst Lineals und Streckenübertragers gelöst werden kann. Zu dem Zwecke legen wir diejenige Geometrie zu Grunde, die in § 9 mit Hilfe des algebraischen Zahlenbereichs :math:`\Omega` aufgebaut worden ist; in dieser Geometrie giebt es lediglich solche Strecken, die mittelst Lineals und Streckenübertragers konstruirbar sind, nämlich die durch Zahlen des Bereichs :math:`\Omega` bestimmten Strecken.
 

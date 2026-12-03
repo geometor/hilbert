@@ -59,20 +59,20 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0057 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.png>`__
      - 51
      - —
-     - Philological Notes — Folio 0057 (Printed Page 51) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.notes.rst>`__)
+     - Philological Notes — Folio 0057 (Printed Page 51) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0057.notes.rst>`__)
    * - `0058 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.png>`__
      - 52
      - —
-     - Philological Notes — Folio 0058 (Printed Page 52) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.notes.rst>`__)
+     - Philological Notes — Folio 0058 (Printed Page 52) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0058.notes.rst>`__)
    * - `0059 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.png>`__
      - 53
      - Fig. 36 (``0059.g1.svg``)
-     - Philological Notes — Folio 0059 (Printed Page 53) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.notes.rst>`__)
+     - Philological Notes — Folio 0059 (Printed Page 53) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0059.notes.rst>`__)
    * - `0060 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.png>`__
      - 54
      - Fig. 37 (``0060.g1.svg``)
-     - Philological Notes — Folio 0060 (Printed Page 54) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.notes.rst>`__)
+     - Philological Notes — Folio 0060 (Printed Page 54) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0060.notes.rst>`__)
    * - `0061 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.png>`__
      - 55
      - Fig. 38 (``0061.g1.svg``)
-     - Philological Notes — Folio 0061 (Printed Page 55) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.notes.rst>`__)
+     - Philological Notes — Folio 0061 (Printed Page 55) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0061.notes.rst>`__)

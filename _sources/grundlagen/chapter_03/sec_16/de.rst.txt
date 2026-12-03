@@ -10,12 +10,15 @@
 
 .. _grundlagen-de-s16:
 
-§ 16: Die Proportionen und die Aehnlichkeitssätze
+§ 16. Die Proportionen und die Aehnlichkeitssätze
 =================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
 
-Mit Hülfe der eben dargelegten Streckenrechnung lässt sich :ref:`Euklids Lehre von den Proportionen <euclid:book-v>` einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
+§ 16. Die Proportionen und die Aehnlichkeitssätze.
+--------------------------------------------------
+
+Mit Hülfe der eben dargelegten Streckenrechnung lässt sich *Euklids* Lehre von den Proportionen einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
 
 **Erklärung.** Sind :math:`a, b, a', b'` irgend vier Strecken, so soll die *Proportion*
 
@@ -58,8 +61,8 @@ d. h.
    a : b = a' : b'.
 
 .. picture:: 0042.g1.svg
-   :alt: Fig. 25 — Besonderer Fall des Satzes 22 für zwei ähnliche rechtwinklige Dreiecke
-   :caption: **Fig. 25.**
+   :alt: Fig. 25 — Fig. 25
+   :caption: **Fig. 25.** Fig. 25
 
 Nunmehr kehren wir zu dem allgemeinen Falle zurück. Wir construiren in jedem der beiden ähnlichen Dreiecke den Schnittpunkt :math:`S` bez. :math:`S'` der drei Winkelhalbirenden und fällen von diesem die drei Lote :math:`r` bez. :math:`r'` auf die Dreiecksseiten; die auf diesen entstehenden Abschnitte bezeichnen wir mit
 
@@ -74,8 +77,8 @@ bez.
    a'_b, \; a'_c, \; b'_c, \; b'_a, \; c'_a, \; c'_b.
 
 .. picture:: 0042.g2.svg
-   :alt: Fig. 26 — Allgemeiner Fall des Satzes 22 mit Winkelhalbierendenschnittpunkt S und Inkreisradius r
-   :caption: **Fig. 26.**
+   :alt: Fig. 26 — Fig. 26
+   :caption: **Fig. 26.** Fig. 26
 
 Der vorhin bewiesene spezielle Fall unseres Satzes liefert dann die Proportionen
 

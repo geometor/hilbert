@@ -10,14 +10,17 @@
 
 .. _grundlagen-de-s28:
 
-§ 28: Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem
+§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem
 ======================================================================
 
-.. rubric:: David Hilbert — *Grundlagen der Geometrie* (Festschrift, Leipzig 1899)
+.. rst-class:: german-source
+
+§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem.
+-----------------------------------------------------------------------
 
 Wir sehen unmittelbar ein, dass für unsere neue in § 24 begründete Streckenrechnung die Sätze 1—6 in § 13 erfüllt sind.
 
-Ferner haben wir in § 25 und § 26 mit Hülfe des Desarguesschen Satzes erkannt, dass für diese Streckenrechnung die Rechnungsgesetze 7 — 11 in §13 gültig sind; es bestehen somit sämtliche Sätze der Verknüpfung, abgesehen vom commutativen Gesetze der Multiplikation.
+Ferner haben wir in § 25 und § 26 mit Hülfe des Desarguesschen Satzes erkannt, dass für diese Streckenrechnung die Rechnungsgesetze 7—11 in § 13 gültig sind; es bestehen somit sämtliche Sätze der Verknüpfung, abgesehen vom commutativen Gesetze der Multiplikation.
 
 Um endlich eine Anordnung der Strecken zu ermöglichen, treffen wir folgende Festsetzung. Es seien :math:`A, B` irgend zwei verschiedene Punkte der Geraden :math:`OE`; dann bringen wir gemäss Axiom II 4 die vier Punkte :math:`O, E, A, B` in eine Reihenfolge. Ist dies auf eine der folgenden sechs Arten
 
@@ -45,4 +48,4 @@ statt, so nennen wir die Strecke :math:`a = OA` *grösser* als die Strecke :math
 
 Diese Festsetzung bleibt auch in Kraft, wenn :math:`A` oder :math:`B` mit :math:`O` oder :math:`E` zusammenfallen, nur dass dann die zusammenfallenden Punkte als ein einziger Punkt anzusehen sind und somit lediglich die Anordnung dreier Punkte in Frage kommt.
 
-Wir erkennen leicht , dass nunmehr in unserer Streckenrechnung auf Grund der Axiome II die Rechnungsgesetze 13 — 16 in § 13 erfüllt sind ; somit bildet die Gesamtheit aller verschiedenen Strecken ein complexes Zahlensystem, für welches die Gesetze 1—11, 13 — 16 in §13, d.h. die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze gewiss gültig sind; wir bezeichnen ein solches Zahlensystem im Folgenden kurz als ein Desarguessches Zahlensystem.
+Wir erkennen leicht, dass nunmehr in unserer Streckenrechnung auf Grund der Axiome II die Rechnungsgesetze 13—16 in § 13 erfüllt sind; somit bildet die Gesamtheit aller verschiedenen Strecken ein complexes Zahlensystem, für welches die Gesetze 1—11, 13—16 in § 13, *d. h. die sämtlichen Vorschriften ausser dem commutativen Gesetze der Multiplikation und dem Archimedischen Satze* gewiss gültig sind; wir bezeichnen ein solches Zahlensystem im Folgenden kurz als ein *Desarguessches Zahlensystem*.

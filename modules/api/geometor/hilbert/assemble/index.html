@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/modules/api/geometor/hilbert/assemble/" />
-  <meta name="description" content="Deterministic source-first Book Codex &amp; Collection assembler for David Hilbert’s Grundlagen der Geometrie (1899)." />
+  <meta name="description" content="Deterministic source-first Book Codex assembler for Hilbert’s Grundlagen der Geometrie (1899)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.hilbert.assemble — David Hilbert • GEOMETOR" />
-  <meta property="og:description" content="Deterministic source-first Book Codex &amp; Collection assembler for David Hilbert’s Grundlagen der Geometrie (1899)." />
+  <meta property="og:description" content="Deterministic source-first Book Codex assembler for Hilbert’s Grundlagen der Geometrie (1899)." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/modules/api/geometor/hilbert/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.hilbert.assemble — David Hilbert • GEOMETOR" />
-  <meta name="twitter:description" content="Deterministic source-first Book Codex &amp; Collection assembler for David Hilbert’s Grundlagen der Geometrie (1899)." />
+  <meta name="twitter:description" content="Deterministic source-first Book Codex assembler for Hilbert’s Grundlagen der Geometrie (1899)." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -109,27 +109,27 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.hilbert.assemble">
         <span id="geometor-hilbert-assemble"></span><h1>geometor.hilbert.assemble<a class="headerlink" href="#module-geometor.hilbert.assemble" title="Link to this heading">¶</a></h1>
-        <p>Deterministic source-first Book Codex &amp; Collection assembler for David Hilbert’s <em>Grundlagen der Geometrie</em> (1899).</p>
-        <p>Assembles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> straight from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code> on every
+        <p>Deterministic source-first Book Codex assembler for Hilbert’s <em>Grundlagen der Geometrie</em> (1899).</p>
+        <p>Assembles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> directly from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code> on every
         <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> invocation:</p>
         <ul class="simple">
-        <li><p>All 8 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages (Book Root + Chapters I–VII) from <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code></p></li>
-        <li><p>The 1899 German title page (<code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code>) with inverted Teubner publisher monogram (<code class="docutils literal notranslate"><span class="pre">0005.g1.png</span></code>)</p></li>
-        <li><p>All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed <em>Inhalt</em>) across
-        up to 5 synchronized tracks (<code class="docutils literal notranslate"><span class="pre">index.rst</span></code> GEOMETOR semantic English, <code class="docutils literal notranslate"><span class="pre">de.rst</span></code> 1899 German,
-        <code class="docutils literal notranslate"><span class="pre">townsend.rst</span></code> 1902 Townsend historical companion, <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>, and <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> with
-        deterministic GitHub PR folio provenance tables)</p></li>
-        <li><p>All 52 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> diagrams copied from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/folios/</span></code>
-        (zero routine diagram PNGs copied into <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code>).</p></li>
+        <li><p>All 8 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages (Book Root + Chapters I–VII) from
+        <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code></p></li>
+        <li><p>The 1899 German title page (<code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code>) with inverted Teubner monogram (<code class="docutils literal notranslate"><span class="pre">0005.g1.png</span></code>)</p></li>
+        <li><p>All 42 treatise units (Introduction, §§ 1–39, Conclusion, and authentic 1899 printed <em>Inhalt</em>)
+        across up to 5 synchronized tracks: <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> (GEOMETOR semantic English), <code class="docutils literal notranslate"><span class="pre">de.rst</span></code>
+        (verbatim 1899 German compiled straight from <code class="docutils literal notranslate"><span class="pre">folios/0009.rst</span></code>–<code class="docutils literal notranslate"><span class="pre">0098.rst</span></code> via
+        <code class="docutils literal notranslate"><span class="pre">assemble_unit_folios</span></code> with <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">unit-break::</span></code> splitting and cross-folio hyphenation healing),
+        <code class="docutils literal notranslate"><span class="pre">townsend.rst</span></code> (1902 Townsend historical companion), <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>, and <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>
+        (with deterministic GitHub folio provenance tables)</p></li>
+        <li><p>All 52 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> diagrams copied from
+        <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/folios/</span></code> (zero routine diagram PNGs copied into <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code>).</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hilbert.assemble.EDITION_SLUG" title="geometor.hilbert.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
-        <td><p></p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hilbert.assemble.GITHUB_BLOB_BASE" title="geometor.hilbert.assemble.GITHUB_BLOB_BASE"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GITHUB_BLOB_BASE</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -140,7 +140,7 @@
         <table class="autosummary longtable docutils align-default">
         <tbody>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hilbert.assemble.assemble_edition" title="geometor.hilbert.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write]) → dict[str, Any]</p></td>
-        <td><p>Assemble 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> (collections, tracks, figures, provenance) from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code>.</p></td>
+        <td><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> deterministically from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code>.</p></td>
         </tr>
         </tbody>
         </table>
@@ -152,15 +152,10 @@
         <span class="sig-prename descclassname"><span class="pre">geometor.hilbert.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITION_SLUG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'grundlagen'</span></span><a class="headerlink" href="#geometor.hilbert.assemble.EDITION_SLUG" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
-        <dl class="py data">
-        <dt class="sig sig-object py" id="geometor.hilbert.assemble.GITHUB_BLOB_BASE">
-        <span class="sig-prename descclassname"><span class="pre">geometor.hilbert.assemble.</span></span><span class="sig-name descname"><span class="pre">GITHUB_BLOB_BASE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios'</span></span><a class="headerlink" href="#geometor.hilbert.assemble.GITHUB_BLOB_BASE" title="Link to this definition">¶</a></dt>
-        <dd></dd></dl>
-
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.hilbert.assemble.assemble_edition">
         <span class="sig-prename descclassname"><span class="pre">geometor.hilbert.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hilbert.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Assemble 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> (collections, tracks, figures, provenance) from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code>.</p>
+        <dd><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/grundlagen/</span></code> deterministically from <code class="docutils literal notranslate"><span class="pre">resources/grundlagen/</span></code>.</p>
         </dd></dl>
 
         </section>
@@ -237,7 +232,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 18: Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/de.html" />
   <meta name="description" content="Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 18: Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:title" content="§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR" />
   <meta property="og:description" content="Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/de.html" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 18: Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:title" content="§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen — Foundations of Geometry • GEOMETOR" />
   <meta name="twitter:description" content="Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
@@ -125,16 +125,20 @@
       </header>
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="die-flachengleichheit-und-inhaltsgleichheit-von-polygonen">
-        <span id="grundlagen-de-s18"></span><h1>§ 18: Die Flächengleichheit und Inhaltsgleichheit von Polygonen<a class="headerlink" href="#die-flachengleichheit-und-inhaltsgleichheit-von-polygonen" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>Grundlagen der Geometrie</em> (Festschrift, Leipzig 1899)</p>
-        <p>Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome 1 1 — 2 und II — IV.</p>
-        <p>Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, <span class="xref std std-ref">die Euklidische Lehre von den Flächeninhalten</span> mittelst der genannten Axiome, d. h. in der Ebene und unabhängig vom Archimedische n Axiom zu begründen.</p>
+        <span id="grundlagen-de-s18"></span><h1>§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen<a class="headerlink" href="#die-flachengleichheit-und-inhaltsgleichheit-von-polygonen" title="Link to this heading">¶</a></h1>
+        <section class="level-2 german-source" id="kapitel-iv-die-lehre-von-den-flacheninhalten-in-der-ebene">
+        <h2>Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene.<a class="headerlink" href="#kapitel-iv-die-lehre-von-den-flacheninhalten-in-der-ebene" title="Link to this heading">¶</a></h2>
+        </section>
+        <section class="level-2" id="id1">
+        <h2>§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen.<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <p>Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome I 1—2 und II—IV.</p>
+        <p>Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingeführte Streckenrechnung setzt uns in den Stand, die Euklidische Lehre von den Flächeninhalten mittelst der genannten Axiome, d. h. <em>in der Ebene und unabhängig vom Archimedischen Axiom</em> zu begründen.</p>
         <p>Da nach den Entwickelungen im Kapitel III die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.</p>
         <p><strong>Erklärung.</strong> Verbindet man zwei Punkte eines Polygons <span class="math notranslate nohighlight">\(P\)</span> durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone <span class="math notranslate nohighlight">\(P_1\)</span> und <span class="math notranslate nohighlight">\(P_2\)</span>, deren innere Punkte alle im Inneren von <span class="math notranslate nohighlight">\(P\)</span> liegen; wir sagen: <span class="math notranslate nohighlight">\(P\)</span> <em>zerfällt</em> in <span class="math notranslate nohighlight">\(P_1\)</span> und <span class="math notranslate nohighlight">\(P_2\)</span>, oder <span class="math notranslate nohighlight">\(P_1\)</span> und <span class="math notranslate nohighlight">\(P_2\)</span> <em>setzen</em> <span class="math notranslate nohighlight">\(P\)</span> <em>zusammen</em>.</p>
-        <p><strong>Definition.</strong> Zwei Polygone heissen flächengleich, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.</p>
-        <p><strong>Definition.</strong> Zwei Polygone heissen inhaltsgleich oder von gleichem Inhalte, wenn es möglich ist, zu denselben flächengleiche Polygone hinzuzufügen, so dass die beiden zusammengesetzten Polygone einander flächengleich sind.</p>
-        <p>Aus diesen Definitionen folgt sofort : durch Zusammenfügung flächengleicher Polygone entstehen wieder flächengleiche Polygone, und wenn man flächengleiche Polygone von flächengleichen Polygonen wegnimmt , so sind die übrigbleibenden Polygone inhaltsgleich.</p>
-        <p>Ferner gelten folgende Sätze :</p>
+        <p><strong>Definition.</strong> Zwei Polygone heissen <em>flächengleich</em>, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.</p>
+        <p><strong>Definition.</strong> Zwei Polygone heissen <em>inhaltsgleich</em> oder <em>von gleichem Inhalte</em>, wenn es möglich ist, zu denselben flächengleiche Polygone hinzuzufügen, so dass die beiden zusammengesetzten Polygone einander flächengleich sind.</p>
+        <p>Aus diesen Definitionen folgt sofort: durch Zusammenfügung flächengleicher Polygone entstehen wieder flächengleiche Polygone, und wenn man flächengleiche Polygone von flächengleichen Polygonen wegnimmt, so sind die übrigbleibenden Polygone inhaltsgleich.</p>
+        <p>Ferner gelten folgende Sätze:</p>
         <p id="grundlagen-de-thm-24"><strong>Satz 24.</strong> Sind zwei Polygone <span class="math notranslate nohighlight">\(P_1\)</span> und <span class="math notranslate nohighlight">\(P_2\)</span> mit einem dritten Polygon <span class="math notranslate nohighlight">\(P_3\)</span> flächengleich, so sind sie auch unter einander flächengleich. Sind zwei Polygone mit einem dritten inhaltsgleich, so sind sie unter einander inhaltsgleich.</p>
         <p><strong>Beweis.</strong> Nach Voraussetzung lässt sich sowohl für <span class="math notranslate nohighlight">\(P_1\)</span> als auch für <span class="math notranslate nohighlight">\(P_2\)</span> eine Zerlegung in Dreiecke angeben, so dass einer jeden dieser beiden Zerlegungen je eine Zerlegung des Polygons <span class="math notranslate nohighlight">\(P_3\)</span> in congruente Dreiecke entspricht. Indem wir diese Zerlegungen von <span class="math notranslate nohighlight">\(P_3\)</span> gleichzeitig in Betracht ziehen, wird im Allgemeinen jedes Dreieck der einen Zerlegung durch Strecken, welche der anderen Zerlegung angehören, in Polygone zerlegt. Wir fügen nun noch so viele Strecken hinzu, dass jedes dieser Polygone selbst wieder in Dreiecke zerfällt und bringen dann die zwei entsprechenden Zerlegungen in Dreiecke in <span class="math notranslate nohighlight">\(P_1\)</span> und in <span class="math notranslate nohighlight">\(P_2\)</span> an; dann zerfallen offenbar diese beiden Polygone <span class="math notranslate nohighlight">\(P_1\)</span> und <span class="math notranslate nohighlight">\(P_2\)</span> in gleich viele paarweise einander congruente Dreiecke und sind somit nach der Definition einander flächengleich.</p>
         <figure class="photon-picture photon-svg">
@@ -456,10 +460,11 @@
             <text data-id="P2" data-ref="P2" x="886.00" y="82.00" text-anchor="middle" class="geom-label">P<tspan class="geom-label-sub" dy="4">2</tspan></text>
           </g>
         </svg>
-        <figcaption><strong>Fig. 28.</strong></figcaption>
+        <figcaption><strong>Fig. 28.</strong> Fig. 28</figcaption>
         </figure>
         <p>Der Beweis der zweiten Aussage des Satzes 24 ergiebt sich nunmehr ohne Schwierigkeit.</p>
-        <p>Wir definiren in der üblichen Weise die Begriffe: Rechteck, Grundlinie und Höhe eines Parallelogrammes , Grundlinie und Höhe eines Dreiecks.</p>
+        <p>Wir definiren in der üblichen Weise die Begriffe: <em>Rechteck, Grundlinie</em> und <em>Höhe eines Parallelogrammes, Grundlinie</em> und <em>Höhe eines Dreiecks</em>.</p>
+        </section>
         </section>
 
       </div>
@@ -563,7 +568,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

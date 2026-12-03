@@ -59,8 +59,8 @@ Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift 
    * - `0072 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.png>`__
      - 66
      - —
-     - Philological Notes — Folio 0072 (Printed Page 66) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.notes.rst>`__)
+     - Philological Notes — Folio 0072 (Printed Page 66) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0072.notes.rst>`__)
    * - `0073 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.png>`__
      - 67
      - —
-     - Philological Notes — Folio 0073 (Printed Page 67) (`notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.notes.rst>`__)
+     - Philological Notes — Folio 0073 (Printed Page 67) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0073.notes.rst>`__)
