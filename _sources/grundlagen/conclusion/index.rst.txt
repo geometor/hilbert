@@ -6,7 +6,7 @@
 :page: 89–90
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 :excerpt: Hilbert reflects on the guiding principle of impossibility proofs and purity of method across modern mathematics, and thanks Hans von Schaper, Hermann Minkowski, and Julius Sommer for preparing the figures and reading proofs of the 1899 Festschrift.
-:card_image: chapter_07/sec_36/0085.g2.svg
+:card_image: ../chapter_07/sec_36/0085.g2.svg
 :media_style: vector
 
 .. _grundlagen-en-conclusion:

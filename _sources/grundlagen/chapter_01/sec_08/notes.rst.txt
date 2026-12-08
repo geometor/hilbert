@@ -50,20 +50,6 @@ Cross-Repository Concordance Links
   - :external+euclid:doc:`Euclid — V.Def.4; X.1; I.1 & I.22 <heath/volume_I/book_i/propositions/01/commentary>`: Formalizes the Eudoxus–Archimedes exhaustion principle (:ref:`V.Def.4 <euclid:v.def.4>`, :ref:`X.1 <euclid:x.1>`); Heath (Vol. I, p. 242 on :ref:`I.1 <euclid:i.1>`) notes that Dedekind/Hilbert Continuity is required to guarantee circle-circle and line-circle intersections, though Chapter VII (§§ 36–39) proves Euclidean ruler-and-compass intersections already exist over Hilbert's Pythagorean field Ω without full Continuity.
   - :external+hoenen:doc:`Hoenen — Caput V § 3.2 & § 5, fn. 10 <de_noetica_geometriae/caput-5/index>`: Examines Hilbert's Axiom of Completeness (Vollständigkeitsaxiom, added 1900/1903) as a metamathematical maximality postulate over all preceding axioms, demonstrating its dependence on intuitive arithmetic and set-theoretic concepts.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1899 p.
-     - Calibrated Figures
-     - Witness Notes & Archival Links
-   * - `0025 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0025.png>`__
-     - 19
-     - Fig. 13 (``0025.g1.svg``)
-     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0025.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0025.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_01/sec_08>`_.

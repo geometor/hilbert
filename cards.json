@@ -5602,7 +5602,7 @@
       "description": "Hilbert reflects on the guiding principle of impossibility proofs and purity of method across modern mathematics, and thanks Hans von Schaper, Hermann Minkowski, and Julius Sommer for preparing the figures and reading proofs of the 1899…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0085.g2.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
       "image_alt": "Conclusion",
       "media_style": "vector",
       "facets": {
@@ -5737,7 +5737,7 @@
       "description": "Complete English rendering of the authentic 1899 Teubner printed Table of Contents (Inhalt, pp. 91–92), linking every chapter, section, introduction, and conclusion of the editio princeps with its original printed page number.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0012.g1.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0012.g1.svg",
       "image_alt": "Contents (1899 Printed Table of Contents)",
       "media_style": "vector",
       "facets": {
@@ -5905,7 +5905,7 @@
       "description": "Hilbert opens his axiomatic reconstruction of geometry with Kant’s epistemic triad and states his program: to establish a simple, complete, and mutually independent system of geometric axioms and trace the deductive reach of each axiom…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0013.g1.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
       "image_alt": "Introduction",
       "media_style": "vector",
       "facets": {
@@ -7040,6 +7040,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/0005.g1_300w_357f0a9e.webp",
+      "image_thumb": "https://geometor.github.io/hilbert/_thumbs/0005_g1_300w_357f0a9e_thumb_b023cba9ff.webp",
+      "image_thumb_width": 123,
+      "image_thumb_height": 122,
+      "image_hero": "https://geometor.github.io/hilbert/_thumbs/0005_g1_300w_357f0a9e_hero_5830866861.webp",
+      "image_hero_width": 123,
+      "image_hero_height": 122,
       "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
       "facets": {
         "languages": [
@@ -7062,6 +7068,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/0005.g1_300w_357f0a9e.webp",
+      "image_thumb": "https://geometor.github.io/hilbert/_thumbs/0005_g1_300w_357f0a9e_thumb_b023cba9ff.webp",
+      "image_thumb_width": 123,
+      "image_thumb_height": 122,
+      "image_hero": "https://geometor.github.io/hilbert/_thumbs/0005_g1_300w_357f0a9e_hero_5830866861.webp",
+      "image_hero_width": 123,
+      "image_hero_height": 122,
       "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
       "facets": {
         "languages": [
@@ -7221,7 +7233,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/hilbert/sources/",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Foundations of Geometry is transcribed directly from Public Domain archival scans indexed in resources/grundlagen/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "Foundations of Geometry is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "Sources",

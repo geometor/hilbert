@@ -48,28 +48,6 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput III–IV (Incommensurables & Exact Ratios) <de_noetica_geometriae/caput-4/index>`: Illuminates the purely geometric vs. arithmetic nature of ratio and proportion without infinite limiting processes (Grenzprozesse).
   - :external+pappus:doc:`Pappus — Synagoge Book VII, Props. 138–139 (Pappus's Hexagon Theorem) <theorems/hexagon-theorem/index>`: Direct cornerstone bridge: Hilbert's 'Pascal's Theorem' (Theorem 21, § 14) IS Pappus's Hexagon Theorem for two intersecting lines with parallel opposite sides! Hilbert gives an ingenious cyclic-quadrilateral congruence proof of αβc ≡ βαc and uses it in § 15 to prove commutativity of segment multiplication ab = ba.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1899 p.
-     - Calibrated Figures
-     - Witness Notes & Archival Links
-   * - `0043 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0043.png>`__
-     - 37
-     - —
-     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0043.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0043.notes.rst>`__)
-   * - `0044 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0044.png>`__
-     - 38
-     - Fig. 27 (``0044.g1.svg``)
-     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0044.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0044.notes.rst>`__)
-   * - `0045 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0045.png>`__
-     - 39
-     - —
-     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0045.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0045.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_03/sec_17>`_.

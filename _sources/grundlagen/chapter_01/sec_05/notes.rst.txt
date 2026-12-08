@@ -51,24 +51,6 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput II § 4; Caput VI <de_noetica_geometriae/caput-2/index>`: Evaluates the epistemological status of Euclidean vs. Lobachevskian/Riemannian parallel postulates with respect to intelligible extension.
   - :external+pappus:doc:`Pappus — Affine specialization of line at infinity <theorems/index>`: Axiom III enables Hilbert's affine formulations of Pascal's (Pappus's) Theorem (§ 14, § 31) and Desargues's Theorem (§ 22), where intersections on the line at infinity become parallel lines.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1899 p.
-     - Calibrated Figures
-     - Witness Notes & Archival Links
-   * - `0015 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0015.png>`__
-     - 9
-     - —
-     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0015.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0015.notes.rst>`__)
-   * - `0016 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.png>`__
-     - 10
-     - —
-     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_01/sec_05>`_.

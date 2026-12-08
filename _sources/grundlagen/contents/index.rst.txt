@@ -8,7 +8,7 @@
 :page: 91–92
 :tracks: English: index | German (1899): de | Summary: summary | Notes: notes
 :excerpt: Complete English rendering of the authentic 1899 Teubner printed Table of Contents (Inhalt, pp. 91–92), linking every chapter, section, introduction, and conclusion of the editio princeps with its original printed page number.
-:card_image: chapter_01/sec_03/0012.g1.svg
+:card_image: ../chapter_01/sec_03/0012.g1.svg
 :media_style: vector
 
 .. _grundlagen-en-contents:
