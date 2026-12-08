@@ -9,17 +9,9 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*Foundations of Geometry* is transcribed directly from Public Domain archival scans indexed in ``resources/grundlagen/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/grundlagen/`` compile into synchronized reading tracks (EN · DE · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Vectors & Archival Plates** — Geometric diagrams are calibrated as interactive ``.euclid-graphic`` SVGs linked to prose via inline bindings, while historical engravings and plates are preserved as dark-mode archival plates.
-
-.. include:: _stats.rst.inc
+*Foundations of Geometry* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

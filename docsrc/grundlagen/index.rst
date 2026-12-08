@@ -12,7 +12,7 @@
 :location: Leipzig / Göttingen
 :year: 1899
 :languages: English, German
-:tracks: English: index | German (1899): title-de | Summary: summary
+:tracks: English: index | German: title-de | Summary: summary
 :folios: 0005, 0007
 :kicker: Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures
 :description: David Hilbert's 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend's 1902 historical translation.

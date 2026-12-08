@@ -51,24 +51,6 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput IV § 1–2 <de_noetica_geometriae/caput-4/index>`: Investigates how the unique determination of a straight line by two points is grasped by intuitive formal abstraction prior to axiomatic postulation.
   - :external+pappus:doc:`Pappus — Projective Incidence Foundation <index>`: Planar incidence I 1–2 and spatial plane-intersection I 3–6 provide the projective incidence skeleton upon which spatial Desargues (§ 22) rests.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1899 p.
-     - Calibrated Figures
-     - Witness Notes & Archival Links
-   * - `0011 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0011.png>`__
-     - 5
-     - —
-     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0011.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0011.notes.rst>`__)
-   * - `0012 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0012.png>`__
-     - 6
-     - —
-     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0012.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0012.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_01/sec_02>`_.

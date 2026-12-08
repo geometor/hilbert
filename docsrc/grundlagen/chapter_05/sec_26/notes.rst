@@ -43,36 +43,6 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput II & Caput VI (Dimensionality of Intelligible Space) <de_noetica_geometriae/caput-6/index>`: Illustrates the structural constraint exerted by three-dimensional spatial incidence upon two-dimensional planar geometry.
   - :external+pappus:doc:`Pappus — Desargues–Pappus Projective Hierarchy <theorems/collection-book-vii/index>`: Establishes the first rung of projective coordinatization: planar Incidence + Order + Parallels + Desargues (without Congruence IV!) generates an associative division ring (skew-field, Desarguessches Zahlensystem), whereas dropping Congruence in 2D allows Hilbert's ellipse-arc non-Desarguesian plane (§ 23).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1899 p.
-     - Calibrated Figures
-     - Witness Notes & Archival Links
-   * - `0065 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0065.png>`__
-     - 59
-     - Fig. 43 (``0065.g1.svg``)
-     - Philological Notes — Folio 0065 (Printed Page 59) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0065.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0065.notes.rst>`__)
-   * - `0066 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0066.png>`__
-     - 60
-     - —
-     - Philological Notes — Folio 0066 (Printed Page 60) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0066.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0066.notes.rst>`__)
-   * - `0067 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0067.png>`__
-     - 61
-     - Fig. 44 (``0067.g1.svg``)
-     - Philological Notes — Folio 0067 (Printed Page 61) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0067.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0067.notes.rst>`__)
-   * - `0068 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0068.png>`__
-     - 62
-     - —
-     - Philological Notes — Folio 0068 (Printed Page 62) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0068.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0068.notes.rst>`__)
-   * - `0069 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0069.png>`__
-     - 63
-     - Fig. 45 (``0069.g1.svg``)
-     - Philological Notes — Folio 0069 (Printed Page 63) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0069.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0069.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_05/sec_26>`_.
