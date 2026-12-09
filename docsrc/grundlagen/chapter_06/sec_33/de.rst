@@ -4,19 +4,17 @@
 :canonical_id: § 33
 :breadcrumb_title: § 33
 :order: 33
+:subtitle: Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem
 :folios: 0079, 0080
 :page: 73–74
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s33:
 
-§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem
-====================================================================================
+§ 33
+====
 
 .. rst-class:: german-source
-
-§ 33. Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem.
--------------------------------------------------------------------------------------
 
 .. _grundlagen-de-thm-39:
 

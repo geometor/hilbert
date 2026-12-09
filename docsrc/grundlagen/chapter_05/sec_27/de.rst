@@ -4,19 +4,17 @@
 :canonical_id: § 27
 :breadcrumb_title: § 27
 :order: 27
+:subtitle: Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
 :folios: 0069, 0070, 0071, 0072
 :page: 63–66
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s27:
 
-§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung
-====================================================================
+§ 27
+====
 
 .. rst-class:: german-source
-
-§ 27. Die Gleichung der Geraden auf Grund der neuen Streckenrechnung.
----------------------------------------------------------------------
 
 Wir haben in § 24 bis § 26 mittelst der in § 24 angeführten Axiome und unter Voraussetzung der Gültigkeit des Desarguesschen Satzes in der Ebene eine Streckenrechnung eingeführt, in welcher das commutative Gesetz der Addition, die associativen Gesetze der Addition und Multiplikation, sowie die beiden distributiven Gesetze gültig sind. Wir wollen in diesem Paragraphen zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine analytische Darstellung der Punkte und Geraden in der Ebene möglich ist.
 

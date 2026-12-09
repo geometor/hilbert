@@ -4,19 +4,17 @@
 :canonical_id: § 11
 :breadcrumb_title: § 11
 :order: 11
+:subtitle: Die Unabhängigkeit der Congruenzaxiome
 :folios: 0029, 0030
 :page: 23–24
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s11:
 
-§ 11. Die Unabhängigkeit der Congruenzaxiome
-============================================
+§ 11
+====
 
 .. rst-class:: german-source
-
-§ 11. Die Unabhängigkeit der Congruenzaxiome.
----------------------------------------------
 
 Wir werden die Unabhängigkeit der Congruenzaxiome erkennen, indem wir den Nachweis führen, dass das Axiom IV 6 oder, was auf das nämliche hinausläuft, der erste Congruenzsatz für Dreiecke, d. i. Satz 10 durch logische Schlüsse nicht aus den übrigen Axiomen I, II, III, IV 1—5, V abgeleitet werden kann.
 

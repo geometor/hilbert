@@ -2,6 +2,7 @@
 :canonical_id: § 32
 :breadcrumb_title: § 32
 :order: 32
+:subtitle: The Commutative Law of Multiplication in an Archimedean Number System
 :folios: 0078
 :page: 72
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s32:
 
-§ 32. The Commutative Law of Multiplication in an Archimedean Number System
-===========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 32
+====
 
 The proofs of Theorems 36 and 37 rest essentially upon certain mutual relations holding among the rules of calculation and fundamental facts of arithmetic, the knowledge of which appears to be of interest on its own account. We establish the following two theorems:
 

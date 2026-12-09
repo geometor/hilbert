@@ -4,22 +4,17 @@
 :canonical_id: § 13
 :breadcrumb_title: § 13
 :order: 13
+:subtitle: Complexe Zahlensysteme
 :folios: 0032, 0033, 0034
 :page: 26–28
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s13:
 
-§ 13. Complexe Zahlensysteme
-============================
+§ 13
+====
 
 .. rst-class:: german-source
-
-Kapitel III. Die Lehre von den Proportionen.
---------------------------------------------
-
-§ 13. Complexe Zahlensysteme.
------------------------------
 
 Am Anfang dieses Kapitels wollen wir einige kurze Auseinandersetzungen über complexe Zahlensysteme vorausschicken, die uns später insbesondere zur Erleichterung der Darstellung nützlich sein werden.
 

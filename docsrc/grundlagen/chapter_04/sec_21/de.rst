@@ -4,19 +4,17 @@
 :canonical_id: § 21
 :breadcrumb_title: § 21
 :order: 21
+:subtitle: Die Inhaltsgleichheit und das Flächenmass
 :folios: 0052, 0053, 0054, 0055
 :page: 46–49
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s21:
 
-§ 21. Die Inhaltsgleichheit und das Flächenmass
-===============================================
+§ 21
+====
 
 .. rst-class:: german-source
-
-§ 21. Die Inhaltsgleichheit und das Flächenmass.
-------------------------------------------------
 
 In § 20 haben wir gefunden, dass inhaltsgleiche Polygone stets gleiches Flächenmass haben. Diese Aussage lässt sich auch umkehren.
 

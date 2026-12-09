@@ -53,6 +53,28 @@ Cross-Repository Concordance Links
   - :external+euclid:doc:`Euclid — I.2–3, I.5, I.8, I.13, I.15, I.23, I.26, I.27, I.32 <heath/volume_I/book_i/propositions/05/index>`: Direct deductive counterparts: :ref:`I.2 <euclid:i.2>`–:ref:`I.3 <euclid:i.3>` <-> IV 1; :ref:`I.26 <euclid:i.26>` <-> Theorem 11; :ref:`I.13 <euclid:i.13>` <-> Theorem 12; :ref:`I.5 <euclid:i.5>` <-> Isosceles corollary; :ref:`I.8 <euclid:i.8>` <-> Theorem 16; :ref:`I.23 <euclid:i.23>` <-> IV 4; :ref:`I.27 <euclid:i.27>`–:ref:`I.29 <euclid:i.29>` <-> Theorem 19; :ref:`I.32 <euclid:i.32>` <-> Theorem 20.
   - :external+hoenen:doc:`Hoenen — Caput IV § 3; Caput V § 2 <de_noetica_geometriae/caput-4/index>`: Discusses congruence, rigid displacement vs. static relational axioms, and the geometric intelligibility of equality of segments and angles.
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_01/sec_06>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0016 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.png>`__
+     - 10
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0016.notes.rst>`__)
+   * - `0017 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0017.png>`__
+     - 11
+     - Fig. 8 (``0017.g1.svg``)
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0017.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0017.notes.rst>`__)
+   * - `0018 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0018.png>`__
+     - 12
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0018.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0018.notes.rst>`__)

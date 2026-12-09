@@ -1,11 +1,10 @@
 :excerpt: From Axioms I, II, and IV Hilbert proves Theorems 9 through 20—including SAS, ASA, and SSS triangle congruence, supplementary and vertical angles, the provability of Euclid's Fourth Postulate on right angles, spatial rigid motion without parallels, parallel-angle theorems, the 180-degree angle sum of a triangle, and circle geometry.
+:subtitle: Consequences of the Axioms of Congruence
 
 .. _grundlagen-en-s7:
 
-§ 7: Consequences of the Axioms of Congruence
-=============================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 7
+===
 
 **Explanation.** Let the segment :math:`AB` be congruent to the segment :math:`A'B'`. Since by Axiom IV 1 the segment :math:`AB` is also congruent to :math:`AB`, it follows from Axiom IV 2 that :math:`A'B'` is congruent to :math:`AB`; we say that the two segments :math:`AB` and :math:`A'B'` are *congruent to one another*.
 

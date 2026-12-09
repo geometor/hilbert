@@ -49,6 +49,24 @@ Cross-Repository Concordance Links
   - :external+euclid:doc:`Euclid — Post. 5; I.4; V.Def.4 <heath/volume_I/book_i/postulates/commentary>`: Proves rigorously by analytic models that neither Euclid's Parallel Postulate (:ref:`Post. 5 <euclid:i.post.5>`), nor SAS Congruence (:ref:`I.4 <euclid:i.4>` / IV 6), nor Archimedes's Principle (:ref:`V.Def.4 <euclid:v.def.4>`) can be deduced from the remaining axioms.
   - :external+hoenen:doc:`Hoenen — Caput I § 6 fn. 14; Caput V § 1.1 & § 4 <de_noetica_geometriae/caput-5/index>`: Demonstrates Hoenen's thesis that Hilbert proves geometric non-contradiction only relative to the arithmetic of algebraic/real numbers Ω, leaving the consistency and intuition of number foundational.
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_02/sec_11>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0029 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.png>`__
+     - 23
+     - —
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0029.notes.rst>`__)
+   * - `0030 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.png>`__
+     - 24
+     - Fig. 15 (``0030.g1.svg``)
+     - Text Split Anchors (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0030.notes.rst>`__)

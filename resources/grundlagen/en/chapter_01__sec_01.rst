@@ -1,11 +1,10 @@
 :excerpt: Hilbert introduces three undefined systems of geometric elements—points, straight lines, and planes—bound solely by primitive mutual relations classified into five axiom groups: Incidence, Order, Parallels, Congruence, and Continuity.
+:subtitle: The Elements of Geometry and the Five Groups of Axioms
 
 .. _grundlagen-en-s1:
 
-§ 1: The Elements of Geometry and the Five Groups of Axioms
-===========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 1
+===
 
 **Explanation.**\ [#fn_en_s1_1]_ We conceive of three distinct systems of things: the things of the first system we call *points* and denote by :math:`A, B, C, \dots`; the things of the second system we call *straight lines* and denote by :math:`a, b, c, \dots`; the things of the third system we call *planes* and denote by :math:`\alpha, \beta, \gamma, \dots`. The points are also called the *elements of linear geometry*; the points and straight lines are called the *elements of plane geometry*; and the points, straight lines, and planes are called the *elements of spatial geometry* or *of space*.
 

@@ -4,19 +4,17 @@
 :canonical_id: § 32
 :breadcrumb_title: § 32
 :order: 32
+:subtitle: Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem
 :folios: 0078
 :page: 72
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s32:
 
-§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem
-==============================================================================
+§ 32
+====
 
 .. rst-class:: german-source
-
-§ 32. Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem.
--------------------------------------------------------------------------------
 
 Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen Beziehungen, welche für die Rechnungsregeln und Grundthatsachen der Arithmetik bestehen und deren Kenntnis auch an sich von Interesse erscheint. Wir stellen die folgenden zwei Sätze auf:
 

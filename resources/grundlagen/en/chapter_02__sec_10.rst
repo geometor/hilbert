@@ -1,11 +1,10 @@
 :excerpt: Proves the existence of parallels from incidence, order, and congruence alone, and demonstrates the independence of Euclid's Parallel Axiom III via the spherical-interior model of non-Euclidean geometry.
+:subtitle: Independence of the Parallel Axiom (Non-Euclidean Geometry)
 
 .. _grundlagen-en-s10:
 
-§ 10: Independence of the Parallel Axiom (Non-Euclidean Geometry)
-=================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 10
+====
 
 Having recognized the :term:`consistency <widerspruchslosigkeit>` of the axioms, it is of interest to investigate whether they are all mutually independent (:term:`mutual independence <unabhaengigkeit>`). In fact, it turns out that *none* of the axioms can be derived by logical inference from the remaining ones.
 

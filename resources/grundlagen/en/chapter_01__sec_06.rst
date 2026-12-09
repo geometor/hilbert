@@ -1,11 +1,10 @@
 :excerpt: Axiom Group IV replaces Euclidean superposition with six relational axioms of congruence—three linear axioms for segment transport and addition (IV 1–3), two for angle transport and transitivity (IV 4–5), and Axiom IV 6 linking segments and angles in triangles.
+:subtitle: Axiom Group IV: Axioms of Congruence
 
 .. _grundlagen-en-s6:
 
-§ 6: Axiom Group IV: Axioms of Congruence
-=========================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 6
+===
 
 The axioms of this group define the concept of :term:`congruence <congruenz>` or of motion.\ [#fn_en_s6_1]_
 

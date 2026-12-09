@@ -6,8 +6,6 @@
 Introduction
 ============
 
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
-
 .. epigraph::
 
    “Thus all human cognition begins with intuitions, proceeds thence to concepts, and ends with ideas.”

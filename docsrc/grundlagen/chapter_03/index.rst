@@ -2,7 +2,7 @@
 :type: chapter
 :order: 4
 :breadcrumb_title: Chapter III
-:title: Chapter III: The Theory of Proportion
+:title: Chapter III
 :tracks: English: index | Summary: summary
 :folios: 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
 :excerpt: Establishes Euclidean proportion and similarity without the Archimedean axiom by proving Pascal's theorem and building a commutative segment calculus across §§ 13–17 with Figures 16–27.
@@ -14,8 +14,8 @@
 .. _grundlagen-chapter-3-de:
 .. _grundlagen-chapter-3-notes:
 
-Chapter III: The Theory of Proportion
-=====================================
+Chapter III
+===========
 
 .. rubric:: *Kapitel III: Die Lehre von den Proportionen* — §§ 13–17 (pp. 26–39 · Figs. 16–27)
 

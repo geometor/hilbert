@@ -1,11 +1,10 @@
 :excerpt: Axiom Group III states Euclid's Parallel Postulate in Playfair's uniqueness form—through a point outside a line in a plane passes one and only one non-intersecting line—and deduces its essential equivalence with the transitivity of parallelism (Theorem 8).
+:subtitle: Axiom Group III: Axiom of Parallels (Euclid's Axiom)
 
 .. _grundlagen-en-s5:
 
-§ 5: Axiom Group III: Axiom of Parallels (Euclid's Axiom)
-=========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 5
+===
 
 The introduction of this axiom simplifies the foundations and facilitates the construction of geometry to a considerable degree; we state it as follows:
 

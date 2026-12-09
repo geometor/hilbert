@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 39 by constructing the countable non-Archimedean Desarguesian number system Omega(s, t) of iterated formal Laurent series whose multiplication fails to commute, governed in the 1899 edition by the twist relation ts = -st.
+:subtitle: The Commutative Law of Multiplication in a Non-Archimedean Number System
 
 .. _grundlagen-en-s33:
 
-§ 33. The Commutative Law of Multiplication in a Non-Archimedean Number System
-==============================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 33
+====
 
 .. _grundlagen-en-thm-39:
 
@@ -91,4 +90,4 @@ In agreement with Theorem 38, the :term:`Archimedean theorem <archimedisches-axi
 
 Let it also be noted that the number system :math:`\Omega(s, t)`—just like the number systems :math:`\Omega` and :math:`\Omega(t)` used in § 9 and § 12—contains only a countable set of numbers.
 
-.. [#fn_en_s33_1] *Editorial note:* The 1899 Teubner *editio princeps* (p. 74, folio ``0080``) unambiguously prints equation (1) as :math:`ts = -st`. Because the minus sign reverses the sign of products such as :math:`t \cdot s = -st < 0` for positive :math:`t, s > 0` (violating order law 15 of § 13), :person:`Hilbert <hilbert>` corrected equation (1) to :math:`ts = 2st` in the 1900 French edition (:cite:`Laugel 1900 <hilbert:1900:french>`) and the 1902 English edition (:cite:`Townsend 1902 <hilbert:1902:en>`).
+.. [#fn_en_s33_1] *Editorial note:* The 1899 Teubner *editio princeps* (p. 74) unambiguously prints equation (1) as :math:`ts = -st`. Because the minus sign reverses the sign of products such as :math:`t \cdot s = -st < 0` for positive :math:`t, s > 0` (violating order law 15 of § 13), :person:`Hilbert <hilbert>` corrected equation (1) to :math:`ts = 2st` in the 1900 French edition (:cite:`Laugel 1900 <hilbert:1900:french>`) and the 1902 English edition (:cite:`Townsend 1902 <hilbert:1902:en>`).

@@ -1,11 +1,10 @@
 :excerpt: Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1 remains strictly less than t.
+:subtitle: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)
 
 .. _grundlagen-en-s12:
 
-§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)
-==========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 12
+====
 
 In order to prove the :term:`independence <unabhaengigkeit>` of the :term:`Axiom of Archimedes V <archimedisches-axiom>`, we must construct a geometry in which all the axioms are fulfilled with the exception of the Axiom of :person:`Archimedes <archimedes>` [#fn_en_s12_1]_.
 

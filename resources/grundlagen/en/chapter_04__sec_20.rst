@@ -1,11 +1,10 @@
 :excerpt: Defines the measure of area F(Delta) of a triangle in the segment calculus, proves finite additivity under arbitrary triangulations via chains of transversal splits (Theorem 29), and proves Theorem 28 without Archimedes's Axiom.
+:subtitle: The Measure of Area of Triangles and Polygons
 
 .. _grundlagen-en-s20:
 
-§ 20: The Measure of Area of Triangles and Polygons
-===================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 20
+====
 
 **Definition.** If in a triangle :g:`ABC <0049.g1:< A B C >>` with sides :g:`a <0049.g1:a>`, :g:`b <0049.g1:b>`, :g:`c <0049.g1:c>` we construct the two altitudes :g:`h_a = AD <0049.g1:ha>` and :g:`h_b = BE <0049.g1:hb>`, then from the similarity of the right-angled triangles :g:`BCE <0049.g1:< B C E >>` (with right angle :g:`∠BEC <0049.g1:< B E C )>`) and :g:`ACD <0049.g1:< A C D >>` (with right angle :g:`∠ADC <0049.g1:< A D C )>`) there follows by Theorem 22 the proportion
 

@@ -4,19 +4,17 @@
 :canonical_id: § 29
 :breadcrumb_title: § 29
 :order: 29
+:subtitle: Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
 :folios: 0073, 0074, 0075, 0076
 :page: 67–70
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s29:
 
-§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems
-====================================================================================
+§ 29
+====
 
 .. rst-class:: german-source
-
-§ 29. Aufbau einer räumlichen Geometrie mit Hülfe eines Desarguesschen Zahlensystems.
--------------------------------------------------------------------------------------
 
 Es sei nun irgend ein Desarguessches Zahlensystem :math:`D` vorgelegt; *dasselbe ermöglicht uns den Aufbau einer räumlichen Geometrie, in der die Axiome* I, II, III *sämtlich erfüllt sind.*
 

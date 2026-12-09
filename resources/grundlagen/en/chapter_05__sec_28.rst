@@ -1,11 +1,10 @@
 :excerpt: Orders the congruence-free segment calculus by the six linear four-point orderings of Axiom II 4 and defines a Desarguesian number system satisfying all rules of § 13 except commutative multiplication and the Archimedean axiom.
+:subtitle: The Totality of Segments Conceived as a Complex Number System
 
 .. _grundlagen-en-s28:
 
-§ 28. The Totality of Segments Conceived as a Complex Number System
-===================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 28
+====
 
 We see immediately that for our new :term:`segment calculus <streckenrechnung>` established in § 24, Laws 1–6 of § 13 are fulfilled.
 

@@ -2,6 +2,7 @@
 :canonical_id: § 11
 :breadcrumb_title: § 11
 :order: 11
+:subtitle: Independence of the Axioms of Congruence
 :folios: 0029, 0030
 :page: 23–24
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s11:
 
-§ 11: Independence of the Axioms of Congruence
-==============================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 11
+====
 
 We shall recognize the :term:`independence <unabhaengigkeit>` of the :term:`axioms of congruence <congruenz>` by carrying out the proof that Axiom IV 6—or, what comes to the same thing, the first congruence theorem for triangles, namely Theorem 10—cannot be derived by logical inference from the remaining axioms I, II, III, IV 1–5, and V.
 

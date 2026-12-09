@@ -4,19 +4,17 @@
 :canonical_id: § 4
 :breadcrumb_title: § 4
 :order: 4
+:subtitle: Folgerungen aus den Axiomen der Verknüpfung und der Anordnung
 :folios: 0013, 0014, 0015
 :page: 7–9
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s4:
 
-§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung
-==================================================================
+§ 4
+===
 
 .. rst-class:: german-source
-
-§ 4. Folgerungen aus den Axiomen der Verknüpfung und der Anordnung.
--------------------------------------------------------------------
 
 Zunächst leiten wir aus den linearen Axiomen II 1—4 ohne Mühe folgende Sätze ab:
 

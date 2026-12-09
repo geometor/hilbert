@@ -1,11 +1,10 @@
 :excerpt: Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes's Axiom embeds lines into the real numbers.
+:subtitle: The Equations of Straight Lines and Planes
 
 .. _grundlagen-en-s17:
 
-§ 17: The Equations of Straight Lines and Planes
-================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 17
+====
 
 To the system of :term:`segments <strecke>` considered hitherto we now adjoin a second system of segments of the same kind; we conceive of the segments of the new system as distinguished by a special sign and call them “*negative*” segments, in contradistinction to the “*positive*” segments considered heretofore. If we further introduce the segment :math:`0` determined by a single point, then under suitable stipulations all the rules of calculation for real numbers compiled in § 13 hold in this extended :term:`calculus of segments <streckenrechnung>`. We highlight the following special facts:
 

@@ -4,19 +4,17 @@
 :canonical_id: § 15
 :breadcrumb_title: § 15
 :order: 15
+:subtitle: Die Streckenrechnung auf Grund des Pascalschen Satzes
 :folios: 0038, 0039, 0040, 0041
 :page: 32–35
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s15:
 
-§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes
-===========================================================
+§ 15
+====
 
 .. rst-class:: german-source
-
-§ 15. Die Streckenrechnung auf Grund des Pascalschen Satzes.
-------------------------------------------------------------
 
 Der im vorigen Paragraph bewiesene Pascalsche Satz setzt uns in den Stand, in die Geometrie eine Rechnung mit Strecken einzuführen, in der die Rechnungsregeln für reelle Zahlen sämtlich unverändert gültig sind.
 

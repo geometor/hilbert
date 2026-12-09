@@ -4,19 +4,17 @@
 :canonical_id: § 23
 :breadcrumb_title: § 23
 :order: 23
+:subtitle: Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
 :folios: 0057, 0058, 0059, 0060, 0061
 :page: 51–55
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s23:
 
-§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome
-==================================================================================================
+§ 23
+====
 
 .. rst-class:: german-source
-
-§ 23. Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Hülfe der Congruenzaxiome.
----------------------------------------------------------------------------------------------------
 
 Wir untersuchen nun die Frage, ob in der ebenen Geometrie auch ohne Hülfe der Congruenzaxiome der Desarguessche Satz bewiesen werden kann, und gelangen dabei zu folgendem Resultate:
 

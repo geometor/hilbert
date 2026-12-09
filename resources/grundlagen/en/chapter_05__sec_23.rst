@@ -1,11 +1,10 @@
 :excerpt: Proves the unprovability of Desargues's theorem in the plane without triangle congruence IV 6 (Theorem 33) by constructing Hilbert's 1899 refracted-ellipse non-Desarguesian geometry.
+:subtitle: Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms
 
 .. _grundlagen-en-s23:
 
-§ 23. Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms
-=====================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 23
+====
 
 We now investigate the question whether :term:`Desargues's theorem <desarguesscher-satz>` can also be proved in planar geometry without the aid of the :term:`congruence axioms <congruenz>`, and thereby arrive at the following result:
 

@@ -1,11 +1,10 @@
 :excerpt: From Axioms I and II alone, Hilbert deduces linear density (Theorem 3), total ordering of any finite collinear point set (Theorem 4), planar separation into half-planes (Theorem 5), half-rays, Jordan separation for simple polygons (Theorem 6), and spatial half-space separation (Theorem 7).
+:subtitle: Consequences of the Axioms of Incidence and Order
 
 .. _grundlagen-en-s4:
 
-§ 4: Consequences of the Axioms of Incidence and Order
-======================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 4
+===
 
 First we deduce without difficulty the following theorems from the linear axioms II 1–4:
 

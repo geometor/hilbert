@@ -1,11 +1,10 @@
 :excerpt: Introduces complex number systems through seventeen algebraic axioms covering field operations, linear ordering, and the Archimedean property, framing the logical dependence questions of Chapters III and VI.
+:subtitle: Complex Number Systems
 
 .. _grundlagen-en-s13:
 
-§ 13: Complex Number Systems
-============================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 13
+====
 
 At the beginning of this chapter we wish to set forth a few brief explanations concerning complex number systems, which will later be useful to us especially for facilitating the exposition.
 

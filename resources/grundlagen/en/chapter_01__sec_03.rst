@@ -1,11 +1,10 @@
 :excerpt: Axiom Group II defines the primitive ternary relation of betweenness through four linear order axioms (II 1–4), defines line segments and their interior and exterior points, and introduces Pasch's planar separation axiom (II 5).
+:subtitle: Axiom Group II: Axioms of Order
 
 .. _grundlagen-en-s3:
 
-§ 3: Axiom Group II: Axioms of Order
-====================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 3
+===
 
 The axioms of this group\ [#fn_en_s3_1]_ define the concept “:term:`between <zwischen>`” and, on the basis of this concept, make possible the :term:`ordering <anordnung>` of points upon a straight line, in a plane, and in space.
 

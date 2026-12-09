@@ -1754,7 +1754,8 @@
       "collection_heading": "Treatise Structure",
       "collection": {
         "sort": "order"
-      }
+      },
+      "intro": ".. picture:: 0005.g1.png\n   :class: archival-plate\n   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.\n   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex."
     },
     {
       "path": "chapter_01",
@@ -1762,7 +1763,7 @@
       "canonical_id": "Chapter I",
       "breadcrumb_title": "Chapter I",
       "order": 2,
-      "title": "Chapter I: The Five Groups of Axioms",
+      "title": "Chapter I",
       "tracks": "English: index | Summary: summary",
       "folios": "0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025",
       "excerpt": "Establishes the primitive elements (points, lines, planes) and Hilbert's five independent axiom groups—incidence, order, parallels, congruence, and Archimedean continuity—across §§ 1–8 with Figures 1–13.",
@@ -1777,7 +1778,8 @@
       "rubric": "*Kapitel I: Die fünf Axiomgruppen* — §§ 1–8 (pp. 4–19 · Figs. 1–13)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "The Five Groups of Axioms"
     },
     {
       "path": "chapter_02",
@@ -1785,7 +1787,7 @@
       "canonical_id": "Chapter II",
       "breadcrumb_title": "Chapter II",
       "order": 3,
-      "title": "Chapter II: Consistency and Mutual Independence of the Axioms",
+      "title": "Chapter II",
       "tracks": "English: index | Summary: summary",
       "folios": "0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032",
       "excerpt": "Proves relative consistency via the countable Pythagorean field Omega and constructs non-Euclidean, non-congruence, and non-Archimedean models across §§ 9–12 with Figures 14–15.",
@@ -1800,7 +1802,8 @@
       "rubric": "*Kapitel II: Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome* — §§ 9–12 (pp. 19–26 · Figs. 14–15)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "Consistency and Mutual Independence of the Axioms"
     },
     {
       "path": "chapter_03",
@@ -1808,7 +1811,7 @@
       "canonical_id": "Chapter III",
       "breadcrumb_title": "Chapter III",
       "order": 4,
-      "title": "Chapter III: The Theory of Proportion",
+      "title": "Chapter III",
       "tracks": "English: index | Summary: summary",
       "folios": "0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
       "excerpt": "Establishes Euclidean proportion and similarity without the Archimedean axiom by proving Pascal's theorem and building a commutative segment calculus across §§ 13–17 with Figures 16–27.",
@@ -1823,7 +1826,8 @@
       "rubric": "*Kapitel III: Die Lehre von den Proportionen* — §§ 13–17 (pp. 26–39 · Figs. 16–27)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "The Theory of Proportion"
     },
     {
       "path": "chapter_04",
@@ -1831,7 +1835,7 @@
       "canonical_id": "Chapter IV",
       "breadcrumb_title": "Chapter IV",
       "order": 5,
-      "title": "Chapter IV: The Theory of Plane Areas",
+      "title": "Chapter IV",
       "tracks": "English: index | Summary: summary",
       "folios": "0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
       "excerpt": "Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35.",
@@ -1846,7 +1850,8 @@
       "rubric": "*Kapitel IV: Die Lehre von den Flächeninhalten in der Ebene* — §§ 18–21 (pp. 40–49 · Figs. 28–35)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "The Theory of Plane Areas"
     },
     {
       "path": "chapter_05",
@@ -1854,7 +1859,7 @@
       "canonical_id": "Chapter V",
       "breadcrumb_title": "Chapter V",
       "order": 6,
-      "title": "Chapter V: Desargues's Theorem",
+      "title": "Chapter V",
       "tracks": "English: index | Summary: summary",
       "folios": "0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076",
       "excerpt": "Proves the unprovability of Desargues's theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across §§ 22–30 with Figures 35a–47.",
@@ -1869,7 +1874,8 @@
       "rubric": "*Kapitel V: Der Desarguessche Satz* — §§ 22–30 (pp. 49–70 · Figs. 35a–47)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "Desargues's Theorem"
     },
     {
       "path": "chapter_06",
@@ -1877,7 +1883,7 @@
       "canonical_id": "Chapter VI",
       "breadcrumb_title": "Chapter VI",
       "order": 7,
-      "title": "Chapter VI: Pascal's Theorem",
+      "title": "Chapter VI",
       "tracks": "English: index | Summary: summary",
       "folios": "0077, 0078, 0079, 0080, 0081, 0082, 0083",
       "excerpt": "Establishes that Pascal's theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.",
@@ -1892,7 +1898,8 @@
       "rubric": "*Kapitel VI: Der Pascalsche Satz* — §§ 31–35 (pp. 71–77)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "Pascal's Theorem"
     },
     {
       "path": "chapter_07",
@@ -1900,7 +1907,7 @@
       "canonical_id": "Chapter VII",
       "breadcrumb_title": "Chapter VII",
       "order": 8,
-      "title": "Chapter VII: Geometrical Constructions Based on Axioms I–V",
+      "title": "Chapter VII",
       "tracks": "English: index | Summary: summary",
       "folios": "0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094",
       "excerpt": "Characterizes exact constructions feasible by straightedge and segment-transporter alone through totally positive algebraic extensions and sums of four squares across §§ 36–39 with Figures 48–50.",
@@ -1915,7 +1922,8 @@
       "rubric": "*Kapitel VII: Die geometrischen Konstruktionen auf Grund der Axiome I–V* — §§ 36–39 (pp. 78–88 · Figs. 48–50)",
       "collection": {
         "sort": "order"
-      }
+      },
+      "subtitle": "Geometrical Constructions Based on Axioms I–V"
     }
   ]
 }

@@ -2,6 +2,7 @@
 :canonical_id: § 23
 :breadcrumb_title: § 23
 :order: 23
+:subtitle: Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms
 :folios: 0057, 0058, 0059, 0060, 0061
 :page: 51–55
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s23:
 
-§ 23. Unprovability of Desargues's Theorem in the Plane Without the Congruence Axioms
-=====================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 23
+====
 
 We now investigate the question whether :term:`Desargues's theorem <desarguesscher-satz>` can also be proved in planar geometry without the aid of the :term:`congruence axioms <congruenz>`, and thereby arrive at the following result:
 

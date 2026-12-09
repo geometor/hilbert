@@ -12,7 +12,7 @@
 :location: Leipzig / Göttingen
 :year: 1899
 :languages: English, German
-:tracks: English: index | German: title-de | Summary: summary
+:tracks: English: index | German (1899): title-de | Summary: summary
 :folios: 0005, 0007
 :kicker: Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures
 :description: David Hilbert's 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend's 1902 historical translation.
@@ -42,6 +42,11 @@ Foundations of Geometry
    “Thus all human knowledge begins with intuitions, passes thence to concepts, and ends with ideas.”
 
    — :person:`Immanuel Kant <kant>`, :cite:`*Kritik der reinen Vernunft* <kant:1781>`, *Elementarlehre*, 2. T., 2. Abt. (*A 702 / B 730*)
+
+.. picture:: 0005.g1.png
+   :class: archival-plate
+   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.
+   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.
 
 ----
 

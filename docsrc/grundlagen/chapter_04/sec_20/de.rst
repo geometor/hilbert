@@ -4,19 +4,17 @@
 :canonical_id: § 20
 :breadcrumb_title: § 20
 :order: 20
+:subtitle: Das Flächenmass von Dreiecken und Polygonen
 :folios: 0049, 0050, 0051, 0052
 :page: 43–46
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s20:
 
-§ 20. Das Flächenmass von Dreiecken und Polygonen
-=================================================
+§ 20
+====
 
 .. rst-class:: german-source
-
-§ 20. Das Flächenmass von Dreiecken und Polygonen.
---------------------------------------------------
 
 **Definition.** Wenn wir in einem Dreieck :math:`ABC` mit den Seiten :math:`a, b, c` die beiden Höhen :math:`h_a = AD`, :math:`h_b = BE` construiren, so folgt aus der Aehnlichkeit der Dreiecke :math:`BCE` und :math:`ACD` nach Satz 22 die Proportion
 

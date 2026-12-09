@@ -2,6 +2,7 @@
 :canonical_id: § 37
 :breadcrumb_title: § 37
 :order: 37
+:subtitle: Analytic Representation of the Coordinates of Constructible Points
 :folios: 0086, 0087, 0088
 :page: 80–82
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s37:
 
-§ 37. Analytic Representation of the Coordinates of Constructible Points
-========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 37
+====
 
 Besides the elementary geometric problems treated in § 36, there exists a wide range of further problems whose solution requires only the drawing of straight lines and the laying-off of segments. In order to survey the domain of all problems solvable in this way, we base our further inquiry upon a rectangular coordinate system and conceive the coordinates of points in the usual manner as real numbers or as functions of certain arbitrary parameters. To answer the question concerning the totality of all constructible points, we proceed as follows:
 

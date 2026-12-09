@@ -1,11 +1,10 @@
 :excerpt: Demonstrates that every planar incidence theorem valid under Axioms I 1–2 and II–V reduces via coordinates over the algebraic domain Omega and the segment calculus to a combination of Desargues's and Pascal's theorems without invoking congruence.
+:subtitle: Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
 
 .. _grundlagen-en-s35:
 
-§ 35. Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
-==================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 35
+====
 
 Every planar incidence theorem necessarily has the following form: one first selects a system of points and straight lines arbitrarily, or subject to the condition that united position is prescribed for certain of these points and straight lines; if one then constructs joining lines and points of intersection in the familiar manner, one arrives finally at a definite system of three straight lines of which the theorem asserts that they pass through one and the same point.
 

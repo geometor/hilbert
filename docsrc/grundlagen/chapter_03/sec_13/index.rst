@@ -2,6 +2,7 @@
 :canonical_id: § 13
 :breadcrumb_title: § 13
 :order: 13
+:subtitle: Complex Number Systems
 :folios: 0032, 0033, 0034
 :page: 26–28
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s13:
 
-§ 13: Complex Number Systems
-============================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 13
+====
 
 At the beginning of this chapter we wish to set forth a few brief explanations concerning complex number systems, which will later be useful to us especially for facilitating the exposition.
 

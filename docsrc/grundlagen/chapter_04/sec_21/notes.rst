@@ -58,6 +58,32 @@ Cross-Repository Concordance Links
   - :external+euclid:doc:`Euclid — C.N. 2, C.N. 3, C.N. 5; Book I, Props. 35–45 <heath/volume_I/book_i/propositions/35/commentary>`: Heath (Vol. I, p. 328 on :ref:`I.35 <euclid:i.35>`) directly cites Hilbert's distinction between polygons equal by decomposition (1899 flächengleich / later zerlegungsgleich) and polygons of equal content by subtraction of congruent pieces (inhaltsgleich / ergänzungsgleich). Moreover, Hilbert proves :ref:`Euclid's Common Notion 5 <euclid:i.cn.5>` ('The whole is greater than the part' for polygon area, De Zolt's postulate) as Theorem 31 using segment-algebra area measures!
   - :external+hoenen:doc:`Hoenen — Caput IV (Exact Equality of Magnitude) <de_noetica_geometriae/caput-4/index>`: Clarifies the axiomatic vs. intuitive basis of 'The whole is greater than the part' (:ref:`C.N. 5 <euclid:i.cn.5>`) in polygonal dissection.
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_04/sec_21>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0052 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.png>`__
+     - 46
+     - Fig. 34 (``0052.g1.svg``)
+     - Philological Notes — Folio 0052 (Printed Page 46) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0052.notes.rst>`__)
+   * - `0053 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0053.png>`__
+     - 47
+     - Fig. 35 (``0053.g1.svg``)
+     - Philological Notes — Folio 0053 (Printed Page 47) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0053.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0053.notes.rst>`__)
+   * - `0054 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0054.png>`__
+     - 48
+     - —
+     - Philological Notes — Folio 0054 (Printed Page 48) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0054.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0054.notes.rst>`__)
+   * - `0055 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0055.png>`__
+     - 49
+     - —
+     - Philological Notes — Folio 0055 (Printed Page 49) (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0055.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0055.notes.rst>`__)

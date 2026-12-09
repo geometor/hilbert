@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 21 (the affine two-line Pascal or Pappus Hexagon Theorem) solely from the planar axioms of incidence, order, parallels, and congruence without Archimedes's Axiom, giving both a right-triangle operator commutativity proof and a cyclic-quadrilateral proof.
+:subtitle: Proof of Pascal's Theorem
 
 .. _grundlagen-en-s14:
 
-§ 14: Proof of Pascal's Theorem
-===============================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 14
+====
 
 In this and the following chapter we take as the foundation of our investigation the planar axioms of all groups with the exception of the :term:`Axiom of Archimedes <archimedisches-axiom>`, that is, the axioms I 1–2 and II–IV. In the present Chapter III we propose to establish :person:`Euclid <euclid>`\ ’s :ref:`theory of proportion <euclid:book-v>` by means of the axioms just named—that is, *in the plane and independently of the Axiom of Archimedes*.
 

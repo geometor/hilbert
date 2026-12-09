@@ -2,6 +2,7 @@
 :canonical_id: § 34
 :breadcrumb_title: § 34
 :order: 34
+:subtitle: Proof of the Two Theorems on Pascal's Theorem (Non-Pascalian Geometry)
 :folios: 0081
 :page: 75
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s34:
 
-§ 34. Proof of the Two Theorems on Pascal's Theorem (Non-Pascalian Geometry)
-============================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 34
+====
 
 If in a spatial geometry all of Axioms I, II, III are fulfilled, then :term:`Desargues's theorem <desarguesscher-satz>` (Theorem 32) holds as well, and consequently, by Chapter V, §§ 24–26, it is possible to introduce into this geometry a :term:`segment calculus <streckenrechnung>` for which prescriptions 1–11, 13–16 in § 13 are valid. If we now assume the :term:`Archimedean axiom <archimedisches-axiom>` V in our geometry, then clearly the Archimedean theorem (Theorem 17 in § 13) holds for the segment calculus, and hence by Theorem 38 the commutative law of multiplication holds as well. Since, however, the definition of the product of two segments here in question—introduced in § 24 (Fig. 40)—coincides with the definition employed in § 15 (Fig. 21), the commutative law of multiplication for two segments signifies here too, according to the construction carried out in § 15, nothing other than :term:`Pascal's theorem <pascalscher-satz>`. The truth of Theorem 36 is thereby established.
 

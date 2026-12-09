@@ -5,8 +5,6 @@
 Contents (1899 Printed Table of Contents)
 =========================================
 
-.. rubric:: David Hilbert — *Foundations of Geometry* (*Inhalt*, B. G. Teubner, Leipzig 1899, pp. 91–92)
-
 This page reproduces in English the exact printed Table of Contents (*Inhalt*, folios ``0097``–``0098``, pp. 91–92) of :person:`David Hilbert <hilbert>`'s 1899 Göttingen *Festschrift* (:cite:`Teubner 1899 <hilbert:1899>`), preserving the original 1899 section divisions and printed page numbers.
 
 .. list-table:: Table of Contents (*Inhalt*, Leipzig 1899, pp. 91–92)

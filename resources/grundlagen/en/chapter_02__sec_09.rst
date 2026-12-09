@@ -1,11 +1,10 @@
 :excerpt: Hilbert proves the relative consistency of Axiom Groups I–V by constructing a countable planar analytic model over the Pythagorean algebraic number field Omega closed under rational operations and square roots of 1 plus omega squared.
+:subtitle: Consistency of the Axioms
 
 .. _grundlagen-en-s9:
 
-§ 9: Consistency of the Axioms
-==============================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 9
+===
 
 The axioms of the five axiom groups set forth in Chapter I do not stand in contradiction with one another; that is, it is not possible by logical deductions to derive from them a fact that contradicts any one of the axioms laid down.\ [#fn_en_s9_1]_ To perceive this, it suffices to exhibit a geometry in which all axioms of the five groups are fulfilled.
 

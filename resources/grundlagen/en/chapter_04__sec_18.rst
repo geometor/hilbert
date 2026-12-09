@@ -1,11 +1,10 @@
 :excerpt: Introduces Hilbert's planar theory of areas without Archimedes's Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving transitivity of both relations in Theorem 24.
+:subtitle: Equidecomposability and Equal Content of Polygons
 
 .. _grundlagen-en-s18:
 
-§ 18: Equidecomposability and Equal Content of Polygons
-=======================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 18
+====
 
 We take as the foundation of the investigations of the present Chapter IV the same axioms as in Chapter III, namely the planar axioms of all groups with the exception of the :term:`Axiom of Archimedes <archimedisches-axiom>`, that is, the axioms I 1–2 and II–IV.
 

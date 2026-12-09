@@ -2,6 +2,7 @@
 :canonical_id: § 2
 :breadcrumb_title: § 2
 :order: 2
+:subtitle: Axiom Group I: Axioms of Incidence
 :folios: 0011, 0012
 :page: 5–6
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s2:
 
-§ 2: Axiom Group I: Axioms of Incidence
-=======================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 2
+===
 
 The axioms of this group establish an :term:`incidence <verknuepfung>` relation among the concepts explained above—points, straight lines, and planes—and read as follows:\ [#fn_en_s2_1]_
 

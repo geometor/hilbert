@@ -4,22 +4,17 @@
 :canonical_id: § 36
 :breadcrumb_title: § 36
 :order: 36
+:subtitle: Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers
 :folios: 0084, 0085, 0086
 :page: 78–80
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s36:
 
-§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers
-===============================================================================
+§ 36
+====
 
 .. rst-class:: german-source
-
-Kapitel VII. Die geometrischen Konstruktionen auf Grund der Axiome I—V.
------------------------------------------------------------------------
-
-§ 36. Die geometrischen Konstruktionen mittelst Lineals und Streckenübertragers.
---------------------------------------------------------------------------------
 
 Es sei eine räumliche Geometrie vorgelegt, in der die sämtlichen Axiome I—V gelten; wir fassen der Einfachheit wegen in diesem Kapitel eine ebene Geometrie ins Auge, die in dieser räumlichen Geometrie enthalten ist, und untersuchen dann die Frage, welche elementaren Konstruktionsaufgaben in einer solchen Geometrie notwendig ausführbar sind.
 

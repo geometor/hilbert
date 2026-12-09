@@ -2,6 +2,7 @@
 :canonical_id: § 39
 :breadcrumb_title: § 39
 :order: 39
+:subtitle: Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter
 :folios: 0091, 0092, 0093, 0094
 :page: 85–88
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s39:
 
-§ 39. Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter
-===========================================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 39
+====
 
 Let a problem of geometrical construction be given that is executable by means of the compass; we will then attempt to establish a criterion that permits one to judge directly from the analytic nature of the problem and its solutions whether the construction is also executable solely by means of straightedge and :term:`segment-transporter <streckenuebertrager>`. This investigation leads us to the following theorem:
 

@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 41, characterizing straightedge-and-segment-transporter constructible points as those whose coordinates arise from given coordinates by rational operations and square roots of sums of two squares, and proves via a right-triangle counterexample that this class is strictly narrower than compass constructions.
+:subtitle: Analytic Representation of the Coordinates of Constructible Points
 
 .. _grundlagen-en-s37:
 
-§ 37. Analytic Representation of the Coordinates of Constructible Points
-========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 37
+====
 
 Besides the elementary geometric problems treated in § 36, there exists a wide range of further problems whose solution requires only the drawing of straight lines and the laying-off of segments. In order to survey the domain of all problems solvable in this way, we base our further inquiry upon a rectangular coordinate system and conceive the coordinates of points in the usual manner as real numbers or as functions of certain arbitrary parameters. To answer the question concerning the totality of all constructible points, we proceed as follows:
 

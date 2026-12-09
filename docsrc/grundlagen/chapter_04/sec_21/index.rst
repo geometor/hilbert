@@ -2,6 +2,7 @@
 :canonical_id: § 21
 :breadcrumb_title: § 21
 :order: 21
+:subtitle: Equal Content and the Measure of Area
 :folios: 0052, 0053, 0054, 0055
 :page: 46–49
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s21:
 
-§ 21. Equal Content and the Measure of Area
-===========================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 21
+====
 
 In § 20 we found that polygons of :term:`equal content <inhaltsgleich>` always have the same :term:`measure of area <flaechenmass>`. This statement can also be inverted.
 

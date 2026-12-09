@@ -2,6 +2,13 @@
 changelog
 =========
 
+
+0.2.2 (2026-12-08)
+------------------
+
+- **changed**: Separated chapter/section subtitles into first-class ``:subtitle:`` frontmatter and eliminated repeated heading/rubric leads across reading tracks.
+- **fixed**: Scrubbed residual reading-track folio leaks in ``resources/grundlagen/en/`` (``chapter_06__sec_33``, ``chapter_07__sec_38``), verified ``publish assemble --check`` with zero diffs and clean HTML + EPUB 3.
+
 0.2.1 (2026-12-03)
 ------------------
 

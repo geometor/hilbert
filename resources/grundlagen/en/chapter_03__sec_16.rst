@@ -1,11 +1,10 @@
 :excerpt: Defines proportion algebraically from the segment calculus without Archimedes's Axiom and proves the Fundamental Theorems of Similitude and Proportion (Theorems 22 and 23), first for right triangles and then generally via the triangle incenter.
+:subtitle: Proportions and the Theorems of Similitude
 
 .. _grundlagen-en-s16:
 
-§ 16: Proportions and the Theorems of Similitude
-================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 16
+====
 
 With the aid of the :term:`calculus of segments <streckenrechnung>` just set forth, :person:`Euclid <euclid>`\ ’s :ref:`theory of proportion <euclid:book-v>` can be established unobjectionably and without the :term:`Axiom of Archimedes <archimedisches-axiom>` in the following manner.
 

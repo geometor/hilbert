@@ -4,19 +4,17 @@
 :canonical_id: § 24
 :breadcrumb_title: § 24
 :order: 24
+:subtitle: Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
 :folios: 0061, 0062, 0063
 :page: 55–57
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s24:
 
-§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes
-==========================================================================================================
+§ 24
+====
 
 .. rst-class:: german-source
-
-§ 24. Einführung einer Streckenrechnung ohne Hülfe der Congruenzaxiome auf Grund des Desarguesschen Satzes.
------------------------------------------------------------------------------------------------------------
 
 Um die Bedeutung des Desarguesschen Satzes (Satz 32) vollständig zu erkennen, legen wir eine ebene Geometrie zu Grunde, in welcher die Axiome I 1—2, II—III, d. h. die sämtlichen ebenen Axiome der ersten drei Axiomgruppen gültig sind, und führen in diese Geometrie *unabhängig* von den Congruenzaxiomen auf folgende Weise eine neue Streckenrechnung ein.
 

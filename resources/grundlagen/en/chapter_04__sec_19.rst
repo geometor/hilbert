@@ -1,11 +1,10 @@
 :excerpt: Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and states Theorem 28 analyzing Euclid I.39 and Common Notion 5.
+:subtitle: Parallelograms and Triangles with Equal Base and Altitude
 
 .. _grundlagen-en-s19:
 
-§ 19: Parallelograms and Triangles with Equal Base and Altitude
-===============================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 19
+====
 
 The well-known :ref:`line of reasoning of Euclid <euclid:i.35>` illustrated in the accompanying figures yields the theorem:
 

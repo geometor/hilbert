@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 40, showing that every geometric construction solvable on the basis of Axioms I to V alone can be carried out using only a straightedge and a segment-transporter by reducing parallels, perpendiculars, and angle transfer to line drawing and segment laying-off.
+:subtitle: Geometrical Constructions Using Straightedge and Segment-Transporter
 
 .. _grundlagen-en-s36:
 
-§ 36. Geometrical Constructions Using Straightedge and Segment-Transporter
-==========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 36
+====
 
 Let a spatial geometry be given in which all of Axioms I–V hold; for the sake of simplicity, we consider in this chapter a planar geometry contained within this spatial geometry and investigate the question of which elementary problems of construction are necessarily executable in such a geometry.
 

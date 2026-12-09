@@ -1,11 +1,10 @@
 :excerpt: Proves the converse equivalence between equal polygonal content and equal segment-valued area measure (Theorem 30) and deduces De Zolt's theorem (Theorem 31) independently of the Archimedean axiom.
+:subtitle: Equal Content and the Measure of Area
 
 .. _grundlagen-en-s21:
 
-§ 21. Equal Content and the Measure of Area
-===========================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 21
+====
 
 In § 20 we found that polygons of :term:`equal content <inhaltsgleich>` always have the same :term:`measure of area <flaechenmass>`. This statement can also be inverted.
 

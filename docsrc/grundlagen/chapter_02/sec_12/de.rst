@@ -4,19 +4,17 @@
 :canonical_id: § 12
 :breadcrumb_title: § 12
 :order: 12
+:subtitle: Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
 :folios: 0030, 0031, 0032
 :page: 24–26
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s12:
 
-§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie)
-================================================================================
+§ 12
+====
 
 .. rst-class:: german-source
-
-§ 12. Die Unabhängigkeit des Stetigkeitsaxioms V (Nicht-Archimedische Geometrie).
----------------------------------------------------------------------------------
 
 Um die Unabhängigkeit des Archimedischen Axioms V zu beweisen, müssen wir eine Geometrie herstellen, in der sämtliche Axiome mit Ausnahme des Archimedischen Axioms erfüllt sind [#f0030-1]_.
 

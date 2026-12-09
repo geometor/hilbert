@@ -1,11 +1,10 @@
 :excerpt: Axiom Group I comprises seven incidence axioms—two planar (I 1–2) and five spatial (I 3–7)—governing how points, straight lines, and planes determine one another and establishing Theorems 1 and 2 on linear and planar intersections.
+:subtitle: Axiom Group I: Axioms of Incidence
 
 .. _grundlagen-en-s2:
 
-§ 2: Axiom Group I: Axioms of Incidence
-=======================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 2
+===
 
 The axioms of this group establish an :term:`incidence <verknuepfung>` relation among the concepts explained above—points, straight lines, and planes—and read as follows:\ [#fn_en_s2_1]_
 

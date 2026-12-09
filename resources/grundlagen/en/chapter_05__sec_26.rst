@@ -1,11 +1,10 @@
 :excerpt: Proves the associative law of multiplication a(bc) = (ab)c and both the left and right distributive laws a(b + c) = ab + ac and (a + b)c = ac + bc in the Desarguesian segment calculus using Figures 43–45, with Dr. von Schaper's distributive-law proofs.
+:subtitle: The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus
 
 .. _grundlagen-en-s26:
 
-§ 26. The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus
-=====================================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 26
+====
 
 Under our assumptions, the *associative* law also holds for the multiplication of segments:
 

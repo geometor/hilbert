@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 44 for one-parameter constructions, establishing that a ruler-and-compass problem requiring n minimal square roots is solvable by straightedge and segment-transporter if and only if it possesses exactly 2ⁿ real solutions for all real parameter positions, and classifies regular polygons, Malfatti's problem, and Apollonius's tangency problem.
+:subtitle: Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter
 
 .. _grundlagen-en-s39:
 
-§ 39. Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter
-===========================================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 39
+====
 
 Let a problem of geometrical construction be given that is executable by means of the compass; we will then attempt to establish a criterion that permits one to judge directly from the analytic nature of the problem and its solutions whether the construction is also executable solely by means of straightedge and :term:`segment-transporter <streckenuebertrager>`. This investigation leads us to the following theorem:
 

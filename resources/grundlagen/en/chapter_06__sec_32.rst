@@ -1,11 +1,10 @@
 :excerpt: Proves Theorem 38, demonstrating that in any Archimedean ordered number system satisfying laws 1 to 11 and 13 to 17 of section 13, the commutative law of multiplication follows necessarily from the remaining laws of arithmetic.
+:subtitle: The Commutative Law of Multiplication in an Archimedean Number System
 
 .. _grundlagen-en-s32:
 
-§ 32. The Commutative Law of Multiplication in an Archimedean Number System
-===========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 32
+====
 
 The proofs of Theorems 36 and 37 rest essentially upon certain mutual relations holding among the rules of calculation and fundamental facts of arithmetic, the knowledge of which appears to be of interest on its own account. We establish the following two theorems:
 

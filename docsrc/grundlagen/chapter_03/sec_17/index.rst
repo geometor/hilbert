@@ -2,6 +2,7 @@
 :canonical_id: § 17
 :breadcrumb_title: § 17
 :order: 17
+:subtitle: The Equations of Straight Lines and Planes
 :folios: 0043, 0044, 0045
 :page: 37–39
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s17:
 
-§ 17: The Equations of Straight Lines and Planes
-================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 17
+====
 
 To the system of :term:`segments <strecke>` considered hitherto we now adjoin a second system of segments of the same kind; we conceive of the segments of the new system as distinguished by a special sign and call them “*negative*” segments, in contradistinction to the “*positive*” segments considered heretofore. If we further introduce the segment :math:`0` determined by a single point, then under suitable stipulations all the rules of calculation for real numbers compiled in § 13 hold in this extended :term:`calculus of segments <streckenrechnung>`. We highlight the following special facts:
 

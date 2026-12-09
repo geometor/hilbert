@@ -2,6 +2,7 @@
 :canonical_id: § 10
 :breadcrumb_title: § 10
 :order: 10
+:subtitle: Independence of the Parallel Axiom (Non-Euclidean Geometry)
 :folios: 0027, 0028
 :page: 21–22
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s10:
 
-§ 10: Independence of the Parallel Axiom (Non-Euclidean Geometry)
-=================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 10
+====
 
 Having recognized the :term:`consistency <widerspruchslosigkeit>` of the axioms, it is of interest to investigate whether they are all mutually independent (:term:`mutual independence <unabhaengigkeit>`). In fact, it turns out that *none* of the axioms can be derived by logical inference from the remaining ones.
 

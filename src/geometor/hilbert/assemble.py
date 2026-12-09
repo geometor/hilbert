@@ -150,6 +150,15 @@ def _normalize_unit_key(raw: str) -> str:
     return raw.removeprefix(prefix)
 
 
+def _split_section_title(raw_title: str) -> tuple[str, str]:
+    """Split jammed ``§ N. Subtitle`` or ``§ N: Subtitle`` into heading and subtitle."""
+    s = " ".join((raw_title or "").splitlines()).strip()
+    m = re.match(r"^(§+\s*\d+(?:\.\d+)?)\s*[:.]\s*(.+)$", s)
+    if m:
+        return (m.group(1).strip(), m.group(2).strip())
+    return (s, "")
+
+
 _SATZ_PARA_RE = re.compile(r"^(?:\*\*)?Satz\s+(\d+)\b")
 
 
@@ -383,7 +392,7 @@ def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> lis
         "   :class: archival-plate\n"
         "   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page "
         "of Hilbert's Grundlagen der Geometrie.\n"
-        "   :caption: **B. G. Teubner Monogram (1899 Title Page, Folio 0005).** Archival "
+        "   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival "
         "publisher emblem inverted for the Nocturnal Codex.\n"
     )
     if _write_if_changed(book_docsrc / "title-de.rst", content, write=write):
@@ -517,6 +526,8 @@ def assemble_edition(
                 f":breadcrumb_title: {crumb}",
                 f":order: {order_val}",
             ]
+            if en_meta.get("subtitle"):
+                fm.append(f":subtitle: {en_meta['subtitle']}")
             if is_contents:
                 fm.append(":type: contents")
                 fm.append(":historical_toc: true")
@@ -541,15 +552,17 @@ def assemble_edition(
         # Track 2: 1899 German Original compiled straight from folios/<NNNN>.rst -> de.rst
         u_recs = folios_by_unit.get(unit_path) or []
         if u_recs:
+            head_de, sub_de = _split_section_title(title_de)
             raw_de = assemble_unit_folios(
                 u_recs,
                 edition_slug="",
-                heading=title_de,
+                heading=head_de,
+                subtitle=sub_de,
                 canonical_id=canon_id,
                 order=int(order_val),
                 track_type="de",
                 rst_class="german-source",
-                skip_leading_headings=False,
+                skip_leading_headings=True,
                 strip_superseded_pngs=True,
                 emit_inline_folios=False,
             )
@@ -563,6 +576,8 @@ def assemble_edition(
                 f":breadcrumb_title: {crumb}",
                 f":order: {order_val}",
             ]
+            if sub_de:
+                fm_de.append(f":subtitle: {sub_de}")
             if is_contents:
                 fm_de.append(":historical_toc: true")
             if folios_csv:

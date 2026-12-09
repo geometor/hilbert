@@ -1,11 +1,10 @@
 :excerpt: Synthesizes Chapter V in Theorem 35: Desargues's theorem is the exact necessary and sufficient condition for a planar geometry satisfying I 1–2, II, III to be embeddable in a spatial geometry satisfying I, II, III, and likewise unlocks spaces of arbitrary dimension.
+:subtitle: The Significance of Desargues's Theorem
 
 .. _grundlagen-en-s30:
 
-§ 30. The Significance of Desargues's Theorem
-=============================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 30
+====
 
 If in a planar geometry Axioms I 1–2, II, III are fulfilled and, in addition, :term:`Desargues's theorem <desarguesscher-satz>` holds, then by §§ 24–28 it is always possible to introduce into this geometry a :term:`segment calculus <streckenrechnung>` to which Rules 1–11, 13–16 of § 13 are applicable. We next regard the totality of these segments as a complex number system and construct from it, according to the developments of § 29, a spatial geometry in which all Axioms I, II, III are valid.
 

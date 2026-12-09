@@ -1,11 +1,10 @@
 :excerpt: Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles and linear segment addition.
+:subtitle: Independence of the Axioms of Congruence
 
 .. _grundlagen-en-s11:
 
-§ 11: Independence of the Axioms of Congruence
-==============================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 11
+====
 
 We shall recognize the :term:`independence <unabhaengigkeit>` of the :term:`axioms of congruence <congruenz>` by carrying out the proof that Axiom IV 6—or, what comes to the same thing, the first congruence theorem for triangles, namely Theorem 10—cannot be derived by logical inference from the remaining axioms I, II, III, IV 1–5, and V.
 

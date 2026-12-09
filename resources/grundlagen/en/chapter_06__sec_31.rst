@@ -1,11 +1,10 @@
 :excerpt: Announces two fundamental theorems on the provability of Pascal's theorem without congruence: it follows from Axioms I, II, III, and V together with the Archimedean axiom, but is unprovable from Axioms I, II, and III alone.
+:subtitle: Two Theorems on the Provability of Pascal's Theorem
 
 .. _grundlagen-en-s31:
 
-§ 31. Two Theorems on the Provability of Pascal's Theorem
-=========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 31
+====
 
 :term:`Desargues's theorem <desarguesscher-satz>` (Theorem 32), as is well known, can be proved from Axioms I, II, III—that is, by making essential use of the spatial axioms; in § 23 I showed that proving it without the spatial axioms of Group I and without the :term:`congruence axioms <congruenz>` IV is impossible, even when the use of the :term:`Archimedean axiom <archimedisches-axiom>` is permitted.
 

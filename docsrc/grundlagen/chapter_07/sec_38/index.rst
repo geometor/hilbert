@@ -2,6 +2,7 @@
 :canonical_id: § 38
 :breadcrumb_title: § 38
 :order: 38
+:subtitle: Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares
 :folios: 0088, 0089, 0090, 0091
 :page: 82–85
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s38:
 
-§ 38. Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares
-============================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 38
+====
 
 Further treatment of the question concerning the feasibility of geometrical constructions by means of straightedge and :term:`segment-transporter <streckenuebertrager>` requires several theorems of a number-theoretic and algebraic character which, as it seems to me, are also of interest in their own right.
 
@@ -81,7 +80,7 @@ It would likely be very difficult to formulate and prove the corresponding facts
 
 .. [#fn_en_s38_1] “Ueber die Theorie der relativquadratischen Zahlkörper”, *Jahresber. d. Deutschen Math.-Vereinigung* Bd. 6, 1899 and *Math. Ann.* Bd. 51; further: “Ueber die Theorie der relativ-Abelschen Zahlkörper”, *Nachr. d. K. Ges. d. Wiss. zu Göttingen* 1898.
 
-.. [#fn_en_s38_2] *Editorial note:* On p. 83 (folio ``0089``) of the 1899 Teubner *editio princeps*, the printer erroneously set the third term of this display equation with a second :math:`\xi` as :math:`\alpha\xi^2 + \beta\eta^2 + \gamma\xi^2 = 0`, whereas the prose two lines below correctly names the three unknowns :math:`\xi, \eta, \zeta`. We emit the mathematically intended :math:`\gamma\zeta^2` here.
+.. [#fn_en_s38_2] *Editorial note:* On p. 83 of the 1899 Teubner *editio princeps*, the printer erroneously set the third term of this display equation with a second :math:`\xi` as :math:`\alpha\xi^2 + \beta\eta^2 + \gamma\xi^2 = 0`, whereas the prose two lines below correctly names the three unknowns :math:`\xi, \eta, \zeta`. We emit the mathematically intended :math:`\gamma\zeta^2` here.
 
 .. [#fn_en_s38_3] “Ueber ternäre definite Formen”, *Acta Mathematica* Bd. 17.
 

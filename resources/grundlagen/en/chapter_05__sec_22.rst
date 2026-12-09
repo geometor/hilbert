@@ -1,11 +1,10 @@
 :excerpt: Formulates affine Desargues's theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence.
+:subtitle: Desargues's Theorem and Its Proof in the Plane Using the Congruence Axioms
 
 .. _grundlagen-en-s22:
 
-§ 22. Desargues's Theorem and Its Proof in the Plane Using the Congruence Axioms
-================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 22
+====
 
 Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us imagine some *planar* geometry laid before us and investigate in general the conditions under which this planar geometry can be conceived as part of a spatial geometry in which at least the axioms of Groups I–III are all fulfilled.
 

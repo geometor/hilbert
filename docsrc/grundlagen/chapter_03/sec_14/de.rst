@@ -4,19 +4,17 @@
 :canonical_id: § 14
 :breadcrumb_title: § 14
 :order: 14
+:subtitle: Beweis des Pascalschen Satzes
 :folios: 0034, 0035, 0036, 0037, 0038
 :page: 28–32
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s14:
 
-§ 14. Beweis des Pascalschen Satzes
-===================================
+§ 14
+====
 
 .. rst-class:: german-source
-
-§ 14. Beweis des Pascalschen Satzes.
-------------------------------------
 
 In diesem und dem folgenden Kapitel legen wir unserer Untersuchung die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome I 1—2 und II—IV zu Grunde. In dem gegenwärtigen Kapitel III gedenken wir Euklids Lehre von den Proportionen mittelst der genannten Axiome, d. h. *in der Ebene und unabhängig vom Archimedischen Axiom* zu begründen.
 

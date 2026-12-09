@@ -1,11 +1,10 @@
 :excerpt: Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws directly from Pascal's Theorem and congruence.
+:subtitle: The Calculus of Segments Based upon Pascal's Theorem
 
 .. _grundlagen-en-s15:
 
-§ 15: The Calculus of Segments Based upon Pascal's Theorem
-==========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 15
+====
 
 :term:`Pascal's Theorem <pascalscher-satz>`, proved in the preceding section, puts us in a position to introduce into geometry a :term:`calculus of segments <streckenrechnung>` in which all the rules of calculation for real numbers remain valid without alteration.
 

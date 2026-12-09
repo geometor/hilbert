@@ -2,6 +2,7 @@
 :canonical_id: § 26
 :breadcrumb_title: § 26
 :order: 26
+:subtitle: The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus
 :folios: 0065, 0066, 0067, 0068, 0069
 :page: 59–63
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s26:
 
-§ 26. The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus
-=====================================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 26
+====
 
 Under our assumptions, the *associative* law also holds for the multiplication of segments:
 

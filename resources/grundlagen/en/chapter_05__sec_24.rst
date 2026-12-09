@@ -1,11 +1,10 @@
 :excerpt: Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality, addition, and multiplication by parallel projections.
+:subtitle: Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem
 
 .. _grundlagen-en-s24:
 
-§ 24. Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem
-===============================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 24
+====
 
 In order to recognize completely the significance of :term:`Desargues's theorem <desarguesscher-satz>` (Theorem 32), we take as our foundation a planar geometry in which Axioms I 1–2, II–III—that is, all the planar axioms of the first three axiom groups—are valid, and we introduce into this geometry, *independently* of the :term:`congruence axioms <congruenz>`, a new :term:`segment calculus <streckenrechnung>` in the following manner.
 

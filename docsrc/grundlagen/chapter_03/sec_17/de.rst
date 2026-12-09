@@ -4,19 +4,17 @@
 :canonical_id: § 17
 :breadcrumb_title: § 17
 :order: 17
+:subtitle: Die Gleichungen der Geraden und Ebenen
 :folios: 0043, 0044, 0045
 :page: 37–39
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s17:
 
-§ 17. Die Gleichungen der Geraden und Ebenen
-============================================
+§ 17
+====
 
 .. rst-class:: german-source
-
-§ 17. Die Gleichungen der Geraden und Ebenen.
----------------------------------------------
 
 Zu dem bisherigen System von Strecken fügen wir noch ein zweites ebensolches System von Strecken hinzu; die Strecken des neuen Systems denken wir uns durch ein Merkzeichen kenntlich gemacht und nennen sie dann „*negative*“ Strecken zum Unterschiede von den bisher betrachteten „*positiven*“ Strecken. Führen wir noch die durch einen einzigen Punkt bestimmte Strecke 0 ein, so gelten bei gehörigen Festsetzungen in dieser erweiterten Streckenrechnung sämtliche Rechnungsregeln für reelle Zahlen, die in § 13 zusammengestellt worden sind. Wir heben folgende specielle Thatsachen hervor:
 

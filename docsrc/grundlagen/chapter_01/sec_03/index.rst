@@ -2,6 +2,7 @@
 :canonical_id: § 3
 :breadcrumb_title: § 3
 :order: 3
+:subtitle: Axiom Group II: Axioms of Order
 :folios: 0012, 0013
 :page: 6–7
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s3:
 
-§ 3: Axiom Group II: Axioms of Order
-====================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 3
+===
 
 The axioms of this group\ [#fn_en_s3_1]_ define the concept “:term:`between <zwischen>`” and, on the basis of this concept, make possible the :term:`ordering <anordnung>` of points upon a straight line, in a plane, and in space.
 

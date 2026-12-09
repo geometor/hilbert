@@ -4,19 +4,17 @@
 :canonical_id: § 10
 :breadcrumb_title: § 10
 :order: 10
+:subtitle: Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)
 :folios: 0027, 0028
 :page: 21–22
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s10:
 
-§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie)
-===========================================================================
+§ 10
+====
 
 .. rst-class:: german-source
-
-§ 10. Die Unabhängigkeit des Parallelenaxioms (Nicht-Euklidische Geometrie).
-----------------------------------------------------------------------------
 
 Nachdem wir die Widerspruchslosigkeit der Axiome erkannt haben, ist es von Interesse zu untersuchen, ob sie sämtlich von einander unabhängig sind. In der That zeigt sich, dass keines der Axiome durch logische Schlüsse aus den übrigen abgeleitet werden kann.
 

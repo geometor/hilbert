@@ -1,11 +1,10 @@
 :excerpt: Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines.
+:subtitle: The Equation of the Straight Line Based on the New Segment Calculus
 
 .. _grundlagen-en-s27:
 
-§ 27. The Equation of the Straight Line Based on the New Segment Calculus
-=========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 27
+====
 
 In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that :term:`Desargues's theorem <desarguesscher-satz>` holds in the plane, we have introduced a :term:`segment calculus <streckenrechnung>` in which the commutative law of addition, the associative laws of addition and multiplication, and both distributive laws are valid. In the present section we shall show in what manner an analytic representation of the points and straight lines in the plane is possible on the basis of this segment calculus.
 

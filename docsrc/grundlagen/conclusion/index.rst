@@ -6,7 +6,7 @@
 :page: 89–90
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 :excerpt: Hilbert reflects on the guiding principle of impossibility proofs and purity of method across modern mathematics, and thanks Hans von Schaper, Hermann Minkowski, and Julius Sommer for preparing the figures and reading proofs of the 1899 Festschrift.
-:card_image: ../chapter_07/sec_36/0085.g2.svg
+:card_image: chapter_07/sec_36/0085.g2.svg
 :media_style: vector
 
 .. _grundlagen-en-conclusion:
@@ -14,8 +14,6 @@
 
 Conclusion
 ==========
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
 The preceding treatise is a critical investigation of the principles of geometry; in this investigation we were guided by the fundamental principle of discussing every question that presents itself in such a manner as to examine at the same time whether answering it along a prescribed path with certain restricted means is possible or not possible. This principle seems to me to contain a general and natural rule; indeed, whenever in our mathematical reflections we encounter a problem or conjecture a theorem, our drive for knowledge is satisfied only when we either succeed in the complete solution of that problem and the rigorous proof of that theorem, or clearly recognize the ground for the impossibility of success and thereby at the same time the necessity of failure.
 
