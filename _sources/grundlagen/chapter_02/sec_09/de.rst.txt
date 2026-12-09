@@ -4,22 +4,17 @@
 :canonical_id: § 9
 :breadcrumb_title: § 9
 :order: 9
+:subtitle: Die Widerspruchslosigkeit der Axiome
 :folios: 0025, 0026, 0027
 :page: 19–21
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s9:
 
-§ 9. Die Widerspruchslosigkeit der Axiome
-=========================================
+§ 9
+===
 
 .. rst-class:: german-source
-
-Kapitel II. Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome.
----------------------------------------------------------------------------------
-
-§ 9. Die Widerspruchslosigkeit der Axiome.
-------------------------------------------
 
 Die Axiome der fünf in Kapitel I aufgestellten Axiomgruppen stehen mit einander nicht in Widerspruch, d. h. es ist nicht möglich, durch logische Schlüsse aus denselben eine Thatsache abzuleiten, welche einem der aufgestellten Axiome widerspricht. Um dies einzusehen, genügt es, eine Geometrie anzugeben, in der sämtliche Axiome der fünf Gruppen erfüllt sind.
 

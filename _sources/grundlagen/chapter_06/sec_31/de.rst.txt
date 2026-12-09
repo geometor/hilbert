@@ -4,22 +4,17 @@
 :canonical_id: § 31
 :breadcrumb_title: § 31
 :order: 31
+:subtitle: Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes
 :folios: 0077
 :page: 71
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s31:
 
-§ 31. Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes
-==============================================================
+§ 31
+====
 
 .. rst-class:: german-source
-
-Kapitel VI. Der Pascalsche Satz.
---------------------------------
-
-§ 31. Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes.
----------------------------------------------------------------
 
 Der Desarguessche Satz (Satz 32) lässt sich bekanntlich aus
 den Axiomen I, II, III, d. h. unter wesentlicher Benutzung der

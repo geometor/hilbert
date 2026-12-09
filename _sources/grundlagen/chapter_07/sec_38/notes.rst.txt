@@ -44,6 +44,32 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput III–V (Constructibility, Existence, and Purity of Method) <de_noetica_geometriae/caput-5/index>`: Echoes Hilbert's concluding methodological principle of 'purity of method' (Reinheit der Methode): employing in every proof only those axioms intrinsically demanded by the nature of the proposition.
   - :external+pappus:doc:`Pappus — Synagoge Book III & VII (Plane, Solid, and Linear Construction Problems) <theorems/cross-ratios-harmonics/index>`: Refines Pappus's ancient classification of plane (ruler-and-compass) problems by splitting quadratic extensions √α into Pythagorean sums of squares (constructible by ruler + segment-transferer) vs. general positive radicals requiring full compass intersections.
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_07/sec_38>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0088 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.png>`__
+     - 82
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0088.notes.rst>`__)
+   * - `0089 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0089.png>`__
+     - 83
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0089.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0089.notes.rst>`__)
+   * - `0090 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0090.png>`__
+     - 84
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0090.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0090.notes.rst>`__)
+   * - `0091 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.png>`__
+     - 85
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0091.notes.rst>`__)

@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR</title>
+  <title>§ 17 — Foundations of Geometry • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/" />
   <meta name="description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:title" content="§ 17 — Foundations of Geometry • GEOMETOR" />
   <meta property="og:description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 17: The Equations of Straight Lines and Planes — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:title" content="§ 17 — Foundations of Geometry • GEOMETOR" />
   <meta name="twitter:description" content="Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
@@ -96,7 +96,7 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -116,14 +116,14 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../../chapter_04/index.html" title="Chapter IV: The Theory of Plane Areas"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../../chapter_04/index.html" title="Chapter IV"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <section class="level-1" id="the-equations-of-straight-lines-and-planes">
-        <span id="grundlagen-en-s17"></span><h1>§ 17: The Equations of Straight Lines and Planes<a class="headerlink" href="#the-equations-of-straight-lines-and-planes" title="Link to this heading">¶</a></h1>
-        <p class="rubric">David Hilbert — <em>Foundations of Geometry</em> (GEOMETOR Semantic Translation from the 1899 Teubner Witness)</p>
+        <section class="level-1" id="grundlagen-en-s17">
+        <span id="id1"></span><h1>§ 17<a class="headerlink" href="#grundlagen-en-s17" title="Link to this heading">¶</a></h1>
+        <p class="book-page-subtitle">The Equations of Straight Lines and Planes</p>
         <p>To the system of <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> considered hitherto we now adjoin a second system of segments of the same kind; we conceive of the segments of the new system as distinguished by a special sign and call them “<em>negative</em>” segments, in contradistinction to the “<em>positive</em>” segments considered heretofore. If we further introduce the segment <span class="math notranslate nohighlight">\(0\)</span> determined by a single point, then under suitable stipulations all the rules of calculation for real numbers compiled in § 13 hold in this extended <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">calculus of segments</a>. We highlight the following special facts:</p>
         <ul class="simple">
         <li><p>It is always the case that <span class="math notranslate nohighlight">\(a \cdot 1 = 1 \cdot a = a\)</span>.</p></li>
@@ -245,7 +245,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16: Proportions and the Theorems of Similitude">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -255,7 +255,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../../chapter_04/index.html" title="Chapter IV: The Theory of Plane Areas"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../../chapter_04/index.html" title="Chapter IV"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
             <span class="book-footer-folios-label">Folios</span>
@@ -342,7 +342,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
+  <script src="../../../_static/documentation_options.js?v=000c92bf"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

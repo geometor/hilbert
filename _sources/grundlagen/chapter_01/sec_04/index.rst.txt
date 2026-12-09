@@ -2,6 +2,7 @@
 :canonical_id: § 4
 :breadcrumb_title: § 4
 :order: 4
+:subtitle: Consequences of the Axioms of Incidence and Order
 :folios: 0013, 0014, 0015
 :page: 7–9
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s4:
 
-§ 4: Consequences of the Axioms of Incidence and Order
-======================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 4
+===
 
 First we deduce without difficulty the following theorems from the linear axioms II 1–4:
 

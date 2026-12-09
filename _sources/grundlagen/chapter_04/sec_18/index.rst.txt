@@ -2,6 +2,7 @@
 :canonical_id: § 18
 :breadcrumb_title: § 18
 :order: 18
+:subtitle: Equidecomposability and Equal Content of Polygons
 :folios: 0046, 0047
 :page: 40–41
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s18:
 
-§ 18: Equidecomposability and Equal Content of Polygons
-=======================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 18
+====
 
 We take as the foundation of the investigations of the present Chapter IV the same axioms as in Chapter III, namely the planar axioms of all groups with the exception of the :term:`Axiom of Archimedes <archimedisches-axiom>`, that is, the axioms I 1–2 and II–IV.
 

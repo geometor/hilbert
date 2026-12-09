@@ -67,6 +67,24 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput V § 1 & § 4 (Algebraic Models and Non-Commutative Number Systems) <de_noetica_geometriae/caput-5/index>`: Exemplifies Hilbert's algebraic model-building through formal Laurent-like power series over non-commuting indeterminates.
   - :external+pappus:doc:`Pappus — Synagoge Book VII, Props. 138–139 & Mystic Hexagram <theorems/hexagon-theorem/index>`: Culmination of the GEOMETOR pappus <-> hilbert nexus: proves that Pappus's Hexagon Theorem ('Pascal's Theorem' for degenerate conic = line pair) is strictly equivalent to the commutativity law ab = ba in the coordinate division ring, and constructs the first explicit non-Archimedean non-commutative ordered skew-field Ω(s, t) (with ts = 2st, Theorem 39) to build a 3D Desarguesian, non-Pascalian geometry (§ 34).
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_06/sec_33>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0079 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0079.png>`__
+     - 73
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0079.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0079.notes.rst>`__)
+   * - `0080 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0080.png>`__
+     - 74
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0080.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0080.notes.rst>`__)

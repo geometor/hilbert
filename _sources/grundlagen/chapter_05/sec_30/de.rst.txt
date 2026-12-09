@@ -4,19 +4,17 @@
 :canonical_id: § 30
 :breadcrumb_title: § 30
 :order: 30
+:subtitle: Die Bedeutung des Desarguesschen Satzes
 :folios: 0076
 :page: 70
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s30:
 
-§ 30. Die Bedeutung des Desarguesschen Satzes
-=============================================
+§ 30
+====
 
 .. rst-class:: german-source
-
-§ 30. Die Bedeutung des Desarguesschen Satzes.
-----------------------------------------------
 
 Wenn in einer ebenen Geometrie die Axiome I 1—2, II, III
 erfüllt sind und überdies der Desarguessche Satz gilt, so ist es

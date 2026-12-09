@@ -4,19 +4,17 @@
 :canonical_id: § 2
 :breadcrumb_title: § 2
 :order: 2
+:subtitle: Die Axiomgruppe I: Axiome der Verknüpfung
 :folios: 0011, 0012
 :page: 5–6
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s2:
 
-§ 2. Die Axiomgruppe I: Axiome der Verknüpfung
-==============================================
+§ 2
+===
 
 .. rst-class:: german-source
-
-§ 2. Die Axiomgruppe I: Axiome der Verknüpfung.
------------------------------------------------
 
 Die Axiome dieser Gruppe stellen zwischen den oben erklärten Begriffen Punkte, Geraden und Ebenen eine *Verknüpfung* her und lauten wie folgt:
 

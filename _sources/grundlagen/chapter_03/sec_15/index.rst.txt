@@ -2,6 +2,7 @@
 :canonical_id: § 15
 :breadcrumb_title: § 15
 :order: 15
+:subtitle: The Calculus of Segments Based upon Pascal's Theorem
 :folios: 0038, 0039, 0040, 0041
 :page: 32–35
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s15:
 
-§ 15: The Calculus of Segments Based upon Pascal's Theorem
-==========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 15
+====
 
 :term:`Pascal's Theorem <pascalscher-satz>`, proved in the preceding section, puts us in a position to introduce into geometry a :term:`calculus of segments <streckenrechnung>` in which all the rules of calculation for real numbers remain valid without alteration.
 

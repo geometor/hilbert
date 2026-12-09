@@ -2,7 +2,7 @@
 :type: chapter
 :order: 7
 :breadcrumb_title: Chapter VI
-:title: Chapter VI: Pascal's Theorem
+:title: Chapter VI
 :tracks: English: index | Summary: summary
 :folios: 0077, 0078, 0079, 0080, 0081, 0082, 0083
 :excerpt: Establishes that Pascal's theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.
@@ -14,8 +14,8 @@
 .. _grundlagen-chapter-6-de:
 .. _grundlagen-chapter-6-notes:
 
-Chapter VI: Pascal's Theorem
-============================
+Chapter VI
+==========
 
 .. rubric:: *Kapitel VI: Der Pascalsche Satz* — §§ 31–35 (pp. 71–77)
 

@@ -6,7 +6,7 @@
 :page: 3
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 :excerpt: Hilbert opens his axiomatic reconstruction of geometry with Kant's epistemic triad and states his program: to establish a simple, complete, and mutually independent system of geometric axioms and trace the deductive reach of each axiom group.
-:card_image: ../chapter_01/sec_03/0013.g1.svg
+:card_image: chapter_01/sec_03/0013.g1.svg
 :media_style: vector
 
 .. _grundlagen-en-introduction:
@@ -14,8 +14,6 @@
 
 Introduction
 ============
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
 
 .. epigraph::
 

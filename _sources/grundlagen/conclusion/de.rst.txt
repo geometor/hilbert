@@ -15,9 +15,6 @@ Schlusswort
 
 .. rst-class:: german-source
 
-Schlusswort.
-------------
-
 Die vorstehende Abhandlung ist eine kritische Untersuchung der Principien der Geometrie; in dieser Untersuchung leitete uns der Grundsatz, eine jede sich darbietende Frage in der Weise zu erörtern, dass wir zugleich prüften, ob ihre Beantwortung auf einem vorgeschriebenen Wege mit gewissen eingeschränkten Hilfsmitteln möglich oder nicht möglich ist. Dieser Grundsatz scheint mir eine allgemeine und naturgemässe Vorschrift zu enthalten; in der That wird, wenn wir bei unseren mathematischen Betrachtungen einem Probleme begegnen oder einen Satz vermuten, unser Erkenntnistrieb erst dann befriedigt, wenn uns entweder die völlige Lösung jenes Problems und der strenge Beweis dieses Satzes gelingt oder wenn der Grund für die Unmöglichkeit des Gelingens und damit zugleich die Notwendigkeit des Misslingens von uns klar erkannt worden ist.
 
 So spielt denn in der neueren Mathematik die Frage nach der Unmöglichkeit gewisser Lösungen oder Aufgaben eine hervorragende Rolle und das Bestreben, eine Frage solcher Art zu beantworten, war oftmals der Anlass zur Entdeckung neuer und fruchtbarer Forschungsgebiete. Wir erinnern nur an *Abel's* Beweis für die Unmöglichkeit der Auflösung der Gleichungen fünften Grades durch Wurzelziehen, ferner an die Erkenntnis der Unbeweisbarkeit des :ref:`Parallelenaxioms <euclid:i.post.5>` und an *Hermite's* und *Lindemann's* Sätze von der Unmöglichkeit, die Zahlen :math:`e` und :math:`\pi` auf algebraischem Wege zu construiren.

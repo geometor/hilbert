@@ -4,19 +4,17 @@
 :canonical_id: § 3
 :breadcrumb_title: § 3
 :order: 3
+:subtitle: Die Axiomgruppe II: Axiome der Anordnung
 :folios: 0012, 0013
 :page: 6–7
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s3:
 
-§ 3. Die Axiomgruppe II: Axiome der Anordnung
-=============================================
+§ 3
+===
 
 .. rst-class:: german-source
-
-§ 3. Die Axiomgruppe II: Axiome der Anordnung.
-----------------------------------------------
 
 Die Axiome dieser Gruppe [#f0012-1]_ definiren den Begriff „zwischen“ und ermöglichen auf Grund dieses Begriffes die *Anordnung* der Punkte auf einer Geraden, in einer Ebene und im Raume.
 

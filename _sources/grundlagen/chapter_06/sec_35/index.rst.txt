@@ -2,6 +2,7 @@
 :canonical_id: § 35
 :breadcrumb_title: § 35
 :order: 35
+:subtitle: Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
 :folios: 0082, 0083
 :page: 76–77
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s35:
 
-§ 35. Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
-==================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 35
+====
 
 Every planar incidence theorem necessarily has the following form: one first selects a system of points and straight lines arbitrarily, or subject to the condition that united position is prescribed for certain of these points and straight lines; if one then constructs joining lines and points of intersection in the familiar manner, one arrives finally at a definite system of three straight lines of which the theorem asserts that they pass through one and the same point.
 

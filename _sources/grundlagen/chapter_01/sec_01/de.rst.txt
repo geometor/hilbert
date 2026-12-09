@@ -4,22 +4,17 @@
 :canonical_id: § 1
 :breadcrumb_title: § 1
 :order: 1
+:subtitle: Die Elemente der Geometrie und die fünf Axiomgruppen
 :folios: 0010
 :page: 4
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s1:
 
-§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen
-=========================================================
+§ 1
+===
 
 .. rst-class:: german-source
-
-Kapitel I. Die fünf Axiomgruppen.
----------------------------------
-
-§ 1. Die Elemente der Geometrie und die fünf Axiomgruppen.
-----------------------------------------------------------
 
 **Erklärung.** Wir denken drei verschiedene Systeme von Dingen: die Dinge des ersten Systems nennen wir *Punkte* und bezeichnen sie mit A, B, C, . . .; die Dinge des zweiten Systems nennen wir *Gerade* und bezeichnen sie mit a, b, c, . . .; die Dinge des dritten Systems nennen wir *Ebenen* und bezeichnen sie mit :math:`\alpha, \beta, \gamma, \dots`; die Punkte heissen auch die *Elemente der linearen Geometrie*, die Punkte und Geraden heissen die *Elemente der ebenen Geometrie* und die Punkte, Geraden und Ebenen heissen die *Elemente der räumlichen Geometrie* oder *des Raumes*.
 

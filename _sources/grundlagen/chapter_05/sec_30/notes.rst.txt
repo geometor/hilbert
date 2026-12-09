@@ -43,6 +43,20 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput II & Caput VI (Dimensionality of Intelligible Space) <de_noetica_geometriae/caput-6/index>`: Illustrates the structural constraint exerted by three-dimensional spatial incidence upon two-dimensional planar geometry.
   - :external+pappus:doc:`Pappus — Desargues–Pappus Projective Hierarchy <theorems/collection-book-vii/index>`: Establishes the first rung of projective coordinatization: planar Incidence + Order + Parallels + Desargues (without Congruence IV!) generates an associative division ring (skew-field, Desarguessches Zahlensystem), whereas dropping Congruence in 2D allows Hilbert's ellipse-arc non-Desarguesian plane (§ 23).
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_05/sec_30>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0076 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.png>`__
+     - 70
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0076.notes.rst>`__)

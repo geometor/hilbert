@@ -51,6 +51,20 @@ Cross-Repository Concordance Links
   - :external+hoenen:doc:`Hoenen — Caput I § 6 & fn. 14 <de_noetica_geometriae/caput-1/index>`: Quotes Hilbert's opening sentence verbatim in German ('Wir denken drei verschiedene Systeme von Dingen...') and highlights that Hilbert leaves numbers ('two points', 'three planes', real coordinates) unformalized in their intuitive sense.
   - :external+hoenen:doc:`Hoenen — Caput IV, Preliminaries & fn. 1 <de_noetica_geometriae/caput-4/index>`: Analyzes Hilbert's recurring heading 'Erklärung' ('Definition/Explanation') as concealing existential and intuitive judgments abstracted from spatial extension (materia intelligibilis).
 
-.. container:: provenance-colophon
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hilbert/tree/main/resources/grundlagen/folios>`_ · `Edit this unit <https://github.com/geometor/hilbert/tree/main/docsrc/grundlagen/chapter_01/sec_01>`_.
+Primary source witness: David Hilbert, *Grundlagen der Geometrie*, *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, I. Theil (Leipzig: B. G. Teubner, 1899; Wellesley College copy of Helen A. Merrill, Göttingen, May 1902).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1899 p.
+     - Calibrated Figures
+     - Witness Notes & Archival Links
+   * - `0010 <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.png>`__
+     - 4
+     - —
+     - Visually verified 1899 Teubner Festschrift scan. (`folio <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.rst>`__ · `notes <https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios/0010.notes.rst>`__)

@@ -2,6 +2,7 @@
 :canonical_id: § 27
 :breadcrumb_title: § 27
 :order: 27
+:subtitle: The Equation of the Straight Line Based on the New Segment Calculus
 :folios: 0069, 0070, 0071, 0072
 :page: 63–66
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s27:
 
-§ 27. The Equation of the Straight Line Based on the New Segment Calculus
-=========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 27
+====
 
 In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that :term:`Desargues's theorem <desarguesscher-satz>` holds in the plane, we have introduced a :term:`segment calculus <streckenrechnung>` in which the commutative law of addition, the associative laws of addition and multiplication, and both distributive laws are valid. In the present section we shall show in what manner an analytic representation of the points and straight lines in the plane is possible on the basis of this segment calculus.
 

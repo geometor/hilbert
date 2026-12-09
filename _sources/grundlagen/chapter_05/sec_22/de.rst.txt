@@ -4,22 +4,17 @@
 :canonical_id: § 22
 :breadcrumb_title: § 22
 :order: 22
+:subtitle: Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome
 :folios: 0055, 0056, 0057
 :page: 49–51
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s22:
 
-§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome
-================================================================================================
+§ 22
+====
 
 .. rst-class:: german-source
-
-Kapitel V. Der Desarguessche Satz.
-----------------------------------
-
-§ 22. Der Desarguessche Satz und der Beweis desselben in der Ebene mit Hülfe der Congruenzaxiome.
--------------------------------------------------------------------------------------------------
 
 Von den im Kapitel I aufgestellten Axiomen sind diejenigen der Gruppen II—V sämtlich teils lineare, teils ebene Axiome; die Axiome 3—7 der Gruppe I sind die einzigen räumlichen Axiome. Um die Bedeutung dieser räumlichen Axiome klar zu erkennen, denken wir uns irgend eine *ebene* Geometrie vorgelegt und untersuchen allgemein die Bedingungen dafür, dass diese ebene Geometrie sich als Teil einer räumlichen Geometrie auffassen lässt, in welcher wenigstens die Axiome der Gruppen I—III sämtlich erfüllt sind.
 

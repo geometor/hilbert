@@ -2,6 +2,7 @@
 :canonical_id: § 5
 :breadcrumb_title: § 5
 :order: 5
+:subtitle: Axiom Group III: Axiom of Parallels (Euclid's Axiom)
 :folios: 0015, 0016
 :page: 9–10
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s5:
 
-§ 5: Axiom Group III: Axiom of Parallels (Euclid's Axiom)
-=========================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 5
+===
 
 The introduction of this axiom simplifies the foundations and facilitates the construction of geometry to a considerable degree; we state it as follows:
 

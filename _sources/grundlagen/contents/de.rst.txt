@@ -14,9 +14,6 @@ Inhalt (1899)
 
 .. rst-class:: german-source
 
-Inhalt.
--------
-
 .. list-table:: Inhalt (S. 91)
    :header-rows: 1
    :widths: 14 74 12

@@ -4,19 +4,17 @@
 :canonical_id: § 28
 :breadcrumb_title: § 28
 :order: 28
+:subtitle: Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem
 :folios: 0072, 0073
 :page: 66–67
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s28:
 
-§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem
-======================================================================
+§ 28
+====
 
 .. rst-class:: german-source
-
-§ 28. Der Inbegriff der Strecken aufgefasst als complexes Zahlensystem.
------------------------------------------------------------------------
 
 Wir sehen unmittelbar ein, dass für unsere neue in § 24 begründete Streckenrechnung die Sätze 1—6 in § 13 erfüllt sind.
 

@@ -4,19 +4,17 @@
 :canonical_id: § 25
 :breadcrumb_title: § 25
 :order: 25
+:subtitle: Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung
 :folios: 0063, 0064
 :page: 57–58
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s25:
 
-§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung
-=======================================================================================
+§ 25
+====
 
 .. rst-class:: german-source
-
-§ 25. Das commutative und associative Gesetz der Addition in der neuen Streckenrechnung.
-----------------------------------------------------------------------------------------
 
 Wir untersuchen jetzt, welche von den in § 13 aufgestellten Rechnungsgesetzen für unsere neue Streckenrechnung gültig sind, wenn wir eine ebene Geometrie zu Grunde legen, in der die Axiome I 1—2, II—III erfüllt sind und überdies der Desarguessche Satz gilt.
 

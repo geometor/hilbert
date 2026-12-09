@@ -2,6 +2,7 @@
 :canonical_id: § 24
 :breadcrumb_title: § 24
 :order: 24
+:subtitle: Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem
 :folios: 0061, 0062, 0063
 :page: 55–57
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s24:
 
-§ 24. Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem
-===============================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 24
+====
 
 In order to recognize completely the significance of :term:`Desargues's theorem <desarguesscher-satz>` (Theorem 32), we take as our foundation a planar geometry in which Axioms I 1–2, II–III—that is, all the planar axioms of the first three axiom groups—are valid, and we introduce into this geometry, *independently* of the :term:`congruence axioms <congruenz>`, a new :term:`segment calculus <streckenrechnung>` in the following manner.
 

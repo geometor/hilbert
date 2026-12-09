@@ -4,19 +4,17 @@
 :canonical_id: § 34
 :breadcrumb_title: § 34
 :order: 34
+:subtitle: Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)
 :folios: 0081
 :page: 75
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s34:
 
-§ 34. Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)
-====================================================================================
+§ 34
+====
 
 .. rst-class:: german-source
-
-§ 34. Beweis der beiden Sätze über den Pascalschen Satz. (Nicht-Pascalsche Geometrie.)
---------------------------------------------------------------------------------------
 
 Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, III erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32) und mithin ist nach Kapitel V § 24 bis § 26 in dieser Geometrie die Einführung einer Streckenrechnung möglich, für welche die Vorschriften 1—11, 13—16 in § 13 gültig sind. Setzen wir nun das Archimedische Axiom V in unserer Geometrie voraus, so gilt offenbar für die Streckenrechnung der Archimedische Satz (Satz 17 in § 13) und mithin nach Satz 38 auch das commutative Gesetz der Multiplikation. Da aber die hier in Rede stehende in § 24 (Fig. 40) eingeführte Definition des Streckenproduktes mit der in § 15 (Fig. 21) angewandten Definition übereinstimmt, so bedeutet gemäss der in § 15 ausgeführten Construktion das commutative Gesetz der Multiplikation zweier Strecken auch hier nichts anderes als den Pascalschen Satz. Damit ist die Richtigkeit des Satzes 36 erkannt.
 

@@ -2,6 +2,7 @@
 :canonical_id: § 6
 :breadcrumb_title: § 6
 :order: 6
+:subtitle: Axiom Group IV: Axioms of Congruence
 :folios: 0016, 0017, 0018
 :page: 10–12
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s6:
 
-§ 6: Axiom Group IV: Axioms of Congruence
-=========================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 6
+===
 
 The axioms of this group define the concept of :term:`congruence <congruenz>` or of motion.\ [#fn_en_s6_1]_
 

@@ -4,19 +4,17 @@
 :canonical_id: § 26
 :breadcrumb_title: § 26
 :order: 26
+:subtitle: Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
 :folios: 0065, 0066, 0067, 0068, 0069
 :page: 59–63
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s26:
 
-§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung
-==================================================================================================================
+§ 26
+====
 
 .. rst-class:: german-source
-
-§ 26. Das associative Gesetz der Multiplikation und die beiden distributiven Gesetze in der neuen Streckenrechnung.
--------------------------------------------------------------------------------------------------------------------
 
 Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das *associative* Gesetz:
 

@@ -2,6 +2,7 @@
 :canonical_id: § 7
 :breadcrumb_title: § 7
 :order: 7
+:subtitle: Consequences of the Axioms of Congruence
 :folios: 0018, 0019, 0020, 0021, 0022, 0023, 0024
 :page: 12–18
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s7:
 
-§ 7: Consequences of the Axioms of Congruence
-=============================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 7
+===
 
 **Explanation.** Let the segment :math:`AB` be congruent to the segment :math:`A'B'`. Since by Axiom IV 1 the segment :math:`AB` is also congruent to :math:`AB`, it follows from Axiom IV 2 that :math:`A'B'` is congruent to :math:`AB`; we say that the two segments :math:`AB` and :math:`A'B'` are *congruent to one another*.
 

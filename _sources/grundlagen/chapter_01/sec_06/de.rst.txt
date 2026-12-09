@@ -4,19 +4,17 @@
 :canonical_id: § 6
 :breadcrumb_title: § 6
 :order: 6
+:subtitle: Die Axiomgruppe IV: Axiome der Congruenz
 :folios: 0016, 0017, 0018
 :page: 10–12
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s6:
 
-§ 6. Die Axiomgruppe IV: Axiome der Congruenz
-=============================================
+§ 6
+===
 
 .. rst-class:: german-source
-
-§ 6. Die Axiomgruppe IV: Axiome der Congruenz.
-----------------------------------------------
 
 Die Axiome dieser Gruppe definieren den Begriff der Congruenz oder der Bewegung.
 

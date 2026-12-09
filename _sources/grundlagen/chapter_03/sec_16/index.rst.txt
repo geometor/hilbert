@@ -2,6 +2,7 @@
 :canonical_id: § 16
 :breadcrumb_title: § 16
 :order: 16
+:subtitle: Proportions and the Theorems of Similitude
 :folios: 0041, 0042, 0043
 :page: 35–37
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s16:
 
-§ 16: Proportions and the Theorems of Similitude
-================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 16
+====
 
 With the aid of the :term:`calculus of segments <streckenrechnung>` just set forth, :person:`Euclid <euclid>`\ ’s :ref:`theory of proportion <euclid:book-v>` can be established unobjectionably and without the :term:`Axiom of Archimedes <archimedisches-axiom>` in the following manner.
 

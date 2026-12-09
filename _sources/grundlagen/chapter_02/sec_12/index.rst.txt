@@ -2,6 +2,7 @@
 :canonical_id: § 12
 :breadcrumb_title: § 12
 :order: 12
+:subtitle: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)
 :folios: 0030, 0031, 0032
 :page: 24–26
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s12:
 
-§ 12: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)
-==========================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 12
+====
 
 In order to prove the :term:`independence <unabhaengigkeit>` of the :term:`Axiom of Archimedes V <archimedisches-axiom>`, we must construct a geometry in which all the axioms are fulfilled with the exception of the Axiom of :person:`Archimedes <archimedes>` [#fn_en_s12_1]_.
 

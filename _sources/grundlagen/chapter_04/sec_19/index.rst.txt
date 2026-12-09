@@ -2,6 +2,7 @@
 :canonical_id: § 19
 :breadcrumb_title: § 19
 :order: 19
+:subtitle: Parallelograms and Triangles with Equal Base and Altitude
 :folios: 0047, 0048, 0049
 :page: 41–43
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s19:
 
-§ 19: Parallelograms and Triangles with Equal Base and Altitude
-===============================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 19
+====
 
 The well-known :ref:`line of reasoning of Euclid <euclid:i.35>` illustrated in the accompanying figures yields the theorem:
 

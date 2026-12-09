@@ -4,19 +4,17 @@
 :canonical_id: § 16
 :breadcrumb_title: § 16
 :order: 16
+:subtitle: Die Proportionen und die Aehnlichkeitssätze
 :folios: 0041, 0042, 0043
 :page: 35–37
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s16:
 
-§ 16. Die Proportionen und die Aehnlichkeitssätze
-=================================================
+§ 16
+====
 
 .. rst-class:: german-source
-
-§ 16. Die Proportionen und die Aehnlichkeitssätze.
---------------------------------------------------
 
 Mit Hülfe der eben dargelegten Streckenrechnung lässt sich *Euklids* Lehre von den Proportionen einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
 

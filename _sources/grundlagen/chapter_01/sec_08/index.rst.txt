@@ -2,6 +2,7 @@
 :canonical_id: § 8
 :breadcrumb_title: § 8
 :order: 8
+:subtitle: Axiom Group V: Axiom of Continuity (Archimedes's Axiom)
 :folios: 0025
 :page: 19
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s8:
 
-§ 8: Axiom Group V: Axiom of Continuity (Archimedes's Axiom)
-============================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 8
+===
 
 This axiom makes possible the introduction of the concept of continuity into geometry; in order to state it, we must first establish a convention concerning the equality of two segments on a straight line. For this purpose we may either take the axioms of segment congruence as our basis and accordingly designate congruent segments as “equal,” or, on the basis of Axiom Groups I–II, determine by suitable constructions (cf. Chap. V, § 24) how a segment is to be laid off from a point of a given straight line so that a definite new segment “equal” to it arises. After such a convention, the :term:`Archimedean Axiom <archimedisches-axiom>` reads as follows:\ [#fn_en_s8_1]_
 

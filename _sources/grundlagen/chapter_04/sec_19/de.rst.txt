@@ -4,19 +4,17 @@
 :canonical_id: § 19
 :breadcrumb_title: § 19
 :order: 19
+:subtitle: Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe
 :folios: 0047, 0048, 0049
 :page: 41–43
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s19:
 
-§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe
-===================================================================
+§ 19
+====
 
 .. rst-class:: german-source
-
-§ 19. Parallelogramme und Dreiecke mit gleicher Grundlinie und Höhe.
---------------------------------------------------------------------
 
 Die bekannte in den nebenstehenden Figuren illustrirte Schlussweise *Euklids* liefert den Satz:
 

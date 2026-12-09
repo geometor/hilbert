@@ -4,19 +4,17 @@
 :canonical_id: § 5
 :breadcrumb_title: § 5
 :order: 5
+:subtitle: Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)
 :folios: 0015, 0016
 :page: 9–10
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s5:
 
-§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)
-===================================================================
+§ 5
+===
 
 .. rst-class:: german-source
-
-§ 5. Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom).
---------------------------------------------------------------------
 
 Die Einführung dieses Axioms vereinfacht die Grundlagen und erleichtert den Aufbau der Geometrie in erheblichem Masse; wir sprechen dasselbe wie folgt aus:
 

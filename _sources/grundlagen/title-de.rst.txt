@@ -31,4 +31,4 @@ Grundlagen der Geometrie (1899)
 .. picture:: 0005.g1.png
    :class: archival-plate
    :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.
-   :caption: **B. G. Teubner Monogram (1899 Title Page, Folio 0005).** Archival publisher emblem inverted for the Nocturnal Codex.
+   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.

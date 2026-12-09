@@ -4,19 +4,17 @@
 :canonical_id: § 8
 :breadcrumb_title: § 8
 :order: 8
+:subtitle: Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)
 :folios: 0025
 :page: 19
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s8:
 
-§ 8. Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)
-===================================================================
+§ 8
+===
 
 .. rst-class:: german-source
-
-§ 8. Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom).
---------------------------------------------------------------------
 
 Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir entweder die Axiome über Streckencongruenz zu Grunde legen und dementsprechend congruente Strecken als „gleiche“ bezeichnen oder auf Grund der Axiomgruppen I—II durch geeignete Constructionen (vgl. Kap. V § 24) festsetzen, wie eine Strecke von einem Punkte einer gegebenen Geraden abzutragen ist, so dass eine bestimmte neue ihr „gleiche“ Strecke entsteht. Nach einer solchen Festsetzung lautet das Archimedische Axiom, wie folgt:
 

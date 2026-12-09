@@ -4,19 +4,17 @@
 :canonical_id: § 38
 :breadcrumb_title: § 38
 :order: 38
+:subtitle: Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
 :folios: 0088, 0089, 0090, 0091
 :page: 82–85
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s38:
 
-§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten
-===================================================================================================
+§ 38
+====
 
 .. rst-class:: german-source
-
-§ 38. Die Darstellung algebraischer Zahlen und ganzer rationaler Funktionen als Summe von Quadraten.
-----------------------------------------------------------------------------------------------------
 
 Die Frage nach der Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers erfordert zu ihrer weiteren Behandlung einige Sätze zahlentheoretischen und algebraischen Charakters, die, wie mir scheint, auch an sich von Interesse sind.
 

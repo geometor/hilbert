@@ -4,22 +4,17 @@
 :canonical_id: § 18
 :breadcrumb_title: § 18
 :order: 18
+:subtitle: Die Flächengleichheit und Inhaltsgleichheit von Polygonen
 :folios: 0046, 0047
 :page: 40–41
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s18:
 
-§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen
-===============================================================
+§ 18
+====
 
 .. rst-class:: german-source
-
-Kapitel IV. Die Lehre von den Flächeninhalten in der Ebene.
------------------------------------------------------------
-
-§ 18. Die Flächengleichheit und Inhaltsgleichheit von Polygonen.
-----------------------------------------------------------------
 
 Wir legen den Untersuchungen des gegenwärtigen Kapitels IV dieselben Axiome wie im Kapitel III zu Grunde, nämlich die ebenen Axiome sämtlicher Gruppen mit Ausnahme des Archimedischen Axioms, d. h. die Axiome I 1—2 und II—IV.
 

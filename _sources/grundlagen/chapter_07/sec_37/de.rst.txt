@@ -4,19 +4,17 @@
 :canonical_id: § 37
 :breadcrumb_title: § 37
 :order: 37
+:subtitle: Analytische Darstellung der Coordinaten konstruirbarer Punkte
 :folios: 0086, 0087, 0088
 :page: 80–82
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s37:
 
-§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte
-===================================================================
+§ 37
+====
 
 .. rst-class:: german-source
-
-§ 37. Analytische Darstellung der Coordinaten konstruirbarer Punkte.
---------------------------------------------------------------------
 
 Ausser den in § 36 behandelten elementargeometrischen Aufgaben giebt es noch eine grosse Reihe weiterer Aufgaben, zu deren Lösung man lediglich das Ziehen von Geraden und das Abtragen von Strecken nötig hat. Um den Bereich aller auf diese Weise lösbaren Aufgaben überblicken zu können, legen wir bei der weiteren Betrachtung ein rechtwinkliges Coordinatensystem zu Grunde und denken uns die Coordinaten der Punkte in der üblichen Weise als reelle Zahlen oder Funktionen von gewissen willkürlichen Parametern. Um die Frage nach der Gesamtheit aller konstruirbaren Punkte zu beantworten, stellen wir folgende Betrachtung an:
 

@@ -2,6 +2,7 @@
 :canonical_id: § 29
 :breadcrumb_title: § 29
 :order: 29
+:subtitle: Construction of a Spatial Geometry by Means of a Desarguesian Number System
 :folios: 0073, 0074, 0075, 0076
 :page: 67–70
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s29:
 
-§ 29. Construction of a Spatial Geometry by Means of a Desarguesian Number System
-=================================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 29
+====
 
 Now let any :term:`Desarguesian number system <desarguessches-zahlensystem>` :math:`D` be given; *it enables us to construct a spatial geometry in which Axioms* I, II, III *are all fulfilled.*
 

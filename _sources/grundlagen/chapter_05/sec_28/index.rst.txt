@@ -2,6 +2,7 @@
 :canonical_id: § 28
 :breadcrumb_title: § 28
 :order: 28
+:subtitle: The Totality of Segments Conceived as a Complex Number System
 :folios: 0072, 0073
 :page: 66–67
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s28:
 
-§ 28. The Totality of Segments Conceived as a Complex Number System
-===================================================================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 28
+====
 
 We see immediately that for our new :term:`segment calculus <streckenrechnung>` established in § 24, Laws 1–6 of § 13 are fulfilled.
 

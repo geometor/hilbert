@@ -4,19 +4,17 @@
 :canonical_id: § 35
 :breadcrumb_title: § 35
 :order: 35
+:subtitle: Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes
 :folios: 0082, 0083
 :page: 76–77
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s35:
 
-§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes
-=======================================================================================================
+§ 35
+====
 
 .. rst-class:: german-source
-
-§ 35. Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes.
---------------------------------------------------------------------------------------------------------
 
 Ein jeder ebener Schnittpunktsatz hat notwendig diese Form: Man wähle zunächst ein System von Punkten und Geraden willkürlich, bez. mit der Bedingung, dass für gewisse von diesen Punkten und Geraden die vereinigte Lage vorgeschrieben ist; wenn man dann in bekannter Weise Verbindungsgerade und Schnittpunkte construirt, so gelangt man schliesslich zu einem bestimmten System von drei Geraden, von denen der Satz aussagt, dass sie durch den nämlichen Punkt hindurchlaufen.
 

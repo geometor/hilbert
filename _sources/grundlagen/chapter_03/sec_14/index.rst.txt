@@ -2,6 +2,7 @@
 :canonical_id: § 14
 :breadcrumb_title: § 14
 :order: 14
+:subtitle: Proof of Pascal's Theorem
 :folios: 0034, 0035, 0036, 0037, 0038
 :page: 28–32
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
@@ -11,10 +12,8 @@
 
 .. _grundlagen-en-s14:
 
-§ 14: Proof of Pascal's Theorem
-===============================
-
-.. rubric:: David Hilbert — *Foundations of Geometry* (GEOMETOR Semantic Translation from the 1899 Teubner Witness)
+§ 14
+====
 
 In this and the following chapter we take as the foundation of our investigation the planar axioms of all groups with the exception of the :term:`Axiom of Archimedes <archimedisches-axiom>`, that is, the axioms I 1–2 and II–IV. In the present Chapter III we propose to establish :person:`Euclid <euclid>`\ ’s :ref:`theory of proportion <euclid:book-v>` by means of the axioms just named—that is, *in the plane and independently of the Axiom of Archimedes*.
 

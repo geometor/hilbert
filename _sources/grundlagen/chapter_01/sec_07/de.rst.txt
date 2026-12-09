@@ -4,19 +4,17 @@
 :canonical_id: § 7
 :breadcrumb_title: § 7
 :order: 7
+:subtitle: Folgerungen aus den Axiomen der Congruenz
 :folios: 0018, 0019, 0020, 0021, 0022, 0023, 0024
 :page: 12–18
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
 
 .. _grundlagen-de-s7:
 
-§ 7. Folgerungen aus den Axiomen der Congruenz
-==============================================
+§ 7
+===
 
 .. rst-class:: german-source
-
-§ 7. Folgerungen aus den Axiomen der Congruenz.
------------------------------------------------
 
 **Erklärung.** Es sei die Strecke AB congruent der Strecke A'B'. Da nach Axiom IV 1 auch die Strecke AB congruent AB ist, so folgt aus Axiom IV 2 A'B' congruent AB; wir sagen: die beiden Strecken AB und A'B' sind unter einander congruent.
 
