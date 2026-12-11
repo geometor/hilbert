@@ -19,4 +19,4 @@ Die von uns hergestellte ebene Geometrie dient zugleich als Beispiel einer ebene
 
 Um die Bedeutung des Desarguesschen Satzes (Satz 32) vollständig zu erkennen, legen wir eine ebene Geometrie zu Grunde, in welcher die Axiome I 1—2, II—III, d. h. die sämtlichen ebenen Axiome der ersten drei Axiomgruppen gültig sind, und führen in diese Geometrie *unabhängig* von den Congruenzaxiomen auf folgende Weise eine neue Streckenrechnung ein.
 
-Wir nehmen in der Ebene zwei feste Geraden an, die sich in dem Punkte :math:`O` schneiden mögen, und rechnen im Folgenden nur mit solchen Strecken, deren Anfangspunkt :math:`O` ist und deren Endpunkte auf einer dieser beiden festen Geraden liegen. Auch
+Wir nehmen in der Ebene zwei feste Geraden an, die sich in dem Punkte :g:`O <0062.g1:O>` schneiden mögen, und rechnen im Folgenden nur mit solchen Strecken, deren Anfangspunkt :g:`O <0062.g1:O>` ist und deren Endpunkte auf einer dieser beiden festen Geraden liegen. Auch

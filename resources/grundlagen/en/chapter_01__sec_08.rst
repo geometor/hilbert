@@ -1,4 +1,4 @@
-:excerpt: Axiom Group V introduces Archimedes's Axiom as a single linear continuity axiom guaranteeing that finitely many repeated copies of any segment eventually surpass any given point along a straight line.
+:excerpt: Repeated layings-off of a given segment surpassing every point on a line.
 :subtitle: Axiom Group V: Axiom of Continuity (Archimedes's Axiom)
 
 .. _grundlagen-en-s8:

@@ -1,0 +1,46 @@
+1902. ]        HILBERT:     MATHEMATICAL         PROBLEMS.               465
+
+question as to the relative position of the branches in the
+plane. As to curves of the 6th order, I have satisfied my-
+self—by a complicated process, it is true—that of the eleven
+branches which they can have according to Harnack, by no
+means all can lie external to one another, but that one branch
+must exist in whose interior one branch and in whose ex-
+terior nine branches lie, or inversely. A thorough investiga-
+tion of the relative position of the separate branches when their
+number is the maximum seems to me to be of very great interest,
+and not less so the corresponding investigation as to the number,
+form, and position of the sheets of an algebraic surface in space.
+Till now, indeed, it is not even known what is the maxi-
+mum number of sheets which a surface of the 4th order in
+three dimensional space can really have.*
+   In connection with this purely algebraic problem, I wish
+to bring forward a question which, it seems to me, may be
+attacked by the same method of continuous variation of
+coefficients, and whose answer is of corresponding value for
+the topology of families of curves defined by differential
+equations. This is the question as to the maximum num-
+ber and position of Poincaré’s boundary cycles (cycles
+limites) for a differential equation of the first order and
+degree of the form
+                                dy_¥
+                                dz    X’
+
+where X and Y are rational integral functions of the nth
+degree in x and y. Written homogeneously, this is
+
+          dz    dy             dx                     dy       dz\_
+
+
+where X, Y, and Z are rational integral homogeneous func-
+tions of the nth degree in 2, y, z, and the latter are to be
+determined as functions of the parameter ¢.
+
+    17. Expression         oF DerinitE      Forms“*By      SQuAREs.
+   A rational integral function or form in any number of
+variables with real coefficients such that it becomes negative
+for no real values of these variables, is said to be definite.
+The system cf all definite forms is invariant with respect
+to the operations of addition and multiplication, but the
+  * Cf. Rohn, ‘‘ Flachen   vierter Ordnung,’’   Preisschriften der Fiirstlich
+Jablonowskischen Gesellschaft, Leipzig, 1886.

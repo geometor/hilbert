@@ -6,7 +6,7 @@
 :folios: 0063, 0064
 :page: 57–58
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves the commutative law a + b = b + a and the associative law a + (b + c) = (a + b) + c for the congruence-free segment calculus by applying Desargues's theorem to parallel-sided triangle configurations.
+:excerpt: Commutative and associative laws of addition in the congruence-free segment calculus via parallel-sided triangles.
 :card_image: 0064.g1.svg
 :media_style: vector
 

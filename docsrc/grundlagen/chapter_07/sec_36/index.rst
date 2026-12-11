@@ -6,7 +6,7 @@
 :folios: 0084, 0085, 0086
 :page: 78–80
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves Theorem 40, showing that every geometric construction solvable on the basis of Axioms I to V alone can be carried out using only a straightedge and a segment-transporter by reducing parallels, perpendiculars, and angle transfer to line drawing and segment laying-off.
+:excerpt: Execution of all constructions under Axioms I–V by straightedge and segment-transporter alone (Theorem 40).
 :card_image: 0085.g1.svg
 :media_style: vector
 
@@ -43,7 +43,9 @@ To execute Problem 1 we require the *straightedge*. An instrument that serves to
 
 .. _grundlagen-en-thm-40:
 
-**Theorem 40.** *Those problems of geometrical construction that are solvable under the exclusive use of Axioms* I–V *can necessarily be carried out by means of straightedge and segment-transporter.*
+.. enunciation::
+
+   **Theorem 40.** *Those problems of geometrical construction that are solvable under the exclusive use of Axioms* I–V *can necessarily be carried out by means of straightedge and segment-transporter.*
 
 **Proof.** To reduce Problem 2 to Problems 1 and 3, we join the given point :g:`P <0085.g1:P>` with any point :g:`A <0085.g1:A>` of the given straight line :g:`AB <0085.g1:[ A B ]>` and produce :g:`PA <0085.g1:/ P A />` beyond :g:`A <0085.g1:A>` by its own length to :g:`C <0085.g1:C>` (so that :g:`AC <0085.g1:/ A C />` equals :g:`PA <0085.g1:/ P A />`). Next we join :g:`C <0085.g1:C>` with any other point :g:`B <0085.g1:B>` of the given straight line and produce :g:`CB <0085.g1:/ B C />` beyond :g:`B <0085.g1:B>` by its own length to :g:`Q <0085.g1:Q>` (making :g:`BQ <0085.g1:/ Q B />` equal to :g:`CB <0085.g1:/ B C />`); the straight line :g:`PQ <0085.g1:[ P Q ]>` is the required parallel.
 
@@ -57,7 +59,7 @@ We solve Problem 5 in the following manner. Let :g:`A <0085.g2:A>` be an arbitra
    :alt: Fig. 49 — Constructing perpendicular FH to line BC using straightedge and segment-transporter via four equal radii AB = AC = AD = AE and orthocenter H of triangle BCF
    :caption: **Fig. 49.** Perpendicular construction (Problem 5): equal radii :g:`AB <0085.g2:/ A B />`, :g:`AC <0085.g2:/ A C />`, :g:`AD <0085.g2:/ A D />`, :g:`AE <0085.g2:/ A E />` determine orthocenter :g:`H <0085.g2:H>` of :g:`△BCF <0085.g2:< B C F >>`, yielding :g:`FH <0085.g2:[ F H ]>` perpendicular to :g:`BC <0085.g2:[ B C ]>`.
 
-Let the straight lines :g:`BD <0085.g2:/ B D />` and :g:`CE <0085.g2:/ C E />` intersect in :g:`F <0085.g2:F>`, and the straight lines :g:`BE <0085.g2:/ B E />` and :g:`CD <0085.g2:/ C D />` in :g:`H <0085.g2:H>`: then :g:`FH <0085.g2:[ F H ]>` is the required perpendicular. Indeed, the angles :g:`∠BDC <0085.g2:< B D C >>` and :g:`∠BEC <0085.g2:< B E C >>` are right angles as :ref:`angles in a semicircle <euclid:iii.31>` over :g:`BC <0085.g2:/ B C />`, and therefore, by the theorem on the orthocenter of a triangle applied to the triangle :g:`BCF <0085.g2:< B C F >>`, the line :g:`FH <0085.g2:[ F H ]>` is likewise perpendicular to :g:`BC <0085.g2:[ B C ]>`.
+Let the straight lines :g:`BD <0085.g2:/ B D />` and :g:`CE <0085.g2:/ C E />` intersect in :g:`F <0085.g2:F>`, and the straight lines :g:`BE <0085.g2:/ B E />` and :g:`CD <0085.g2:/ C D />` in :g:`H <0085.g2:H>`: then :g:`FH <0085.g2:[ F H ]>` is the required perpendicular. Indeed, the angles :g:`∠BDC <0085.g2:< B D C >>` and :g:`∠BEC <0085.g2:< B E C >>` are right angles as :ref:`angles in a semicircle <euclid:iii.31>` :just:`[Euclid III.31] <euclid:iii.31>` over :g:`BC <0085.g2:/ B C />`, and therefore, by the theorem on the orthocenter of a triangle applied to the triangle :g:`BCF <0085.g2:< B C F >>`, the line :g:`FH <0085.g2:[ F H ]>` is likewise perpendicular to :g:`BC <0085.g2:[ B C ]>`.
 
 We can now easily solve Problem 4 as well solely by drawing straight lines and laying off segments; for instance, we adopt the following procedure, which requires only drawing parallels and dropping perpendiculars. Let :g:`β <0086.g1:< D A B )>` be the angle to be laid off and :g:`A <0086.g1:A>` the vertex of this angle. We draw the straight line :g:`l <0086.g1:[ A C ]>` through :g:`A <0086.g1:A>` parallel to the given straight line upon which the given angle :g:`β <0086.g1:< D A B )>` is to be laid off. From an arbitrary point :g:`B <0086.g1:B>` on one side :g:`AB <0086.g1:[ A B ]>` of :g:`β <0086.g1:< D A B )>`, we drop perpendiculars :g:`BD <0086.g1:/ B D />` and :g:`BC <0086.g1:/ B C />` onto the other side :g:`AD <0086.g1:[ A D ]>` of the angle :g:`β <0086.g1:< D A B )>` and onto :g:`l <0086.g1:[ A C ]>`. Let the feet of these perpendiculars be :g:`D <0086.g1:D>` and :g:`C <0086.g1:C>`. Dropping perpendiculars is effected by means of Problems 2 and 5. Then from :g:`A <0086.g1:A>` we drop a perpendicular :g:`AE <0086.g1:/ A E />` onto :g:`CD <0086.g1:/ C D />`, and let its foot be :g:`E <0086.g1:E>`.
 
@@ -65,7 +67,10 @@ We can now easily solve Problem 4 as well solely by drawing straight lines and l
    :alt: Fig. 50 — Transferring angle β with vertex A onto line l (AC) using only parallels and perpendiculars BD ⊥ AD, BC ⊥ AC, and AE ⊥ CD
    :caption: **Fig. 50.** Angle transfer (Problem 4): perpendiculars :g:`BD <0086.g1:/ B D />`, :g:`BC <0086.g1:/ B C />`, and :g:`AE <0086.g1:/ A E />` on segment :g:`AB <0086.g1:/ A B />` (labeled :math:`c`) produce :g:`∠CAE <0086.g1:< C A E )>` equal to :g:`β <0086.g1:< D A B )>`.
 
-By the proof carried out in § 14, :g:`∠CAE <0086.g1:< C A E )>` :math:`=` :g:`β <0086.g1:< D A B )>`; Problem 4 is thus likewise reduced to Problems 1 and 3, and Theorem 40 is thereby completely proved.
+.. assertion:: [grundlagen-en-s14]
+   :equal: 0086.g1:< C A E ) = 0086.g1:< D A B )
+
+   By the proof carried out in § 14, :g:`∠CAE <0086.g1:< C A E )>` :eq:`= <0086.g1:< C A E ) = 0086.g1:< D A B )>` :g:`β <0086.g1:< D A B )>`; Problem 4 is thus likewise reduced to Problems 1 and 3, and Theorem 40 is thereby completely proved.
 
 .. toctree::
    :hidden:

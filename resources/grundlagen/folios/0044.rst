@@ -4,19 +4,19 @@
 :language: de
 :status: verified
 
-in den Endpunkten der Strecken :math:`x, y` und bestimmen den Schnittpunkt :math:`P` dieser Lote: die Strecken :math:`x, y` heissen die *Coordinaten* des Punktes :math:`P`; jeder Punkt der Ebene :math:`\alpha` ist durch seine Coordinaten :math:`x, y`, die positive oder negative Strecken oder :math:`0` sein können, eindeutig bestimmt.
+in den Endpunkten der Strecken :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>` und bestimmen den Schnittpunkt :g:`P <0044.g1:P>` dieser Lote: die Strecken :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>` heissen die *Coordinaten* des Punktes :g:`P <0044.g1:P>`; jeder Punkt der Ebene :math:`\alpha` ist durch seine Coordinaten :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>`, die positive oder negative Strecken oder :math:`0` sein können, eindeutig bestimmt.
 
 .. picture:: 0044.g1.svg
-   :alt: Fig. 27 — Fig. 27
-   :caption: **Fig. 27.** Fig. 27
+   :alt: Fig. 27 — Gleichung der Geraden l und ihrer Parallele l' im Coordinatensystem.
+   :caption: **Fig. 27.** Lineare Gleichung der Geraden in der Streckenrechnung (§ 17).
 
-Es sei :math:`l` irgend eine Gerade in der Ebene :math:`\alpha`, die durch :math:`O` und durch einen Punkt :math:`C` mit den Coordinaten :math:`a, b` gehe. Sind dann :math:`x, y` die Coordinaten irgend eines Punktes von :math:`l`, so finden wir leicht aus Satz 22
+Es sei :g:`l <0044.g1:l>` irgend eine Gerade in der Ebene :math:`\alpha`, die durch :g:`O <0044.g1:O>` und durch einen Punkt :g:`C <0044.g1:C>` mit den Coordinaten :g:`a <0044.g1:a>`, :g:`b <0044.g1:b>` gehe. Sind dann :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>` die Coordinaten irgend eines Punktes von :g:`l <0044.g1:l>`, so finden wir leicht aus Satz 22
 
 .. math::
 
    a : b = x : y \quad \text{oder} \quad bx - ay = 0
 
-als die Gleichung der Geraden :math:`l`. Ist :math:`l'` eine zu :math:`l` parallele Gerade, die auf der :math:`x`-Axe die Strecke :math:`c` abschneidet, so gelangen wir zu der Gleichung der Geraden :math:`l'`, indem wir in der Gleichung der Geraden :math:`l` die Strecke :math:`x` durch die Strecke :math:`x - c` ersetzen; die gewünschte Gleichung lautet also
+als die Gleichung der Geraden :g:`l <0044.g1:l>`. Ist :g:`l' <0044.g1:l1>` eine zu :g:`l <0044.g1:l>` parallele Gerade, die auf der :g:`x <0044.g1:x>`-Axe die Strecke :g:`c <0044.g1:c>` abschneidet, so gelangen wir zu der Gleichung der Geraden :g:`l' <0044.g1:l1>`, indem wir in der Gleichung der Geraden :g:`l <0044.g1:l>` die Strecke :g:`x <0044.g1:x>` durch die Strecke :math:`x - c` ersetzen; die gewünschte Gleichung lautet also
 
 .. math::
 

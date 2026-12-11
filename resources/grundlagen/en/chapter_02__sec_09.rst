@@ -1,4 +1,4 @@
-:excerpt: Hilbert proves the relative consistency of Axiom Groups I–V by constructing a countable planar analytic model over the Pythagorean algebraic number field Omega closed under rational operations and square roots of 1 plus omega squared.
+:excerpt: A countable analytic model over the algebraic field Omega demonstrating the relative consistency of all five axiom groups.
 :subtitle: Consistency of the Axioms
 
 .. _grundlagen-en-s9:
@@ -10,13 +10,13 @@ The axioms of the five axiom groups set forth in Chapter I do not stand in contr
 
 Consider the domain :math:`\Omega` of all those algebraic numbers that arise when one starts from the number :math:`1` and applies a finite number of times the four arithmetic operations—addition, subtraction, multiplication, division—and the fifth operation :math:`\sqrt{1 + \omega^2}`, where :math:`\omega` may in each instance denote a number that has already arisen by means of those five operations.
 
-We conceive of a pair of numbers :math:`(x, y)` of the domain :math:`\Omega` as a point, and the ratios of any three numbers :math:`(u : v : w)` from :math:`\Omega`, provided :math:`u, v` are not both zero, as a straight line; further, let the validity of the equation
+We conceive of a pair of numbers :g:`(x, y) <0027.g1:P>` of the domain :math:`\Omega` as a point, and the ratios of any three numbers :math:`(u : v : w)` from :math:`\Omega`, provided :math:`u, v` are not both zero, as a straight line; further, let the validity of the equation
 
 .. math::
 
    ux + vy + w = 0
 
-express that the point :math:`(x, y)` lies upon the straight line :math:`(u : v : w)`; thereby, as one easily sees, Axioms I 1–2 and III are fulfilled. The numbers of the domain :math:`\Omega` are all real; bearing in mind that they can be ordered according to their magnitude, we can easily make such conventions for our points and straight lines that all Axioms II of order are valid as well. Indeed, if :math:`(x_1, y_1), (x_2, y_2), (x_3, y_3), \dots` are any points upon a straight line, let this be their sequence on the straight line whenever the numbers :math:`x_1, x_2, x_3, \dots` or :math:`y_1, y_2, y_3, \dots` either steadily decrease or steadily increase in this sequence; furthermore, to fulfill the requirement of Axiom II 5, we need only stipulate that all points :math:`(x, y)` for which :math:`ux + vy + w` turns out smaller or greater than :math:`0` shall lie on the one side or the other side, respectively, of the straight line :math:`(u : v : w)`. One easily convinces oneself that this convention stands in agreement with the preceding convention, according to which the sequence of points on a straight line is already determined.
+express that the point :g:`(x, y) <0027.g1:P>` lies upon the straight line :math:`(u : v : w)`; thereby, as one easily sees, Axioms I 1–2 and III are fulfilled. The numbers of the domain :math:`\Omega` are all real; bearing in mind that they can be ordered according to their magnitude, we can easily make such conventions for our points and straight lines that all Axioms II of order are valid as well. Indeed, if :math:`(x_1, y_1), (x_2, y_2), (x_3, y_3), \dots` are any points upon a straight line, let this be their sequence on the straight line whenever the numbers :math:`x_1, x_2, x_3, \dots` or :math:`y_1, y_2, y_3, \dots` either steadily decrease or steadily increase in this sequence; furthermore, to fulfill the requirement of Axiom II 5, we need only stipulate that all points :g:`(x, y) <0027.g1:P>` for which :math:`ux + vy + w` turns out smaller or greater than :math:`0` shall lie on the one side or the other side, respectively, of the straight line :math:`(u : v : w)`. One easily convinces oneself that this convention stands in agreement with the preceding convention, according to which the sequence of points on a straight line is already determined.
 
 The laying off of segments and angles takes place by the familiar methods of analytic geometry. A transformation of the form
 
@@ -27,7 +27,7 @@ The laying off of segments and angles takes place by the familiar methods of ana
    y' &= y + b
    \end{aligned}
 
-effects the parallel translation of segments and angles. If, furthermore, the point :math:`(0, 0)` is denoted by :g:`O <0027.g1:O>`, the point :math:`(1, 0)` by :g:`E <0027.g1:E>`, and an arbitrary point :math:`(a, b)` by :g:`C <0027.g1:C>`, then by :g:`rotation <0027.g1:< P O P1 )>` through the angle :g:`∠COE <0027.g1:< C O E )>`, with :g:`O <0027.g1:O>` as the fixed center of rotation, the arbitrary point :g:`(x, y) <0027.g1:P>` yields the point :g:`(x', y') <0027.g1:P1>`, where
+effects the parallel translation of segments and angles. If, furthermore, the point :math:`(0, 0)` is denoted by :g:`O <0027.g1:O>`, the point :math:`(1, 0)` by :g:`E <0027.g1:E>`, and an arbitrary point :math:`(a, b)` by :g:`C <0027.g1:C>`, then by :g:`rotation <0027.g1:< P O P1 )>` through the angle :g:`∠COE <0027.g1:< E O C )>`, with :g:`O <0027.g1:O>` as the fixed center of rotation, the arbitrary point :g:`(x, y) <0027.g1:P>` yields the point :g:`(x', y') <0027.g1:P1>`, where
 
 .. math::
 

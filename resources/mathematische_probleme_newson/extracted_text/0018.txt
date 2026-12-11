@@ -1,0 +1,48 @@
+454          HILBERT:     MATHEMATICAL        PROBLEMS.          [July,
+
+6. MATHEMATICAL        TREATMENT OF THE Axioms             of Puysics.
+   The investigations on the foundations of geometry suggest
+the problem: To treat in the same manner, by means.of azi-
+oms, those physical sciences in which mathematics plays an impor-
+tant part ; in the first rank are the theory of probabilities and me-
+chanics.
+   As to the axioms of the theory of probabilities,* it seems
+to me desirable that their logical investigation should be
+accompanied by a rigorous and satisfactory development
+of the method of mean values in mathematical physics, and
+in particular in the kinetic theory of gases.
+   Important investigations by physicists on the foundations
+of mechanics are at hand ; I refer to the writings of Mach,t
+Hertz,{ Boltzmann§ and Volkmann.||              It is therefore very
+desirable that the discussion of the foundations of mechanics
+be taken up by mathematicians also. Thus Boltzmann’s
+work on the principles of mechanics suggests the problem
+of developing mathematically the limiting processes, there
+merely indicated, which lead from the atomistic view to the
+laws of motion of continua.          Conversely one might tryto
+derive the laws of the motion of rigid bodies by a limiting
+process from a system of axioms depending upon the idea
+of continuously varying conditions of a material filling
+all space continuously, these conditions being defined by
+parameters.     For the question as to the equivalence of
+different systems of axioms is always of great theoretical
+interest.
+   If geometry is to serve as a model for the treatment of
+physical axioms, we shall try first by a small number of
+axioms to include as large a class as possible of physical
+phenomena, and then by adjoining new axioms to arrive
+gradually at the more special theories.           At the same time
+Lie’s a principle of subdivision can perhaps be derived from
+profound theory of infinite transformation groups.                The
+mathematician will have also to take account not only of
+those theories coming near to reality, but also, as in geometry,
+of all logically possible theories. He must be always alert
+to obtain a complete survey of all conclusions derivable
+from the system of axioms assumed.
+   * Cf. Bohlmann, “‘ Ueber Versicherungsmathematik’’, from the colleo-
+tion : Klein and Riecke, Ueber angewandte Mathematik und Physik,
+Leipzig, 1900.
+   + Die Mechanik in ihrer Entwickelung, ss        4th edition, 1901.
+   t Die Prinzipien der Mechanik, Leipzig, 1894.-
+   §Vorlesungen tiber die Principe der Mechanik, Leipzig, 1897.
+  || Einfibrung in das Studium der theoretischen Physik, Leipzig, 1900.

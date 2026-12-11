@@ -40,7 +40,7 @@ The laying off of segments and of angles follows by the known methods of analyti
 
 produces a translation of segments and of angles.
 
-Furthermore, if, in the accompanying figure, we represent the point :math:`(0, 0)` by :math:`O` and the point :math:`(1, 0)` by :math:`E`, then, corresponding to a rotation of the angle :math:`COE` about :math:`O` as a center, any point :math:`(x, y)` is transformed into another point :math:`(x', y')` so related that
+Furthermore, if, in the accompanying figure, we represent the point :math:`(0, 0)` by :g:`O <0027.g1:O>` and the point :math:`(1, 0)` by :g:`E <0027.g1:E>`, then, corresponding to a rotation of the angle :g:`COE <0027.g1:< E O C )>` about :g:`O <0027.g1:O>` as a center, any point :g:`(x, y) <0027.g1:P>` is transformed into another point :g:`(x', y') <0027.g1:P1>` so related that
 
 .. math::
 

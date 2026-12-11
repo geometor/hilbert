@@ -1,0 +1,13 @@
+Folio 0005 — Philological Notes
+===============================
+
+- **Printed page**: ``963`` (running header: ``Heft 47/48/49. 28. II. 1930]`` / ``HILBERT: Naturerkennen und Logik.`` / ``963``).
+- **Section / Unit**: ``address`` (*Naturerkennen und Logik*).
+- **Page Boundary Cues**:
+  - **Start cue**: ``Physik unmöglich; diese Wissenschaften lösen sich`` (continuation of sentence from folio ``0004``, p. 962)
+  - **End cue**: ``Wir müssen wissen, / Wir werden wissen.`` (concluding displayed motto at bottom of col. 2).
+- **Figures**: None.
+- **Footnotes**: None on this page.
+- **1930 Orthography & Typography**:
+  - Pre-1996 orthography: ``Wißbegierde``, ``daß``, ``schließt``, ``Schluß``, ``heiße``.
+  - Thematic structure: Gauss's tribute to pure number theory (*Königin der Mathematik*), citing Fermat, Euler, Lagrange, Legendre, Dirichlet, Kummer, Hermite, Kronecker, and Minkowski; Poincaré's rebuttal of Tolstoi (*science for science's sake*); Jacobi's rebuke of Fourier (*the honor of the human spirit as the sole end of all science*); anti-Ignorabimus peroration answering Auguste Comte via Kirchhoff and Bunsen's spectral analysis, closing with Hilbert's radio address motto.

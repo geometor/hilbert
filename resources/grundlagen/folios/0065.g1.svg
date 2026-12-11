@@ -54,10 +54,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 14.5px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -113,64 +113,64 @@
     </marker>
   </defs>
   <g data-layer="graphics" id="graphics">
-    <polygon id="el-tri-ABF" data-id="&lt; A B F &gt;" data-ref="&lt; A B F &gt;" data-type="polygon" points="166.05,285.30 92.27,173.93 131.93,200.13" class="geom-polygon" />
-    <polygon id="el-tri-A1B1F1" data-id="&lt; A1 B1 F1 &gt;" data-ref="&lt; A1 B1 F1 &gt;" data-type="polygon" points="275.40,285.30 146.29,90.39 215.69,136.25" class="geom-polygon" />
-    <polygon id="el-tri-CDF" data-id="&lt; C D F &gt;" data-ref="&lt; C D F &gt;" data-type="polygon" points="260.82,285.30 110.28,146.08 131.93,200.13" class="geom-polygon" />
-    <polygon id="el-tri-C1D1F1" data-id="&lt; C1 D1 F1 &gt;" data-ref="&lt; C1 D1 F1 &gt;" data-type="polygon" points="441.25,285.30 177.80,41.67 215.69,136.25" class="geom-polygon" />
+    <polygon id="el-tri-ABF" data-id="&lt; A B F &gt;" data-ref="&lt; A B F &gt;" data-type="polygon" points="166.05,285.30 92.27,173.93 136.05,210.42" class="geom-polygon" />
+    <polygon id="el-tri-A1B1F1" data-id="&lt; A1 B1 F1 &gt;" data-ref="&lt; A1 B1 F1 &gt;" data-type="polygon" points="275.40,285.30 137.24,104.50 222.90,154.26" class="geom-polygon" />
+    <polygon id="el-tri-CDF" data-id="&lt; C D F &gt;" data-ref="&lt; C D F &gt;" data-type="polygon" points="260.82,285.30 110.28,146.08 136.05,210.42" class="geom-polygon" />
+    <polygon id="el-tri-C1D1F1" data-id="&lt; C1 D1 F1 &gt;" data-ref="&lt; C1 D1 F1 &gt;" data-type="polygon" points="448.50,285.30 177.80,41.67 222.90,154.26" class="geom-polygon" />
   </g>
   <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-    <polygon id="hl-tri-ABF" data-id="&lt; A B F &gt;" data-ref="&lt; A B F &gt;" points="166.05,285.30 92.27,173.93 131.93,200.13" class="geom-polygon geom-overlay" />
-    <polygon id="hl-tri-A1B1F1" data-id="&lt; A1 B1 F1 &gt;" data-ref="&lt; A1 B1 F1 &gt;" points="275.40,285.30 146.29,90.39 215.69,136.25" class="geom-polygon geom-overlay" />
-    <polygon id="hl-tri-CDF" data-id="&lt; C D F &gt;" data-ref="&lt; C D F &gt;" points="260.82,285.30 110.28,146.08 131.93,200.13" class="geom-polygon geom-overlay" />
-    <polygon id="hl-tri-C1D1F1" data-id="&lt; C1 D1 F1 &gt;" data-ref="&lt; C1 D1 F1 &gt;" points="441.25,285.30 177.80,41.67 215.69,136.25" class="geom-polygon geom-overlay" />
-    <path id="hl-CD" data-id="/ C D /" data-ref="/ C D /" class="geom-line geom-overlay" d="M 260.82 285.30 L 185.55 215.69 L 110.28 146.08" />
-    <path id="hl-C1D1" data-id="/ C1 D1 /" data-ref="/ C1 D1 /" class="geom-line geom-overlay" d="M 441.25 285.30 L 309.52 163.48 L 177.80 41.67" />
-    <path id="hl-OF" data-id="[ O F ]" data-ref="[ O F ]" class="geom-dashed geom-overlay" d="M 20.25 285.30 L 165.43 174.58 L 310.62 63.86" />
+    <polygon id="hl-tri-ABF" data-id="&lt; A B F &gt;" data-ref="&lt; A B F &gt;" points="166.05,285.30 92.27,173.93 136.05,210.42" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-A1B1F1" data-id="&lt; A1 B1 F1 &gt;" data-ref="&lt; A1 B1 F1 &gt;" points="275.40,285.30 137.24,104.50 222.90,154.26" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-CDF" data-id="&lt; C D F &gt;" data-ref="&lt; C D F &gt;" points="260.82,285.30 110.28,146.08 136.05,210.42" class="geom-polygon geom-overlay" />
+    <polygon id="hl-tri-C1D1F1" data-id="&lt; C1 D1 F1 &gt;" data-ref="&lt; C1 D1 F1 &gt;" points="448.50,285.30 177.80,41.67 222.90,154.26" class="geom-polygon geom-overlay" />
+    <path id="hl-CD" data-id="/ C D /" data-ref="/ C D /" class="geom-line geom-overlay" d="M 254.00 285.30 L 181.40 216.82 L 108.80 148.35" />
+    <path id="hl-C1D1" data-id="/ C1 D1 /" data-ref="/ C1 D1 /" class="geom-line geom-overlay" d="M 448.50 285.30 L 313.15 163.49 L 177.80 41.67" />
+    <path id="hl-OF" data-id="[ O F ]" data-ref="[ O F ]" class="geom-dashed geom-overlay" d="M 20.25 285.30 L 172.24 187.02 L 324.23 88.74" />
   </g>
   <g data-layer="elements" id="elements">
     <path id="el-axis-OA" data-id="[ O A ]" data-ref="[ O A ]" data-type="line" class="geom-line" d="M 20.25 285.30 L 257.18 285.30 L 494.10 285.30" />
     <path id="el-axis-OB" data-id="[ O B ]" data-ref="[ O B ]" data-type="line" class="geom-line" d="M 20.25 285.30 L 109.73 146.93 L 199.22 8.55" />
     <path id="el-seg-AG" data-id="/ A G /" data-ref="/ A G /" data-type="segment" class="geom-line" d="M 166.05 285.30 L 120.43 243.11 L 74.81 200.93" />
-    <path id="el-seg-AB" data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-line" d="M 166.05 285.30 L 129.16 229.61 L 92.27 173.93" />
-    <path id="el-seg-AD" data-id="/ A D /" data-ref="/ A D /" data-type="segment" class="geom-line" d="M 166.05 285.30 L 138.16 215.69 L 110.28 146.08" />
-    <path id="el-seg-BC" data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-line" d="M 92.27 173.93 L 176.55 229.61 L 260.82 285.30" />
-    <path id="el-seg-CD" data-id="/ C D /" data-ref="/ C D /" data-type="segment" class="geom-line" d="M 260.82 285.30 L 185.55 215.69 L 110.28 146.08" />
-    <path id="el-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="segment" class="geom-line" d="M 275.40 285.30 L 210.84 187.85 L 146.29 90.39" />
-    <path id="el-seg-A1D1" data-id="/ A1 D1 /" data-ref="/ A1 D1 /" data-type="segment" class="geom-line" d="M 275.40 285.30 L 226.60 163.48 L 177.80 41.67" />
-    <path id="el-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="segment" class="geom-line" d="M 146.29 90.39 L 293.77 187.85 L 441.25 285.30" />
-    <path id="el-seg-C1D1" data-id="/ C1 D1 /" data-ref="/ C1 D1 /" data-type="segment" class="geom-line" d="M 441.25 285.30 L 309.52 163.48 L 177.80 41.67" />
-    <path id="el-line-OFF1" data-id="[ O F ]" data-ref="[ O F ]" data-type="line" class="geom-dashed" d="M 20.25 285.30 L 165.43 174.58 L 310.62 63.86" />
+    <path id="el-seg-AB" data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-line" d="M 166.05 285.30 L 128.53 230.60 L 91.00 175.90" />
+    <path id="el-seg-AD" data-id="/ A D /" data-ref="/ A D /" data-type="segment" class="geom-line" d="M 166.05 285.30 L 137.43 216.82 L 108.80 148.35" />
+    <path id="el-seg-BC" data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-line" d="M 91.00 175.90 L 172.50 230.60 L 254.00 285.30" />
+    <path id="el-seg-CD" data-id="/ C D /" data-ref="/ C D /" data-type="segment" class="geom-line" d="M 254.00 285.30 L 181.40 216.82 L 108.80 148.35" />
+    <path id="el-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="segment" class="geom-line" d="M 274.50 285.30 L 206.65 193.65 L 138.80 102.00" />
+    <path id="el-seg-A1D1" data-id="/ A1 D1 /" data-ref="/ A1 D1 /" data-type="segment" class="geom-line" d="M 274.50 285.30 L 226.15 163.49 L 177.80 41.67" />
+    <path id="el-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="segment" class="geom-line" d="M 138.80 102.00 L 293.65 193.65 L 448.50 285.30" />
+    <path id="el-seg-C1D1" data-id="/ C1 D1 /" data-ref="/ C1 D1 /" data-type="segment" class="geom-line" d="M 448.50 285.30 L 313.15 163.49 L 177.80 41.67" />
+    <path id="el-line-OFF1" data-id="[ O F ]" data-ref="[ O F ]" data-type="line" class="geom-dashed" d="M 20.25 285.30 L 161.12 190.15 L 302.00 95.00" />
   </g>
   <g data-layer="points" id="points">
     <circle id="el-pt-O" data-id="O" data-ref="O" data-type="point" cx="20.25" cy="285.30" r="2.2" class="geom-point" />
     <circle id="el-pt-A" data-id="A" data-ref="A" data-type="point" cx="166.05" cy="285.30" r="2.2" class="geom-point" />
-    <circle id="el-pt-C" data-id="C" data-ref="C" data-type="point" cx="260.82" cy="285.30" r="2.2" class="geom-point" />
-    <circle id="el-pt-A1" data-id="A1" data-ref="A1" data-type="point" cx="275.40" cy="285.30" r="2.2" class="geom-point" />
-    <circle id="el-pt-C1" data-id="C1" data-ref="C1" data-type="point" cx="441.25" cy="285.30" r="2.2" class="geom-point" />
+    <circle id="el-pt-C" data-id="C" data-ref="C" data-type="point" cx="254.00" cy="285.30" r="2.2" class="geom-point" />
+    <circle id="el-pt-A1" data-id="A1" data-ref="A1" data-type="point" cx="274.50" cy="285.30" r="2.2" class="geom-point" />
+    <circle id="el-pt-C1" data-id="C1" data-ref="C1" data-type="point" cx="448.50" cy="285.30" r="2.2" class="geom-point" />
     <circle id="el-pt-G" data-id="G" data-ref="G" data-type="point" cx="74.81" cy="200.93" r="2.2" class="geom-point" />
-    <circle id="el-pt-B" data-id="B" data-ref="B" data-type="point" cx="92.27" cy="173.93" r="2.2" class="geom-point" />
-    <circle id="el-pt-D" data-id="D" data-ref="D" data-type="point" cx="110.28" cy="146.08" r="2.2" class="geom-point" />
-    <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="146.29" cy="90.39" r="2.2" class="geom-point" />
+    <circle id="el-pt-B" data-id="B" data-ref="B" data-type="point" cx="91.00" cy="175.90" r="2.2" class="geom-point" />
+    <circle id="el-pt-D" data-id="D" data-ref="D" data-type="point" cx="108.80" cy="148.35" r="2.2" class="geom-point" />
+    <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="138.80" cy="102.00" r="2.2" class="geom-point" />
     <circle id="el-pt-D1" data-id="D1" data-ref="D1" data-type="point" cx="177.80" cy="41.67" r="2.2" class="geom-point" />
-    <circle id="el-pt-F" data-id="F" data-ref="F" data-type="point" cx="131.93" cy="200.13" r="2.4" class="geom-point" />
-    <circle id="el-pt-F1" data-id="F1" data-ref="F1" data-type="point" cx="215.69" cy="136.25" r="2.4" class="geom-point" />
+    <circle id="el-pt-F" data-id="F" data-ref="F" data-type="point" cx="131.75" cy="203.25" r="2.4" class="geom-point" />
+    <circle id="el-pt-F1" data-id="F1" data-ref="F1" data-type="point" cx="221.07" cy="150.69" r="2.4" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
     <text id="lbl-O" data-id="O" data-ref="O" x="14.25" y="303.30" text-anchor="middle" class="geom-label">O</text>
     <text id="lbl-A" data-id="A" data-ref="A" x="166.05" y="303.30" text-anchor="middle" class="geom-label">A</text>
     <text id="lbl-1" data-id="1" data-ref="/ O A /" x="166.05" y="319.30" text-anchor="middle" class="geom-label">1</text>
-    <text id="lbl-C" data-id="C" data-ref="C" x="256.82" y="303.30" text-anchor="middle" class="geom-label">C</text>
-    <text id="lbl-b" data-id="b" data-ref="/ O C /" x="256.82" y="319.30" text-anchor="middle" class="geom-label">b</text>
-    <text id="lbl-A1" data-id="A1" data-ref="A1" x="281.40" y="303.30" text-anchor="middle" class="geom-label">A&#x2032;</text>
-    <text id="lbl-c" data-id="c" data-ref="/ O A1 /" x="281.40" y="319.30" text-anchor="middle" class="geom-label">c</text>
-    <text id="lbl-C1" data-id="C1" data-ref="C1" x="441.25" y="303.30" text-anchor="middle" class="geom-label">C&#x2032;</text>
-    <text id="lbl-bc" data-id="bc" data-ref="/ O C1 /" x="441.25" y="319.30" text-anchor="middle" class="geom-label">bc</text>
+    <text id="lbl-C" data-id="C" data-ref="C" x="254.00" y="303.30" text-anchor="middle" class="geom-label">C</text>
+    <text id="lbl-b" data-id="b" data-ref="/ O C /" x="254.00" y="319.30" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-A1" data-id="A1" data-ref="A1" x="275.00" y="303.30" text-anchor="middle" class="geom-label">A&#x2032;</text>
+    <text id="lbl-c" data-id="c" data-ref="/ O A1 /" x="275.00" y="319.30" text-anchor="middle" class="geom-label">c</text>
+    <text id="lbl-C1" data-id="C1" data-ref="C1" x="448.50" y="303.30" text-anchor="middle" class="geom-label">C&#x2032;</text>
+    <text id="lbl-bc" data-id="bc" data-ref="/ O C1 /" x="448.50" y="319.30" text-anchor="middle" class="geom-label">bc</text>
     <text id="lbl-G" data-id="G" data-ref="G" x="54.81" y="203.93" text-anchor="middle" class="geom-label">a, G</text>
     <text id="lbl-B" data-id="B" data-ref="B" x="70.27" y="175.93" text-anchor="middle" class="geom-label">b, B</text>
-    <text id="lbl-D" data-id="D" data-ref="D" x="84.28" y="147.08" text-anchor="middle" class="geom-label">ab, D</text>
-    <text id="lbl-B1" data-id="B1" data-ref="B1" x="118.29" y="92.39" text-anchor="middle" class="geom-label">bc, B&#x2032;</text>
-    <text id="lbl-D1" data-id="D1" data-ref="D1" x="145.80" y="43.67" text-anchor="middle" class="geom-label">abc, D&#x2032;</text>
-    <text id="lbl-F" data-id="F" data-ref="F" x="133.93" y="192.13" text-anchor="middle" class="geom-label">F</text>
-    <text id="lbl-F1" data-id="F1" data-ref="F1" x="229.69" y="132.25" text-anchor="middle" class="geom-label">F&#x2032;</text>
+    <text id="lbl-D" data-id="D" data-ref="D" x="79.00" y="147.08" text-anchor="middle" class="geom-label">ab, D</text>
+    <text id="lbl-B1" data-id="B1" data-ref="B1" x="108.00" y="102.00" text-anchor="middle" class="geom-label">bc, B&#x2032;</text>
+    <text id="lbl-D1" data-id="D1" data-ref="D1" x="139.00" y="42.00" text-anchor="middle" class="geom-label">abc, D&#x2032;</text>
+    <text id="lbl-F" data-id="F" data-ref="F" x="136.05" y="202.42" text-anchor="middle" class="geom-label">F</text>
+    <text id="lbl-F1" data-id="F1" data-ref="F1" x="234.90" y="151.26" text-anchor="middle" class="geom-label">F&#x2032;</text>
   </g>
 </svg>

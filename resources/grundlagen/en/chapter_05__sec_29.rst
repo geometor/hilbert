@@ -1,4 +1,4 @@
-:excerpt: Constructs a three-dimensional analytic geometry over any Desarguesian skew-field number system D and proves that all spatial incidence, order, and parallel axioms I, II, III are fulfilled.
+:excerpt: Analytic construction of spatial geometry satisfying Axioms I, II, III over any Desarguesian number system.
 :subtitle: Construction of a Spatial Geometry by Means of a Desarguesian Number System
 
 .. _grundlagen-en-s29:

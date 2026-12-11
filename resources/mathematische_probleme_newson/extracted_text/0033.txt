@@ -1,0 +1,44 @@
+1902.]       HILBERT : MATHEMATICAL PROBLEMS.                 469
+
+all of necessity analytic functions of the independent vari-
+ables, that is, in short, equations susceptible of none but
+analytic solutions.     The best known partial differential
+equations of this kind are the potential equation
+
+                           oF,
+and certain linear differential equations      investigated    by
+Picard ;* also the equation
+                            of
+                            af
+the partial differential equation of minimal surfaces, and
+others. Most of these partial differential equations have the
+common characteristic of being the lagrangian differential
+equations of certain problems of variation, viz., of such prob-
+lems of variation
+
+            f      F (p, 4, 23%, y) dz dy = minimum
+
+                         [ _ Oz
+
+as satisfy, for all values of the arguments which fall within
+the range of discussion, the inequality
+                                         2
+
+
+                      Op’ oq
+F itself being an analytic function. We shall call this sort
+of problem a regular variation problem.        It is chiefly the
+regular variation problems that play a réle in geometry, in
+mechanics, and in mathematical physics ; and the question
+naturally arises, whether all solutions of regular variation
+problems must necessarily be analytic functions. In other
+words, does every lagrangian partial differential equation of a
+regular variation problem have the property of admitting analytic
+integrals exclusively?   And is this the case even when the
+function is constrained to assume, as, e. g., in Dirichlet’s
+problem on the potential function, boundary values which
+are continuous, but not analytic?
+   I may add that there exist surfaces of constant negative
+gaussian curvature which are representable by functions
+that are continuous and possess indeed all the derivatives,
+  * Jour. de VEcole Polytech., 1890.

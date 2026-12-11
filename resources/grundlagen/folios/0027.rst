@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-ist, aus dem beliebigen Punkte :math:`(x, y)` der Punkt :math:`(x', y')`, wobei
+ist, aus dem beliebigen Punkte :g:`(x, y) <0027.g1:P>` der Punkt :g:`(x', y') <0027.g1:P1>`, wobei
 
 .. math::
 
@@ -16,8 +16,8 @@ ist, aus dem beliebigen Punkte :math:`(x, y)` der Punkt :math:`(x', y')`, wobei
 zu setzen ist.
 
 .. picture:: 0027.g1.svg
-   :alt: Fig. 14 — Fig. 14.
-   :caption: **Fig. 14.** Fig. 14.
+   :alt: Fig. 14 — Drei Punkte A, B, C und Parallele im analytischen Widerspruchslosigkeitsmodell.
+   :caption: **Fig. 14.** Analytische Geometrie über dem Zahlkörper Omega (§ 9).
 
 Da die Zahl
 
@@ -42,4 +42,4 @@ Nachdem wir die Widerspruchslosigkeit der Axiome erkannt haben, ist es von Inter
 
 Was zunächst die einzelnen Axiome der Gruppen I, II und IV betrifft, so ist der Nachweis dafür leicht zu führen, dass die Axiome ein und derselben Gruppe je unter sich unabhängig sind [#f0027-1]_.
 
-.. [#f0027-1] Vergl. meine Vorlesung über Euklidische Geometrie (Wintersemester 1898/99), die nach einer Ausarbeitung des Herrn Dr. *von Schaper* für meine Zuhörer autographirt worden ist.
+.. [#f0027-1] Vergl. meine :cite:`Vorlesung über Euklidische Geometrie (Wintersemester 1898/99) <hilbert:1898:lectures>`, die nach einer Ausarbeitung des Herrn Dr. :person:`*von Schaper* <schaper>` für meine Zuhörer autographirt worden ist.

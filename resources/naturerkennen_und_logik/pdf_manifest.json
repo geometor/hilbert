@@ -1,0 +1,12 @@
+{
+  "edition": "naturerkennen_und_logik",
+  "source_pdf": "resources/pdfs/hilbert_1930_naturerkennen_und_logik_de.pdf",
+  "total_pages": 5,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 5,
+  "rendered_new_count": 5,
+  "extracted_text_pages": 5,
+  "extracted_graphics_count": 0,
+  "extracted_graphics": []
+}

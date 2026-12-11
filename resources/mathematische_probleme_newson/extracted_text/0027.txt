@@ -1,0 +1,47 @@
+1902. ]      HILBERT : MATHEMATICAL        PROBLEMS.           463
+
+   Let a number m of integral rational functions X,, X,, ---, X,,
+of the n variables ~,, z,, ---,z, be given,
+
+  (S)
+                          X, = fi,(By
+
+
+
+Every rational integral combination of X,, ---, X,, must evi-
+dently always become, after substitution of the above ex-
+pressions, a rational integral function of z,, ---,z,.     Never-
+theless, there may well be rational fractional functions of
+X,, ---, X,, which, by the operation of the substitution 8,
+become integral functions in z,, ---,z,. Every such rational
+function of X,, ---, X,, which becomes integral in z,, ---, x,
+after the application of the substitution S, I propose to call
+a relatively integral function of X,,---,X,. Every integral
+function of X,, ---, X,, is evidently also relatively integral;
+further the sum, difference and product of relative integral
+functions are themselves relatively integral.
+   Ths resulting problem is now to decide whether it is
+always possible to find a finite system of relatively integral func-
+tion X,,---,X,, by which every other relatively integral function of
+X,,°*,X,, may be expressed rationally and integrally.
+      e can formulate the problem still more simply if we in-
+troduce the idea of a finite field of integrality. By a finite
+field of integrality I mean a system of functions from which
+a finite number of functions can be chosen, in terms of
+which all other functions of the system are rationally and
+integrally expressible.     Our problem amounts, then, to this :
+to show that all relatively integral functions of any given
+domain of rationality always constitute a finite field of
+in        ty.
+   It naturally occurs to us also to refine the problem by
+restrictions drawn from number theory, by assuming the
+coefficients of the given functions f,,---,f, to be integers and
+including among the relatively integral functions of X,,---,X,,
+only such rational functions of these arguments as become,
+by the application of the substitutions S, rational in-
+tegral functions of %,---,z, with rational integral coeffi-
+cients.
+   The following is a simple particular case of this refined
+problem: Let m integral rational functions X,,---,X,, of one
+variable x with integral rational coefficients, and a prime
+number p be given. Consider the system of those integral

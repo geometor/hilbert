@@ -1,0 +1,47 @@
+1902. ]        HILBERT: MATHEMATICAL PROBLEMS.             475
+
+integral of the partial differential equation (1*) and con-
+versely ; the integral curves of the ordinary differential
+equation of the second order are therefore, at the same
+time, the characteristics of the partial differential equation
+(1*) of the first order.
+   In the present case we may find the same result by means
+of a simple calculation ; for this gives us the differential
+equations (1) and (1*) in question in the form
+
+
+
+(1*)           (p, + pp,) F,, +     +     —   F,= 9%
+
+where the lower indices indicate the partial derivatives with
+respect to x, y, p, y, The correctness of the affirmed rela-
+tion is clear from this.
+   The close relation derived before and just proved between
+the ordinary differential equation (1) of the second order
+and the partial differential equation (1*) of the first order,
+is, as it seems to me, of fundamental significance for the
+calculus of variations. For, from the fact that the integral
+J* is independent of the path of integration it follows that
+
+
+
+if we think of the left hand integral as taken along any path
+y and the right hand integral along an integral curve y of
+the differential equation
+
+                              = pa, y)-
+
+With the help of equation (3) we arrive at Weierstrass’s
+formula
+
+
+
+where E designates Weierstrass’s expression, depending upon
+Yas Ps Ys
+
+            E(y,, p) = F(y.) — F(p) —         p) F,(?)-
+Since, therefore, the solution depends only on finding an in-
+tegral p(x, y) which is single valued and continuous in a cer-
+tain neighborhood of the integral curve y, which we are con-
+sidering, the developments just indicated lead immediately
+—without the introduction of the second variation, but only

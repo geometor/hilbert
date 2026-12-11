@@ -4,14 +4,14 @@
 :language: de
 :status: verified
 
-von :math:`P` und :math:`Q` ausgehenden unendlichen Stücken der Geraden :math:`g` und dem eben construirten Kreisbogen :math:`PQ` besteht, nehmen wir als Gerade der neu herzustellenden Geometrie.
+von :g:`P <0059.g1:P>` und :g:`Q <0059.g1:Q>` ausgehenden unendlichen Stücken der Geraden :g:`g <0059.g1:g>` und dem eben construirten Kreisbogen :g:`PQ <0059.g1:/ P Q />` besteht, nehmen wir als Gerade der neu herzustellenden Geometrie.
 
 .. picture:: 0059.g1.svg
    :alt: Fig. 36 — Hilberts Nicht-Desarguessche Ellipsen-Brechungsgeometrie mit Ellipse x² + 4y² = 1, Punkt F = (3/2, 0) und Kreisbogen PQ
    :caption: **Fig. 36.**
 
-Denken wir uns für alle Geraden der :math:`XY`-Ebene die entsprechenden Linienzüge construirt, so entsteht ein System von Linienzügen, welche, als Gerade einer Geometrie aufgefasst, offenbar den Axiomen I 1—2 und III genügen. Bei Festsetzung der natürlichen Anordnung für die Punkte und Geraden in unserer neuen Geometrie erkennen wir unmittelbar, dass auch die Axiome II gültig sind.
+Denken wir uns für alle Geraden der :g:`XY <0059.g1:X; 0059.g1:Y>`-Ebene die entsprechenden Linienzüge construirt, so entsteht ein System von Linienzügen, welche, als Gerade einer Geometrie aufgefasst, offenbar den Axiomen I 1—2 und III genügen. Bei Festsetzung der natürlichen Anordnung für die Punkte und Geraden in unserer neuen Geometrie erkennen wir unmittelbar, dass auch die Axiome II gültig sind.
 
-Ferner nennen wir zwei Strecken :math:`AB` und :math:`A'B'` in unserer neuen Geometrie congruent, wenn der zwischen :math:`A` und :math:`B` verlaufende Linienzug die gleiche natürliche Länge hat, wie der zwischen :math:`A'` und :math:`B'` verlaufende Linienzug.
+Ferner nennen wir zwei Strecken :g:`AB <0060.g1:/ A B />` und :g:`A'B' <0060.g1:/ A1 B1 />` in unserer neuen Geometrie congruent, wenn der zwischen :g:`A <0060.g1:A>` und :g:`B <0060.g1:B>` verlaufende Linienzug die gleiche natürliche Länge hat, wie der zwischen :g:`A' <0060.g1:A1>` und :g:`B' <0060.g1:B1>` verlaufende Linienzug.
 
 Endlich bedürfen wir einer Festsetzung betreffs der Congruenz der Winkel. Sobald keiner von den Scheiteln der zu vergleichenden Winkel auf der Ellipse liegt, nennen wir zwei Winkel einander congruent, wenn sie im gewöhnlichen Sinne einander gleich sind. Im anderen Falle treffen wir folgende Festsetzung. Es

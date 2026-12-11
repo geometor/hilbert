@@ -1,0 +1,13 @@
+Folio 0002 — Philological Notes
+===============================
+
+- **Printed page**: ``960`` (running header: ``960`` / ``HILBERT: Naturerkennen und Logik.`` / ``[Die Naturwissenschaften``).
+- **Section / Unit**: ``address`` (*Naturerkennen und Logik*).
+- **Page Boundary Cues**:
+  - **Start cue**: ``Fliege gelb ist, dann ist sie auch weißäugig`` (continuation of sentence from folio ``0001``, p. 959)
+  - **End cue**: ``aus rein mathematischem Inter-`` (hyphenated mid-word continuation onto folio ``0003``, p. 961: ``esse entwickelt...``)
+- **Figures**: None.
+- **Footnotes**: None on this page.
+- **1930 Orthography & Typography**:
+  - Pre-1996 orthography: ``daß``, ``prozentuell``, ``Maß``, ``Prozeß``, ``quanta-``, ``große``, ``Kantschen Antinomien``, ``Euklidischen Axiome``.
+  - Mathematical & philosophical themes: *Drosophila* five-trait linkage mapped to linear congruence and order ("between") axioms; critique of actual infinity and Kant's antinomies; first parallelism (finitism), second parallelism (unity of matter/laws), and Leibnizian pre-established harmony (conics, general relativity, Riemann, Hilbert's spectral theory of infinitely many variables).

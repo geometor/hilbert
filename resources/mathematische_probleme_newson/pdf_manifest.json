@@ -1,0 +1,12 @@
+{
+  "edition": "mathematische_probleme_newson",
+  "source_pdf": "resources/pdfs/hilbert_1902_mathematical_problems_newson_en.pdf",
+  "total_pages": 43,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 43,
+  "rendered_new_count": 43,
+  "extracted_text_pages": 43,
+  "extracted_graphics_count": 0,
+  "extracted_graphics": []
+}

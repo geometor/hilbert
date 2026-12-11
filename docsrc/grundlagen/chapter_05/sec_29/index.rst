@@ -6,9 +6,7 @@
 :folios: 0073, 0074, 0075, 0076
 :page: 67–70
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Constructs a three-dimensional analytic geometry over any Desarguesian skew-field number system D and proves that all spatial incidence, order, and parallel axioms I, II, III are fulfilled.
-:card_image: ../sec_23/0059.g1.svg
-:media_style: vector
+:excerpt: Analytic construction of spatial geometry satisfying Axioms I, II, III over any Desarguesian number system.
 
 .. _grundlagen-en-s29:
 

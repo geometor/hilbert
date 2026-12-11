@@ -1,0 +1,42 @@
+1902.]      HILBERT:         MATHEMATICAL       PROBLEMS.        477
+
+and the vanishing of the first variation
+                                 J*=0,
+in the sense which the new formulation               of the question
+demands, gives the equation
+
+                         0A     OB,    2C
+                                      tan =%
+i. e., we find for the functions p and q of the three variables
+x, y and z the differential equation of the first order
+
+
+            dz      Oy
+   If we add to this differential equation the partial differ-
+ential equation
+(1*)                     Py + OP: = Ge +
+resulting from the equations
+
+
+
+the partial differential equation (I) for the function z of the
+two variables x and y and the simultaneous system of the
+two partial differential equations of the first order (I*) for
+the two functions p and q of the three variables z, y, and z
+stand toward one another in a relation exactly analogous to
+that in which the differential equations (1) and (1*) stood
+in the case of the simple integral.
+   It follows from the fact that the integral J* is indepen-
+dent of the choice of the surface of integration z that
+
+
+
+                         =               doa,
+
+
+if we think of the right hand integral as taken over an in-
+tegral surface z of the partial differential equations
+
+                 2, =            2), 2              2);
+and with the help of this formula we arrive at once at the
+formula

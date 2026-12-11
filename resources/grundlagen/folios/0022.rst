@@ -4,17 +4,17 @@
 :language: de
 :status: verified
 
-erfüllt sind. Wegen der Congruenz der Dreiecke :math:`OAB` und :math:`O'A'B'` wird
+erfüllt sind. Wegen der Congruenz der Dreiecke :g:`OAB <0021.g1:< O A B >>` und :g:`O'A'B' <0021.g1:< O1 A1 B1 >>` wird
 
 .. math::
 
    AB \equiv A'B', \quad \angle OAB \equiv \angle O'A'B', \quad \angle OBA \equiv \angle O'B'A'.
 
-Die Gerade :math:`AB` schneide :math:`l` in :math:`C`; bestimmen wir dann auf der Strecke :math:`A'B'` den Punkt :math:`C'`, so dass :math:`A'C' \equiv AC` wird, so ist :math:`O'C'` der gesuchte Halbstrahl :math:`l'`. In der That, aus :math:`AC \equiv A'C'` und :math:`AB \equiv A'B'` kann mittelst Axiom IV 3 leicht die Congruenz :math:`BC \equiv B'C'` geschlossen werden; nunmehr erweisen sich die Dreiecke :math:`OAC` und :math:`O'A'C'`, sowie ferner die Dreiecke :math:`OBC` und :math:`O'B'C'` unter einander congruent; hieraus ergeben sich die Behauptungen des Satzes 13.
+Die Gerade :g:`AB <0021.g1:/ A B />` schneide :g:`l <0021.g1:l>` in :g:`C <0021.g1:C>`; bestimmen wir dann auf der Strecke :g:`A'B' <0021.g1:/ A1 B1 />` den Punkt :g:`C' <0021.g1:C1>`, so dass :math:`A'C' \equiv AC` wird, so ist :g:`O'C' <0021.g1:/ O1 C1 />` der gesuchte Halbstrahl :g:`l' <0021.g1:l1>`. In der That, aus :math:`AC \equiv A'C'` und :math:`AB \equiv A'B'` kann mittelst Axiom IV 3 leicht die Congruenz :math:`BC \equiv B'C'` geschlossen werden; nunmehr erweisen sich die Dreiecke :g:`OAC` und :g:`O'A'C'`, sowie ferner die Dreiecke :g:`OBC` und :g:`O'B'C'` unter einander congruent; hieraus ergeben sich die Behauptungen des Satzes 13.
 
 Auf ähnliche Art gelangen wir zu folgender Thatsache:
 
-**Satz 14.** Es seien einerseits :math:`h, k, l` und andererseits :math:`h', k', l'` je drei von einem Punkte ausgehende und je in einer Ebene gelegene Halbstrahlen: wenn dann die Congruenzen
+**Satz 14.** Es seien einerseits :g:`h <0021.g1:h>`, :g:`k <0021.g1:k>`, :g:`l <0021.g1:l>` und andererseits :g:`h' <0021.g1:h1>`, :g:`k' <0021.g1:k1>`, :g:`l' <0021.g1:l1>` je drei von einem Punkte ausgehende und je in einer Ebene gelegene Halbstrahlen: wenn dann die Congruenzen
 
 .. math::
 
@@ -28,10 +28,12 @@ erfüllt sind, so ist stets auch
 
 Auf Grund der Sätze 12 und 13 gelingt der Nachweis des folgenden einfachen Satzes, den *Euklid* — meiner Meinung nach mit Unrecht — unter die Axiome gestellt hat:
 
-**Satz 15.** Alle rechten Winkel sind einander congruent.
+.. enunciation::
+
+   **Satz 15.** Alle rechten Winkel sind einander congruent. :just:`[Euclid I.Post.4] <euclid:i.post.4>`
 
 .. picture:: 0022.g1.svg
-   :alt: Fig. 12 — Fig. 12.
-   :caption: **Fig. 12.** Fig. 12.
+   :alt: Fig. 12 — Hülfsdreiecke zum Beweis des Satzes 15 über zwei Dreiecke in Congruenzlage.
+   :caption: **Fig. 12.** Construction zum Beweis des Satzes 15.
 
-**Beweis:** Der Winkel :math:`BAD` sei seinem Nebenwinkel :math:`CAD` congruent und desgleichen sei der Winkel :math:`B'A'D'` seinem Nebenwinkel :math:`C'A'D'` congruent; es sind dann :math:`\angle BAD, \angle CAD, \angle B'A'D', \angle C'A'D'` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :math:`B'A'D'` nicht congruent dem rechten Winkel :math:`BAD` und tragen dann :math:`\angle B'A'D'` an den Halbstrahl :math:`AB` an, so dass der entstehende Schenkel :math:`AD''` entweder in das Innere des Winkels :math:`BAD` oder des Winkels :math:`CAD`
+**Beweis:** Der Winkel :g:`BAD <0022.g1:< B A D )>` sei seinem Nebenwinkel :g:`CAD <0022.g1:< C A D )>` congruent und desgleichen sei der Winkel :g:`B'A'D' <0022.g1:< B1 A1 D1 )>` seinem Nebenwinkel :g:`C'A'D' <0022.g1:< C1 A1 D1 )>` congruent; es sind dann :g:`∠BAD <0022.g1:< B A D )>`, :g:`∠CAD <0022.g1:< C A D )>`, :g:`∠B'A'D' <0022.g1:< B1 A1 D1 )>`, :g:`∠C'A'D' <0022.g1:< C1 A1 D1 )>` sämtlich rechte Winkel. Wir nehmen im Gegensatz zu unserer Behauptung an, es wäre der rechte Winkel :g:`B'A'D' <0022.g1:< B1 A1 D1 )>` nicht congruent dem rechten Winkel :g:`BAD <0022.g1:< B A D )>` und tragen dann :g:`∠B'A'D' <0022.g1:< B1 A1 D1 )>` an den Halbstrahl :g:`AB <0022.g1:/ A B />` an, so dass der entstehende Schenkel :g:`AD'' <0022.g1:/ A D2 />` entweder in das Innere des Winkels :g:`BAD <0022.g1:< B A D )>` oder des Winkels :g:`CAD <0022.g1:< C A D )>`

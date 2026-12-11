@@ -29,9 +29,9 @@ THE THEORY OF PROPORTION. [#fn3]_
 
 .. rubric:: Footnotes
 
-.. [#fn2] In his very scholarly book,—*Grundzüge der Geometrie*, German translation by A. Schepp, Leipzig, 1894,—G. Veronese has also attempted the construction of a geometry independent of the axiom of Archimedes.
+.. [#fn2] In his very scholarly book,—:cite:`*Grundzüge der Geometrie* <veronese:1894>`, German translation by :person:`A. Schepp <schepp>`, Leipzig, 1894,—:person:`G. Veronese <veronese>` has also attempted the construction of a geometry independent of the axiom of :person:`Archimedes <archimedes>`.
 
-.. [#fn3] See also Schur, *Math. Annalen*, Vol. 55, p. 265.—*Tr.*
+.. [#fn3] See also :person:`Schur <schur>`, :cite:`*Math. Annalen*, Vol. 55, p. 265 <schur:1901>`.—*Tr.*
 
 .. toctree::
    :hidden:

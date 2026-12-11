@@ -1,0 +1,49 @@
+456          HILBERT :MATHEMATICAL         PROBLEMS.         [July,
+
+sis, take algebraic values for certain algebraic arguments,
+seems to us particularly remarkable and worthy of thorough
+investigation.   Indeed, we expect transcendental functions
+to assume, in general, transcendental values for even alge-
+braic arguments; and, although it is well known that there
+exist integral transcendental functions which even have ra-
+tional values for all algebraic arguments, we shall still con-
+sider it highly probable that the exponential function e'*,
+for example, which evidently has algebraic values for all ra-
+tional arguments z, will on the other hand always take
+transcendental values for irrational algebraic values of the
+argument z. We can also give this statement a geometrical
+form, as follows :
+   If, in an isosceles triangle, the ratio of the base angle to the
+angle at the vertex be algebraic but not rational, the ratio between
+base and side is always transcendental.
+   In spite of the simplicity of this statement and of its
+similarity to the problems solved by Hermite and Linde-
+mann, I consider the proof of this theorem very difficult;
+as also the proof that
+   The expression a®, for an algebraic base a and an irrational al-
+gebraic exponent     e. g., the number      or    =       always rep-
+resents a transcendental or at least an irrational number.
+   It is certain that the solution of these and similar problems
+must lead us to entirely new methods and to a new insight
+into the nature of special irrational and transcendental
+numbers.
+              8. PRoBLEMS     OF PRIME    NUMBERS.
+   Essential progress in the theory of the distribution of
+prime numbers has lately been made by Hadamard, de la
+Vallée-Poussin, Von Mangoldt and others. For the com-
+plete solution, however, of the problems set us by Riemann’s
+paper ‘‘ Ueber die Anzahl der Primzahlen unter einer gege-
+benen Grdosse,’’ it still remains to prove the correctness of
+an exceedingly important statement of Riemann, viz., that
+the zero points of the function €(s) defined by the series
+
+                  r    —       1     1    1     eee
+
+
+
+
+all have the real part 4, except the well-known negative in-
+tegral real zeros. As soon as this proof has been success-
+fully established, the next problem would consist in testing
+more exactly Riemann’s infinite series for the number of
+primes below a given number and, especially, to decide

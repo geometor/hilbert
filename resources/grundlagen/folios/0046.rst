@@ -16,7 +16,7 @@ Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingef
 
 Da nach den Entwickelungen im Kapitel III die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.
 
-**Erklärung.** Verbindet man zwei Punkte eines Polygons :math:`P` durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone :math:`P_1` und :math:`P_2`, deren innere Punkte alle im Inneren von :math:`P` liegen; wir sagen: :math:`P` *zerfällt* in :math:`P_1` und :math:`P_2`, oder :math:`P_1` und :math:`P_2` *setzen* :math:`P` *zusammen*.
+**Erklärung.** Verbindet man zwei Punkte eines Polygons :g:`P` durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>`, deren innere Punkte alle im Inneren von :g:`P` liegen; wir sagen: :g:`P` *zerfällt* in :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>`, oder :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>` *setzen* :g:`P` *zusammen*.
 
 **Definition.** Zwei Polygone heissen *flächengleich*, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.
 

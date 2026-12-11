@@ -1,0 +1,46 @@
+1902. ]        HILBERT : MATHEMATICAL              PROBLEMS.               453
+
+   For infinite groups the investigation of the corres-
+ponding question is, I believe, also of interest. Moreover
+we are thus led to the wide and interesting field of
+functional equations which have been heretofore investi-
+gated usually only under the assumption of the differen-
+tiability of the functions involved. In particular the func-
+tional equations treated by Abel * with so much ingenuity,
+the difference equations, and other equations occurring in
+the literature of mathematics, do not directly involve
+anything which necessitates the requirement of the dif-
+ferentiability of ‘he accompanying functions.    In the search
+for certain existence proofs in the calculus of variations
+I came directly upon the problem: To prove the differen-
+tiability of the function under consideration from the exist-
+ence    of a difference equation.             In all these      cases, then,
+the problem arises: In how far are the assertions which we can
+make in the ease of differentiable functions true under proper
+modifications without this assumption ?
+   It may be further remarked that H. Minkowski in his
+above-mentioned Geometrie der Zahlen starts with the func-
+tional equation
+
+
+and from this actually succeeds in proving the existence
+of certain differential quotients for the function in ques-
+tion.
+   On the other hand I wish to emphasize the fact that there
+certainly exist analytical functional equations whose sole
+solutions are non-differentiable functions.  For example a
+uniform continuous non-differentiable function ¢(z) can
+be constructed which represents the only solution of the
+two functional equations
+
+                                                  +%)—¢(z)
+where a and f are two real numbers, and f(z) denotes, for all
+the real values of z, a regular analytic uniform function.
+Such functions are obtained in the simplest manner by means
+of trigonometrical series by a process similar to that used by
+Borel (according to a recent announcement of Picard)+ for
+the construction of a doubly periodic, non-analytic solution
+of a certain analytic partial differential equation.
+   * Werke, vol. 1, pp. 1, 61, 389.
+   + ‘‘Quelques théories fondamentales dans l’analyse mathématique,”’
+Conférences faites 4 Clark University, Revue générale des Sciences, 1900, p. 22.

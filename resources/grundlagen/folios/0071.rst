@@ -4,13 +4,13 @@
 :language: de
 :status: verified
 
-ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade :math:`g` stets parallel zu :math:`AB` läuft. Da somit auch :math:`g` stets zu :math:`h` parallel ist, so folgt für die Coordinaten :math:`x, y` des beliebigen Punktes :math:`P` auf :math:`l` die Streckengleichung
+ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade :g:`g <0070.g1:g>` stets parallel zu :g:`AB <0070.g1:/ A B />` läuft. Da somit auch :g:`g <0070.g1:g>` stets zu :g:`h <0070.g1:h>` parallel ist, so folgt für die Coordinaten :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` des beliebigen Punktes :g:`P <0070.g1:P>` auf :g:`l <0070.g1:l>` die Streckengleichung
 
 .. math::
 
    ex = y.
 
-Nunmehr sei :math:`l'` eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der :math:`X`-Axe die Strecke :math:`c = OO'` ab. Wir ziehen ferner die Gerade :math:`l` durch :math:`O` parallel zu :math:`l'`. Es sei :math:`P'` ein beliebiger Punkt auf :math:`l'`; die Parallele durch :math:`P'` zur :math:`X`-Axe treffe die Gerade :math:`l` in :math:`P` und schneide auf der :math:`Y`-Axe die Strecke :math:`y = OB` ab; ferner mögen die Parallelen durch :math:`P` und :math:`P'` zur :math:`Y`-Axe auf der :math:`X`-Axe die Strecken :math:`x = OA` und :math:`x' = OA'` abschneiden.
+Nunmehr sei :g:`l' <0071.g1:l1>` eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der :g:`X <0071.g1:X>`-Axe die Strecke :math:`c = OO'` ab. Wir ziehen ferner die Gerade :g:`l <0071.g1:l>` durch :g:`O <0071.g1:O>` parallel zu :g:`l' <0071.g1:l1>`. Es sei :g:`P' <0071.g1:P1>` ein beliebiger Punkt auf :g:`l' <0071.g1:l1>`; die Parallele durch :g:`P' <0071.g1:P1>` zur :g:`X <0071.g1:X>`-Axe treffe die Gerade :g:`l <0071.g1:l>` in :g:`P <0071.g1:P>` und schneide auf der :g:`Y <0071.g1:Y>`-Axe die Strecke :math:`y = OB` ab; ferner mögen die Parallelen durch :g:`P <0071.g1:P>` und :g:`P' <0071.g1:P1>` zur :g:`Y <0071.g1:Y>`-Axe auf der :g:`X <0071.g1:X>`-Axe die Strecken :math:`x = OA` und :math:`x' = OA'` abschneiden.
 
 Wir wollen nun beweisen, dass die Streckengleichung
 
@@ -18,7 +18,7 @@ Wir wollen nun beweisen, dass die Streckengleichung
 
    x' = x + c
 
-besteht. Zu diesem Zwecke ziehen wir :math:`O'C` parallel zur Einheitsgeraden, ferner :math:`CD` parallel zur :math:`X`-Axe und :math:`AD` parallel zur :math:`Y`-Axe; dann läuft unsere Behauptung darauf hinaus, dass
+besteht. Zu diesem Zwecke ziehen wir :g:`O'C <0071.g1:/ O1 C />` parallel zur Einheitsgeraden, ferner :g:`CD <0071.g1:/ C D />` parallel zur :g:`X <0071.g1:X>`-Axe und :g:`AD <0071.g1:/ A D />` parallel zur :g:`Y <0071.g1:Y>`-Axe; dann läuft unsere Behauptung darauf hinaus, dass
 
 .. math::
 
@@ -30,9 +30,9 @@ sein muss.
    :alt: Fig. 47 — Beweis von x' = x + c für eine beliebige Gerade l' parallel l nach Dr. von Schaper
    :caption: **Fig. 47.**
 
-Wir construiren noch :math:`D'` als Schnittpunkt der Geraden :math:`CD` und :math:`A'P'` und ziehen :math:`O'C'` parallel zur :math:`Y`-Axe.
+Wir construiren noch :g:`D' <0071.g1:D1>` als Schnittpunkt der Geraden :g:`CD <0071.g1:/ C D />` und :g:`A'P' <0071.g1:/ A1 D1 />` und ziehen :g:`O'C' <0071.g1:/ O1 C1 />` parallel zur :g:`Y <0071.g1:Y>`-Axe.
 
-Da in den Dreiecken :math:`OCP` und :math:`O'C'P'` die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
+Da in den Dreiecken :g:`OCP <0071.g1:< O C P >>` und :g:`O'C'P' <0071.g1:< O1 C1 P1 >>` die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
 
 .. math::
 

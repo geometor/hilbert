@@ -1,0 +1,48 @@
+472           HILBERT :MATHEMATICAL             PROBLEMS.          [July,
+
+caré’s investigations, that there are beside the branch points
+certain others, in general infinitely many other discrete
+exceptional points of the analytic field, that can be reached
+only by making the new variable approach certain limiting
+points of the functions. In view of the fundamental importance
+of Poincaré’s formulation of the question it seems to me that an
+elucidation and resolution of this difficulty is extremely desirable.
+   In conjunction with this problem comes up the problem
+of reducing to uniformity an algebraic or any other analytic
+relation among three or more complex variables—a problem
+which is known to be solvable in many particular cases.
+Toward the solution of this the recent investigations of Pic-
+ard on algebraic functions of two variables are to be
+regarded as welcome and important preliminary studies.
+  23.   FurTHER      DEVELOPMENT OF THE METHODS                 OF THE
+                     CALCULUS OF VARIATIONS.
+   So far, I have generally mentioned problems as definite
+and special as possible, in the opinion that it is just such
+definite and special problems that attract us the most and
+from which the most lasting influence is often exerted upon
+science. Nevertheless, I should like to close with a general
+problem, namely with the indication of a branch of mathe-
+matics repeatedly mentioned in this lecture—which, in spite
+of the considerable advancement lately given it by Weier-
+strass, does not receive the general appreciation which, in my
+opinion, is its due—I mean the calculus of variations.*
+   The lack of interest in this is perhaps due in part to the
+need of reliable modern text-books.               So much the more
+praiseworthy is it that A. Kneser in a very recently pub-
+lished work has treated the calculus of variations from the
+modern points of view and with regard to the modern
+demand for rigor.{
+   The calculus      of variations    is, in the widest       sense,   the
+theory of the variation of functions, and as such appears as
+@ necessary extension of the differential and integral calculus.
+   * Text-hooks: Moigno-Lindelof, Lecons du calcul des variations, Paris,
+1861, and A. Kneser, Lehrbuch der Variations-rechnung, Braunschweig,
+1900.
+   + As an indication of the contents of this work, it may here be noted
+that for the simplest problems Kneser derives sufficient conditions of
+tle extreme even for the case that one limit of integration is variable,
+and employs the envelope of a family of curves satisfying the differential
+equations of the problem to prove the necessity of Jacobi’s conditions
+of the extreme.    Moreover, it should be noticed that Kneser applies
+Weierstrass’s theory also to the inquiry for the extreme of such quantities
+as are defined by differential equations.

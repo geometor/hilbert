@@ -1,0 +1,48 @@
+448          HILBERT :MATHEMATICAL         PROBLEMS.        [July,
+
+replaced the axiom of continuity by two simpler axioms,
+namely, the well-known axiom of Archimedes, and a
+new axiom essentially as follows: that numbers form a
+system of things which is capable of no further extension,
+as long as all the other axioms hold (axiom of completeness).
+I am convinced that it must be possible to find a direct
+proof for the compatibility of the arithmetical axioms, by
+means of a careful study and suitable modification of the
+known methods of reasoning in the theory of irrational
+numbers.
+   To show the significance of the problem from another
+point of view, I add the following observation:            If con-
+tradictory attributes be assigned to a concept, I say, that
+mathematically the concept oes not exist. So, for example, a
+real number whose square is —1 does not exist mathe-
+matically. But if it can be proved that the attributes
+assigned to the concept can never lead to a contradiction
+by the application of a finite number of logical processes,
+I say that the mathematical existence of the concept (for
+example, of a number or a function which satisfies cer-
+tain conditions) is thereby proved. In the case before us,
+where we are concerned with the axioms of real numbers
+in arithmetic, the proof of the compatibility of the axioms
+is at the same time the proof of the mathematical existence
+of the complete system of real numbers or of the con-
+tinuum.     Indeed, when the proof for the compatibility of
+the axioms shall be fully accomplished, the doubts which
+have been expressed occasionally as to the existence of the
+complete system of real numbers will become totally
+groundless.     The totality of real numbers, i. e., the con-
+tinuum according to the point of view just indicated, is not
+the totality of all possible series in decimal fractions, or of all
+possible laws according towhich the elements of a fundamen-
+tal sequence may proceed.         It is rather a system of things
+whose mutual relations are governed by the axioms set up
+and for which all propositions, and only those, are true which
+can be derived from the axioms by a finite number of logical
+processes.    In my opinion, the concept of the continuum is
+strictly logically tenable in this sense only. It seems to me,
+indeed, that this corresponds best also to what experience and
+intuition tell us. The concept of the continuum or even
+that of the system of all functions exists, then, in exactly
+the same sense as the system of integral, rational numbers,
+for example, or as Cantor’s higher classes of numbers and
+cardinal numbers.      For I am convinced that the existence of
+the latter, just as that of the continuum, can be proved in

@@ -1,0 +1,12 @@
+{
+  "edition": "mathematische_probleme",
+  "source_pdf": "resources/pdfs/hilbert_1900_mathematische_probleme_de.pdf",
+  "total_pages": 45,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 45,
+  "rendered_new_count": 45,
+  "extracted_text_pages": 0,
+  "extracted_graphics_count": 0,
+  "extracted_graphics": []
+}

@@ -10,13 +10,13 @@
 
    \angle B \equiv \angle B' \quad \text{und} \quad \angle C \equiv \angle C'
 
-erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :math:`BC` und :math:`B'C'` einander congruent sind.
+erfüllt und es bedarf somit nur des Nachweises, dass die Seiten :g:`BC <0020.g1:/ B C />` und :g:`B'C' <0020.g1:/ B1 C1 />` einander congruent sind.
 
 .. picture:: 0020.g1.svg
-   :alt: Fig. 9 — Fig. 9.
-   :caption: **Fig. 9.** Fig. 9.
+   :alt: Fig. 9 — Congruente Dreiecke ABC und A'B'C' mit Hülfspunkt D' (erster Congruenzsatz, Satz 10).
+   :caption: **Fig. 9.** Beweis des ersten Congruenzsatzes durch Widerspruch (Satz 10).
 
-Nehmen wir nun im Gegenteil an, es wäre etwa :math:`BC` nicht congruent :math:`B'C'` und bestimmen auf :math:`B'C'` den Punkt :math:`D'`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :math:`ABC` und :math:`A'B'D'` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :math:`\angle BAC` und :math:`\angle B'A'D'` einander congruent. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :math:`\angle B'A'C'` und :math:`\angle B'A'D'` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
+Nehmen wir nun im Gegenteil an, es wäre etwa :g:`BC <0020.g1:/ B C />` nicht :eq:`congruent <0020.g1:/ B C / = 0020.g1:/ B1 C1 />` :g:`B'C' <0020.g1:/ B1 C1 />` und bestimmen auf :g:`B'C' <0020.g1:/ B1 C1 />` den Punkt :g:`D' <0020.g1:D1>`, so dass :math:`BC \equiv B'D'` wird, so stimmen die beiden Dreiecke :g:`ABC <0020.g1:< A B C >>` und :g:`A'B'D' <0020.g1:< A1 B1 D1 >>` in zwei Seiten und dem von ihnen eingeschlossenen Winkel überein; nach Axiom IV 6 sind mithin insbesondere die beiden Winkel :g:`∠BAC <0020.g1:< B A C )>` und :g:`∠B'A'D' <0020.g1:< B1 A1 D1 )>` einander :eq:`congruent <0020.g1:< B A C ) = 0020.g1:< B1 A1 D1 )>`. Nach Axiom IV 5 müssten mithin auch die beiden Winkel :g:`∠B'A'C' <0020.g1:< B1 A1 C1 )>` und :g:`∠B'A'D' <0020.g1:< B1 A1 D1 )>` einander congruent ausfallen; dies ist nicht möglich, da nach Axiom IV 4 ein jeder Winkel an einen gegebenen Halbstrahl nach einer gegebenen Seite in einer Ebene nur auf eine Weise abgetragen werden kann. Damit ist der Beweis für Satz 10 vollständig erbracht.
 
 Ebenso leicht beweisen wir die weitere Thatsache:
 
@@ -24,10 +24,12 @@ Ebenso leicht beweisen wir die weitere Thatsache:
 
 Wir sind nunmehr im Stande, die folgenden wichtigen Thatsachen zu beweisen:
 
-**Satz 12.** Wenn zwei Winkel :math:`\angle ABC` und :math:`\angle A'B'C'` einander congruent sind, so sind auch ihre Nebenwinkel :math:`\angle CBD` und :math:`\angle C'B'D'` einander congruent.
+.. enunciation::
+
+   **Satz 12.** Wenn zwei Winkel :g:`∠ABC <0020.g2:< A B C )>` und :g:`∠A'B'C' <0020.g2:< A1 B1 C1 )>` einander :eq:`congruent <0020.g2:< A B C ) = 0020.g2:< A1 B1 C1 )>` sind, so sind auch ihre Nebenwinkel :g:`∠CBD <0020.g2:< C B D )>` und :g:`∠C'B'D' <0020.g2:< C1 B1 D1 )>` einander :eq:`congruent <0020.g2:< C B D ) = 0020.g2:< C1 B1 D1 )>`. :just:`[Euclid I.13] <euclid:i.13>`
 
 .. picture:: 0020.g2.svg
-   :alt: Fig. 10 — Fig. 10.
-   :caption: **Fig. 10.** Fig. 10.
+   :alt: Fig. 10 — Nebenwinkel und Scheitelwinkel am gemeinsamen Scheitel zum Beweis der Sätze 12–13.
+   :caption: **Fig. 10.** Gleichheit der Nebenwinkel congruenter Winkel (Satz 12).
 
-**Beweis.** Wir wählen die Punkte :math:`A', C', D'` auf den durch :math:`B'` gehenden Schenkeln derart, dass
+**Beweis.** Wir wählen die Punkte :g:`A' <0020.g2:A1>`, :g:`C' <0020.g2:C1>`, :g:`D' <0020.g2:D1>` auf den durch :g:`B' <0020.g2:B1>` gehenden Schenkeln derart, dass

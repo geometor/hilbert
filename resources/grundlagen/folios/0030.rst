@@ -8,16 +8,16 @@
 
 Das Axiom IV 6 oder vielmehr der erste Congruenzsatz für Dreiecke ist in unserer Geometrie nicht immer erfüllt. Betrachten wir nämlich in der Ebene :math:`z = 0` die vier Punkte
 
-| :math:`O` mit den Coordinaten :math:`x = 0, \quad y = 0`,
-| :math:`A` mit den Coordinaten :math:`x = 1, \quad y = 0`,
-| :math:`B` mit den Coordinaten :math:`x = 0, \quad y = 1`,
-| :math:`C` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
+| :g:`O <0030.g1:O>` mit den Coordinaten :math:`x = 0, \quad y = 0`,
+| :g:`A <0030.g1:A>` mit den Coordinaten :math:`x = 1, \quad y = 0`,
+| :g:`B <0030.g1:B>` mit den Coordinaten :math:`x = 0, \quad y = 1`,
+| :g:`C <0030.g1:C>` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
 
 .. picture:: 0030.g1.svg
-   :alt: Fig. 15 — Fig. 15
-   :caption: **Fig. 15.** Fig. 15
+   :alt: Fig. 15 — Ebene Geometrie mit veränderter Längenmessung (Unabhängigkeit von Axiom IV 6).
+   :caption: **Fig. 15.** Nicht-congruentes Modell zur Unabhängigkeit des Axioms IV 6 (§ 11).
 
-so sind in den beiden (rechtwinkligen) Dreiecken :math:`OAC` und :math:`OBC` die Winkel bei :math:`C` und die anliegenden Seiten entsprechend congruent, da die Seite :math:`OC` beiden Dreiecken gemeinsam ist und die Strecken :math:`AC` und :math:`BC` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :math:`OA` und :math:`OB` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
+so sind in den beiden (rechtwinkligen) Dreiecken :g:`OAC <0030.g1:< O A C >>` und :g:`OBC <0030.g1:< O B C >>` die Winkel bei :g:`C <0030.g1:C>` und die anliegenden Seiten entsprechend congruent, da die Seite :g:`OC <0030.g1:/ O C />` beiden Dreiecken gemeinsam ist und die Strecken :g:`AC <0030.g1:/ A C />` und :g:`BC <0030.g1:/ B C />` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :g:`OA <0030.g1:/ O A />` und :g:`OB <0030.g1:/ O B />` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
 
 Es ist auch nicht schwer, in dieser Geometrie zwei Dreiecke zu finden, für welche das Axiom IV 6 selbst nicht erfüllt ist.
 
@@ -30,4 +30,4 @@ Um die Unabhängigkeit des Archimedischen Axioms V zu beweisen, müssen wir eine
 
 Zu dem Zwecke construiren wir den Bereich :math:`\Omega(t)` aller derjenigen algebraischen Funktionen von :math:`t`, welche aus :math:`t` durch die vier Rechnungsoperationen der Addition, Subtraktion, Multiplikation, Division und durch die fünfte Operation :math:`\sqrt{1 + \omega^2}` hervorgehen; dabei soll :math:`\omega` irgend eine Funktion bedeuten, die vermöge jener fünf Operationen bereits entstanden ist. Die Menge der Elemente von :math:`\Omega(t)` ist — ebenso wie von :math:`\Omega` — eine abzählbare. Die fünf Operationen sind sämtlich eindeutig und reell ausführbar;
 
-.. [#f0030-1] *G. Veronese* hat in seinem tiefsinnigen Werke, Grundzüge der Geometrie, deutsch von A. Schepp, Leipzig 1894 ebenfalls den Versuch gemacht, eine Geometrie aufzubauen, die von dem Archimedischen Axiom unabhängig ist.
+.. [#f0030-1] :person:`*G. Veronese* <veronese>` hat in seinem tiefsinnigen Werke, :cite:`Grundzüge der Geometrie <veronese:1894>`, deutsch von :person:`A. Schepp <schepp>`, Leipzig 1894 ebenfalls den Versuch gemacht, eine Geometrie aufzubauen, die von dem Archimedischen Axiom unabhängig ist (vgl. :person:`Archimedes <archimedes>`).

@@ -4,18 +4,22 @@
 :language: de
 :status: verified
 
-**Satz 17.** Wenn :math:`(A, B, C, \dots)` und :math:`(A', B', C', \dots)` congruente ebene Figuren sind und :math:`P` einen Punkt in der Ebene der ersten bedeutet, so lässt sich in der Ebene der zweiten Figur stets ein Punkt :math:`P'` finden derart, dass :math:`(A, B, C, \dots, P)` und :math:`(A', B', C', \dots, P')` wieder congruente Figuren sind. Enthalten die beiden Figuren wenigstens drei nicht auf einer Geraden liegende Punkte, so ist die Construction von :math:`P'` nur auf eine Weise möglich.
+**Satz 17.** Wenn :math:`(A, B, C, \dots)` und :math:`(A', B', C', \dots)` congruente ebene Figuren sind und :g:`P` einen Punkt in der Ebene der ersten bedeutet, so lässt sich in der Ebene der zweiten Figur stets ein Punkt :g:`P'` finden derart, dass :math:`(A, B, C, \dots, P)` und :math:`(A', B', C', \dots, P')` wieder congruente Figuren sind. Enthalten die beiden Figuren wenigstens drei nicht auf einer Geraden liegende Punkte, so ist die Construction von :g:`P'` nur auf eine Weise möglich.
 
-**Satz 18.** Wenn :math:`(A, B, C, \dots)` und :math:`(A', B', C', \dots)` congruente Figuren sind und :math:`P` einen beliebigen Punkt bedeutet, so lässt sich stets ein Punkt :math:`P'` finden, so dass die Figuren :math:`(A, B, C, \dots, P)` und :math:`(A', B', C', \dots, P')` congruent sind. Enthält die Figur :math:`(A, B, C, \dots)` mindestens vier nicht in einer Ebene liegende Punkte, so ist die Construction von :math:`P'` nur auf eine Weise möglich.
+**Satz 18.** Wenn :math:`(A, B, C, \dots)` und :math:`(A', B', C', \dots)` congruente Figuren sind und :g:`P` einen beliebigen Punkt bedeutet, so lässt sich stets ein Punkt :g:`P'` finden, so dass die Figuren :math:`(A, B, C, \dots, P)` und :math:`(A', B', C', \dots, P')` congruent sind. Enthält die Figur :math:`(A, B, C, \dots)` mindestens vier nicht in einer Ebene liegende Punkte, so ist die Construction von :g:`P'` nur auf eine Weise möglich.
 
 Dieser Satz enthält das wichtige Resultat, dass die sämtlichen räumlichen Thatsachen der Congruenz, d. h. der Bewegung im Raume — mit Hinzuziehung der Axiomgruppen I und II — lediglich Folgerungen aus den sechs oben aufgestellten linearen und ebenen Axiomen der Congruenz sind, also das Parallelenaxiom zu ihrer Feststellung nicht notwendig ist.
 
 Nehmen wir zu den Congruenzaxiomen noch das Parallelenaxiom III hinzu, so gelangen wir leicht zu den bekannten Thatsachen:
 
-**Satz 19.** Wenn zwei Parallelen von einer dritten Geraden geschnitten werden, so sind die Gegenwinkel und Wechselwinkel congruent, und umgekehrt: die Congruenz der Gegen- und Wechselwinkel hat zur Folge, dass die Geraden parallel sind.
+.. enunciation::
 
-**Satz 20.** Die Winkel eines Dreiecks machen zusammen zwei Rechte aus.
+   **Satz 19.** Wenn zwei Parallelen von einer dritten Geraden geschnitten werden, so sind die Gegenwinkel und Wechselwinkel congruent, und umgekehrt: die Congruenz der Gegen- und Wechselwinkel hat zur Folge, dass die Geraden parallel sind. :just:`[Euclid I.27, Euclid I.29] <euclid:i.27, euclid:i.29>`
 
-**Definition.** Wenn :math:`M` ein beliebiger Punkt in einer Ebene :math:`\alpha` ist, so heisst die Gesamtheit aller Punkte A, für welche die Strecken MA einander congruent sind, ein *Kreis*; :math:`M` heisst der *Mittelpunkt des Kreises*.
+.. enunciation::
+
+   **Satz 20.** Die Winkel eines Dreiecks machen zusammen zwei Rechte aus. :just:`[Euclid I.32] <euclid:i.32>`
+
+**Definition.** Wenn :g:`M` ein beliebiger Punkt in einer Ebene :g:`α` ist, so heisst die Gesamtheit aller Punkte :g:`A <0020.g1:A>`, für welche die Strecken :g:`MA` einander congruent sind, ein *Kreis*; :g:`M` heisst der *Mittelpunkt des Kreises*.
 
 Auf Grund dieser Definition folgen mit Hülfe der Axiomgruppen III—IV leicht die bekannten Sätze über den Kreis, insbesondere die Möglichkeit der Konstruktion eines Kreises durch irgend drei nicht in einer Geraden gelegene Punkte sowie der Satz über die Congruenz aller Peripheriewinkel über der nämlichen Sehne und der Satz von den Winkeln im Kreisviereck.

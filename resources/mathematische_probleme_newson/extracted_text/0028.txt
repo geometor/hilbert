@@ -1,0 +1,45 @@
+464           HILBERT:     MATHEMATICAL      PROBLEMS.        [July,
+
+rational functions of x which can be expressed in the form
+
+
+                                  P
+where G is a rational integral function of the arguments
+X,,--:,X,, and p* is any power of the prime number p. Earlier
+investigations of mine * show immediately that all such ex-
+pressions for a fixed exponent hf form a finite domain of in-
+tegrality. But the question here is whether the same is true
+for all exponents h, i. e., whether a finite number of such
+expressions can be chosen by means of which for every ex-
+ponent A every other expression of that form is integrally
+and rationally expressible.
+
+   From the boundary region between algebra and geometry,
+I will mention two problems. The one concerns enumera-
+tive geometry and the other the topology of algebraic curves
+and surfaces.
+
+15.    Rigorous   FounDATION oF SCHUBERT’s            ENUMERATIVE
+                          CALCULUS.
+   The problem consistsin this: To establish rigorously and with
+an exact determination of the limits of their validity those geomet-
+rical numbers which Schubert + especially has determined on the
+basis of the so-called principle of special position, or conservation
+of number, by means of the enumerative caleulus developed by
+him.
+   Although the algebra of to-day guarantees, in principle,
+the possibility of carrying out the processes of elimination,
+yet for the proof of the theorems of enumerative geometry
+decidedly more is requisite, namely, the actual carrying out
+of the process of elimination in the case of equations of
+special form in such a way that the degree of the final equa-
+tions and the multiplicity of their solutions may be foreseen.
+
+ 16.    PRoBLEM    oF THE ToPpoLoGy OF ALGEBRAIC          CURVES
+                         AND SURFACES.
+  The maximum number of closed and separate branches
+which a plane algebraic curve of the nth order can have has
+been determined by Harnack.{ There arises the further
+  * Math. Annalen, vol. 36 (1890), p. 485.
+  t Kalki der abzahlenden Geometrie, Leipzig, 1879.
+  t Math. Annalen, vol. 10.

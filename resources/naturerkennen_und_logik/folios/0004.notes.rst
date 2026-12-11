@@ -1,0 +1,14 @@
+Folio 0004 — Philological Notes
+===============================
+
+- **Printed page**: ``962`` (running header: ``962`` / ``HILBERT: Naturerkennen und Logik.`` / ``[Die Naturwissenschaften``).
+- **Section / Unit**: ``address`` (*Naturerkennen und Logik*).
+- **Page Boundary Cues**:
+  - **Start cue**: ``der Welt der wirklichen Dinge abbildet. Daß es`` (continuation of sentence from folio ``0003``, p. 961)
+  - **End cue**: ``Ohne Mathematik ist die heutige Astronomie und`` (continues mid-phrase onto folio ``0005``, p. 963: ``Physik unmöglich...``)
+- **Figures**: None.
+- **Footnotes**:
+  - ``1`` Anchored after ``Abhandlungen¹`` in col. 2, para. 2: *„Vgl. Über das Unendliche. Mathem. Ann. 95; Die Grundlagen der Mathematik, Abh. a. d. mathem. Sem. d. Hamburgischen Universität 6.“* (volumes ``95`` and ``6`` set in boldface).
+- **1930 Orthography & Typography**:
+  - Pre-1996 orthography: ``Daß``, ``daß``, ``muß``, ``kraß``, ``miß-``, ``Vermittelung``.
+  - Thematic structure: Gauss's triangle angle-sum test; General Relativity unifying the Pythagorean theorem and Newton's inverse-square law as components of one metric/potential law; elimination of Newton–Kant absolute time via relativistic velocity composition; the purified kernel of Kant's *a priori* as the **finite attitude** (*finite Einstellung*); Galileo and Kant on mathematics as mediator between theory and observation.

@@ -16,4 +16,6 @@
 Section Overview
 ----------------
 
-* **§ 11 — Independence of Congruence Axiom IV 6 (SAS)**: Retains ordinary points, lines, planes, and angles, but redefines segment length between :math:`(x_1, y_1, z_1)` and :math:`(x_2, y_2, z_2)` by the anisotropic norm
+Section 11 proves the logical independence of **Congruence Axiom IV 6** (and hence of the SAS congruence theorem, Theorem 10) from Groups I, II, III, **IV 1–5**, and V. Retaining ordinary Euclidean points, lines, planes, and angles in :math:`\mathbb{R}^3`, :person:`Hilbert <hilbert>` replaces Euclidean distance between :math:`(x_1, y_1, z_1)` and :math:`(x_2, y_2, z_2)` with the sheared Minkowski metric :math:`\sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}`.
+
+In this anisotropic geometry, segment transport, segment addition (**IV 3**), and Archimedes's axiom all hold because ratios along any single straight line stay invariant; yet unit segments along orthogonal coordinate axes have unequal Euclidean lengths, producing two triangles with two equal sides and equal included right angle whose third sides differ, violating **IV 6**.

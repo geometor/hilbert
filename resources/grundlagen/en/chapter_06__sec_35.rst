@@ -1,4 +1,4 @@
-:excerpt: Demonstrates that every planar incidence theorem valid under Axioms I 1–2 and II–V reduces via coordinates over the algebraic domain Omega and the segment calculus to a combination of Desargues's and Pascal's theorems without invoking congruence.
+:excerpt: Reduction of every valid incidence theorem under Axioms I 1–2 and II–V to Desargues's and Pascal's theorems.
 :subtitle: Proof of Any Incidence Theorem by Means of Desargues's and Pascal's Theorems
 
 .. _grundlagen-en-s35:
@@ -20,6 +20,6 @@ If we introduce the corresponding number pairs and number triples for all points
 
 Since :term:`Desargues's theorem <desarguesscher-satz>` holds in the given geometry by § 22, we can certainly also employ the :term:`segment calculus <streckenrechnung>` introduced in § 24, and owing to the validity of :term:`Pascal's theorem <pascalscher-satz>` the commutative law of multiplication also holds for this segment calculus, so that all the laws of calculation 7–12 in § 13 are valid in it.
 
-By conceiving the axes of the previously used coordinate frame as chosen also for the axes of this new segment calculus, and the unit points :math:`E` and :math:`E'` as suitably fixed, we recognize the agreement of the new segment calculus with the earlier coordinate calculus.
+By conceiving the axes of the previously used coordinate frame as chosen also for the axes of this new segment calculus, and the unit points :g:`E` and :g:`E'` as suitably fixed, we recognize the agreement of the new segment calculus with the earlier coordinate calculus.
 
 In order to prove in the new segment calculus the identical vanishing of the expression :math:`A(p_1, \dots, p_r)`, the application of Desargues's and Pascal's theorems suffices; and thereby we recognize that every incidence theorem valid in the given geometry must always, by the construction of suitable auxiliary points and auxiliary straight lines, exhibit itself as a combination of Desargues's and Pascal's theorems. To prove the validity of the incidence theorem we therefore do *not* need to fall back upon the :term:`congruence theorems <congruenz>`.

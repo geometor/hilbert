@@ -6,20 +6,22 @@
 
 zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine analytische Darstellung der Punkte und Geraden in der Ebene möglich ist.
 
-Definition. Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt :math:`O` als die :math:`X`- und :math:`Y`-Axe und denken uns irgend einen Punkt :math:`P` der Ebene durch die Strecken :math:`x, y` bestimmt, die man auf der :math:`X`- bez. :math:`Y`-Axe erhält, wenn man durch :math:`P` zu diesen Axen Parallelen zieht. Diese Strecken :math:`x, y` heissen *Coordinaten* des Punktes :math:`P`. Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
+Definition. Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt :g:`O <0070.g1:O>` als die :g:`X <0070.g1:X>`- und :g:`Y <0070.g1:Y>`-Axe und denken uns irgend einen Punkt :g:`P <0070.g1:P>` der Ebene durch die Strecken :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` bestimmt, die man auf der :g:`X <0070.g1:X>`- bez. :g:`Y <0070.g1:Y>`-Axe erhält, wenn man durch :g:`P <0070.g1:P>` zu diesen Axen Parallelen zieht. Diese Strecken :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` heissen *Coordinaten* des Punktes :g:`P <0070.g1:P>`. Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
 
-Satz 34. *Die Coordinaten* :math:`x, y` *der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:*
+.. enunciation::
 
-.. math::
+   **Satz 34.** *Die Coordinaten* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` *der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:*
 
-   ax + by + c = 0;
+   .. math::
 
-*in dieser Gleichung stehen die Strecken* :math:`a, b` *notwendig* **linksseitig** *von den Coordinaten* :math:`x, y`; *die Strecken* :math:`a, b` *sind niemals beide Null und* :math:`c` *ist eine beliebige Strecke.*
+      ax + by + c = 0;
 
-*Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.*
+   *in dieser Gleichung stehen die Strecken* :math:`a, b` *notwendig* **linksseitig** *von den Coordinaten* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; *die Strecken* :math:`a, b` *sind niemals beide Null und* :math:`c` *ist eine beliebige Strecke.*
+
+   *Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.*
 
 .. picture:: 0070.g1.svg
    :alt: Fig. 46 — Gleichung ex = y einer Geraden l durch den Nullpunkt O in den Coordinatenaxen X, Y
    :caption: **Fig. 46.**
 
-Beweis. Wir nehmen zunächst an, die Gerade :math:`l` gehe durch :math:`O`. Ferner sei :math:`C` ein bestimmter von :math:`O` verschiedener Punkt auf :math:`l` und :math:`P` ein beliebiger Punkt auf :math:`l`; :math:`C` habe die Coordinaten :math:`OA, OB` und :math:`P` habe die Coordinaten :math:`x, y`; wir bezeichnen die Verbindungsgerade der Endpunkte von :math:`x, y` mit :math:`g`. Endlich ziehen wir durch den Endpunkt der Strecke :math:`1` auf der :math:`X`-Axe eine Parallele :math:`h` zu :math:`AB`; diese Parallele schneide auf der :math:`Y`-Axe die Strecke :math:`e`
+Beweis. Wir nehmen zunächst an, die Gerade :g:`l <0070.g1:l>` gehe durch :g:`O <0070.g1:O>`. Ferner sei :g:`C <0070.g1:C>` ein bestimmter von :g:`O <0070.g1:O>` verschiedener Punkt auf :g:`l <0070.g1:l>` und :g:`P <0070.g1:P>` ein beliebiger Punkt auf :g:`l <0070.g1:l>`; :g:`C <0070.g1:C>` habe die Coordinaten :g:`OA <0070.g1:O; 0070.g1:A>`, :g:`OB <0070.g1:O; 0070.g1:B>` und :g:`P <0070.g1:P>` habe die Coordinaten :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; wir bezeichnen die Verbindungsgerade der Endpunkte von :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` mit :g:`g <0070.g1:g>`. Endlich ziehen wir durch den Endpunkt der Strecke :g:`1 <0070.g1:1>` auf der :g:`X <0070.g1:X>`-Axe eine Parallele :g:`h <0070.g1:h>` zu :g:`AB <0070.g1:/ A B />`; diese Parallele schneide auf der :g:`Y <0070.g1:Y>`-Axe die Strecke :g:`e <0070.g1:e>`

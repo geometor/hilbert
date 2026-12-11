@@ -7,23 +7,23 @@
 
 Statt des Wortes „congruent“ und des Zeichens :math:`\equiv` bedienen wir uns in der Streckenrechnung des Wortes „gleich“ und des Zeichens :math:`=`.
 
-Wenn :math:`A, B, C` drei Punkte einer Geraden sind und :math:`B` zwischen :math:`A` und :math:`C` liegt, so bezeichnen wir :math:`c = AC` als die *Summe* der beiden Strecken :math:`a = AB` und :math:`b = BC` und setzen
+Wenn :g:`A`, :g:`B`, :g:`C` drei Punkte einer Geraden sind und :g:`B` zwischen :g:`A` und :g:`C` liegt, so bezeichnen wir :math:`c = AC` als die *Summe* der beiden Strecken :math:`a = AB` und :math:`b = BC` und setzen
 
 .. math::
 
    c = a + b.
 
 .. picture:: 0039.g1.svg
-   :alt: Streckenaddition (c = a + b) — Streckenaddition (c = a + b)
-   :caption: **Streckenaddition (c = a + b).** Streckenaddition (c = a + b)
+   :alt: Streckenaddition c = a + b aus aneinander gesetzten Strecken AB und BC.
+   :caption: **Streckenaddition.** Summe c = a + b zweier kollinearer Strecken.
 
-Die Strecken :math:`a` und :math:`b` heissen *kleiner* als :math:`c`, in Zeichen:
+Die Strecken :g:`a <0039.g1:a>` und :g:`b <0039.g1:b>` heissen *kleiner* als :g:`c <0039.g1:c>`, in Zeichen:
 
 .. math::
 
    a < c, \quad b < c,
 
-und :math:`c` heisst *grösser* als :math:`a` und :math:`b`, in Zeichen:
+und :g:`c <0039.g1:c>` heisst *grösser* als :g:`a <0039.g1:a>` und :g:`b <0039.g1:b>`, in Zeichen:
 
 .. math::
 
@@ -43,12 +43,12 @@ sowie das commutative Gesetz
 
 gültig ist.
 
-Um das Produkt einer Strecke a in eine Strecke b geometrisch zu definiren, bedienen wir uns folgender Construktion. Wir wählen zunächst eine beliebige Strecke, die für die ganze Betrachtung die nämliche bleibt, und bezeichnen dieselbe mit 1. Nunmehr tragen wir auf dem einen Schenkel eines rechten Winkels vom Scheitel :math:`O` aus die Strecke :math:`1` und ferner ebenfalls vom Scheitel :math:`O` aus die Strecke b ab; sodann tragen wir auf dem anderen Schenkel die Strecke a ab. Wir verbinden die Endpunkte der Strecken 1 und a durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt der Strecke b eine Parallele; dieselbe möge auf dem anderen Schenkel eine Strecke c abschneiden: dann nennen wir diese Strecke c das *Produkt* der Strecke :math:`a` in die Strecke b und bezeichnen sie mit
+Um das Produkt einer Strecke :g:`a <0039.g2:a>` in eine Strecke :g:`b <0039.g2:b>` geometrisch zu definiren, bedienen wir uns folgender Construktion. Wir wählen zunächst eine beliebige Strecke, die für die ganze Betrachtung die nämliche bleibt, und bezeichnen dieselbe mit 1. Nunmehr tragen wir auf dem einen Schenkel eines rechten Winkels vom Scheitel :g:`O <0039.g2:O>` aus die Strecke :g:`1 <0039.g2:1>` und ferner ebenfalls vom Scheitel :g:`O <0039.g2:O>` aus die Strecke :g:`b <0039.g2:b>` ab; sodann tragen wir auf dem anderen Schenkel die Strecke :g:`a <0039.g2:a>` ab. Wir verbinden die Endpunkte der Strecken :g:`1 <0039.g2:1>` und :g:`a <0039.g2:a>` durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt der Strecke :g:`b <0039.g2:b>` eine Parallele; dieselbe möge auf dem anderen Schenkel eine Strecke :g:`c <0039.g1:c>` abschneiden: dann nennen wir diese Strecke :g:`c <0039.g1:c>` das *Produkt* der Strecke :g:`a <0039.g2:a>` in die Strecke :g:`b <0039.g2:b>` und bezeichnen sie mit
 
 .. math::
 
    c = ab.
 
 .. picture:: 0039.g2.svg
-   :alt: Fig 21. — Fig 21.
-   :caption: **Fig 21..** Fig 21.
+   :alt: Fig. 21 — Geometrische Multiplikation c = ab mittels rechter Winkel und Parallelen.
+   :caption: **Fig. 21.** Construction des Streckenprodukts ab mit Einheitsstrecke 1.

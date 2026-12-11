@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 427 56" width="427" height="56" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0014.g2" data-folio="0014" data-graphic="g2" data-figure="Fig. 6">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 94" width="854" height="94" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0014.g2" data-folio="0014" data-graphic="g2" data-figure="Fig. 6">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -24,7 +24,7 @@
     }
     .geom-line {
       stroke: var(--geom-fg);
-      stroke-width: 2.0;
+      stroke-width: 3.4;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
@@ -65,7 +65,7 @@
     }
     .geom-tick {
       stroke: var(--geom-fg);
-      stroke-width: 1.8;
+      stroke-width: 3.1;
       stroke-linecap: round;
       fill: none;
     }
@@ -111,10 +111,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
-      font-size: 19px;
-      font-weight: 400;
-      font-style: italic;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      font-size: 34px;
+      font-weight: 700;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -127,7 +127,7 @@
       user-select: none;
     }
     .geom-label-sub {
-      font-size: 13px;
+      font-size: 23px;
       font-style: normal;
     }
     .geom-overlay {
@@ -187,14 +187,14 @@
     path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
   </style>
   <defs>
-    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+    <marker id="geom-tick-1" viewBox="0 0 854 94" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
     </marker>
-    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+    <marker id="geom-tick-2" viewBox="0 0 854 94" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
       <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
     </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+    <marker id="geom-tick-3" viewBox="0 0 854 94" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
       <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
@@ -203,29 +203,29 @@
   <g data-layer="graphics" id="graphics">
   </g>
   <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-    <path data-ref="[ A B ]" data-id="[ A B ]" data-aliases="a|[ A O ]|[ O B ]" class="geom-line geom-overlay" d="M 8 40 L 213.5 40 L 419 40" />
-    <path data-ref="/ A A1 /" data-id="/ A A1 /" class="geom-line geom-overlay" d="M 59.25 40 L 92.12 40 L 125 40" />
-    <path data-ref="/ A O /" data-id="/ A O /" class="geom-line geom-overlay" d="M 59.25 40 L 152.75 40 L 246.25 40" />
-    <path data-ref="/ O B /" data-id="/ O B /" class="geom-line geom-overlay" d="M 246.25 40 L 305.75 40 L 365.25 40" />
-    <path data-ref="/ A B /" data-id="/ A B /" class="geom-line geom-overlay" d="M 59.25 40 L 212.25 40 L 365.25 40" />
+    <path data-ref="[ A B ]" data-id="[ A B ]" data-aliases="a|[ A O ]|[ O B ]" class="geom-line geom-overlay" d="M 16.00 77.00 L 427.00 77.00 L 838.00 77.00" />
+    <path data-ref="/ A A1 /" data-id="/ A A1 /" class="geom-line geom-overlay" d="M 118.50 77.00 L 184.24 77.00 L 250.00 77.00" />
+    <path data-ref="/ A O /" data-id="/ A O /" class="geom-line geom-overlay" d="M 118.50 77.00 L 305.50 77.00 L 492.50 77.00" />
+    <path data-ref="/ O B /" data-id="/ O B /" class="geom-line geom-overlay" d="M 492.50 77.00 L 611.50 77.00 L 730.50 77.00" />
+    <path data-ref="/ A B /" data-id="/ A B /" class="geom-line geom-overlay" d="M 118.50 77.00 L 424.50 77.00 L 730.50 77.00" />
   </g>
   <g data-layer="elements" id="elements">
-    <path data-ref="[ A B ]" data-id="[ A B ]" data-aliases="a|[ A O ]|[ O B ]" data-type="line" class="geom-line" d="M 8 40 L 213.5 40 L 419 40" />
+    <path data-ref="[ A B ]" data-id="[ A B ]" data-aliases="a|[ A O ]|[ O B ]" data-type="line" class="geom-line" d="M 16.00 77.00 L 427.00 77.00 L 838.00 77.00" />
   </g>
   <g data-layer="points" id="points">
-    <path data-ref="A" data-id="A" data-type="point-tick" class="geom-tick" d="M 59.25 35.5 L 59.25 40 L 59.25 44.5" />
-    <circle data-ref="A" data-id="A" data-type="point" cx="59.25" cy="40" r="2.5" class="geom-point" />
-    <path data-ref="A1" data-id="A1" data-type="point-tick" class="geom-tick" d="M 125 35.5 L 125 40 L 125 44.5" />
-    <circle data-ref="A1" data-id="A1" data-type="point" cx="125" cy="40" r="2.5" class="geom-point" />
-    <path data-ref="O" data-id="O" data-type="point-tick" class="geom-tick" d="M 246.25 35.5 L 246.25 40 L 246.25 44.5" />
-    <circle data-ref="O" data-id="O" data-type="point" cx="246.25" cy="40" r="2.5" class="geom-point" />
-    <path data-ref="B" data-id="B" data-type="point-tick" class="geom-tick" d="M 365.25 35.5 L 365.25 40 L 365.25 44.5" />
-    <circle data-ref="B" data-id="B" data-type="point" cx="365.25" cy="40" r="2.5" class="geom-point" />
+    <path data-ref="A" data-id="A" data-type="point-tick" class="geom-tick" d="M 118.50 68.00 L 118.50 77.00 L 118.50 86.00" />
+    <circle data-ref="A" data-id="A" data-type="point" cx="118.50" cy="77.00" r="5.00" class="geom-point" />
+    <path data-ref="A1" data-id="A1" data-type="point-tick" class="geom-tick" d="M 250.00 68.00 L 250.00 77.00 L 250.00 86.00" />
+    <circle data-ref="A1" data-id="A1" data-type="point" cx="250.00" cy="77.00" r="5.00" class="geom-point" />
+    <path data-ref="O" data-id="O" data-type="point-tick" class="geom-tick" d="M 492.50 68.00 L 492.50 77.00 L 492.50 86.00" />
+    <circle data-ref="O" data-id="O" data-type="point" cx="492.50" cy="77.00" r="5.00" class="geom-point" />
+    <path data-ref="B" data-id="B" data-type="point-tick" class="geom-tick" d="M 730.50 68.00 L 730.50 77.00 L 730.50 86.00" />
+    <circle data-ref="B" data-id="B" data-type="point" cx="730.50" cy="77.00" r="5.00" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
-    <text data-ref="A" data-id="A" x="59.25" y="24" text-anchor="middle" class="geom-label">A</text>
-    <text data-ref="A1" data-id="A1" x="125" y="24" text-anchor="middle" class="geom-label">A′</text>
-    <text data-ref="O" data-id="O" x="246.25" y="24" text-anchor="middle" class="geom-label">O</text>
-    <text data-ref="B" data-id="B" x="365.25" y="24" text-anchor="middle" class="geom-label">B</text>
+    <text data-ref="A" data-id="A" x="118.50" y="53.00" text-anchor="middle" class="geom-label">A</text>
+    <text data-ref="A1" data-id="A1" x="250.00" y="53.00" text-anchor="middle" class="geom-label">A′</text>
+    <text data-ref="O" data-id="O" x="492.50" y="53.00" text-anchor="middle" class="geom-label">O</text>
+    <text data-ref="B" data-id="B" x="730.50" y="53.00" text-anchor="middle" class="geom-label">B</text>
   </g>
 </svg>

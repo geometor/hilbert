@@ -1,0 +1,41 @@
+474          HILBERT:    MATHEMATICAL       PROBLEMS.   [July,
+
+where A and B do not contain y, and the vanishing of the
+first variation
+                             éJ*      =0
+
+in the sense which the new question requires gives the
+equation
+                     OA   OB
+
+
+i. €., we obtain for the function p of the two variables z, y
+the partial differential equation of the first order
+
+                   OF,          O(pF,—F)
+a*)                 Ox             Oy
+The ordinary differential equation of the second order (1)
+and the partial differential equation (1*) stand in the
+closest relation to each other. This relation becomes im-
+mediately clear to us by the following simple transformation
+
+
+        =          +        +        —ap)F,+              de
+                   +            + (ye—p) de
+        =     +         — p) 6F,dz.
+   We derive from this, namely, the following facts: If we
+construct any simple family of integral curves of the ordi-
+nary differential equation (1) of the second order and then
+form an ordinary differential equation of the first order
+
+(2)                          =         y)
+which also admits these integral curves as solutions, then
+the function p(z, y) is always an integral of the partial dif-
+ferential equation (1*) of the first order; and conversely,
+if p(z, y) denotes any solution of the partial differential
+equation (1*) of the first order, all the non-singular in-
+tegrals of the ordinary differential equation (2) of the first
+order are at the same time integrals of the differential
+equation (1) of the second order, or in short if y, = p(z, y)
+is an integral equation of the first order of the differential
+equation (1) of the second order, p(x, y) represents an

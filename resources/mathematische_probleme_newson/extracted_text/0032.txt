@@ -1,0 +1,46 @@
+468          HILBERT:     MATHEMATICAL   PROBLEMS.        [July,
+
+investigation.   Consider, for example, the class of functions
+characterized by ordinary or partial algebraic differential equa-
+tions. It should be observed that this class does not contain
+the functions that arise in number theory and whose inves-
+tigation is of the greatest importance.       For example, the
+before-mentioned function £(s) satisfies no algebraic dif-
+ferential equation, as is easily seen with the help of the
+well-known relation between ¢(s) and ¢(1 — s), if one refers
+to the theorem proved by Holder,* that the function I(x)
+satisfies no algebraic differential equation.        Again, the
+function of the two variables s and x defined by the infinite
+series
+
+
+
+
+which stands in close relation with the function ¢(s), prob-
+ably satisfies no algebraic partial differential equation. In
+the investigation of this question the functional equation
+                      O(s,2)
+                               =(s—1,      zx)
+will have to be used.
+   If, on the other hand, we are lead by arithmetical or geo-
+metrical reasons to consider the class of all those functions
+which are continuous and indefinitely differentiable, we
+should be obliged in its investigation to dispense with that
+pliant instrument, the power series, and with the circum-
+stance that the function is fully determined by the assign-
+ment of values in any region, however small.      While, there-
+fore, the former limitation of the field of functions was too
+narrow, the latter seems to me too wide.
+   The idea of the analytic function on the other hand in-
+cludes the whole wealth of functions most important to sci-
+ence, whether they have their origin in number theory, in
+the theory of differential equations or of algebraic functional
+equations, whether they arise in geometry or in mathematical
+physics ; and, therefore, in the entire realm of functions, the
+analytic function justly holds undisputed supremacy.
+19. ARE THE SOLUTIONS OF REGULAR PROBLEMS IN THE CAL-
+   CULUS OF VARIATIONS ALWAYS NECESSARILY ANALYTIC?
+  One of the most remarkable      facts in the elements of the
+theory of analytic functions appears to me to be this: That
+there exist partial differential equations whose integrals are
+  * Math. Annalen, vol. 28.

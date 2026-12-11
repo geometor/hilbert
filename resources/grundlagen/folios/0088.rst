@@ -17,6 +17,6 @@ Wir stellen jetzt die Aufgabe, ein rechtwinkliges Dreieck mit der Hypotenuse :ma
 
 Die Frage nach der Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers erfordert zu ihrer weiteren Behandlung einige Sätze zahlentheoretischen und algebraischen Charakters, die, wie mir scheint, auch an sich von Interesse sind.
 
-Nach *Fermat* ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
+Nach :person:`*Fermat* <fermat>` ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
 
 Definition. Es sei :math:`k` ein beliebiger Zahlkörper; der Grad dieses Körpers :math:`k` heisse :math:`m`, und die :math:`m - 1` zu :math:`k` konjugirten Zahlkörper mögen mit :math:`k', k'', \dots, k^{(m-1)}` bezeichnet werden. Trifft es sich, dass unter den :math:`m` Körpern :math:`k, k', \dots, k^{(m-1)}` einer oder mehrere aus lauter reellen Zahlen gebildet sind, so nennen wir diese

@@ -1,4 +1,4 @@
-:excerpt: Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws directly from Pascal's Theorem and congruence.
+:excerpt: A purely geometric addition and multiplication of segments obeying the commutative, associative, and distributive laws.
 :subtitle: The Calculus of Segments Based upon Pascal's Theorem
 
 .. _grundlagen-en-s15:
@@ -10,7 +10,7 @@
 
 Instead of the word “congruent” and the sign :math:`\equiv`, we make use in the calculus of segments of the word “equal” and the sign :math:`=`.
 
-If :math:`A, B, C` are three points of a straight line and :math:`B` lies :term:`between <zwischen>` :math:`A` and :math:`C`, then we designate :g:`c <0039.g1:c>` (:math:`= AC`) as the *sum* of the two :term:`segments <strecke>` :g:`a <0039.g1:a>` (:math:`= AB`) and :g:`b <0039.g1:b>` (:math:`= BC`) and set
+If :g:`A`, :g:`B`, :g:`C` are three points of a straight line and :g:`B` lies :term:`between <zwischen>` :g:`A` and :g:`C`, then we designate :g:`c <0039.g1:c>` (:math:`= AC`) as the *sum* of the two :term:`segments <strecke>` :g:`a <0039.g1:a>` (:math:`= AB`) and :g:`b <0039.g1:b>` (:math:`= BC`) and set
 
 .. math::
 
@@ -46,7 +46,7 @@ as well as the *commutative* law
 
 is valid.
 
-In order to define geometrically the product of a segment :g:`a <0039.g2:a>` by a segment :g:`b <0039.g2:b>`, we employ the following construction. We first choose an arbitrary segment, which remains the same throughout the entire discussion, and denote it by :g:`1 <0039.g2:1>`. Next, upon the one side :g:`Ob <0039.g2:[ O b ]>` of a :g:`right angle <0039.g2:< b O ab )>` from the vertex :g:`O <0039.g2:O>`, we lay off the segment :g:`1 <0039.g2:1>` and also from the vertex :g:`O <0039.g2:O>` the segment :g:`b <0039.g2:b>`; then upon the other side :g:`O(ab) <0039.g2:[ O ab ]>` we lay off the segment :g:`a <0039.g2:a>`. We join the endpoints of the segments :g:`1 <0039.g2:1>` and :g:`a <0039.g2:a>` by a :g:`straight line <0039.g2:/ 1 a />` and draw a :g:`parallel <0039.g2:/ b ab />` to this straight line through the endpoint of the segment :g:`b <0039.g2:b>`; let this parallel cut off upon the other side a segment :math:`c` (:g:`ab <0039.g2:ab>`): we then call this segment :math:`c` the *product* of the segment :math:`a` by the segment :math:`b` and denote it by
+In order to define geometrically the product of a segment :g:`a <0039.g2:a>` by a segment :g:`b <0039.g2:b>`, we employ the following construction. We first choose an arbitrary segment, which remains the same throughout the entire discussion, and denote it by :g:`1 <0039.g2:1>`. Next, upon the one side :g:`Ob <0039.g2:[ O b ]>` of a :g:`right angle <0039.g2:< b O ab )>` from the vertex :g:`O <0039.g2:O>`, we lay off the segment :g:`1 <0039.g2:1>` and also from the vertex :g:`O <0039.g2:O>` the segment :g:`b <0039.g2:b>`; then upon the other side :g:`O(ab) <0039.g2:[ O ab ]>` we lay off the segment :g:`a <0039.g2:a>`. We join the endpoints of the segments :g:`1 <0039.g2:1>` and :g:`a <0039.g2:a>` by a :g:`straight line <0039.g2:/ 1 a />` and draw a :g:`parallel <0039.g2:/ b ab />` to this straight line through the endpoint of the segment :g:`b <0039.g2:b>`; let this parallel cut off upon the other side a segment :g:`c <0039.g1:c>` (:g:`ab <0039.g2:ab>`): we then call this segment :g:`c <0039.g1:c>` the *product* of the segment :g:`a <0039.g1:a>` by the segment :g:`b <0039.g1:b>` and denote it by
 
 .. math::
 
@@ -92,4 +92,4 @@ also holds in our calculus of segments. To prove it, we construct the segments :
    :alt: Fig. 24 — Proof of distributivity a(b + c) = ab + ac using four parallel sloped lines, two congruent shaded right triangles, and a parallelogram
    :caption: **Fig. 24.** Proof of the distributive law :math:`a(b + c) = ab + ac`.
 
-If :math:`b` and :math:`c` are any two arbitrary segments, there always exists a segment :math:`a` such that :math:`c = ab`; this segment :math:`a` is denoted by :math:`\frac{c}{b}` and is called the *quotient* of :math:`c` by :math:`b`.
+If :g:`b <0039.g1:b>` and :g:`c <0039.g1:c>` are any two arbitrary segments, there always exists a segment :g:`a <0039.g1:a>` such that :math:`c = ab`; this segment :g:`a <0039.g1:a>` is denoted by :math:`\frac{c}{b}` and is called the *quotient* of :g:`c <0039.g1:c>` by :g:`b <0039.g1:b>`.

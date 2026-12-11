@@ -10,7 +10,7 @@
 
    AC \;\text{parallel}\; A'C'
 
-ist. Da somit in den Dreiecken :math:`ACD` und :math:`C'A'O'` die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden :math:`AC', CA', DO'` in einem Punkte und die Betrachtung der beiden Dreiecke :math:`C'A'D` und :math:`ACO'` zeigt dann, dass :math:`A'D` und :math:`CO'` einander parallel sind.
+ist. Da somit in den Dreiecken :g:`ACD <0071.g1:< A C D >>` und :g:`C'A'O' <0071.g1:< O1 A1 C1 >>` die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden :g:`AC' <0071.g1:A; 0071.g1:C1>`, :g:`CA' <0071.g1:C; 0071.g1:A1>`, :g:`DO' <0071.g1:D; 0071.g1:O1>` in einem Punkte und die Betrachtung der beiden Dreiecke :g:`C'A'D <0071.g1:C1; 0071.g1:A1; 0071.g1:D>` und :g:`ACO' <0071.g1:A; 0071.g1:C; 0071.g1:O1>` zeigt dann, dass :g:`A'D <0071.g1:/ A1 D />` und :g:`CO' <0071.g1:/ O1 C />` einander parallel sind.
 
 Aus den beiden bisher gefundenen Streckengleichungen
 

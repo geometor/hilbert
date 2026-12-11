@@ -6,7 +6,7 @@
 :folios: 0029, 0030
 :page: 23–24
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles and linear segment addition.
+:excerpt: An anisotropic coordinate model satisfying all axioms except triangle congruence IV 6.
 :card_image: 0030.g1.svg
 :media_style: vector
 
@@ -17,7 +17,7 @@
 
 We shall recognize the :term:`independence <unabhaengigkeit>` of the :term:`axioms of congruence <congruenz>` by carrying out the proof that Axiom IV 6—or, what comes to the same thing, the first congruence theorem for triangles, namely Theorem 10—cannot be derived by logical inference from the remaining axioms I, II, III, IV 1–5, and V.
 
-We select the points, straight lines, and planes of ordinary geometry also as the elements of the new spatial geometry, and we define the laying off of angles likewise as in ordinary geometry—for instance, in the manner set forth in § 9; by contrast, we define the laying off of :term:`segments <strecke>` in a different way. Let two points :math:`A_1, A_2` have in ordinary geometry the coordinates :math:`x_1, y_1, z_1` and :math:`x_2, y_2, z_2`, respectively; we then designate the positive value of
+We select the points, straight lines, and planes of ordinary geometry also as the elements of the new spatial geometry, and we define the laying off of angles likewise as in ordinary geometry—for instance, in the manner set forth in § 9; by contrast, we define the laying off of :term:`segments <strecke>` in a different way. Let two points :g:`A_1`, :g:`A_2` have in ordinary geometry the coordinates :math:`x_1, y_1, z_1` and :math:`x_2, y_2, z_2`, respectively; we then designate the positive value of
 
 .. math::
 
@@ -27,7 +27,7 @@ as the *length* of the segment :math:`A_1 A_2`, and we now call any two segments
 
 It is immediately evident that in the spatial geometry thus constructed the axioms I, II, III, IV 1–2, 4–5, and V are valid.
 
-To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line :math:`a` and upon it three points :math:`A_1, A_2, A_3` such that :math:`A_2` lies :term:`between <zwischen>` :math:`A_1` and :math:`A_3`. Let the points :math:`(x, y, z)` of the straight line :math:`a` be given by the equations
+To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line :math:`a` and upon it three points :g:`A_1`, :g:`A_2`, :g:`A_3` such that :g:`A_2` lies :term:`between <zwischen>` :g:`A_1` and :g:`A_3`. Let the points :math:`(x, y, z)` of the straight line :math:`a` be given by the equations
 
 .. math::
 
@@ -37,7 +37,7 @@ To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line 
    z &= \nu t + \nu',
    \end{aligned}
 
-in which :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` denote certain constants and :math:`t` a parameter. If :math:`t_1`, :math:`t_2 \; (< t_1)`, and :math:`t_3 \; (< t_2)` are the parameter values corresponding to the points :math:`A_1, A_2, A_3`, then we find for the lengths of the three segments :math:`A_1 A_2`, :math:`A_2 A_3`, and :math:`A_1 A_3`, respectively, the expressions
+in which :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` denote certain constants and :math:`t` a parameter. If :math:`t_1`, :math:`t_2 \; (< t_1)`, and :math:`t_3 \; (< t_2)` are the parameter values corresponding to the points :g:`A_1`, :g:`A_2`, :g:`A_3`, then we find for the lengths of the three segments :math:`A_1 A_2`, :math:`A_2 A_3`, and :math:`A_1 A_3`, respectively, the expressions
 
 .. math::
 

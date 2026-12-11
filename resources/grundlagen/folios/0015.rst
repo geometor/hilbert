@@ -6,15 +6,15 @@
 
 Mit Zuhülfenahme des Satzes 5 gelangen wir jetzt ohne erhebliche Schwierigkeit zu folgenden Sätzen:
 
-**Satz 6.** Ein jedes einfache Polygon, dessen Ecken sämtlich in einer Ebene :math:`\alpha` liegen, trennt die Punkte dieser Ebene :math:`\alpha`, die nicht dem Streckenzuge des Polygons angehören, in zwei Gebiete, ein Inneres und ein Aeusseres, von folgender Beschaffenheit: ist :math:`A` ein Punkt des Inneren (innerer Punkt) und :math:`B` ein Punkt des Aeusseren (äusserer Punkt), so hat jeder Streckenzug, der :math:`A` mit :math:`B` verbindet, mindestens einen Punkt mit dem Polygon gemein; sind dagegen :math:`A, A'` zwei Punkte des Inneren und :math:`B, B'` zwei Punkte des Aeusseren, so giebt es stets Streckenzüge, die :math:`A` mit :math:`A'` und :math:`B` mit :math:`B'` verbinden und keinen Punkt mit dem Polygon gemein haben. Es giebt Gerade in :math:`\alpha`, die ganz im Aeusseren des Polygons verlaufen, dagegen keine solche Gerade, die ganz im Inneren des Polygons verläuft.
+**Satz 6.** Ein jedes einfache Polygon, dessen Ecken sämtlich in einer Ebene :g:`α` liegen, trennt die Punkte dieser Ebene :g:`α`, die nicht dem Streckenzuge des Polygons angehören, in zwei Gebiete, ein Inneres und ein Aeusseres, von folgender Beschaffenheit: ist :g:`A <0015.g1:A>` ein Punkt des Inneren (innerer Punkt) und :g:`B <0015.g1:B>` ein Punkt des Aeusseren (äusserer Punkt), so hat jeder Streckenzug, der :g:`A <0015.g1:A>` mit :g:`B <0015.g1:B>` verbindet, mindestens einen Punkt mit dem Polygon gemein; sind dagegen :g:`A <0015.g1:A>`, :g:`A' <0015.g1:A1>` zwei Punkte des Inneren und :g:`B <0015.g1:B>`, :g:`B' <0015.g1:B1>` zwei Punkte des Aeusseren, so giebt es stets Streckenzüge, die :g:`A <0015.g1:A>` mit :g:`A' <0015.g1:A1>` und :g:`B <0015.g1:B>` mit :g:`B' <0015.g1:B1>` verbinden und keinen Punkt mit dem Polygon gemein haben. Es giebt Gerade in :g:`α`, die ganz im Aeusseren des Polygons verlaufen, dagegen keine solche Gerade, die ganz im Inneren des Polygons verläuft.
 
 .. picture:: 0015.g1.svg
-   :alt: Fig. 7 — Fig. 7.
-   :caption: **Fig. 7.** Fig. 7.
+   :alt: Fig. 7 — Einfaches Polygon mit Strahl, der zwei Punkte in demselben oder verschiedenen Gebieten verbindet.
+   :caption: **Fig. 7.** Trennung der Ebene durch ein Polygon (Satz 6).
 
-**Satz 7.** Jede Ebene :math:`\alpha` trennt die übrigen Punkte des Raumes in zwei Gebiete von folgender Beschaffenheit: jeder Punkt :math:`A` des einen Gebietes bestimmt mit jedem Punkt :math:`B` des andern Gebietes eine Strecke :math:`AB`, innerhalb derer ein Punkt von :math:`\alpha` liegt; dagegen bestimmen irgend zwei Punkte :math:`A` und :math:`A'` eines und desselben Gebietes stets eine Strecke :math:`AA'`, die keinen Punkt von :math:`\alpha` enthält.
+**Satz 7.** Jede Ebene :g:`α` trennt die übrigen Punkte des Raumes in zwei Gebiete von folgender Beschaffenheit: jeder Punkt :g:`A <0013.g2:A>` des einen Gebietes bestimmt mit jedem Punkt :g:`B <0013.g2:B>` des andern Gebietes eine Strecke :g:`AB <0013.g2:/ A B />`, innerhalb derer ein Punkt von :g:`α` liegt; dagegen bestimmen irgend zwei Punkte :g:`A <0013.g2:A>` und :g:`A' <0014.g1:A1>` eines und desselben Gebietes stets eine Strecke :g:`AA' <0014.g1:/ A A1 />`, die keinen Punkt von :g:`α` enthält.
 
-**Erklärung.** Indem wir die Bezeichnungen dieses Satzes 7 benutzen, sagen wir: die Punkte :math:`A, A'` liegen im Raume auf ein und derselben Seite von der Ebene :math:`\alpha` und die Punkte :math:`A, B` liegen im Raume auf verschiedenen Seiten von der Ebene :math:`\alpha`.
+**Erklärung.** Indem wir die Bezeichnungen dieses Satzes 7 benutzen, sagen wir: die Punkte :g:`A <0013.g2:A>`, :g:`A' <0014.g1:A1>` liegen im Raume auf ein und derselben Seite von der Ebene :g:`α` und die Punkte :g:`A <0013.g2:A>`, :g:`B <0013.g2:B>` liegen im Raume auf verschiedenen Seiten von der Ebene :g:`α`.
 
 Der Satz 7 bringt die wichtigsten Thatsachen betreffs der Anordnung der Elemente im Raume zum Ausdruck; diese Thatsachen sind daher lediglich Folgerungen aus den bisher behandelten Axiomen und es bedurfte in der Gruppe II keines neuen räumlichen Axioms.
 

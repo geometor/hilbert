@@ -1,4 +1,4 @@
-:excerpt: Proves Theorems 36 and 37 by identifying multiplicative commutativity in the segment calculus with Pascal's theorem and constructing a non-Pascalian, necessarily non-Archimedean spatial geometry over the skew-field Omega(s, t).
+:excerpt: Equivalence of Pascal's theorem and multiplicative commutativity, and non-Pascalian spatial geometry (Theorems 36–37).
 :subtitle: Proof of the Two Theorems on Pascal's Theorem (Non-Pascalian Geometry)
 
 .. _grundlagen-en-s34:

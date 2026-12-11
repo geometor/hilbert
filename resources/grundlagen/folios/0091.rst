@@ -29,4 +29,4 @@ Es dürfte sehr schwierig sein, die entsprechenden Thatsachen für ganze rationa
 
 Es sei eine geometrische Konstruktionsaufgabe vorgelegt, die mittelst des Zirkels ausführbar ist; wir wollen dann ein Kriterium aufzustellen versuchen, welches unmittelbar aus der analy-
 
-.. [#f0091-1] Ueber ternäre definite Formen, Acta Mathematica Bd. 17.
+.. [#f0091-1] :cite:`Ueber ternäre definite Formen, Acta Mathematica Bd. 17 <hilbert:1893:ternaere>`.

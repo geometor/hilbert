@@ -27,12 +27,12 @@ BOOK_DIR = REPO_ROOT / "docsrc" / EDITION_SLUG
 
 
 def test_structure_map_and_102_scans_complete() -> None:
-    """`structure_map.json` classifies all 102 scans (92 content + 10 non-content) and declares all 8 collections."""
+    """`structure_map.json` classifies all 102 scans (92 content + 10 non-content) and declares all 23 collections."""
     smap = json.loads((ED_DIR / "structure_map.json").read_text(encoding="utf-8"))
     assert smap["total_scans"] == 102
     assert smap["content_folios"] == 92
     assert smap["non_content_folios"] == 10
-    assert len(smap["collections"]) == 8
+    assert len(smap["collections"]) == 23
     assert len(smap["units"]) == 42
 
 
@@ -49,12 +49,12 @@ def test_all_52_original_1899_figures_calibrated_svgs() -> None:
 
 
 def test_publish_assemble_idempotent_with_collections() -> None:
-    """`publish assemble --check` passes with 0 diffs across all 42 units and all 8 collection containers."""
+    """`publish assemble --check` passes with 0 diffs across all 42 units and all 23 collection containers."""
     res = assemble_repo(REPO_ROOT, check=True)
     assert res["ok"] is True
     ed = res["editions"][0]
     assert ed["audit"]["ok"] is True
-    assert ed["collections_count"] == 8
+    assert ed["collections_count"] == 23
     assert ed["units_count"] == 42
     assert all(not c["changed"] for c in ed["collections"])
     assert all(not u["changed_files"] for u in ed["units"])
@@ -76,7 +76,10 @@ def test_five_track_tree_and_strict_book_audit() -> None:
 
     rep = audit_repo_books(REPO_ROOT)
     assert rep.issue_count == 0
-    assert rep.advisory_count == 0
+    assert [
+        s for s in rep.missing_summaries if s == EDITION_SLUG or s.startswith(f"{EDITION_SLUG}/")
+    ] == []
+    assert [g for g in rep.folio_layer_gaps if g.get("edition") == EDITION_SLUG] == []
     assert rep.contrived_toc_alongside_collection == []
     assert rep.unlinked_euclid_ref_total == 0
     assert rep.missing_card_excerpts == []

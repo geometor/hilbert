@@ -92,10 +92,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
-      font-size: 16px;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      font-size: 24px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -167,49 +167,49 @@
     </marker>
   </defs>
   <g data-layer="graphics" id="graphics">
-    <path data-id="m" data-ref="m" data-type="segment" class="geom-line" d="M 246.00 483.00 L 174.35 429.15 L 102.70 375.30" />
-    <path data-id="l" data-ref="l" data-type="segment" class="geom-line" d="M 246.00 483.00 L 200.39 366.41 L 154.78 249.83" />
-    <path data-id="n" data-ref="n" data-type="segment" class="geom-line" d="M 373.00 483.00 L 237.85 429.15 L 102.70 375.30" />
-    <path data-id="lstar" data-ref="lstar" data-type="segment" class="geom-line" d="M 373.00 483.00 L 296.58 287.66 L 220.16 92.32" />
-    <path data-id="nstar" data-ref="nstar" data-type="segment" class="geom-line" d="M 740.00 483.00 L 447.39 366.41 L 154.78 249.83" />
-    <path data-id="mstar" data-ref="mstar" data-type="segment" class="geom-line" d="M 740.00 483.00 L 480.08 287.66 L 220.16 92.32" />
+    <path data-id="M 246.00 483.00 L 174.51 428.46 L 103.02 373.92" data-ref="m" data-type="segment" class="geom-line" d="M 246.00 483.00 L 174.51 428.46 L 103.02 373.92" />
+    <path data-id="M 246.00 483.00 L 200.38 365.78 L 154.77 248.57" data-ref="l" data-type="segment" class="geom-line" d="M 246.00 483.00 L 200.38 365.78 L 154.77 248.57" />
+    <path data-id="M 373.00 483.00 L 238.01 428.46 L 103.02 373.92" data-ref="n" data-type="segment" class="geom-line" d="M 373.00 483.00 L 238.01 428.46 L 103.02 373.92" />
+    <path data-id="M 373.00 483.00 L 299.50 279.50 L 226.00 76.00" data-ref="lstar" data-type="segment" class="geom-line" d="M 373.00 483.00 L 299.50 279.50 L 226.00 76.00" />
+    <path data-id="M 740.00 483.00 L 447.38 365.78 L 154.77 248.57" data-ref="nstar" data-type="segment" class="geom-line" d="M 740.00 483.00 L 447.38 365.78 L 154.77 248.57" />
+    <path data-id="M 740.00 483.00 L 483.00 279.50 L 226.00 76.00" data-ref="mstar" data-type="segment" class="geom-line" d="M 740.00 483.00 L 483.00 279.50 L 226.00 76.00" />
   </g>
   <g data-layer="highlights" id="highlights" style="pointer-events: none;">
     <path data-id="[ O a ]" data-ref="[ O a ]" class="geom-line geom-overlay" d="M 58.00 483.00 L 467.00 483.00 L 876.00 483.00" />
-    <path data-id="[ O c1 ]" data-ref="[ O c1 ]" class="geom-line geom-overlay" d="M 58.00 483.00 L 154.50 250.50 L 251.00 18.00" />
-    <path data-id="m" data-ref="m" class="geom-line geom-overlay" d="M 246.00 483.00 L 174.35 429.15 L 102.70 375.30" />
-    <path data-id="l" data-ref="l" class="geom-line geom-overlay" d="M 246.00 483.00 L 200.39 366.41 L 154.78 249.83" />
-    <path data-id="n" data-ref="n" class="geom-line geom-overlay" d="M 373.00 483.00 L 237.85 429.15 L 102.70 375.30" />
-    <path data-id="lstar" data-ref="lstar" class="geom-line geom-overlay" d="M 373.00 483.00 L 296.58 287.66 L 220.16 92.32" />
-    <path data-id="nstar" data-ref="nstar" class="geom-line geom-overlay" d="M 740.00 483.00 L 447.39 366.41 L 154.78 249.83" />
-    <path data-id="mstar" data-ref="mstar" class="geom-line geom-overlay" d="M 740.00 483.00 L 480.08 287.66 L 220.16 92.32" />
+    <path data-id="M 58.00 483.00 L 153.76 251.01 L 249.52 19.02" data-ref="[ O c1 ]" class="geom-line geom-overlay" d="M 58.00 483.00 L 153.76 251.01 L 249.52 19.02" />
+    <path data-id="M 246.00 483.00 L 174.51 428.46 L 103.02 373.92" data-ref="m" class="geom-line geom-overlay" d="M 246.00 483.00 L 174.51 428.46 L 103.02 373.92" />
+    <path data-id="M 246.00 483.00 L 200.38 365.78 L 154.77 248.57" data-ref="l" class="geom-line geom-overlay" d="M 246.00 483.00 L 200.38 365.78 L 154.77 248.57" />
+    <path data-id="M 373.00 483.00 L 238.01 428.46 L 103.02 373.92" data-ref="n" class="geom-line geom-overlay" d="M 373.00 483.00 L 238.01 428.46 L 103.02 373.92" />
+    <path data-id="M 373.00 483.00 L 299.50 279.50 L 226.00 76.00" data-ref="lstar" class="geom-line geom-overlay" d="M 373.00 483.00 L 299.50 279.50 L 226.00 76.00" />
+    <path data-id="M 740.00 483.00 L 447.38 365.78 L 154.77 248.57" data-ref="nstar" class="geom-line geom-overlay" d="M 740.00 483.00 L 447.38 365.78 L 154.77 248.57" />
+    <path data-id="M 740.00 483.00 L 483.00 279.50 L 226.00 76.00" data-ref="mstar" class="geom-line geom-overlay" d="M 740.00 483.00 L 483.00 279.50 L 226.00 76.00" />
   </g>
   <g data-layer="elements" id="elements">
     <path data-id="[ O a ]" data-ref="[ O a ]" data-type="line" class="geom-bold" d="M 58.00 483.00 L 467.00 483.00 L 876.00 483.00" />
-    <path data-id="[ O c1 ]" data-ref="[ O c1 ]" data-type="line" class="geom-bold" d="M 58.00 483.00 L 154.50 250.50 L 251.00 18.00" />
+    <path data-id="M 58.00 483.00 L 153.76 251.01 L 249.52 19.02" data-ref="[ O c1 ]" data-type="line" class="geom-bold" d="M 58.00 483.00 L 153.76 251.01 L 249.52 19.02" />
   </g>
   <g data-layer="points" id="points">
     <circle data-id="O" data-ref="O" data-type="point" cx="58.00" cy="483.00" r="3.2" class="geom-point" />
     <circle data-id="c" data-ref="c" data-type="point" cx="246.00" cy="483.00" r="3.2" class="geom-point" />
     <circle data-id="b" data-ref="b" data-type="point" cx="373.00" cy="483.00" r="3.2" class="geom-point" />
     <circle data-id="a" data-ref="a" data-type="point" cx="740.00" cy="483.00" r="3.2" class="geom-point" />
-    <circle data-id="a1" data-ref="a1" data-type="point" cx="102.70" cy="375.30" r="3.2" class="geom-point" />
-    <circle data-id="b1" data-ref="b1" data-type="point" cx="154.78" cy="249.83" r="3.2" class="geom-point" />
-    <circle data-id="c1" data-ref="c1" data-type="point" cx="220.16" cy="92.32" r="3.2" class="geom-point" />
+    <circle data-id="a1" data-ref="a1" data-type="point" cx="103.02" cy="373.92" r="3.2" class="geom-point" />
+    <circle data-id="b1" data-ref="b1" data-type="point" cx="154.77" cy="248.57" r="3.2" class="geom-point" />
+    <circle data-id="c1" data-ref="c1" data-type="point" cx="226.00" cy="76.00" r="3.2" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
     <text data-id="O" data-ref="O" x="42.00" y="505.00" text-anchor="end" class="geom-label">O</text>
     <text data-id="c" data-ref="c" x="246.00" y="507.00" text-anchor="middle" class="geom-label">c</text>
     <text data-id="b" data-ref="b" x="373.00" y="507.00" text-anchor="middle" class="geom-label">b</text>
     <text data-id="a" data-ref="a" x="746.00" y="507.00" text-anchor="middle" class="geom-label">a</text>
-    <text data-id="a1" data-ref="a1" x="84.70" y="379.30" text-anchor="end" class="geom-label">a′</text>
-    <text data-id="b1" data-ref="b1" x="136.78" y="253.83" text-anchor="end" class="geom-label">b′</text>
-    <text data-id="c1" data-ref="c1" x="202.16" y="96.32" text-anchor="end" class="geom-label">c′</text>
-    <text data-id="m" data-ref="m" x="158.35" y="447.15" text-anchor="middle" class="geom-label">m</text>
-    <text data-id="l" data-ref="l" x="218.39" y="362.41" text-anchor="start" class="geom-label">l</text>
-    <text data-id="n" data-ref="n" x="255.85" y="417.15" text-anchor="middle" class="geom-label">n</text>
-    <text data-id="lstar" data-ref="lstar" x="284.58" y="217.66" text-anchor="start" class="geom-label">l*</text>
-    <text data-id="nstar" data-ref="nstar" x="459.39" y="354.41" text-anchor="start" class="geom-label">n*</text>
-    <text data-id="mstar" data-ref="mstar" x="494.08" y="269.66" text-anchor="start" class="geom-label">m*</text>
+    <text data-id="a1" data-ref="a1" x="85.02" y="377.92" text-anchor="end" class="geom-label">a′</text>
+    <text data-id="b1" data-ref="b1" x="136.77" y="252.57" text-anchor="end" class="geom-label">b′</text>
+    <text data-id="c1" data-ref="c1" x="208.00" y="80.00" text-anchor="end" class="geom-label">c′</text>
+    <text data-id="M 246.00 483.00 L 174.51 428.46 L 103.02 373.92" data-ref="m" x="158.35" y="447.15" text-anchor="middle" class="geom-label">m</text>
+    <text data-id="M 246.00 483.00 L 200.38 365.78 L 154.77 248.57" data-ref="l" x="218.39" y="362.41" text-anchor="start" class="geom-label">l</text>
+    <text data-id="M 373.00 483.00 L 238.01 428.46 L 103.02 373.92" data-ref="n" x="270.00" y="424.00" text-anchor="middle" class="geom-label">n</text>
+    <text data-id="M 373.00 483.00 L 299.50 279.50 L 226.00 76.00" data-ref="lstar" x="294.00" y="208.00" text-anchor="start" class="geom-label">l*</text>
+    <text data-id="M 740.00 483.00 L 447.38 365.78 L 154.77 248.57" data-ref="nstar" x="450.00" y="346.00" text-anchor="start" class="geom-label">n*</text>
+    <text data-id="M 740.00 483.00 L 483.00 279.50 L 226.00 76.00" data-ref="mstar" x="485.00" y="260.00" text-anchor="start" class="geom-label">m*</text>
   </g>
 </svg>

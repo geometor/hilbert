@@ -92,10 +92,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
-      font-size: 16px;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      font-size: 24px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -167,45 +167,45 @@
     </marker>
   </defs>
   <g data-layer="graphics" id="graphics">
-    <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-type="polygon" points="64.00,383.00 367.00,383.00 170.00,65.00" class="geom-polygon" />
-    <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" data-type="polygon" points="64.00,383.00 367.00,383.00 420.00,224.00 117.00,224.00" class="geom-polygon" />
-    <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" data-type="polygon" points="117.00,224.00 268.50,224.00 170.00,65.00" class="geom-polygon" />
-    <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" data-type="polygon" points="420.00,224.00 367.00,383.00 268.50,224.00" class="geom-polygon" />
-    <path data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 64.00 383.00 L 215.50 383.00 L 367.00 383.00" />
-    <path data-id="/ A C /" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 64.00 383.00 L 117.00 224.00 L 170.00 65.00" />
-    <path data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 367.00 383.00 L 268.50 224.00 L 170.00 65.00" />
-    <path data-id="/ D E /" data-ref="/ D E /" data-type="segment" class="geom-bold" d="M 117.00 224.00 L 192.75 224.00 L 268.50 224.00" />
-    <path data-id="/ E F /" data-ref="/ E F /" data-type="segment" class="geom-bold" d="M 268.50 224.00 L 344.25 224.00 L 420.00 224.00" />
-    <path data-id="/ B F /" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 367.00 383.00 L 393.50 303.50 L 420.00 224.00" />
+    <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-type="polygon" points="66.00,383.00 364.00,383.00 288.00,62.00" class="geom-polygon" />
+    <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" data-type="polygon" points="66.00,383.00 364.00,383.00 476.75,224.00 175.96,224.00" class="geom-polygon" />
+    <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" data-type="polygon" points="175.96,224.00 326.36,224.00 288.00,62.00" class="geom-polygon" />
+    <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" data-type="polygon" points="476.75,224.00 364.00,383.00 326.36,224.00" class="geom-polygon" />
+    <path data-id="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" />
+    <path data-id="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" />
+    <path data-id="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" />
+    <path data-id="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" data-ref="/ D E /" data-type="segment" class="geom-bold" d="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" />
+    <path data-id="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" data-ref="/ E F /" data-type="segment" class="geom-bold" d="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" />
+    <path data-id="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" />
   </g>
   <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-    <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="64.00,383.00 367.00,383.00 170.00,65.00" class="geom-polygon geom-overlay" />
-    <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" points="64.00,383.00 367.00,383.00 420.00,224.00 117.00,224.00" class="geom-polygon geom-overlay" />
-    <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" points="117.00,224.00 268.50,224.00 170.00,65.00" class="geom-polygon geom-overlay" />
-    <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" points="420.00,224.00 367.00,383.00 268.50,224.00" class="geom-polygon geom-overlay" />
-    <path data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 64.00 383.00 L 215.50 383.00 L 367.00 383.00" />
-    <path data-id="/ A C /" data-ref="/ A C /" class="geom-line geom-overlay" d="M 64.00 383.00 L 117.00 224.00 L 170.00 65.00" />
-    <path data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 367.00 383.00 L 268.50 224.00 L 170.00 65.00" />
-    <path data-id="/ D E /" data-ref="/ D E /" class="geom-line geom-overlay" d="M 117.00 224.00 L 192.75 224.00 L 268.50 224.00" />
-    <path data-id="/ E F /" data-ref="/ E F /" class="geom-line geom-overlay" d="M 268.50 224.00 L 344.25 224.00 L 420.00 224.00" />
-    <path data-id="/ B F /" data-ref="/ B F /" class="geom-line geom-overlay" d="M 367.00 383.00 L 393.50 303.50 L 420.00 224.00" />
+    <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="66.00,383.00 364.00,383.00 288.00,62.00" class="geom-polygon geom-overlay" />
+    <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" points="66.00,383.00 364.00,383.00 476.75,224.00 175.96,224.00" class="geom-polygon geom-overlay" />
+    <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" points="175.96,224.00 326.36,224.00 288.00,62.00" class="geom-polygon geom-overlay" />
+    <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" points="476.75,224.00 364.00,383.00 326.36,224.00" class="geom-polygon geom-overlay" />
+    <path data-id="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" data-ref="/ A B /" class="geom-line geom-overlay" d="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" />
+    <path data-id="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" data-ref="/ A C /" class="geom-line geom-overlay" d="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" />
+    <path data-id="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" data-ref="/ B C /" class="geom-line geom-overlay" d="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" />
+    <path data-id="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" data-ref="/ D E /" class="geom-line geom-overlay" d="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" />
+    <path data-id="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" data-ref="/ E F /" class="geom-line geom-overlay" d="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" />
+    <path data-id="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" data-ref="/ B F /" class="geom-line geom-overlay" d="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" />
   </g>
   <g data-layer="elements" id="elements">
   </g>
   <g data-layer="points" id="points">
-    <circle data-id="A" data-ref="A" data-type="point" cx="64.00" cy="383.00" r="3.2" class="geom-point" />
-    <circle data-id="B" data-ref="B" data-type="point" cx="367.00" cy="383.00" r="3.2" class="geom-point" />
-    <circle data-id="C" data-ref="C" data-type="point" cx="170.00" cy="65.00" r="3.2" class="geom-point" />
-    <circle data-id="D" data-ref="D" data-type="point" cx="117.00" cy="224.00" r="3.2" class="geom-point" />
-    <circle data-id="E" data-ref="E" data-type="point" cx="268.50" cy="224.00" r="3.2" class="geom-point" />
-    <circle data-id="F" data-ref="F" data-type="point" cx="420.00" cy="224.00" r="3.2" class="geom-point" />
+    <circle data-id="A" data-ref="A" data-type="point" cx="66.00" cy="383.00" r="3.2" class="geom-point" />
+    <circle data-id="B" data-ref="B" data-type="point" cx="364.00" cy="383.00" r="3.2" class="geom-point" />
+    <circle data-id="C" data-ref="C" data-type="point" cx="288.00" cy="62.00" r="3.2" class="geom-point" />
+    <circle data-id="D" data-ref="D" data-type="point" cx="175.96" cy="224.00" r="3.2" class="geom-point" />
+    <circle data-id="E" data-ref="E" data-type="point" cx="326.36" cy="224.00" r="3.2" class="geom-point" />
+    <circle data-id="F" data-ref="F" data-type="point" cx="476.75" cy="224.00" r="3.2" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
-    <text data-id="A" data-ref="A" x="46.00" y="407.00" text-anchor="end" class="geom-label">A</text>
-    <text data-id="B" data-ref="B" x="371.00" y="411.00" text-anchor="middle" class="geom-label">B</text>
-    <text data-id="C" data-ref="C" x="174.00" y="53.00" text-anchor="middle" class="geom-label">C</text>
-    <text data-id="D" data-ref="D" x="97.00" y="228.00" text-anchor="end" class="geom-label">D</text>
-    <text data-id="E" data-ref="E" x="284.50" y="214.00" text-anchor="start" class="geom-label">E</text>
-    <text data-id="F" data-ref="F" x="430.00" y="214.00" text-anchor="start" class="geom-label">F</text>
+    <text data-id="A" data-ref="A" x="48.00" y="403.00" text-anchor="end" class="geom-label">A</text>
+    <text data-id="B" data-ref="B" x="362.00" y="411.00" text-anchor="middle" class="geom-label">B</text>
+    <text data-id="C" data-ref="C" x="292.00" y="48.00" text-anchor="middle" class="geom-label">C</text>
+    <text data-id="D" data-ref="D" x="153.96" y="228.00" text-anchor="end" class="geom-label">D</text>
+    <text data-id="E" data-ref="E" x="340.36" y="214.00" text-anchor="start" class="geom-label">E</text>
+    <text data-id="F" data-ref="F" x="484.75" y="212.00" text-anchor="start" class="geom-label">F</text>
   </g>
 </svg>

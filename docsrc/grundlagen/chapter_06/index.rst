@@ -1,11 +1,13 @@
 :layout: book
 :type: chapter
+:canonical_id: Chapter VI
 :order: 7
 :breadcrumb_title: Chapter VI
 :title: Chapter VI
-:tracks: English: index | Summary: summary
+:subtitle: Pascal's Theorem
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary
 :folios: 0077, 0078, 0079, 0080, 0081, 0082, 0083
-:excerpt: Establishes that Pascal's theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.
+:excerpt: Equivalence of Pascal's theorem with commutative multiplication, its Archimedean proof, and its non-Archimedean failure.
 :card_image: ../chapter_03/sec_14/0037.g1.svg
 :media_style: vector
 
@@ -17,7 +19,7 @@
 Chapter VI
 ==========
 
-.. rubric:: *Kapitel VI: Der Pascalsche Satz* — §§ 31–35 (pp. 71–77)
+.. rubric:: *Der Pascalsche Satz*
 
 .. collection::
    :sort: order

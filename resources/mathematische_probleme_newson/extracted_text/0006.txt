@@ -1,0 +1,48 @@
+442          HILBERT : MATHEMATICAL PROBLEMS.              [July,
+
+the calculus of variations. For in the demonstration of the
+necessary and sufficient criteria for the occurrence of a maxi-
+mum   and minimum, the calculation of the second variation
+and in part, indeed, the wearisome reasoning connected with
+the first variation may be completely dispensed with—to say
+nothing of the advance which is involved in the removal of
+the restriction to variations for which the differential coeffi-
+cients of the function vary but slightly.
+   While insisting on rigor in the proof as a requirement for
+a perfect solution of a problem, I should like, on the other
+hand, to oppose the opinion that only the concepts of analy-
+sis, or even those of arithmetic alone, are susceptible of a fully
+rigorous treatment.      This opinion, occasionally advocated
+by eminent men, I consider entirely erroneous. Such a one-
+sided interpretation of the requirement of rigor would soon
+lead to the ignoring of all concepts arising from geometry,
+mechanics and physics, to a stoppage of the flow of new
+material from the outside world, and finally, indeed, as a
+last consequence, to the rejection of the ideas of the con-
+tinuum and of the irrational number.        But what an impor-
+tant nerve, vital to mathematical science, would be cut by
+the extirpation of geometry and mathematical physics! On
+the contrary I think that wherever, from the side of the
+theory of knowledge or in geometry, or from the theories of
+natural or physical science, mathematical ideas come up,
+the problem arises for mathematical science to investigate
+the principles underlying these ideas and so to establish
+them upon a simple and complete system of axioms, that the
+exactness of the new ideas and their applicability to deduc-
+tion shall be in no respect inferior to those of the old arith-
+metical concepts.
+   To new concepts correspond, necessarily, new signs.
+These we choose in such a way that they remind us of the
+phenomena which were the occasion for the formation of
+the new concepts. So the geometrical figures are signs or
+mnemonic symbols of space intuition and are used as such
+by all mathematicians.       Who does not always use along
+with the double inequality a>b>c           the picture of three
+points following one another on a straight line as the
+geometrical picture of the idea ‘‘ between’’? Who does
+not make use of drawings of segments and rectangles en-
+closed in one another, when it is required to prove with
+perfect rigor a difficult theorem on the continuity of func-
+tions or the existence of points of condensation? Who
+could dispense with the figure of the triangle, the circle
+with its center, or with the cross of three perpendicular

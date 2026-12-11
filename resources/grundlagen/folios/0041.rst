@@ -13,13 +13,13 @@ Endlich gilt in unserer Streckenrechnung auch das distributive Gesetz
 
    a(b + c) = ab + ac.
 
-Um dasselbe zu beweisen, construiren wir die Strecken :math:`ab`, :math:`ac` und :math:`a(b + c)` und ziehen dann durch den Endpunkt der Strecke :math:`c` (s. Figur 24) eine Parallele zu dem anderen Schenkel des rechten Winkels. Die Congruenz der beiden rechtwinkligen in der Figur 24 schraffirten Dreiecke und die Anwendung des Satzes von der Gleichheit der Gegenseiten im Parallelogramm liefert dann den gewünschten Nachweis.
+Um dasselbe zu beweisen, construiren wir die Strecken :g:`ab <0041.g1:ab>`, :g:`ac <0041.g1:ac>` und :g:`a(b + c) <0041.g1:abc>` und ziehen dann durch den Endpunkt der Strecke :g:`c <0041.g1:c>` (s. Figur 24) eine Parallele zu dem anderen Schenkel des rechten Winkels. Die Congruenz der beiden rechtwinkligen in der Figur 24 schraffirten Dreiecke und die Anwendung des Satzes von der Gleichheit der Gegenseiten im Parallelogramm liefert dann den gewünschten Nachweis.
 
 .. picture:: 0041.g1.svg
-   :alt: Fig. 24 — Fig. 24
-   :caption: **Fig. 24.** Fig. 24
+   :alt: Fig. 24 — Beweis des distributiven Gesetzes a(b + c) = ab + ac in der Streckenrechnung.
+   :caption: **Fig. 24.** Distributives Gesetz der Streckenrechnung a(b + c) = ab + ac.
 
-Sind :math:`b` und :math:`c` zwei beliebige Strecken, so giebt es stets eine Strecke :math:`a`, sodass :math:`c = ab` wird; diese Strecke :math:`a` wird mit :math:`\frac{c}{b}` bezeichnet und der *Quotient* von :math:`c` durch :math:`b` genannt.
+Sind :g:`b <0039.g1:b>` und :g:`c <0039.g1:c>` zwei beliebige Strecken, so giebt es stets eine Strecke :g:`a <0039.g1:a>`, sodass :math:`c = ab` wird; diese Strecke :g:`a <0039.g1:a>` wird mit :math:`\frac{c}{b}` bezeichnet und der *Quotient* von :g:`c <0039.g1:c>` durch :g:`b <0039.g1:b>` genannt.
 
 .. unit-break:: grundlagen/chapter_03/sec_16
 
@@ -28,7 +28,7 @@ Sind :math:`b` und :math:`c` zwei beliebige Strecken, so giebt es stets eine Str
 
 Mit Hülfe der eben dargelegten Streckenrechnung lässt sich *Euklids* Lehre von den Proportionen einwandsfrei und ohne Archimedisches Axiom in folgender Weise begründen.
 
-**Erklärung.** Sind :math:`a, b, a', b'` irgend vier Strecken, so soll die *Proportion*
+**Erklärung.** Sind :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>`, :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` irgend vier Strecken, so soll die *Proportion*
 
 .. math::
 

@@ -1,4 +1,4 @@
-:excerpt: Proves Theorems 42 and 43, generalizing Fermat's four-square theorem to totally positive algebraic numbers in any number field k and proving that every positive-definite univariate rational polynomial is a quotient of two sums of squares of rational polynomials.
+:excerpt: Totally positive algebraic numbers and positive rational polynomials expressed as sums of squares (Theorems 42–43).
 :subtitle: Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares
 
 .. _grundlagen-en-s38:
@@ -8,7 +8,7 @@
 
 Further treatment of the question concerning the feasibility of geometrical constructions by means of straightedge and :term:`segment-transporter <streckenuebertrager>` requires several theorems of a number-theoretic and algebraic character which, as it seems to me, are also of interest in their own right.
 
-According to *Fermat*, as is well known, every positive rational integer can be represented as a sum of four square numbers. This theorem of Fermat admits a remarkable generalization of the following kind:
+According to :person:`*Fermat* <fermat>`, as is well known, every positive rational integer can be represented as a sum of four square numbers. This theorem of Fermat admits a remarkable generalization of the following kind:
 
 **Definition.** Let :math:`k` be an arbitrary number field; let the degree of this field :math:`k` be called :math:`m`, and let the :math:`m - 1` number fields conjugate to :math:`k` be denoted by :math:`k', k'', \dots, k^{(m-1)}`. If it happens that among the :math:`m` fields :math:`k, k', \dots, k^{(m-1)}` one or more are composed entirely of real numbers, we call these fields themselves real; let these fields be, say, :math:`k, k', \dots, k^{(s-1)}`. A number :math:`\alpha` of the field :math:`k` is in this case called :term:`totally positive in k <total-positiv>` (*total positiv in* :math:`k`) if the :math:`s` numbers conjugate to :math:`\alpha` lying respectively in :math:`k, k', \dots, k^{(s-1)}` are all positive. If, on the other hand, imaginary numbers also occur in each of the :math:`m` fields :math:`k, k', \dots, k^{(m-1)}`, then every number :math:`\alpha` in :math:`k` is always called *totally positive*.
 
@@ -69,8 +69,8 @@ therefore necessarily represents an integral rational function of :math:`x` that
 
 It would likely be very difficult to formulate and prove the corresponding facts for integral rational functions of two or more variables; yet let it be pointed out here that the representability of an arbitrary definite integral rational function of two variables as a quotient of sums of squares of integral functions has been proved by me in an entirely different way—under the assumption that not merely rational, but arbitrary real coefficients are admitted for the representing functions. [#fn_en_s38_3]_
 
-.. [#fn_en_s38_1] “Ueber die Theorie der relativquadratischen Zahlkörper”, *Jahresber. d. Deutschen Math.-Vereinigung* Bd. 6, 1899 and *Math. Ann.* Bd. 51; further: “Ueber die Theorie der relativ-Abelschen Zahlkörper”, *Nachr. d. K. Ges. d. Wiss. zu Göttingen* 1898.
+.. [#fn_en_s38_1] :cite:`“Ueber die Theorie der relativquadratischen Zahlkörper”, *Jahresber. d. Deutschen Math.-Vereinigung* Bd. 6, 1899 and *Math. Ann.* Bd. 51 <hilbert:1899:relativquadratisch>`; further: :cite:`“Ueber die Theorie der relativ-Abelschen Zahlkörper”, *Nachr. d. K. Ges. d. Wiss. zu Göttingen* 1898 <hilbert:1898:relativabelsch>`.
 
 .. [#fn_en_s38_2] *Editorial note:* On p. 83 of the 1899 Teubner *editio princeps*, the printer erroneously set the third term of this display equation with a second :math:`\xi` as :math:`\alpha\xi^2 + \beta\eta^2 + \gamma\xi^2 = 0`, whereas the prose two lines below correctly names the three unknowns :math:`\xi, \eta, \zeta`. We emit the mathematically intended :math:`\gamma\zeta^2` here.
 
-.. [#fn_en_s38_3] “Ueber ternäre definite Formen”, *Acta Mathematica* Bd. 17.
+.. [#fn_en_s38_3] :cite:`“Ueber ternäre definite Formen”, *Acta Mathematica* Bd. 17 <hilbert:1893:ternaere>`.

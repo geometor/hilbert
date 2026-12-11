@@ -6,9 +6,7 @@
 :folios: 0015, 0016
 :page: 9–10
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Axiom Group III states Euclid's Parallel Postulate in Playfair's uniqueness form—through a point outside a line in a plane passes one and only one non-intersecting line—and deduces its essential equivalence with the transitivity of parallelism (Theorem 8).
-:card_image: ../sec_03/0013.g1.svg
-:media_style: vector
+:excerpt: Euclid's Parallel Postulate through a point outside a line and the transitivity of parallelism (Theorem 8).
 
 .. _grundlagen-en-s5:
 
@@ -17,17 +15,19 @@
 
 The introduction of this axiom simplifies the foundations and facilitates the construction of geometry to a considerable degree; we state it as follows:
 
-**III.** In a plane :math:`\alpha`, through a point :math:`A` lying outside a straight line :math:`a`, there can always be drawn one and only one straight line that does not intersect that straight line :math:`a`; this line is called the *parallel* to :math:`a` through the point :math:`A`.\ [#fn_en_s5_1]_
+**III.** In a plane :g:`α`, through a point :g:`A` lying outside a straight line :g:`a`, there can always be drawn one and only one straight line that does not intersect that straight line :g:`a`; this line is called the *parallel* to :g:`a` through the point :g:`A`.\ [#fn_en_s5_1]_
 
-This formulation of the :term:`Axiom of Parallels <parallelenaxiom>` contains two assertions: according to the *first*, there always exists in the plane :math:`\alpha` a straight line through :math:`A` that does not meet :math:`a`; and *secondly*, it is asserted that no other such straight line is possible.
+This formulation of the :term:`Axiom of Parallels <parallelenaxiom>` contains two assertions: according to the *first*, there always exists in the plane :g:`α` a straight line through :g:`A` that does not meet :g:`a`; and *secondly*, it is asserted that no other such straight line is possible.
 
 The second assertion of our axiom is the essential one; it also assumes the following form:
 
 .. _grundlagen-en-thm-8:
 
-**Theorem 8.** If two straight lines :math:`a, b` in a plane do not meet a third straight line :math:`c` of the same plane, then they do not meet each other either.\ [#fn_en_s5_2]_
+.. enunciation::
 
-Indeed, if :math:`a, b` had a point :math:`A` in common, then through :math:`A` in the same plane both straight lines :math:`a, b` would be possible without meeting :math:`c`; this circumstance would contradict the second assertion of the Axiom of Parallels in our original formulation. Conversely, the second assertion of the Axiom of Parallels in our original formulation also follows from Theorem 8.
+   **Theorem 8.** If two straight lines :g:`a`, :g:`b` in a plane do not meet a third straight line :g:`c` of the same plane, then they do not meet each other either.\ [#fn_en_s5_2]_ :just:`[Euclid I.30] <euclid:i.30>`
+
+Indeed, if :g:`a`, :g:`b` had a point :g:`A` in common, then through :g:`A` in the same plane both straight lines :g:`a`, :g:`b` would be possible without meeting :g:`c`; this circumstance would contradict the second assertion of the Axiom of Parallels in our original formulation. Conversely, the second assertion of the Axiom of Parallels in our original formulation also follows from Theorem 8.
 
 The Axiom of Parallels III is a *plane axiom*.
 

@@ -1,4 +1,4 @@
-:excerpt: Introduces complex number systems through seventeen algebraic axioms covering field operations, linear ordering, and the Archimedean property, framing the logical dependence questions of Chapters III and VI.
+:excerpt: Seventeen algebraic laws for complex number systems—field operations, linear ordering, and the Archimedean property.
 :subtitle: Complex Number Systems
 
 .. _grundlagen-en-s13:

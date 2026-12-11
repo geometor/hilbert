@@ -8,4 +8,6 @@
 Section Overview
 ----------------
 
-* **§ 1 — Primitive Systems**: Replaces :person:`Euclid <euclid>`'s descriptive definitions of point, line, and plane (:ref:`I.Def.1 <euclid:i.def.1>`, :ref:`I.Def.4 <euclid:i.def.4>`, :ref:`I.Def.7 <euclid:i.def.7>`) with three unspecified systems of things bound solely by mutual relations across five axiom groups.
+In § 1, :person:`Hilbert <hilbert>` sweeps away :person:`Euclid <euclid>`'s intuitive, material definitions of point, straight line, and plane (:ref:`I.Def.1 <euclid:i.def.1>`, :ref:`I.Def.4 <euclid:i.def.4>`, :ref:`I.Def.7 <euclid:i.def.7>`) and instead posits three abstract systems of objects—"points," "straight lines," and "planes"—whose meaning is exhausted entirely by their mutual relations across five axiom groups: **I. Connection (Incidence)**, **II. Order**, **III. Parallels**, **IV. Congruence**, and **V. Continuity (Archimedes)**.
+
+This opening structural move marks the birth of the modern *axiomatic method*: geometric truth no longer depends on physical diagrams, rigid transport, or sensory intuition ("tables, chairs, and beer mugs," as Hilbert famously remarked), because any interpretation satisfying all five groups of formal relations is an equally valid model of Euclidean geometry.

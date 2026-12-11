@@ -1,0 +1,47 @@
+466            HILBERT : MATHEMATICAL           PROBLEMS.          [July,
+
+quotient of two definite forms—in case it should be an
+integral function of the variables—is also a definite form.
+The square of any form is evidently always a definite
+form.     But since, as I have shown,* not every definite
+form can be compounded by addition from squares of
+forms, the question arises—which I have answered affirma-
+tively for ternary forms }—whether every definite form
+may not be expressed as a quotient of sums of squares of
+forms. At the same time it is desirable, for certain ques-
+tions as to the possibility of certain geometrical construc-
+tions, to know whether the coefficients of the forms to be
+used in the expression may always be taken from the realm
+of rationality given by the coefficients of the form repre-
+sented.f
+   I mention one more geometrical problem :
+
+18.     Burmipine up oF SPACE         FROM CONGRUENT        POLYHEDRA.
+    If we enquire for those groups of motions in the plane for
+ which a fundamental region exists, we obtain various an-
+swers, according as the plane considered is Riemann’s
+ (elliptic), Euclid’s, or Lobachevsky’s (hyperbolic).   Inthe
+case of the elliptic plane there is a finite number of essen-
+tially different kinds of fundamental regions, and a finite
+number of congruent regions suffices for a complete cover-
+ing of the whole plane; the group consists indeed of a
+finite number of motions only. In the case of the hyper-
+bolic plane there is an infinite number of essentially differ-
+ent kinds of fundamental regions, namely, the well-known
+Poincaré polygons. For the complete covering of the plane
+an infinite number of congruent regions is necessary.     The
+case of Euclid’s plane stands between these ; for in this case
+there is only a finite number of essentially different kinds
+of groups of motions with fundamental regions, but for a
+complete covering of the whole plane an infinite number of
+congruent regions is necessary.
+   Exactly the corresponding facts are found in space of
+three dimensions.+ The fact of the finiteness of the groups of
+motions in elliptic space is an immediate consequence of a
+fundamental theorem of C. Jordan,§ whereby the number of
+  * Math. Annalen, vol. 32.
+  t+ Acta Mathematica, vol. 17.
+  ¢ Cf. Hilbert : Grundlagen der Geometrie, Leipzig, 1899, Chap. 7 and
+in particular 2 38.
+  2 Crelle’s Journal,   vol. 84 (1878), and Atti d. Reale Acad. di Napoli
+1880.

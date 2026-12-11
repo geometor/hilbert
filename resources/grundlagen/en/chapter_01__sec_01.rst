@@ -1,4 +1,4 @@
-:excerpt: Hilbert introduces three undefined systems of geometric elements—points, straight lines, and planes—bound solely by primitive mutual relations classified into five axiom groups: Incidence, Order, Parallels, Congruence, and Continuity.
+:excerpt: Three undefined systems of elements—points, straight lines, and planes—bound by five independent groups of axioms.
 :subtitle: The Elements of Geometry and the Five Groups of Axioms
 
 .. _grundlagen-en-s1:
@@ -6,7 +6,7 @@
 § 1
 ===
 
-**Explanation.**\ [#fn_en_s1_1]_ We conceive of three distinct systems of things: the things of the first system we call *points* and denote by :math:`A, B, C, \dots`; the things of the second system we call *straight lines* and denote by :math:`a, b, c, \dots`; the things of the third system we call *planes* and denote by :math:`\alpha, \beta, \gamma, \dots`. The points are also called the *elements of linear geometry*; the points and straight lines are called the *elements of plane geometry*; and the points, straight lines, and planes are called the *elements of spatial geometry* or *of space*.
+**Explanation.**\ [#fn_en_s1_1]_ We conceive of three distinct systems of things: the things of the first system we call *points* and denote by :g:`A`, :g:`B`, :g:`C`, :math:`\dots`; the things of the second system we call *straight lines* and denote by :g:`a`, :g:`b`, :g:`c`, :math:`\dots`; the things of the third system we call *planes* and denote by :g:`α`, :g:`β`, :g:`γ`, :math:`\dots`. The points are also called the *elements of linear geometry*; the points and straight lines are called the *elements of plane geometry*; and the points, straight lines, and planes are called the *elements of spatial geometry* or *of space*.
 
 We conceive of the points, straight lines, and planes as standing in certain mutual relations, and we designate these relations by words such as “lie,” “:term:`between <zwischen>`,” “parallel,” “:term:`congruent <congruenz>`,” “continuous”; the exact and complete description of these relations is effected by the *axioms of geometry*.
 

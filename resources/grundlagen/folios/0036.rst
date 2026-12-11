@@ -6,13 +6,13 @@
 
 und hieraus folgt die Richtigkeit der vorhin behaupteten Congruenz.
 
-Wir kehren nun zur Figur des Pascalschen Satzes zurück und bezeichnen den Schnittpunkt der beiden Geraden mit :math:`O` und die Strecken :math:`OA, OB, OC, OA', OB', OC', CB', BC', CA', AC', BA', AB'` bez. mit :math:`a, b, c, a', b', c', l, l^*, m, m^*, n, n^*`.
+Wir kehren nun zur Figur des Pascalschen Satzes zurück und bezeichnen den Schnittpunkt der beiden Geraden mit :g:`O <0036.g1:O>` und die Strecken :g:`OA <0036.g1:[ O a ]>`, :g:`OB`, :g:`OC`, :g:`OA' <0036.g1:[ O c1 ]>`, :g:`OB'`, :g:`OC'`, :g:`CB' <0034.g1:/ C B1 />`, :g:`BC' <0034.g1:/ B C1 />`, :g:`CA' <0034.g1:/ C A1 />`, :g:`AC' <0034.g1:/ A C1 />`, :g:`BA' <0034.g1:/ B A1 />`, :g:`AB' <0034.g1:/ A B1 />` bez. mit :g:`a <0036.g1:a>`, :g:`b <0036.g1:b>`, :g:`c <0036.g1:c>`, :g:`a' <0036.g1:a1>`, :g:`b' <0036.g1:b1>`, :g:`c' <0036.g1:c1>`, :g:`l <0036.g1:l>`, :g:`l^* <0036.g1:l>`, :g:`m <0036.g1:m>`, :g:`m^* <0036.g1:m>`, :g:`n <0036.g1:n>`, :g:`n^* <0036.g1:n>`.
 
 .. picture:: 0036.g1.svg
-   :alt: Fig. 19 — Fig. 19
-   :caption: **Fig. 19.** Fig. 19
+   :alt: Fig. 19 — Kreisviereck und gleiche Peripheriewinkel im Pascalschen Beweis.
+   :caption: **Fig. 19.** Kreiswinkelconstruction zum Beweis des Pascalschen Satzes.
 
-Sodann fällen wir von :math:`O` Lote auf :math:`l, m, n`; das Lot auf :math:`l` schliesse mit den beiden Geraden :math:`OA, OA'` die spitzen Winkel :math:`\lambda', \lambda` ein und die Lote auf :math:`m` bez. :math:`n` mögen mit den Geraden :math:`OA` und :math:`OA'` die spitzen Winkel :math:`\mu', \mu` bez. :math:`\nu', \nu` bilden. Drücken wir nun diese drei Lote in der vorhin angegebenen Weise mit Hülfe der Hypotenusen und Basiswinkel in den betreffenden rechtwinkligen Dreiecken auf doppelte Weise aus, so erhalten wir folgende drei Streckencongruenzen
+Sodann fällen wir von :g:`O <0036.g1:O>` Lote auf :g:`l <0036.g1:l>`, :g:`m <0036.g1:m>`, :g:`n <0036.g1:n>`; das Lot auf :g:`l <0036.g1:l>` schliesse mit den beiden Geraden :g:`OA <0036.g1:[ O a ]>`, :g:`OA' <0036.g1:[ O c1 ]>` die spitzen Winkel :math:`\lambda', \lambda` ein und die Lote auf :g:`m <0036.g1:m>` bez. :g:`n <0036.g1:n>` mögen mit den Geraden :g:`OA <0036.g1:[ O a ]>` und :g:`OA' <0036.g1:[ O c1 ]>` die spitzen Winkel :math:`\mu', \mu` bez. :math:`\nu', \nu` bilden. Drücken wir nun diese drei Lote in der vorhin angegebenen Weise mit Hülfe der Hypotenusen und Basiswinkel in den betreffenden rechtwinkligen Dreiecken auf doppelte Weise aus, so erhalten wir folgende drei Streckencongruenzen
 
 .. math::
 
@@ -22,7 +22,7 @@ Sodann fällen wir von :math:`O` Lote auf :math:`l, m, n`; das Lot auf :math:`l`
    (3)\quad \nu a' &\equiv \nu' b.
    \end{aligned}
 
-Da nach Voraussetzung :math:`l` parallel :math:`l^*` und :math:`m` parallel :math:`m^*` sein soll, so stimmen die von :math:`O` auf :math:`l^*` bez. :math:`m^*` zu fällenden Lote mit den Loten auf :math:`l` bez. :math:`m` überein und wir erhalten somit
+Da nach Voraussetzung :g:`l <0036.g1:l>` parallel :g:`l^* <0036.g1:l>` und :g:`m <0036.g1:m>` parallel :g:`m^* <0036.g1:m>` sein soll, so stimmen die von :g:`O <0036.g1:O>` auf :g:`l^* <0036.g1:l>` bez. :g:`m^* <0036.g1:m>` zu fällenden Lote mit den Loten auf :g:`l <0036.g1:l>` bez. :g:`m <0036.g1:m>` überein und wir erhalten somit
 
 .. math::
 

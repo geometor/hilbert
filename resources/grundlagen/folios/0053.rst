@@ -16,11 +16,11 @@ oder
 
    AB : AB' = AC' : AC
 
-und hieraus ergiebt sich nach Satz 23, dass die beiden Geraden :math:`BC'` und :math:`B'C` einander parallel sind und sodann erweisen sich nach Satz 27 die beiden Dreiecke :math:`BC'B'` und :math:`BC'C` als inhaltsgleich. Durch Hinzufügen des Dreiecks :math:`ABC'` folgt, dass die beiden Dreiecke :math:`ABC` und :math:`AB'C'` einander inhaltsgleich sind. Wir haben damit erkannt, dass zwei rechtwinklige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.
+und hieraus ergiebt sich nach Satz 23, dass die beiden Geraden :g:`BC' <0052.g1:/ B C1 />` und :g:`B'C <0052.g1:/ C B1 />` einander parallel sind und sodann erweisen sich nach Satz 27 die beiden Dreiecke :g:`BC'B' <0052.g1:< B C1 B1 >>` und :g:`BC'C <0052.g1:< B C1 C >>` als inhaltsgleich. Durch Hinzufügen des Dreiecks :g:`ABC' <0052.g1:< A B C1 >>` folgt, dass die beiden Dreiecke :g:`ABC <0052.g1:< A B C >>` und :g:`AB'C' <0052.g1:< A B1 C1 >>` einander inhaltsgleich sind. Wir haben damit erkannt, dass zwei rechtwinklige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.
 
-Nehmen wir jetzt ein beliebiges Dreieck mit der Grundlinie :math:`g` und der Höhe :math:`h`, so ist dasselbe nach Satz 27 inhaltsgleich einem rechtwinkligen Dreieck mit den beiden Katheten :math:`g` und :math:`h`; und da das ursprüngliche Dreieck offenbar dasselbe Flächenmass wie das rechtwinklige Dreieck besitzt, so folgt, dass in der letzten Betrachtung die Einschränkung auf rechtwinklige Dreiecke nicht nötig war; damit haben wir erkannt, dass *zwei beliebige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.*
+Nehmen wir jetzt ein beliebiges Dreieck mit der Grundlinie :g:`g` und der Höhe :g:`h <0053.g1:/ C H />`, so ist dasselbe nach Satz 27 inhaltsgleich einem rechtwinkligen Dreieck mit den beiden Katheten :g:`g` und :g:`h <0053.g1:/ C H />`; und da das ursprüngliche Dreieck offenbar dasselbe Flächenmass wie das rechtwinklige Dreieck besitzt, so folgt, dass in der letzten Betrachtung die Einschränkung auf rechtwinklige Dreiecke nicht nötig war; damit haben wir erkannt, dass *zwei beliebige Dreiecke mit gleichem Flächenmass auch stets einander inhaltsgleich sind.*
 
-Es sei nunmehr ein beliebiges Polygon :math:`P` mit dem Flächenmass :math:`g` vorgelegt; :math:`P` zerfalle in :math:`n` Dreiecke mit den Flächenmassen bez. :math:`g_1, g_2, \dots, g_n`; dann ist
+Es sei nunmehr ein beliebiges Polygon :g:`P` mit dem Flächenmass :g:`g` vorgelegt; :g:`P` zerfalle in :math:`n` Dreiecke mit den Flächenmassen bez. :math:`g_1, g_2, \dots, g_n`; dann ist
 
 .. math::
 
@@ -30,10 +30,10 @@ Es sei nunmehr ein beliebiges Polygon :math:`P` mit dem Flächenmass :math:`g` v
    :alt: Fig. 35 — Dreieck ABC mit Grundlinie AB = g, unterteilt in g_1, g_2, ..., g_n durch A_1, A_2, ..., A_{n-1}, und Höhe h = 1
    :caption: **Fig. 35.**
 
-Wir construiren nun ein Dreieck :math:`ABC` mit der Grundlinie :math:`AB = g` und der Höhe :math:`h = 1` und markiren auf der Grundlinie die Punkte :math:`A_1, A_2, \dots, A_{n-1}`, sodass
+Wir construiren nun ein Dreieck :g:`ABC <0053.g1:< A B C >>` mit der Grundlinie :math:`AB = g` und der Höhe :math:`h = 1` und markiren auf der Grundlinie die Punkte :math:`A_1, A_2, \dots, A_{n-1}`, sodass
 
 .. math::
 
    g_1 = AA_1, \quad g_2 = A_1A_2, \; \dots, \; g_{n-1} = A_{n-2}A_{n-1}, \quad g_n = A_{n-1}B
 
-ausfällt. Da die Dreiecke innerhalb des Polygons :math:`P` bez. die
+ausfällt. Da die Dreiecke innerhalb des Polygons :g:`P` bez. die

@@ -22,13 +22,13 @@ holds. Let
    &\; b = OB = OB' \;
    \end{aligned}
 
-Hence, :math:`AA'` and :math:`BB'` are, according to our convention, parallel to the unit-line. Construct the points :math:`A''` and :math:`B''` by drawing :math:`A'A''` and :math:`B'B''` parallel to :math:`OA` and also :math:`AB''` and :math:`BA'` parallel to :math:`OA`. We see at once that the line :math:`A''B''` is parallel to :math:`AA'` as the commutative law requires. We shall show the validity of this statement by the aid of Desargues's theorem in the following manner.
+Hence, :g:`AA' <0064.g1:/ A A1 />` and :g:`BB' <0064.g1:/ B B1 />` are, according to our convention, parallel to the unit-line. Construct the points :g:`A'' <0064.g1:A2>` and :g:`B'' <0064.g1:B2>` by drawing :g:`A'A'' <0064.g1:/ A1 A2 />` and :g:`B'B'' <0064.g1:/ B1 B2 />` parallel to :g:`OA <0064.g1:[ O A ]>` and also :g:`AB'' <0064.g1:/ A B2 />` and :g:`BA'` parallel to :g:`OA <0064.g1:[ O A ]>`. We see at once that the line :g:`A''B'' <0064.g1:/ B2 A2 />` is parallel to :g:`AA' <0064.g1:/ A A1 />` as the commutative law requires. We shall show the validity of this statement by the aid of Desargues's theorem in the following manner.
 
 .. picture:: 0064.g1.svg
    :alt: Fig. 41 — Proof of the commutative law of addition a + b = b + a
    :caption: **Fig. 41** (1899 Teubner). :math:`a + b = b + a`.
 
-Denote the point of intersection of :math:`AB''` and :math:`A'A''` by :math:`F` and that of :math:`BA''` and :math:`B'B''` by :math:`D`. Then, in the triangles :math:`AA'F` and :math:`BB'D`, the homologous sides are parallel to each other. By Desargues's theorem, it follows that the three points :math:`O`, :math:`F`, :math:`D` lie in a straight line. In consequence of this condition, the two triangles :math:`OAA'` and :math:`DB''A''` lie in such a way that the lines joining the corresponding vertices pass through the same point :math:`F`, and since the homologous sides :math:`OA` and :math:`DB''`, as also :math:`OA'` and :math:`DA''`, are parallel to each other, then, according to the second part of Desargues's theorem (theorem 32), the third sides :math:`AA'` and :math:`B''A''` are parallel to each other.
+Denote the point of intersection of :g:`AB'' <0064.g1:/ A B2 />` and :g:`A'A'' <0064.g1:/ A1 A2 />` by :g:`F <0064.g1:F>` and that of :g:`BA'' <0064.g1:/ B A2 />` and :g:`B'B'' <0064.g1:/ B1 B2 />` by :g:`D <0064.g1:D>`. Then, in the triangles :g:`AA'F <0064.g1:< A A1 F >>` and :g:`BB'D <0064.g1:< B B1 D >>`, the homologous sides are parallel to each other. By Desargues's theorem, it follows that the three points :g:`O <0064.g1:O>`, :g:`F <0064.g1:F>`, :g:`D <0064.g1:D>` lie in a straight line. In consequence of this condition, the two triangles :g:`OAA' <0064.g1:< O A A1 >>` and :g:`DB''A'' <0064.g1:< D B2 A2 >>` lie in such a way that the lines joining the corresponding vertices pass through the same point :g:`F <0064.g1:F>`, and since the homologous sides :g:`OA <0064.g1:[ O A ]>` and :g:`DB'' <0064.g1:/ B2 D />`, as also :g:`OA' <0064.g1:[ O A1 ]>` and :g:`DA'' <0064.g1:/ A2 D />`, are parallel to each other, then, according to the second part of Desargues's theorem (theorem 32), the third sides :g:`AA' <0064.g1:/ A A1 />` and :g:`B''A'' <0064.g1:/ B2 A2 />` are parallel to each other.
 
 To prove the associative law of addition
 
@@ -36,7 +36,7 @@ To prove the associative law of addition
 
    a+(b+c)=(a+b)+c,
 
-we shall make use of figure 44. In consequence of the commutative law of addition just demonstrated, the above formula states that the straight line :math:`A''B''` must be parallel to the unit-line.
+we shall make use of figure 44. In consequence of the commutative law of addition just demonstrated, the above formula states that the straight line :g:`A''B'' <0064.g2:/ A2 B2 />` must be parallel to the unit-line.
 
 The validity of this statement is evident, since the shaded part of figure 44 corresponds exactly with figure 43.
 

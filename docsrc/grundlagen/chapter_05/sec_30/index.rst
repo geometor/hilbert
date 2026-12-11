@@ -6,9 +6,7 @@
 :folios: 0076
 :page: 70
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Synthesizes Chapter V in Theorem 35: Desargues's theorem is the exact necessary and sufficient condition for a planar geometry satisfying I 1–2, II, III to be embeddable in a spatial geometry satisfying I, II, III, and likewise unlocks spaces of arbitrary dimension.
-:card_image: ../sec_23/0059.g1.svg
-:media_style: vector
+:excerpt: Desargues's theorem as the necessary and sufficient condition for spatial embeddability of a plane (Theorem 35).
 
 .. _grundlagen-en-s30:
 
@@ -21,7 +19,9 @@ If in this spatial geometry we fix our attention solely upon the points :math:`(
 
 .. _grundlagen-en-thm-35:
 
-**Theorem 35.** *Let Axioms* I 1–2, II, III *be fulfilled in a planar geometry: then the validity of Desargues's theorem is the necessary and sufficient condition for this planar geometry to be conceivable as a part of a spatial geometry in which all Axioms* I, II, III *are fulfilled.*
+.. enunciation::
+
+   **Theorem 35.** *Let Axioms* I 1–2, II, III *be fulfilled in a planar geometry: then the validity of Desargues's theorem is the necessary and sufficient condition for this planar geometry to be conceivable as a part of a spatial geometry in which all Axioms* I, II, III *are fulfilled.*
 
 Desargues's theorem thus characterizes itself for planar geometry, so to speak, as the result of the elimination of the spatial axioms.
 

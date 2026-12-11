@@ -1,0 +1,81 @@
+prop: CHAPTER V • § 23 • THEOREM 33
+title: Hilbert's Ellipse-Refraction Plane
+g_id: hilbert.grundlagen.s23.thm33
+folio: 0059
+svg: ../../../resources/grundlagen/folios/0059.g1.svg
+enunciation: There exists a planar geometry satisfying Axioms I 1–2, II–III, IV 1–5, V in which Desargues's theorem fails.
+
+=== introduction ===
+[bell:intro]
+
+[screen: INTRO | only: wide]
+show: *
+say: Can <orchid:Desargues's Theorem> be proved inside the plane using incidence, order, parallels, and continuity, without space and without full triangle congruence? In section twenty-three of the Grundlagen, Hilbert builds an exact counterexample—not by vague intuition, but by refracting straight lines inside a Euclidean ellipse.
+
+[screen: INTRO | only: short]
+show: *
+say_short: Can Desargues's Theorem live in the plane without triangle congruence IV 6? Hilbert answers no—by bending straight lines through a fixed ellipse.
+
+=== construction ===
+[bell:construction]
+
+[screen: GIVEN]
+show: O, X, Y
+active: O, X, Y
+symbolic: X ⊥ Y at O
+clause: Choose perpendicular coordinate axes {X} and {Y} meeting at origin {O}.
+say: Fix two mutually perpendicular coordinate axes X and Y in the ordinary Euclidean plane, meeting at the origin O.
+
+[screen: GIVEN]
+show: O, X, Y, E, A10, B05
+active: E, A10, B05
+symbolic: x² + 4y² = 1
+clause: Construct the ellipse {E} about {O} with semi-axes {1} and {1/2}.
+say: Around the origin O, construct the ellipse E with semi-axes one and one-half, defined by x squared plus four y squared equals one.
+
+[screen: GIVEN]
+show: O, X, Y, E, A10, B05, F
+active: F
+symbolic: F = (3/2, 0)
+clause: Fix the point {F} on the positive {X}-axis at distance 3/2 from {O}.
+say: On the positive X-axis, mark the fixed point F at distance three-halves from O. Since every doubly tangent circle cuts the axis no farther out than half root seven, no circle hitting E four times can pass through F.
+
+[screen: CONSTRUCT]
+show: O, X, Y, E, A10, B05, F, g_ext, g_tan
+active: g_ext, g_tan
+symbolic: g_ext ∩ E = ∅, g_tan ∩ E = {T}
+clause: Exterior lines {g_ext} and tangent lines {g_tan} remain unchanged Euclidean lines.
+say: Every straight line of the Euclidean plane that misses the ellipse or touches it in a single point enters our new geometry completely unchanged.
+
+[screen: CONSTRUCT]
+show: O, X, Y, E, A10, B05, F, g_ext, g_tan, g, P, Q
+active: g, P, Q
+symbolic: g ∩ E = {P, Q}
+clause: A secant line {g} cuts the ellipse {E} in two distinct points {P} and {Q}.
+say: Take any secant g cutting the ellipse in two distinct points P and Q.
+
+[screen: CONSTRUCT]
+show: O, X, Y, E, A10, B05, F, g_ext, g_tan, g, P, Q, c_PQ, / P Q /
+active: c_PQ, / P Q /
+symbolic: / P Q / ⊂ circle(P, Q, F)
+clause: Replace chord {P Q} inside {E} by the circular arc {/ P Q /} passing through {P}, {Q}, and {F}.
+just: Grundlagen § 23 | Unique circumcircle PQF
+say: Construct the unique circle through P, Q, and F, and replace the chord inside the ellipse by the circular arc PQ. The composite curve forms a straight line of the refracted plane.
+
+=== failure_of_desargues ===
+[bell:qed]
+
+[screen: DEMONSTRATE | punchline: true]
+show: O, X, Y, E, F, P, Q, g, / P Q /, g2, c_R, g3
+active: / P Q /, g2, c_R, g3
+symbolic: X_Y = (−1/6, 0) ≠ X_D
+clause: Three ordinary concurrent lines—the {X}-axis, refracted {Y}-axis, and refracted diagonal—fail to concur inside {E}.
+just: Theorem 33 | Q.E.D.
+say: Because triangle-congruence axiom IV 6 is omitted and angles near the ellipse boundary are weighted by refraction ratios, incidence I, order II, parallels III, IV 1 to 5, and Archimedes V all hold—yet three refracted lines fail to meet at a common point, proving Desargues cannot be deduced without space or IV 6.
+
+[review: auto | pace: 0.90]
+
+=== conclusion ===
+[screen: OUTRO]
+show: *
+say: Thus Hilbert isolates the exact logical boundary between two-dimensional affine incidence and three-dimensional projective space.

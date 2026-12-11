@@ -1,0 +1,108 @@
+{
+  "repository": "geometor/hilbert",
+  "author": "David Hilbert (1862–1943)",
+  "copyright_audit": {
+    "status": "100% Public Domain German & pre-1931 English sources + 100% Original GEOMETOR English translations, summaries, and commentary",
+    "terms_verified_as_of": "2026-12-10",
+    "author_pma_eu": "Expired Jan 1, 2014 (David Hilbert d. Feb 14, 1943; 70y PMA)",
+    "us_public_domain_cutoff": "Published through Dec 31, 1930 (95-year US statutory term as of Jan 1, 2026)",
+    "excluded_copyrighted_editions": [
+      "David Hilbert, Gesammelte Abhandlungen, Vol. 3 (Berlin: Springer, 1935) — EU PD (2014), but remains under US copyright until Jan 1, 2031 (1935 + 95 via URAA). NOT ingested or used for US distribution.",
+      "William B. Ewald, ed., From Kant to Hilbert: A Source Book in the Foundations of Mathematics, Vol. 2 (Oxford University Press, 1996) — modern copyrighted translations of Axiomatic Thought and Logic and the Knowledge of Nature. NOT consulted or reproduced.",
+      "James T. Smith, 'David Hilbert's Radio Address' / HilbertRadio.pdf (MAA Convergence, 2014) — modern copyrighted English translation and commentary. NOT consulted or reproduced.",
+      "David Hilbert & Stephan Cohn-Vossen, Anschauliche Geometrie (Berlin: Springer, 1932) — EU PD (2014), US copyright active until Jan 1, 2028 (1932 + 95); trans. P. Nemenyi, Geometry and the Imagination (Chelsea, 1952) active until ~2048. NOT ingested.",
+      "Jean van Heijenoort, ed., From Frege to Gödel (Harvard University Press, 1967) — copyrighted modern anthology translations. NOT consulted or reproduced.",
+      "Constance Reid, Hilbert (Springer-Verlag, 1970) & Jeremy Gray, The Hilbert Challenge (Oxford University Press, 2000) — copyrighted biographies/commentaries. NOT consulted or reproduced.",
+      "Felix E. Browder, ed., Mathematical Developments Arising from Hilbert Problems (AMS, 1976) — copyrighted proceedings. NOT consulted or reproduced."
+    ]
+  },
+  "primary_public_domain_sources": [
+    {
+      "id": "hilbert_1899_grundlagen",
+      "title": "Grundlagen der Geometrie (Editio Princeps)",
+      "author": "David Hilbert",
+      "year": "1899",
+      "citation": "Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, I. Theil (Leipzig: B. G. Teubner, 1899), pp. 1–92",
+      "languages": ["German"],
+      "witness_url": "https://archive.org/details/grundlagendergeo00hilb",
+      "pdf_file": "resources/pdfs/grundlagendergeo00hilb_1899.pdf",
+      "folios_dir": "resources/grundlagen/folios",
+      "pages": 102,
+      "rights": "Public Domain worldwide (1899)",
+      "status": "codex_live"
+    },
+    {
+      "id": "townsend_1902_foundations",
+      "title": "The Foundations of Geometry (Authorized English Companion)",
+      "author": "David Hilbert (trans. E. J. Townsend)",
+      "year": "1902",
+      "citation": "Open Court Publishing Co., Chicago, 1902 (Project Gutenberg #17384)",
+      "languages": ["English"],
+      "witness_url": "https://www.gutenberg.org/ebooks/17384",
+      "rights": "Public Domain worldwide (1902)",
+      "status": "codex_live"
+    },
+    {
+      "id": "hilbert_1900_mathematische_probleme",
+      "title": "Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congreß zu Paris 1900)",
+      "author": "David Hilbert",
+      "year": "1900",
+      "citation": "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1900, Heft 3, pp. 253–297",
+      "languages": ["German"],
+      "witness_url": "https://gdz.sub.uni-goettingen.de/id/PPN252457811_1900",
+      "iiif_manifest": "https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN252457811_1900/manifest",
+      "pdf_file": "resources/pdfs/hilbert_1900_mathematische_probleme_de.pdf",
+      "folios_dir": "resources/mathematische_probleme/folios",
+      "pages": 45,
+      "rights": "Public Domain worldwide (published 1900; author died 1943)",
+      "status": "ingested_ready_for_codex",
+      "relevance": "Delivered 14 months after Grundlagen; Problems 2, 3, and 4 directly extend Hilbert's axiomatic program in geometry."
+    },
+    {
+      "id": "newson_1902_mathematical_problems",
+      "title": "Mathematical Problems (Authorized 1902 English Translation)",
+      "author": "David Hilbert (trans. Mary Frances Winston Newson)",
+      "year": "1902",
+      "citation": "Bulletin of the American Mathematical Society, Vol. 8, No. 10 (July 1902), pp. 437–479",
+      "languages": ["English"],
+      "witness_url": "https://archive.org/details/sim_american-mathematical-society-bulletin_1902-07_8",
+      "pdf_file": "resources/pdfs/hilbert_1902_mathematical_problems_newson_en.pdf",
+      "folios_dir": "resources/mathematische_probleme_newson/folios",
+      "pages": 43,
+      "rights": "Public Domain US (published 1902, pre-1931)",
+      "status": "ingested_ready_for_codex",
+      "relevance": "Historical companion English witness (Bulletin AMS pp. 437–479) parallel to 1900 German witness."
+    },
+    {
+      "id": "hilbert_1917_1918_axiomatisches_denken",
+      "title": "Axiomatisches Denken (Zürich Lecture, 11 September 1917)",
+      "author": "David Hilbert",
+      "year": "1918",
+      "citation": "Mathematische Annalen, Vol. 78 (Leipzig: B. G. Teubner, 1918), pp. 405–415",
+      "languages": ["German"],
+      "witness_url": "https://gdz.sub.uni-goettingen.de/id/PPN235181684_0078",
+      "iiif_manifest": "https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN235181684_0078/manifest",
+      "pdf_file": "resources/pdfs/hilbert_1918_axiomatisches_denken_de.pdf",
+      "folios_dir": "resources/axiomatisches_denken/folios",
+      "pages": 11,
+      "rights": "Public Domain worldwide (published 1918; author died 1943)",
+      "status": "ingested_ready_for_codex",
+      "relevance": "Hilbert's mature 1917 programmatic address reflecting on the axiomatic method across geometry, arithmetic, and physics."
+    },
+    {
+      "id": "hilbert_1930_naturerkennen_und_logik",
+      "title": "Naturerkennen und Logik (Königsberg Lecture & Radio Address, 8 September 1930)",
+      "author": "David Hilbert",
+      "year": "1930",
+      "citation": "Die Naturwissenschaften, Vol. 18, Heft 47–49 (28 November 1930; Berlin: Julius Springer), pp. 959–963",
+      "languages": ["German"],
+      "pdf_file": "resources/pdfs/hilbert_1930_naturerkennen_und_logik_de.pdf",
+      "folios_dir": "resources/naturerkennen_und_logik/folios",
+      "pages": 5,
+      "audio_provenance": "1930 Ostmarken-Rundfunk AG Königsberg studio phonograph recording (~4 min finale excerpt: 'Wir müssen wissen. Wir werden wissen!'); broadcast 1930.",
+      "rights": "Public Domain worldwide (published 1930 -> US PD Jan 1, 2026; EU PD Jan 1, 2014)",
+      "status": "ingested_ready_for_codex",
+      "relevance": "Hilbert's culminating epistemological address on intuition, Kant, non-Euclidean geometry, and mathematical realism."
+    }
+  ]
+}

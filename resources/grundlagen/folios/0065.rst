@@ -13,7 +13,7 @@ Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das *associa
 
    a(bc) = (ab)c.
 
-Es seien auf der ersteren der beiden festen Geraden durch :math:`O` die Strecken
+Es seien auf der ersteren der beiden festen Geraden durch :g:`O <0065.g1:O>` die Strecken
 
 .. math::
 
@@ -33,10 +33,10 @@ gegeben. Um gemäss der Vorschrift in § 24 der Reihe nach die Strecken
    ab &= OD, \\
    (ab)c &= OD'
 
-zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss.
+zu construiren, ziehen wir :g:`A'B' <0065.g1:/ A1 B1 />` parallel :g:`AB <0065.g1:/ A B />`, :g:`B'C' <0065.g1:/ B1 C1 />` parallel :g:`BC <0065.g1:/ B C />`, :g:`CD <0065.g1:/ C D />` parallel :g:`AG <0065.g1:/ A G />` sowie :g:`A'D' <0065.g1:/ A1 D1 />` parallel :g:`AD <0065.g1:/ A D />`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :g:`CD <0065.g1:/ C D />` parallel :g:`C'D' <0065.g1:/ C1 D1 />` sein muss.
 
 .. picture:: 0065.g1.svg
    :alt: Fig. 43 — Beweis des associativen Gesetzes der Multiplikation a(bc) = (ab)c
    :caption: **Fig. 43.** :math:`a(bc) = (ab)c`.
 
-Bezeichnen wir nun den Schnittpunkt der Geraden :math:`AD` und :math:`BC` mit :math:`F` und den Schnittpunkt der
+Bezeichnen wir nun den Schnittpunkt der Geraden :g:`AD <0065.g1:/ A D />` und :g:`BC <0065.g1:/ B C />` mit :g:`F <0065.g1:F>` und den Schnittpunkt der

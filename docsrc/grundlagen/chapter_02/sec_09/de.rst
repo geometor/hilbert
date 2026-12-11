@@ -37,7 +37,7 @@ Das Abtragen von Strecken und Winkeln erfolgt nach den bekannten Methoden der an
    y' &= y + b
    \end{aligned}
 
-vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Punkt :math:`(0, 0)` mit :math:`O`, der Punkt :math:`(1, 0)` mit :math:`E` und ein beliebiger Punkt :math:`(a, b)` mit :math:`C` bezeichnet, so entsteht durch Drehung um den Winkel :math:`\angle COE`, wenn :math:`O` der feste Drehpunkt ist, aus dem beliebigen Punkte :math:`(x, y)` der Punkt :math:`(x', y')`, wobei
+vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Punkt :math:`(0, 0)` mit :g:`O <0027.g1:O>`, der Punkt :math:`(1, 0)` mit :g:`E <0027.g1:E>` und ein beliebiger Punkt :math:`(a, b)` mit :g:`C <0027.g1:C>` bezeichnet, so entsteht durch Drehung um den Winkel :g:`∠COE <0027.g1:< E O C )>`, wenn :g:`O <0027.g1:O>` der feste Drehpunkt ist, aus dem beliebigen Punkte :g:`(x, y) <0027.g1:P>` der Punkt :g:`(x', y') <0027.g1:P1>`, wobei
 
 .. math::
 
@@ -49,8 +49,8 @@ vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Pu
 zu setzen ist.
 
 .. picture:: 0027.g1.svg
-   :alt: Fig. 14 — Fig. 14.
-   :caption: **Fig. 14.** Fig. 14.
+   :alt: Fig. 14 — Drei Punkte A, B, C und Parallele im analytischen Widerspruchslosigkeitsmodell.
+   :caption: **Fig. 14.** Analytische Geometrie über dem Zahlkörper Omega (§ 9).
 
 Da die Zahl
 

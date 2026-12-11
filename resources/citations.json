@@ -79,6 +79,30 @@
     "publisher": "Göttingen",
     "note": "Initiated the group-theoretic free-mobility characterization of space revisited by Sophus Lie and by Hilbert in the 1902 Appendix."
   },
+  "hilbert:1893:ternaere": {
+    "author": "David Hilbert",
+    "work": "Ueber ternäre definite Formen",
+    "locus": "Acta Mathematica, Bd. 17, pp. 169–197",
+    "year": "1893",
+    "publisher": "Stockholm / F. & G. Beijer",
+    "note": "Proves that every positive definite ternary quartic is a sum of three squares of quadratic forms; invoked in Hilbert's § 38 footnote to establish Theorem 43 on one-parameter sums of squares."
+  },
+  "hilbert:1898:lectures": {
+    "author": "David Hilbert (ausgearbeitet von Hans von Schaper)",
+    "work": "Vorlesung über Euklidische Geometrie (Wintersemester 1898/99)",
+    "locus": "Autographierte Vorlesung, Göttingen",
+    "year": "1899",
+    "publisher": "Universität Göttingen (lithographed lecture notes)",
+    "note": "Göttingen lecture course recorded by Dr. Hans von Schaper immediately preceding the 1899 Festschrift; cited by Hilbert in the § 10 footnote."
+  },
+  "hilbert:1898:relativabelsch": {
+    "author": "David Hilbert",
+    "work": "Ueber die Theorie der relativ-Abelschen Zahlkörper",
+    "locus": "Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 370–399",
+    "year": "1898",
+    "publisher": "Göttingen",
+    "note": "Cited by Hilbert in the § 38 footnote alongside his memoir on relatively quadratic number fields."
+  },
   "hilbert:1899": {
     "author": "David Hilbert",
     "work": "Grundlagen der Geometrie (Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil)",
@@ -86,6 +110,14 @@
     "year": "1899",
     "publisher": "B. G. Teubner, Leipzig",
     "note": "First German edition digitized in verbatim archival full text for the Deutsch track of this Book Codex."
+  },
+  "hilbert:1899:relativquadratisch": {
+    "author": "David Hilbert",
+    "work": "Ueber die Theorie der relativquadratischen Zahlkörper",
+    "locus": "Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 6 (1899), pp. 88–94; Mathematische Annalen, Bd. 51 (1899), pp. 1–127",
+    "year": "1899",
+    "publisher": "B. G. Teubner, Leipzig",
+    "note": "Cited by Hilbert in the § 38 footnote for the reciprocity and sum-of-squares foundations underlying Theorem 42."
   },
   "hilbert:1900:french": {
     "author": "David Hilbert",
@@ -95,6 +127,14 @@
     "publisher": "Gauthier-Villars, Paris",
     "note": "Authorized French edition introducing the Axiom of Completeness (Vollständigkeit) in § 8 and Dehn's polyhedra note in the Conclusion."
   },
+  "hilbert:1900:probleme": {
+    "author": "David Hilbert",
+    "work": "Mathematische Probleme",
+    "locus": "Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 253–297 (p. 268 / offprint p. 17)",
+    "year": "1900",
+    "publisher": "Göttingen",
+    "note": "Paris International Congress lecture formulating the 23 Hilbert Problems; Problem 5 is cited in Townsend's Conclusion fn. 4."
+  },
   "hilbert:1900:zahlbegriff": {
     "author": "David Hilbert",
     "work": "Über den Zahlbegriff",
@@ -102,6 +142,14 @@
     "year": "1900",
     "publisher": "B. G. Teubner, Leipzig",
     "note": "Companion axiomatization of the real number continuum pairing Archimedes's Axiom with the Axiom of Completeness."
+  },
+  "hilbert:1901:grundlagen": {
+    "author": "David Hilbert",
+    "work": "Ueber die Grundlagen der Geometrie",
+    "locus": "Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 233–241",
+    "year": "1901",
+    "publisher": "Göttingen",
+    "note": "Preliminary Göttingen announcement of Hilbert's topological transformation-group foundations, cited in Townsend's Conclusion fn. 5."
   },
   "hilbert:1902:en": {
     "author": "David Hilbert (trans. E. J. Townsend)",
@@ -159,6 +207,14 @@
     "publisher": "Ferdinand Schöningh, Paderborn",
     "note": "Comprehensive treatise on space forms and non-Archimedean/group-theoretic foundations cited by Hilbert in § 12."
   },
+  "klein:1897": {
+    "author": "Felix Klein",
+    "work": "Zur ersten Verteilung des Lobatschefskiy-Preises",
+    "locus": "Mathematische Annalen, Bd. 50, pp. 583–600",
+    "year": "1898",
+    "publisher": "B. G. Teubner, Leipzig",
+    "note": "Gutachten reviewing Sophus Lie's transformation-group foundations of geometry on the award of the first Lobachevsky Prize; cited in Hilbert's Introduction fn. 1."
+  },
   "lie:1893": {
     "author": "Sophus Lie (bearbeitet von Friedrich Engel)",
     "work": "Theorie der Transformationsgruppen, Dritter und letzter Abschnitt",
@@ -215,6 +271,14 @@
     "publisher": "Cambridge University Press",
     "note": "Critique of Euclidean superposition quoted by Heath on Euclid I.4 alongside Hilbert's Axiom IV 6."
   },
+  "schur:1892": {
+    "author": "Friedrich Schur",
+    "work": "Ueber den Flächeninhalt geradlinig begrenzter ebener Figuren",
+    "locus": "Sitzungsberichte der Dorpater Naturforscher-Gesellschaft, Bd. 10, pp. 2–6",
+    "year": "1892",
+    "publisher": "Dorpat (Tartu)",
+    "note": "Direct proof of equal-area equidecomposability without parallels or signed area decomposition; cited by Hilbert in § 21 fn. 1."
+  },
   "schur:1898": {
     "author": "Friedrich Schur",
     "work": "Über den Fundamentalsatz der projectiven Geometrie",
@@ -222,6 +286,14 @@
     "year": "1898",
     "publisher": "B. G. Teubner, Leipzig",
     "note": "Spatial metric proof of Pascal's/Pappus's Theorem without Archimedes's Axiom cited by Hilbert in § 14."
+  },
+  "schur:1901": {
+    "author": "Friedrich Schur",
+    "work": "Ueber die Grundlagen der Geometrie",
+    "locus": "Mathematische Annalen, Bd. 55, pp. 265–292",
+    "year": "1902",
+    "publisher": "B. G. Teubner, Leipzig",
+    "note": "Cited by E. J. Townsend in § 12 fn. 3 on the independence and equivalence of planar geometric axioms."
   },
   "sommer:1900": {
     "author": "Julius Sommer",

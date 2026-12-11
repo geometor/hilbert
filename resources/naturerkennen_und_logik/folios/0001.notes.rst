@@ -1,0 +1,15 @@
+Folio 0001 — Philological Notes
+===============================
+
+- **Printed page**: ``959`` (unnumbered opening page of article in *Die Naturwissenschaften*, Vol. 18, Heft 47–49, 28 November 1930; bottom-right quire signature ``72*``).
+- **Section / Unit**: ``address`` (*Naturerkennen und Logik*).
+- **Headings**: ``Naturerkennen und Logik.`` / ``Von D. HILBERT, Göttingen.``
+- **Page Boundary Cues**:
+  - **Start cue**: ``Naturerkennen und Logik.`` / ``Die Erkenntnis von Natur und Leben``
+  - **End cue**: ``Gewöhnlich sind diese fünf Sondermerkmale gekoppelt, d. h. wenn eine`` (sentence continues mid-phrase onto folio ``0002``, p. 960: ``Fliege gelb ist...``)
+- **Figures**: None.
+- **Footnotes**: None on this page.
+- **1930 Orthography & Typography**:
+  - Two-column Antiqua print.
+  - Pre-1996 orthography verified on scan: ``daß``, ``bloß``, ``größeren``, ``wußte``, ``mußte``, ``Zerfällung des Stickstoffs``, ``Einsteins hν-Gesetz``.
+  - Small-caps personal/honorific names across col. 1–2: Copernicus, Kepler, Galilei, Newton, Maxwell, Hertzschen, Röntgen, Curie, Planck, Rutherfords, Einsteins, Bohrs, Moseleys, Astons, Euklids.

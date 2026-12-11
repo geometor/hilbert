@@ -11,7 +11,7 @@ Upon the basis of the axioms of groups I–III, it is well known that the so-cal
 
 .. _grundlagen-townsend-thm-32:
 
-**Theorem 32.** (Desargues's theorem.) When two triangles are so situated in a plane that their homologous sides are respectively parallel, then the lines joining the homologous vertices pass through one and the same point, or are parallel to one another.
+**Theorem 32.** (Desargues's theorem.) When :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` are so situated in a plane that their :g:`homologous sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` are respectively parallel, then the lines joining the homologous vertices pass through one and :g:`the same point <0056.g1:O>`, or are parallel to one another.
 
 Conversely, if two triangles are so situated in a plane that the straight lines joining the homologous vertices intersect in a common point, or are parallel to one another, and, furthermore, if two pairs of homologous sides are parallel to each other, then the third sides of the two triangles are also parallel to each other.
 
@@ -23,7 +23,7 @@ As we have already mentioned, theorem 32 is a consequence of the axioms I–III.
 
 Let us assume, as in §§ 13–21, pp. 37–70, that we have a plane geometry in which the axioms I, 1–2 and II–IV all hold and, also, that we have introduced in this geometry an algebra of segments conforming to § 15.
 
-Now, as has already been established in § 17, there may be made to correspond to each point in the plane a pair of segments :math:`(x, y)` and to each straight line a ratio of three segments :math:`(u:v:w)`, so that the linear equation
+Now, as has already been established in § 17, there may be made to correspond to each point in the plane a pair of segments :math:`(x, y)` and to each straight line :g:`a` ratio of three segments :math:`(u:v:w)`, so that the linear equation
 
 .. math::
 

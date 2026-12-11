@@ -20,6 +20,6 @@ Von den im Kapitel I aufgestellten Axiomen sind diejenigen der Gruppen II—V s�
 
 Auf Grund der Axiome der Gruppen I—III ist es bekanntlich leicht möglich, den sogenannten Desarguesschen Satz zu beweisen; derselbe ist ein ebener Schnittpunktsatz. Wir nehmen insbesondere die Gerade, auf der die Schnittpunkte entsprechender Seiten der beiden Dreiecke liegen sollen, zur „Unendlichfernen“, wie man sagt, und bezeichnen den so entstehenden Satz nebst seiner Umkehrung schlechthin als Desarguesschen Satz; dieser Satz lautet, wie folgt:
 
-Satz 32. (Desarguesscher Satz.) Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass je zwei entsprechende Seiten einander parallel sind, so laufen die Verbindungslinien der entsprechenden Ecken durch ein und denselben Punkt oder sind einander parallel, und umgekehrt:
+Satz 32. (Desarguesscher Satz.) Wenn :g:`zwei Dreiecke <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` in einer Ebene so gelegen sind, dass je zwei :g:`entsprechende Seiten <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` einander parallel sind, so laufen die :g:`Verbindungslinien der entsprechenden Ecken <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` durch :g:`ein und denselben Punkt <0056.g1:O>` oder sind einander parallel, und umgekehrt:
 
-Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass die Verbindungslinien der entsprechenden Ecken durch einen Punkt
+Wenn :g:`zwei Dreiecke <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` in einer Ebene so gelegen sind, dass die :g:`Verbindungslinien der entsprechenden Ecken <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` durch :g:`einen Punkt <0056.g1:O>`

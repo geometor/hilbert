@@ -4,13 +4,13 @@
 :language: de
 :status: verified
 
-endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :math:`FJ` und :math:`F'J'`.
+endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :g:`FJ <0069.g1:/ F J />` und :g:`F'J' <0069.g1:/ F1 J1 />`.
 
 .. picture:: 0069.g1.svg
    :alt: Fig. 45 — Beweis des zweiten distributiven Gesetzes (a + b)c = ac + bc nach Dr. von Schaper
    :caption: **Fig. 45.** :math:`(a + b)c = ac + bc`.
 
-In den Dreiecken :math:`ABC` und :math:`A'B'C'` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :math:`O, C, C'` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :math:`CDF` und :math:`C'D'F'`, dass :math:`O, F, F'` auf einer Geraden liegen, und die Betrachtung der Dreiecke :math:`FGH` und :math:`F'G'H'` lehrt, dass :math:`O, H, H'` Punkte einer Geraden sind. Nun laufen in den Dreiecken :math:`FHJ` und :math:`F'H'J'` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`O`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :math:`FJ` und :math:`F'J'` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :math:`DFJ` und :math:`D'F'J'`, dass die Geraden :math:`DJ` und :math:`D'J'` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
+In den Dreiecken :g:`ABC <0069.g1:A; 0069.g1:B; 0069.g1:C>` und :g:`A'B'C' <0069.g1:A1; 0069.g1:B1; 0069.g1:C1>` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :g:`O <0069.g1:O>`, :g:`C <0069.g1:C>`, :g:`C' <0069.g1:C1>` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :g:`CDF <0069.g1:C; 0069.g1:D; 0069.g1:F>` und :g:`C'D'F' <0069.g1:C1; 0069.g1:D1; 0069.g1:F1>`, dass :g:`O <0069.g1:O>`, :g:`F <0069.g1:F>`, :g:`F' <0069.g1:F1>` auf einer Geraden liegen, und die Betrachtung der Dreiecke :g:`FGH <0069.g1:F; 0069.g1:G; 0069.g1:H>` und :g:`F'G'H' <0069.g1:F1; 0069.g1:G1; 0069.g1:H1>` lehrt, dass :g:`O <0069.g1:O>`, :g:`H <0069.g1:H>`, :g:`H' <0069.g1:H1>` Punkte einer Geraden sind. Nun laufen in den Dreiecken :g:`FHJ <0069.g1:F; 0069.g1:H; 0069.g1:J>` und :g:`F'H'J' <0069.g1:F1; 0069.g1:H1; 0069.g1:J1>` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :g:`O <0069.g1:O>`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :g:`FJ <0069.g1:/ F J />` und :g:`F'J' <0069.g1:/ F1 J1 />` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :g:`DFJ <0069.g1:< D F J >>` und :g:`D'F'J' <0069.g1:< D1 F1 J1 >>`, dass die Geraden :g:`DJ <0069.g1:/ D J />` und :g:`D'J' <0069.g1:/ D1 J1 />` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
 
 .. unit-break:: grundlagen/chapter_05/sec_27
 

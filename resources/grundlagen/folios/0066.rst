@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-Geraden :math:`A'D'` und :math:`B'C'` mit :math:`F'`, so sind in den Dreiecken :math:`ABF` und :math:`A'B'F'` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :math:`O, F, F'` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :math:`CDF` und :math:`C'D'F'` anwenden und erkennen hieraus, dass in der That :math:`CD` parallel :math:`C'D'` ist.
+Geraden :g:`A'D' <0065.g1:/ A1 D1 />` und :g:`B'C' <0065.g1:/ B1 C1 />` mit :g:`F' <0065.g1:F1>`, so sind in den Dreiecken :g:`ABF <0065.g1:< A B F >>` und :g:`A'B'F' <0065.g1:< A1 B1 F1 >>` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :g:`O <0065.g1:O>`, :g:`F <0065.g1:F>`, :g:`F' <0065.g1:F1>` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :g:`CDF <0065.g1:< C D F >>` und :g:`C'D'F' <0065.g1:< C1 D1 F1 >>` anwenden und erkennen hieraus, dass in der That :g:`CD <0065.g1:/ C D />` parallel :g:`C'D' <0065.g1:/ C1 D1 />` ist.
 
 Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Satzes die beiden distributiven Gesetze:
 
@@ -30,8 +30,8 @@ Zum Beweise des *ersteren* Gesetzes dient die Figur 44 [#f0066-1]_. In derselben
 
 und es läuft
 
-| :math:`B''D_2` parallel :math:`C''D_1` parallel zur festen Geraden :math:`OA'`,
-| :math:`B'D_1` parallel :math:`C'D_2` parallel zur festen Geraden :math:`OA''`;
+| :g:`B''D_2 <0067.g1:/ B2 D2 />` parallel :g:`C''D_1 <0067.g1:/ C2 D1 />` parallel zur festen Geraden :g:`OA' <0067.g1:[ O A1 ]>`,
+| :g:`B'D_1 <0067.g1:/ B1 D1 />` parallel :g:`C'D_2 <0067.g1:/ C1 D2 />` parallel zur festen Geraden :g:`OA'' <0067.g1:[ O A2 ]>`;
 
 ferner ist
 
@@ -55,11 +55,11 @@ sein muss.
 
 Wir construiren folgende Hülfslinien:
 
-| :math:`F''J` parallel der festen Geraden :math:`OA'`,
-| :math:`F'J` parallel der festen Geraden :math:`OA''`;
+| :g:`F''J <0067.g1:/ F2 J />` parallel der festen Geraden :g:`OA' <0067.g1:[ O A1 ]>`,
+| :g:`F'J <0067.g1:/ F1 J />` parallel der festen Geraden :g:`OA'' <0067.g1:[ O A2 ]>`;
 
-die Schnittpunkte der Geraden :math:`C''D_1` und :math:`C'D_2`, :math:`C''D_1` und :math:`F'J`, :math:`C'D_2` und :math:`F''J` heissen :math:`G, H_1, H_2`; endlich erhalten wir noch die weiteren in der Figur 44 punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
+die Schnittpunkte der Geraden :g:`C''D_1 <0067.g1:/ C2 D1 />` und :g:`C'D_2 <0067.g1:/ C1 D2 />`, :g:`C''D_1 <0067.g1:/ C2 D1 />` und :g:`F'J <0067.g1:/ F1 J />`, :g:`C'D_2 <0067.g1:/ C1 D2 />` und :g:`F''J <0067.g1:/ F2 J />` heissen :g:`G <0067.g1:G>`, :g:`H_1 <0067.g1:H1>`, :g:`H_2 <0067.g1:H2>`; endlich erhalten wir noch die weiteren in der Figur 44 punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
 
-In den beiden Dreiecken :math:`A'B''C''` und :math:`F'D_2G` laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach
+In den beiden Dreiecken :g:`A'B''C''` und :g:`F'D_2G` laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach
 
-.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. *von Schaper* entworfen und auch die zugehörigen Beweise ausgeführt.
+.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. :person:`*von Schaper* <schaper>` entworfen und auch die zugehörigen Beweise ausgeführt.

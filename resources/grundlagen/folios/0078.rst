@@ -13,7 +13,9 @@ meinen Satze 35 die räumlichen Axiome I 3—7 auch durch die ebene Forderung er
 
 Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen Beziehungen, welche für die Rechnungsregeln und Grundthatsachen der Arithmetik bestehen und deren Kenntnis auch an sich von Interesse erscheint. Wir stellen die folgenden zwei Sätze auf:
 
-Satz 38. *Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1—11, 13—17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.*
+.. enunciation::
+
+   **Satz 38.** *Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1—11, 13—17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.*
 
 Beweis. Zunächst bemerken wir: wenn :math:`a` eine beliebige Zahl des Zahlensystems und
 

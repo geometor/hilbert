@@ -4,13 +4,13 @@
 :language: de
 :status: verified
 
-legen; alle übrigen Punkte der Geraden a heissen *ausserhalb* der Strecke :math:`AB` gelegen. Die Punkte A, B heissen *Endpunkte* der Strecke :math:`AB`.
+legen; alle übrigen Punkte der Geraden :g:`a <0013.g1:a>` heissen *ausserhalb* der Strecke :g:`AB <0012.g1:/ A B />` gelegen. Die Punkte :g:`A <0012.g1:A>`, :g:`B <0012.g1:B>` heissen *Endpunkte* der Strecke :g:`AB <0012.g1:/ A B />`.
 
-**II 5.** Es seien A, B, C drei nicht in gerader Linie gelegene Punkte und a eine Gerade in der Ebene ABC, die keinen der Punkte A, B, C trifft: wenn dann die Gerade a durch einen Punkt innerhalb der Strecke AB geht, so geht sie stets entweder durch einen Punkt der Strecke BC oder durch einen Punkt der Strecke :math:`AC`.
+**II 5.** Es seien :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>` drei nicht in gerader Linie gelegene Punkte und a eine Gerade in der Ebene :g:`ABC <0013.g1:< A B C >>`, die keinen der Punkte :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>` trifft: wenn dann die Gerade :g:`a <0013.g1:a>` durch einen Punkt innerhalb der Strecke :g:`AB <0013.g1:/ A B />` geht, so geht sie stets entweder durch einen Punkt der Strecke :g:`BC <0013.g1:/ B C />` oder durch einen Punkt der Strecke :g:`AC <0013.g1:/ A C />`.
 
 .. picture:: 0013.g1.svg
-   :alt: Fig. 3 — Fig. 3.
-   :caption: **Fig. 3.** Fig. 3.
+   :alt: Fig. 3 — Dreieck ABC, geschnitten von einer Geraden a durch die Seite AB (Axiom von Pasch II 5).
+   :caption: **Fig. 3.** Das ebene Anordnungsaxiom von Pasch (Axiom II 5).
 
 Die Axiome II 1—4 enthalten nur Aussagen über die Punkte auf einer Geraden und mögen daher die *linearen Axiome der Gruppe II* heissen; das Axiom II 5 enthält eine Aussage über die Elemente der ebenen Geometrie und heisse daher das *ebene Axiom der Gruppe II*.
 
@@ -23,10 +23,10 @@ Zunächst leiten wir aus den linearen Axiomen II 1—4 ohne Mühe folgende Sätz
 
 **Satz 3.** Zwischen irgend zwei Punkten einer Geraden giebt es stets unbegrenzt viele Punkte.
 
-**Satz 4.** Sind irgend eine endliche Anzahl von Punkten einer Geraden gegeben, so lassen sich dieselben stets in einer Reihe :math:`A, B, C, D, E, \dots, K` anordnen, sodass :math:`B` zwischen :math:`A` einerseits und :math:`C, D, E, \dots, K` andererseits, ferner :math:`C` zwischen :math:`A, B` einerseits und :math:`D, E, \dots, K` andererseits, sodann :math:`D` zwischen :math:`A, B, C` einerseits und :math:`E, \dots, K` andererseits u. s. w. liegt. Ausser dieser Anordnung giebt es nur noch die umgekehrte Anordnung :math:`K, \dots, E, D, C, B, A`, die von der nämlichen Beschaffenheit ist.
+**Satz 4.** Sind irgend eine endliche Anzahl von Punkten einer Geraden gegeben, so lassen sich dieselben stets in einer Reihe :math:`A, B, C, D, E, \dots, K` anordnen, sodass :g:`B <0013.g2:B>` zwischen :g:`A <0013.g2:A>` einerseits und :math:`C, D, E, \dots, K` andererseits, ferner :g:`C <0013.g2:C>` zwischen :g:`A <0013.g2:A>`, :g:`B <0013.g2:B>` einerseits und :math:`D, E, \dots, K` andererseits, sodann :g:`D <0013.g2:D>` zwischen :g:`A <0013.g2:A>`, :g:`B <0013.g2:B>`, :g:`C <0013.g2:C>` einerseits und :math:`E, \dots, K` andererseits u. s. w. liegt. Ausser dieser Anordnung giebt es nur noch die umgekehrte Anordnung :math:`K, \dots, E, D, C, B, A`, die von der nämlichen Beschaffenheit ist.
 
 .. picture:: 0013.g2.svg
-   :alt: Fig. 4 — Fig. 4.
-   :caption: **Fig. 4.** Fig. 4.
+   :alt: Fig. 4 — Dreieck ABC mit den Punkten D, G, E auf den Seiten zum Beweis des Satzes 7.
+   :caption: **Fig. 4.** Ebenenteilung durch das Dreieck ABC (Satz 7).
 
-**Satz 5.** Jede Gerade :math:`a`, welche in einer Ebene :math:`\alpha` liegt, trennt die übrigen Punkte dieser Ebene :math:`\alpha` in zwei Gebiete, von folgender
+**Satz 5.** Jede Gerade :g:`a <0014.g1:a>`, welche in einer Ebene :g:`α` liegt, trennt die übrigen Punkte dieser Ebene :g:`α` in zwei Gebiete, von folgender

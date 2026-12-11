@@ -8,4 +8,4 @@ metrischen Wahrheit nötig sind, und es bleibt dann dem jedesmaligen Ermessen an
 
 ----
 
-Bei der Anfertigung der Figuren sowie bei der Durchsicht der Correcturbogen habe ich mich der Hülfe des Herrn Dr. *Hans von Schaper* erfreut; ich spreche ihm hierfür meinen Dank aus. Desgleichen danke ich meinem Freunde *Hermann Minkowski* und Herrn Dr. *Julius Sommer* für ihre Unterstützung beim Lesen der Correctur.
+Bei der Anfertigung der Figuren sowie bei der Durchsicht der Correcturbogen habe ich mich der Hülfe des Herrn Dr. :person:`*Hans von Schaper* <schaper>` erfreut; ich spreche ihm hierfür meinen Dank aus. Desgleichen danke ich meinem Freunde :person:`*Hermann Minkowski* <minkowski>` und Herrn Dr. :person:`*Julius Sommer* <sommer>` für ihre Unterstützung beim Lesen der Correctur.

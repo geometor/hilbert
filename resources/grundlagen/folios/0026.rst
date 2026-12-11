@@ -25,4 +25,4 @@ Das Abtragen von Strecken und Winkeln erfolgt nach den bekannten Methoden der an
    y' &= y + b
    \end{aligned}
 
-vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Punkt :math:`(0, 0)` mit :math:`O`, der Punkt :math:`(1, 0)` mit :math:`E` und ein beliebiger Punkt :math:`(a, b)` mit :math:`C` bezeichnet, so entsteht durch Drehung um den Winkel :math:`\angle COE`, wenn :math:`O` der feste Drehpunkt
+vermittelt die Parallelverschiebung von Strecken und Winkeln. Wird ferner der Punkt :math:`(0, 0)` mit :g:`O <0027.g1:O>`, der Punkt :math:`(1, 0)` mit :g:`E <0027.g1:E>` und ein beliebiger Punkt :math:`(a, b)` mit :g:`C <0027.g1:C>` bezeichnet, so entsteht durch Drehung um den Winkel :g:`∠COE <0027.g1:< E O C )>`, wenn :g:`O <0027.g1:O>` der feste Drehpunkt

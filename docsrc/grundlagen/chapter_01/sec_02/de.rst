@@ -18,23 +18,23 @@
 
 Die Axiome dieser Gruppe stellen zwischen den oben erklärten Begriffen Punkte, Geraden und Ebenen eine *Verknüpfung* her und lauten wie folgt:
 
-**I 1.** Zwei von einander verschiedene Punkte A, B bestimmen stets eine Gerade a; wir setzen AB = a oder BA = a.
+**I 1.** Zwei von einander verschiedene Punkte :g:`A`, :g:`B` bestimmen stets eine Gerade :g:`a`; wir setzen :g:`AB` = a oder :g:`BA` = a.
 
-Statt „bestimmen“ werden wir auch andere Wendungen brauchen, z. B. A „liegt auf“ a, A „ist ein Punkt von“ a, a „geht durch“ A „und durch“ B, a „verbindet“ A „und“ oder „mit“ B u. s. w. Wenn A auf a und ausserdem auf einer anderen Geraden b liegt, so gebrauchen wir auch die Wendung: „die Geraden“ a „und“ b „haben den Punkt A gemein“ u. s. w.
+Statt „bestimmen“ werden wir auch andere Wendungen brauchen, z. B. :g:`A` „liegt auf“ :g:`a`, :g:`A` „ist ein Punkt von“ :g:`a`, :g:`a` „geht durch“ :g:`A` „und durch“ :g:`B`, a „verbindet“ :g:`A` „und“ oder „mit“ :g:`B` u. s. w. Wenn :g:`A` auf :g:`a` und ausserdem auf einer anderen Geraden :g:`b` liegt, so gebrauchen wir auch die Wendung: „die Geraden“ :g:`a` „und“ :g:`b` „haben den Punkt :g:`A` gemein“ u. s. w.
 
 **I 2.** Irgend zwei von einander verschiedene Punkte einer Geraden bestimmen diese Gerade; d. h. wenn :math:`AB = a` und :math:`AC = a`, und :math:`B \neq C`, so ist auch :math:`BC = a`.
 
-**I 3.** Drei nicht auf ein und derselben Geraden liegende Punkte :math:`A, B, C` bestimmen stets eine Ebene :math:`\alpha`; wir setzen :math:`ABC = \alpha`.
+**I 3.** Drei nicht auf ein und derselben Geraden liegende Punkte :g:`A`, :g:`B`, :g:`C` bestimmen stets eine Ebene :g:`α`; wir setzen :math:`ABC = \alpha`.
 
-Wir gebrauchen auch die Wendungen: :math:`A, B, C` „liegen in“ :math:`\alpha`; :math:`A, B, C` „sind Punkte von“ :math:`\alpha` u. s. w.
+Wir gebrauchen auch die Wendungen: :g:`A`, :g:`B`, :g:`C` „liegen in“ :g:`α`; :g:`A`, :g:`B`, :g:`C` „sind Punkte von“ :g:`α` u. s. w.
 
-**I 4.** Irgend drei Punkte :math:`A, B, C` einer Ebene :math:`\alpha`, die nicht auf ein und derselben Geraden liegen, bestimmen diese Ebene :math:`\alpha`.
+**I 4.** Irgend drei Punkte :g:`A`, :g:`B`, :g:`C` einer Ebene :g:`α`, die nicht auf ein und derselben Geraden liegen, bestimmen diese Ebene :g:`α`.
 
-**I 5.** Wenn zwei Punkte :math:`A, B` einer Geraden :math:`a` in einer Ebene :math:`\alpha` liegen, so liegt jeder Punkt von :math:`a` in :math:`\alpha`.
+**I 5.** Wenn zwei Punkte :g:`A`, :g:`B` einer Geraden :g:`a` in einer Ebene :g:`α` liegen, so liegt jeder Punkt von :g:`a` in :g:`α`.
 
-In diesem Falle sagen wir: die Gerade :math:`a` liegt in der Ebene :math:`\alpha` u. s. w.
+In diesem Falle sagen wir: die Gerade :g:`a` liegt in der Ebene :g:`α` u. s. w.
 
-**I 6.** Wenn zwei Ebenen :math:`\alpha, \beta` einen Punkt :math:`A` gemein haben, so haben sie wenigstens noch einen weiteren Punkt :math:`B` gemein.
+**I 6.** Wenn zwei Ebenen :g:`α`, :g:`β` einen Punkt :g:`A` gemein haben, so haben sie wenigstens noch einen weiteren Punkt :g:`B` gemein.
 
 **I 7.** Auf jeder Geraden giebt es wenigstens zwei Punkte, in jeder Ebene wenigstens drei nicht auf einer Geraden gelegene Punkte und im Raum giebt es wenigstens vier nicht in einer Ebene gelegene Punkte.
 

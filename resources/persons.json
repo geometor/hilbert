@@ -1,15 +1,33 @@
 {
+  "abel": {
+    "name": "Niels Henrik Abel",
+    "dates": "1802 – 1829",
+    "role": "Norwegian Mathematician & Pioneer of Algebraic Field Extensions",
+    "bio": "Proved the insolubility of the general quintic equation by radicals (1824), invoked by Hilbert in the Conclusion alongside Lindemann and Hermite as a landmark impossibility theorem; Abel's name also gives the relatively Abelian number fields cited in Hilbert's § 38 footnote."
+  },
+  "apollonius": {
+    "name": "Apollonius of Perga",
+    "dates": "c. 240 – c. 190 BC",
+    "role": "Ancient Greek Geometer (Author of the Conica and Tangencies)",
+    "bio": "Author of Conica and the lost treatise On Tangencies posing the Problem of Apollonius (to construct a circle tangent to three given circles), which Hilbert proves in § 39 cannot be executed by straightedge and segment-transporter alone.",
+    "site_url": "https://geometor.github.io/apollonius/",
+    "github_url": "https://github.com/geometor/apollonius"
+  },
   "archimedes": {
     "name": "Archimedes of Syracuse",
     "dates": "c. 287 – c. 212 BC",
     "role": "Ancient Greek Mathematician, Physicist & Engineer",
-    "bio": "Formulated in On the Sphere and Cylinder the lemma of comparability of magnitudes (earlier attributed by him to Eudoxus of Cnidus) that Hilbert canonizes in § 8 as Group V: the Axiom of Archimedes (Archimedisches Axiom). Much of Hilbert's Grundlagen (Chapters III–VI) investigates how far Euclidean proportion, area, and projective algebra reach when Archimedes's Axiom is deliberately suspended."
+    "bio": "Formulated in On the Sphere and Cylinder the lemma of comparability of magnitudes (earlier attributed by him to Eudoxus of Cnidus) that Hilbert canonizes in § 8 as Group V: the Axiom of Archimedes (Archimedisches Axiom). Much of Hilbert's Grundlagen (Chapters III–VI) investigates how far Euclidean proportion, area, and projective algebra reach when Archimedes's Axiom is deliberately suspended.",
+    "site_url": "https://geometor.github.io/archimedes/",
+    "github_url": "https://github.com/geometor/archimedes"
   },
   "aristotle": {
     "name": "Aristotle",
     "dates": "384 – 322 BC",
     "role": "Ancient Greek Philosopher (Author of the Posterior Analytics)",
-    "bio": "Codified the classical theory of demonstrative science (episteme) in the Posterior Analytics, distinguishing indemonstrable true principles grasped by intellectual insight (nous) from syllogistic conclusions. In De Noetica Geometriae (Caput V § 1), Peter Hoenen contrasts Aristotle's truth-grounded axiomatics with Hilbert's purely formal hypothetico-deductive method."
+    "bio": "Codified the classical theory of demonstrative science (episteme) in the Posterior Analytics, distinguishing indemonstrable true principles grasped by intellectual insight (nous) from syllogistic conclusions. In De Noetica Geometriae (Caput V § 1), Peter Hoenen contrasts Aristotle's truth-grounded axiomatics with Hilbert's purely formal hypothetico-deductive method.",
+    "site_url": "https://geometor.github.io/aristotle/",
+    "github_url": "https://github.com/geometor/aristotle"
   },
   "bolyai": {
     "name": "János Bolyai",
@@ -53,17 +71,31 @@
     "role": "French Philosopher & Mathematician",
     "bio": "Introduced segment multiplication via parallel lines in La Géométrie (1637)—the direct ancestor of Hilbert's purely geometric Streckenrechnung in § 15 and § 24, where Descartes's construction is freed from metric continuity."
   },
+  "engel": {
+    "name": "Friedrich Engel",
+    "dates": "1861 – 1941",
+    "role": "German Mathematician & Co-Author of Lie's Transformation Groups",
+    "bio": "Collaborated closely with Sophus Lie on Theorie der Transformationsgruppen (Vol. III, Leipzig, 1893), cited by Hilbert in the 1902 Appendix (Townsend Conclusion, fn. 3) as Lie–Engel."
+  },
   "euclid": {
     "name": "Euclid of Alexandria",
     "dates": "fl. c. 300 BC",
     "role": "Ancient Greek Geometer (Author of the Elements)",
-    "bio": "Author of the Stoicheia (Elements), whose definitions, five postulates, and common notions stood for over two millennia as the paradigm of deductive rigor. Hilbert's Grundlagen der Geometrie reconstructs Euclid's entire edifice while supplying its missing order, continuity, and congruence axioms and isolating the algebraic content of Books I, V, VI, and XI."
+    "bio": "Author of the Stoicheia (Elements), whose definitions, five postulates, and common notions stood for over two millennia as the paradigm of deductive rigor. Hilbert's Grundlagen der Geometrie reconstructs Euclid's entire edifice while supplying its missing order, continuity, and congruence axioms and isolating the algebraic content of Books I, V, VI, and XI.",
+    "site_url": "https://geometor.github.io/euclid/",
+    "github_url": "https://github.com/geometor/euclid"
   },
   "eudoxus": {
     "name": "Eudoxus of Cnidus",
     "dates": "c. 408 – c. 355 BC",
     "role": "Ancient Greek Mathematician & Astronomer",
     "bio": "Created the classical theory of proportion for commensurable and incommensurable magnitudes in Book V of Euclid's Elements (V.Def.4–5). In Chapter III (§§ 13–17), Hilbert bypasses Eudoxus's Archimedean definition entirely by deriving proportion from planar congruence and Pappus's (Pascal's) Hexagon Theorem."
+  },
+  "fermat": {
+    "name": "Pierre de Fermat",
+    "dates": "1607 – 1665",
+    "role": "French Mathematician & Number Theorist",
+    "bio": "Studied numbers of the form 2^(2^h) + 1 (Fermat primes), which govern Gauss's criterion for regular polygons constructible by ruler and compass—reproved and sharpened to straightedge and segment-transporter in Hilbert's § 38."
   },
   "frege": {
     "name": "Gottlob Frege",
@@ -101,17 +133,27 @@
     "role": "German Physicist, Physiologist & Philosopher of Science",
     "bio": "Initiated the group-theoretic characterization of space ('Über die Thatsachen, die der Geometrie zum Grunde liegen', 1868) through free mobility of rigid bodies—refined by Sophus Lie and re-examined topologically by Hilbert in the 1902 Appendix."
   },
+  "hermite": {
+    "name": "Charles Hermite",
+    "dates": "1822 – 1901",
+    "role": "French Mathematician",
+    "bio": "Proved in 1873 that Euler's number e is transcendental; cited by Hilbert in the Conclusion as a paradigmatic proof of algebraic impossibility motivating his theory of purity of geometric method."
+  },
   "hilbert": {
     "name": "David Hilbert",
     "dates": "1862 – 1943",
     "role": "German Mathematician & Professor at Göttingen",
-    "bio": "Delivered his Göttingen lectures on the elements of Euclidean geometry in winter 1898–1899 and published Grundlagen der Geometrie in June 1899 for the unveiling of the Gauss–Weber Monument, inaugurating modern axiomatics, model-theoretic independence proofs, geometric algebra (Streckenrechnung), and metamathematics."
+    "bio": "Delivered his Göttingen lectures on the elements of Euclidean geometry in winter 1898–1899 and published Grundlagen der Geometrie in June 1899 for the unveiling of the Gauss–Weber Monument, inaugurating modern axiomatics, model-theoretic independence proofs, geometric algebra (Streckenrechnung), and metamathematics.",
+    "site_url": "https://geometor.github.io/hilbert/",
+    "github_url": "https://github.com/geometor/hilbert"
   },
   "hoenen": {
     "name": "Petrus Hubertus Jacobus Hoenen, S.J.",
     "dates": "1880 – 1961",
     "role": "Dutch Jesuit Philosopher of Science & Professor at the Gregorian University",
-    "bio": "Author of De Noetica Geometriae: Origine Theoriae Cognitionis (1954), which conducts a sustained philosophical and textual critique of Hilbert's Grundlagen der Geometrie (Caput I, Caput IV, Caput V), arguing that formal axiomatics presupposes intuitive abstraction of intelligible extension (materia intelligibilis) and spatial symbol order."
+    "bio": "Author of De Noetica Geometriae: Origine Theoriae Cognitionis (1954), which conducts a sustained philosophical and textual critique of Hilbert's Grundlagen der Geometrie (Caput I, Caput IV, Caput V), arguing that formal axiomatics presupposes intuitive abstraction of intelligible extension (materia intelligibilis) and spatial symbol order.",
+    "site_url": "https://geometor.github.io/hoenen/",
+    "github_url": "https://github.com/geometor/hoenen"
   },
   "jordan": {
     "name": "Camille Jordan",
@@ -135,7 +177,9 @@
     "name": "Felix Klein",
     "dates": "1849 – 1925",
     "role": "German Mathematician & Colleague of Hilbert at Göttingen",
-    "bio": "Author of the Erlangen Program (1872) and projective Cayley–Klein models of non-Euclidean geometry (1871–1873), which inspired Hilbert's analytic independence models in Chapter II and non-Desarguesian/non-Pascalian geometries in Chapters V–VI."
+    "bio": "Author of the Erlangen Program (1872) and projective Cayley–Klein models of non-Euclidean geometry (1871–1873), which inspired Hilbert's analytic independence models in Chapter II and non-Desarguesian/non-Pascalian geometries in Chapters V–VI.",
+    "site_url": "https://geometor.github.io/klein/",
+    "github_url": "https://github.com/geometor/klein"
   },
   "lagrange": {
     "name": "Joseph-Louis Lagrange",
@@ -149,17 +193,35 @@
     "role": "French Mathematical Translator",
     "bio": "Translated Hilbert's treatise into French as Les principes fondamentaux de la géométrie (Gauthier-Villars, Paris, 1900), incorporating Hilbert's first additions—notably the Axiom of Completeness (Vollständigkeit) and Max Dehn's polyhedral theorem—from which E. J. Townsend drew for the 1902 English edition."
   },
+  "legendre": {
+    "name": "Adrien-Marie Legendre",
+    "dates": "1752 – 1833",
+    "role": "French Mathematician",
+    "bio": "Author of Éléments de géométrie (1794), famous for his theorems connecting Euclid's parallel postulate with the angle sum of a triangle using continuity—shown by Max Dehn (1900, cited in Hilbert's Conclusion) to fail in non-Archimedean geometry."
+  },
   "lie": {
     "name": "Sophus Lie",
     "dates": "1842 – 1899",
     "role": "Norwegian Mathematician & Creator of Continuous Transformation Groups",
     "bio": "Solved the Riemann–Helmholtz space problem via differentiable transformation groups (Theorie der Transformationsgruppen, Vol. III, 1893). In his 1902 Mathematische Annalen memoir—summarized by Townsend in the Appendix—Hilbert eliminated Lie's differentiability assumptions using Jordan curves and topological group axioms (foreshadowing Hilbert's Fifth Problem)."
   },
+  "lindemann": {
+    "name": "Ferdinand von Lindemann",
+    "dates": "1852 – 1939",
+    "role": "German Mathematician",
+    "bio": "Proved in 1882 that π is transcendental (and hence squaring the circle is impossible by algebraic constructions); Hilbert's doctoral advisor at Königsberg, cited in the Conclusion of the Grundlagen."
+  },
   "lobachevsky": {
     "name": "Nikolai Ivanovich Lobachevsky",
     "dates": "1792 – 1856",
     "role": "Russian Mathematician & Pioneer of Hyperbolic Geometry",
     "bio": "Published the first public treatises on hyperbolic ('imaginary') geometry (1829–1840) denying Euclid's Fifth Postulate; honored alongside Bolyai and Gauss in Hilbert's § 10 independence proof for Axiom III."
+  },
+  "malfatti": {
+    "name": "Gian Francesco Malfatti",
+    "dates": "1731 – 1807",
+    "role": "Italian Mathematician",
+    "bio": "Formulated in 1803 the geometric problem of inscribing three mutually tangent circles within a given triangle—cited by Hilbert in § 39 as solvable solely by straightedge and segment-transporter."
   },
   "minkowski": {
     "name": "Hermann Minkowski",
@@ -177,19 +239,25 @@
     "name": "Pappus of Alexandria",
     "dates": "c. 290 – c. 350 AD",
     "role": "Late Antique Greek Geometer (Author of the Mathematical Collection / Synagoge)",
-    "bio": "Proved in Synagoge Book VII, Propositions 138–139, the collinearity/parallelism theorem for hexagons inscribed between two straight lines—known in modern projective geometry as Pappus's Hexagon Theorem and called by Hilbert 'Pascal's Theorem' (der Pascalsche Satz, degenerate conic case). Hilbert's Chapters III and VI reveal Pappus's Theorem to be the exact geometric equivalent of commutative multiplication ab = ba."
+    "bio": "Proved in Synagoge Book VII, Propositions 138–139, the collinearity/parallelism theorem for hexagons inscribed between two straight lines—known in modern projective geometry as Pappus's Hexagon Theorem and called by Hilbert 'Pascal's Theorem' (der Pascalsche Satz, degenerate conic case). Hilbert's Chapters III and VI reveal Pappus's Theorem to be the exact geometric equivalent of commutative multiplication ab = ba.",
+    "site_url": "https://geometor.github.io/pappus/",
+    "github_url": "https://github.com/geometor/pappus"
   },
   "pascal": {
     "name": "Blaise Pascal",
     "dates": "1623 – 1662",
     "role": "French Mathematician, Physicist & Philosopher",
-    "bio": "Discovered at age sixteen the mystic hexagram theorem for conics (Essai pour les coniques, 1640). Following Hermann Wiener and Friedrich Schur, Hilbert calls the degenerate case of a hexagon inscribed in two intersecting lines 'Pascal's Theorem' (Pascalscher Satz, historically Pappus's Hexagon Theorem, §§ 14 & 31–35)."
+    "bio": "Discovered at age sixteen the mystic hexagram theorem for conics (Essai pour les coniques, 1640). Following Hermann Wiener and Friedrich Schur, Hilbert calls the degenerate case of a hexagon inscribed in two intersecting lines 'Pascal's Theorem' (Pascalscher Satz, historically Pappus's Hexagon Theorem, §§ 14 & 31–35).",
+    "site_url": "https://geometor.github.io/pascal/",
+    "github_url": "https://github.com/geometor/pascal"
   },
   "pasch": {
     "name": "Moritz Pasch",
     "dates": "1843 – 1930",
     "role": "German Mathematician & Pioneer of Empirical-Deductive Axiomatics",
-    "bio": "In Vorlesungen über neuere Geometrie (1882), gave the first rigorous axiomatization of projective/descriptive order and formulated the planar triangle-piercing axiom immortalized by Hilbert in § 3 as Axiom II 5 ('Pasch's Axiom')."
+    "bio": "In Vorlesungen über neuere Geometrie (1882), gave the first rigorous axiomatization of projective/descriptive order and formulated the planar triangle-piercing axiom immortalized by Hilbert in § 3 as Axiom II 5 ('Pasch's Axiom').",
+    "site_url": "https://geometor.github.io/pasch/",
+    "github_url": "https://github.com/geometor/pasch"
   },
   "peano": {
     "name": "Giuseppe Peano",
@@ -207,7 +275,9 @@
     "name": "Henri Poincaré",
     "dates": "1854 – 1912",
     "role": "French Mathematician, Theoretical Physicist & Philosopher of Science",
-    "bio": "Wrote an influential 1902 review of Hilbert's Grundlagen der Geometrie in the Bulletin des sciences mathématiques, praising Hilbert's non-Desarguesian and non-Pascalian models while debating the role of arithmetic induction and geometric convention."
+    "bio": "Wrote an influential 1902 review of Hilbert's Grundlagen der Geometrie in the Bulletin des sciences mathématiques, praising Hilbert's non-Desarguesian and non-Pascalian models while debating the role of arithmetic induction and geometric convention.",
+    "site_url": "https://geometor.github.io/poincare/",
+    "github_url": "https://github.com/geometor/poincare"
   },
   "poncelet": {
     "name": "Jean-Victor Poncelet",
@@ -219,7 +289,9 @@
     "name": "Proclus Lycius (Diadochus)",
     "dates": "412 – 485 AD",
     "role": "Neoplatonic Philosopher & Commentator on Euclid Book I",
-    "bio": "Preserved the ancient history of Greek geometry and scrutinized Euclid's Fourth and Fifth Postulates—anticipating both Hilbert's Theorem 15 (proving Postulate 4 on right angles) and the independence of Postulate 5."
+    "bio": "Preserved the ancient history of Greek geometry and scrutinized Euclid's Fourth and Fifth Postulates—anticipating both Hilbert's Theorem 15 (proving Postulate 4 on right angles) and the independence of Postulate 5.",
+    "site_url": "https://geometor.github.io/proclus/",
+    "github_url": "https://github.com/geometor/proclus"
   },
   "riemann": {
     "name": "Bernhard Riemann",
@@ -231,13 +303,21 @@
     "name": "Bertrand Russell",
     "dates": "1872 – 1970",
     "role": "British Philosopher, Logician & Mathematician",
-    "bio": "Analyzed Euclid's superposition fallacy in The Principles of Mathematics (1903, p. 405), quoted by T. L. Heath on Euclid I.4 alongside Hilbert's axiomatic resolution via Congruence Axiom IV 6."
+    "bio": "Analyzed Euclid's superposition fallacy in The Principles of Mathematics (1903, p. 405), quoted by T. L. Heath on Euclid I.4 alongside Hilbert's axiomatic resolution via Congruence Axiom IV 6.",
+    "site_url": "https://geometor.github.io/bertrand-russell/",
+    "github_url": "https://github.com/geometor/bertrand-russell"
   },
   "schaper": {
     "name": "Hans von Schaper",
     "dates": "1874 – c. 1940",
     "role": "German Mathematician & Göttingen Student of Hilbert",
-    "bio": "Obtained his Göttingen doctorate under Hilbert (1898) and worked out detailed geometric constructions for Hilbert's Chapter VII (§ 36 footnote), showing how elementary problems are executed with straightedge and segment-transferer (Streckenübertrager)."
+    "bio": "Obtained his Göttingen doctorate under Hilbert (1898), compiled and lithographed Hilbert's winter 1898/99 Euclidean geometry lectures (cited in § 10), designed Figures 44, 45, and 47 together with their proofs in § 26, and assisted in preparing the figures and reading proofs for the 1899 Festschrift (Conclusion)."
+  },
+  "schepp": {
+    "name": "Adolf Schepp",
+    "dates": "1837 – 1905",
+    "role": "German Mathematician & Mathematical Translator",
+    "bio": "Translated Giuseppe Veronese's Fondamenti di geometria into German as Grundzüge der Geometrie (Teubner, Leipzig, 1894) as well as Giuseppe Peano's Grundzüge des geometrischen Calculs (1891); explicitly credited by Hilbert in the Introduction (fn. 1) and § 12 (fn. 1)."
   },
   "schur": {
     "name": "Friedrich Schur",
@@ -255,7 +335,9 @@
     "name": "Jakob Steiner",
     "dates": "1796 – 1863",
     "role": "Swiss-German Synthetic Geometer",
-    "bio": "Proved in Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises (1833) that a straightedge and one fixed circle with known center suffice for all ruler-and-compass constructions; Hilbert determines in § 39 (Theorem 44) exactly how many circles/compass steps are needed when only a segment-transferer is available."
+    "bio": "Proved in Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises (1833) that a straightedge and one fixed circle with known center suffice for all ruler-and-compass constructions; Hilbert determines in § 39 (Theorem 44) exactly how many circles/compass steps are needed when only a segment-transferer is available.",
+    "site_url": "https://geometor.github.io/steiner/",
+    "github_url": "https://github.com/geometor/steiner"
   },
   "stolz": {
     "name": "Otto Stolz",

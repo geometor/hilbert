@@ -8,7 +8,9 @@ besondere lassen es unsere bisherigen Betrachtungen dahingestellt, ob nicht etwa
 
 Wie die nähere Ueberlegung zeigt, bedarf man zur Beantwortung der aufgeworfenen Fragen der Umkehrung des Satzes 27, die folgendermassen lautet:
 
-**Satz 28.** Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe.
+.. enunciation::
+
+   **Satz 28.** Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe. :just:`[Euclid I.39] <euclid:i.39>`
 
 Dieser fundamentale Satz 28 findet sich im ersten Buch der Elemente des *Euklid* als 39ster Satz; beim Beweise desselben beruft sich jedoch Euklid auf den allgemeinen Grössensatz: „*Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν*“ — ein Verfahren, welches auf die Einführung eines neuen geometrischen Axioms über Flächeninhalte hinausläuft.
 
@@ -19,14 +21,14 @@ Es gelingt nun, den Satz 28 und damit die Lehre von den Flächeninhalten auf dem
 § 20. Das Flächenmass von Dreiecken und Polygonen.
 ==================================================
 
-**Definition.** Wenn wir in einem Dreieck :math:`ABC` mit den Seiten :math:`a, b, c` die beiden Höhen :math:`h_a = AD`, :math:`h_b = BE` construiren, so folgt aus der Aehnlichkeit der Dreiecke :math:`BCE` und :math:`ACD` nach Satz 22 die Proportion
+**Definition.** Wenn wir in einem Dreieck :g:`ABC <0049.g1:< A B C >>` mit den Seiten :g:`a <0049.g1:a>`, :g:`b <0049.g1:b>`, :g:`c <0049.g1:c>` die beiden Höhen :g:`h_a = AD <0049.g1:ha>`, :g:`h_b = BE <0049.g1:hb>` construiren, so folgt aus der Aehnlichkeit der Dreiecke :g:`BCE <0049.g1:< B C E >>` und :g:`ACD <0049.g1:< A C D >>` nach Satz 22 die Proportion
 
 .. math::
 
    a : h_b = b : h_a, \quad \text{d. h.} \quad ah_a = bh_b;
 
 .. picture:: 0049.g1.svg
-   :alt: Fig. 31 — Fig. 31
-   :caption: **Fig. 31.** Fig. 31
+   :alt: Fig. 31 — Dreieck ABC mit Höhen ha = AD und hb = BE zum Invarianzbeweis des Flächenmasses.
+   :caption: **Fig. 31.** Unabhängigkeit des Produkts aus Grundlinie und Höhe im Dreieck (§ 20).
 
-mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks :math:`\Delta` heisse das *Flächenmass* des Dreiecks :math:`\Delta` und werde mit :math:`F(\Delta)` bezeichnet.
+mithin ist in jedem Dreiecke das Produkt aus einer Grundlinie und der zu ihr gehörigen Höhe davon unabhängig, welche Seite des Dreiecks man als Grundlinie wählt. Das halbe Produkt aus Grundlinie und Höhe eines Dreiecks :g:`Δ` heisse das *Flächenmass* des Dreiecks :g:`Δ` und werde mit :math:`F(\Delta)` bezeichnet.

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 130" width="604" height="130" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0020.g2" data-folio="0020" data-graphic="g2" data-figure="Fig. 10">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 257" width="1256" height="257" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0020.g2" data-folio="0020" data-graphic="g2" data-figure="Fig. 10">
   <style>
     :root {
       --geom-fg: #18181b;
@@ -24,7 +24,7 @@
     }
     .geom-line {
       stroke: var(--geom-fg);
-      stroke-width: 2.0;
+      stroke-width: 3.1;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
@@ -40,7 +40,7 @@
     }
     .geom-dashed, .geom-aux {
       stroke: var(--geom-fg);
-      stroke-width: 1.7;
+      stroke-width: 2.5;
       stroke-dasharray: 6, 4.5;
       stroke-linecap: round;
       stroke-linejoin: round;
@@ -111,10 +111,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
-      font-size: 19px;
-      font-weight: 400;
-      font-style: italic;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      font-size: 40px;
+      font-weight: 700;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -127,7 +127,7 @@
       user-select: none;
     }
     .geom-label-sub {
-      font-size: 13px;
+      font-size: 27px;
       font-style: normal;
     }
     .geom-overlay {
@@ -201,73 +201,73 @@
     </marker>
   </defs>
   <g data-layer="graphics" id="graphics">
-    <polygon data-ref="&lt; A B C &gt;" data-id="&lt; A B C &gt;" data-type="polygon" points="41.76,96.16 160.8,96.16 79.68,33.76" class="geom-polygon" />
-    <polygon data-ref="&lt; C B D &gt;" data-id="&lt; C B D &gt;" data-type="polygon" points="79.68,33.76 160.8,96.16 252.48,96.16" class="geom-polygon" />
-    <polygon data-ref="&lt; A1 B1 C1 &gt;" data-id="&lt; A1 B1 C1 &gt;" data-type="polygon" points="360.48,96.16 480.48,96.16 396.96,33.76" class="geom-polygon" />
-    <polygon data-ref="&lt; C1 B1 D1 &gt;" data-id="&lt; C1 B1 D1 &gt;" data-type="polygon" points="396.96,33.76 480.48,96.16 568.8,96.16" class="geom-polygon" />
-    <path data-ref="/ A D /" data-id="/ A D /" data-type="segment" class="geom-line" d="M 41.76 96.16 L 147.12 96.16 L 252.48 96.16" />
-    <path data-ref="/ A C /" data-id="/ A C /" data-type="segment" class="geom-line" d="M 41.76 96.16 L 60.72 64.96 L 79.68 33.76" />
-    <path data-ref="/ B C /" data-id="/ B C /" data-type="segment" class="geom-line" d="M 160.8 96.16 L 120.24 64.96 L 79.68 33.76" />
-    <path data-ref="/ C D /" data-id="/ C D /" data-type="segment" class="geom-line" d="M 79.68 33.76 L 166.08 64.96 L 252.48 96.16" />
-    <path data-ref="/ A1 D1 /" data-id="/ A1 D1 /" data-type="segment" class="geom-line" d="M 360.48 96.16 L 464.64 96.16 L 568.8 96.16" />
-    <path data-ref="/ A1 C1 /" data-id="/ A1 C1 /" data-type="segment" class="geom-line" d="M 360.48 96.16 L 378.72 64.96 L 396.96 33.76" />
-    <path data-ref="/ B1 C1 /" data-id="/ B1 C1 /" data-type="segment" class="geom-line" d="M 480.48 96.16 L 438.72 64.96 L 396.96 33.76" />
-    <path data-ref="/ C1 D1 /" data-id="/ C1 D1 /" data-type="segment" class="geom-line" d="M 396.96 33.76 L 482.88 64.96 L 568.8 96.16" />
-    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" data-type="angle" class="wedge angle geom-overlay" d="M 160.8 96.16 L 143.8 96.16 A 17 17 0 0 1 147.33 85.79 Z" />
-    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="angle" class="wedge angle geom-overlay" d="M 160.8 96.16 L 147.33 85.79 A 17 17 0 0 1 177.8 96.16 Z" />
-    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" data-type="angle" class="wedge angle geom-overlay" d="M 480.48 96.16 L 463.48 96.16 A 17 17 0 0 1 466.86 85.99 Z" />
-    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="angle" class="wedge angle geom-overlay" d="M 480.48 96.16 L 466.86 85.99 A 17 17 0 0 1 497.48 96.16 Z" />
+    <polygon data-ref="&lt; A B C &gt;" data-id="&lt; A B C &gt;" data-type="polygon" points="87.34,191.96 334.88,191.96 166.19,62.20" class="geom-polygon" />
+    <polygon data-ref="&lt; C B D &gt;" data-id="&lt; C B D &gt;" data-type="polygon" points="166.19,62.20 334.88,191.96 525.52,191.96" class="geom-polygon" />
+    <polygon data-ref="&lt; A1 B1 C1 &gt;" data-id="&lt; A1 B1 C1 &gt;" data-type="polygon" points="750.11,191.96 999.64,191.96 825.97,62.20" class="geom-polygon" />
+    <polygon data-ref="&lt; C1 B1 D1 &gt;" data-id="&lt; C1 B1 D1 &gt;" data-type="polygon" points="825.97,62.20 999.64,191.96 1183.30,191.96" class="geom-polygon" />
+    <path data-ref="/ A D /" data-id="/ A D /" data-type="segment" class="geom-line" d="M 87.34 191.96 L 306.43 191.96 L 525.52 191.96" />
+    <path data-ref="/ A C /" data-id="/ A C /" data-type="segment" class="geom-line" d="M 87.34 191.96 L 126.77 127.08 L 166.19 62.20" />
+    <path data-ref="/ B C /" data-id="/ B C /" data-type="segment" class="geom-line" d="M 334.88 191.96 L 250.54 127.08 L 166.19 62.20" />
+    <path data-ref="/ C D /" data-id="/ C D /" data-type="segment" class="geom-line" d="M 166.19 62.20 L 345.86 127.08 L 525.52 191.96" />
+    <path data-ref="/ A1 D1 /" data-id="/ A1 D1 /" data-type="segment" class="geom-line" d="M 750.11 191.96 L 966.71 191.96 L 1183.30 191.96" />
+    <path data-ref="/ A1 C1 /" data-id="/ A1 C1 /" data-type="segment" class="geom-line" d="M 750.11 191.96 L 788.04 127.08 L 825.97 62.20" />
+    <path data-ref="/ B1 C1 /" data-id="/ B1 C1 /" data-type="segment" class="geom-line" d="M 999.64 191.96 L 912.81 127.08 L 825.97 62.20" />
+    <path data-ref="/ C1 D1 /" data-id="/ C1 D1 /" data-type="segment" class="geom-line" d="M 825.97 62.20 L 1004.63 127.08 L 1183.30 191.96" />
+    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" data-type="angle" class="wedge angle geom-overlay" d="M 334.88 191.96 L 299.53 191.96 A 35.35 35.35 0 0 1 306.87 170.40" />
+    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="angle" class="wedge angle geom-overlay" d="M 334.88 191.96 L 306.87 170.40 A 35.35 35.35 0 0 1 370.23 191.96" />
+    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" data-type="angle" class="wedge angle geom-overlay" d="M 999.64 191.96 L 964.29 191.96 A 35.35 35.35 0 0 1 971.32 170.81" />
+    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="angle" class="wedge angle geom-overlay" d="M 999.64 191.96 L 971.32 170.81 A 35.35 35.35 0 0 1 1034.99 191.96" />
   </g>
   <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-    <polygon data-ref="&lt; A B C &gt;" data-id="&lt; A B C &gt;" points="41.76,96.16 160.8,96.16 79.68,33.76" class="geom-polygon geom-overlay" />
-    <polygon data-ref="&lt; C B D &gt;" data-id="&lt; C B D &gt;" points="79.68,33.76 160.8,96.16 252.48,96.16" class="geom-polygon geom-overlay" />
-    <polygon data-ref="&lt; A1 B1 C1 &gt;" data-id="&lt; A1 B1 C1 &gt;" points="360.48,96.16 480.48,96.16 396.96,33.76" class="geom-polygon geom-overlay" />
-    <polygon data-ref="&lt; C1 B1 D1 &gt;" data-id="&lt; C1 B1 D1 &gt;" points="396.96,33.76 480.48,96.16 568.8,96.16" class="geom-polygon geom-overlay" />
-    <path data-ref="/ A D /" data-id="/ A D /" class="geom-line geom-overlay" d="M 41.76 96.16 L 147.12 96.16 L 252.48 96.16" />
-    <path data-ref="/ A C /" data-id="/ A C /" class="geom-line geom-overlay" d="M 41.76 96.16 L 60.72 64.96 L 79.68 33.76" />
-    <path data-ref="/ B C /" data-id="/ B C /" class="geom-line geom-overlay" d="M 160.8 96.16 L 120.24 64.96 L 79.68 33.76" />
-    <path data-ref="/ C D /" data-id="/ C D /" class="geom-line geom-overlay" d="M 79.68 33.76 L 166.08 64.96 L 252.48 96.16" />
-    <path data-ref="/ A1 D1 /" data-id="/ A1 D1 /" class="geom-line geom-overlay" d="M 360.48 96.16 L 464.64 96.16 L 568.8 96.16" />
-    <path data-ref="/ A1 C1 /" data-id="/ A1 C1 /" class="geom-line geom-overlay" d="M 360.48 96.16 L 378.72 64.96 L 396.96 33.76" />
-    <path data-ref="/ B1 C1 /" data-id="/ B1 C1 /" class="geom-line geom-overlay" d="M 480.48 96.16 L 438.72 64.96 L 396.96 33.76" />
-    <path data-ref="/ C1 D1 /" data-id="/ C1 D1 /" class="geom-line geom-overlay" d="M 396.96 33.76 L 482.88 64.96 L 568.8 96.16" />
-    <path data-ref="/ A B /" data-id="/ A B /" class="geom-line geom-overlay" d="M 41.76 96.16 L 101.28 96.16 L 160.8 96.16" />
-    <path data-ref="/ B D /" data-id="/ B D /" class="geom-line geom-overlay" d="M 160.8 96.16 L 206.64 96.16 L 252.48 96.16" />
-    <path data-ref="/ A1 B1 /" data-id="/ A1 B1 /" class="geom-line geom-overlay" d="M 360.48 96.16 L 420.48 96.16 L 480.48 96.16" />
-    <path data-ref="/ B1 D1 /" data-id="/ B1 D1 /" class="geom-line geom-overlay" d="M 480.48 96.16 L 524.64 96.16 L 568.8 96.16" />
-    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" class="geom-ang-arc geom-overlay" d="M 143.8 96.16 A 17 17 0 0 1 144.71 90.69 A 17 17 0 0 1 147.33 85.79" />
-    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" class="geom-ang-arc geom-overlay" d="M 147.33 85.79 A 17 17 0 0 1 166.27 80.07 A 17 17 0 0 1 177.8 96.16" />
-    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" class="geom-arc geom-overlay" d="M 150.5 88.23 A 13 13 0 0 1 164.99 83.85 A 13 13 0 0 1 173.8 96.16" />
-    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" class="geom-ang-arc geom-overlay" d="M 463.48 96.16 A 17 17 0 0 1 464.35 90.8 A 17 17 0 0 1 466.86 85.99" />
-    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" class="geom-ang-arc geom-overlay" d="M 466.86 85.99 A 17 17 0 0 1 485.84 80.03 A 17 17 0 0 1 497.48 96.16" />
-    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" class="geom-arc geom-overlay" d="M 470.07 88.38 A 13 13 0 0 1 484.58 83.82 A 13 13 0 0 1 493.48 96.16" />
+    <polygon data-ref="&lt; A B C &gt;" data-id="&lt; A B C &gt;" points="87.34,191.96 334.88,191.96 166.19,62.20" class="geom-polygon geom-overlay" />
+    <polygon data-ref="&lt; C B D &gt;" data-id="&lt; C B D &gt;" points="166.19,62.20 334.88,191.96 525.52,191.96" class="geom-polygon geom-overlay" />
+    <polygon data-ref="&lt; A1 B1 C1 &gt;" data-id="&lt; A1 B1 C1 &gt;" points="750.11,191.96 999.64,191.96 825.97,62.20" class="geom-polygon geom-overlay" />
+    <polygon data-ref="&lt; C1 B1 D1 &gt;" data-id="&lt; C1 B1 D1 &gt;" points="825.97,62.20 999.64,191.96 1183.30,191.96" class="geom-polygon geom-overlay" />
+    <path data-ref="/ A D /" data-id="/ A D /" class="geom-line geom-overlay" d="M 87.34 191.96 L 306.43 191.96 L 525.52 191.96" />
+    <path data-ref="/ A C /" data-id="/ A C /" class="geom-line geom-overlay" d="M 87.34 191.96 L 126.77 127.08 L 166.19 62.20" />
+    <path data-ref="/ B C /" data-id="/ B C /" class="geom-line geom-overlay" d="M 334.88 191.96 L 250.54 127.08 L 166.19 62.20" />
+    <path data-ref="/ C D /" data-id="/ C D /" class="geom-line geom-overlay" d="M 166.19 62.20 L 345.86 127.08 L 525.52 191.96" />
+    <path data-ref="/ A1 D1 /" data-id="/ A1 D1 /" class="geom-line geom-overlay" d="M 750.11 191.96 L 966.71 191.96 L 1183.30 191.96" />
+    <path data-ref="/ A1 C1 /" data-id="/ A1 C1 /" class="geom-line geom-overlay" d="M 750.11 191.96 L 788.04 127.08 L 825.97 62.20" />
+    <path data-ref="/ B1 C1 /" data-id="/ B1 C1 /" class="geom-line geom-overlay" d="M 999.64 191.96 L 912.81 127.08 L 825.97 62.20" />
+    <path data-ref="/ C1 D1 /" data-id="/ C1 D1 /" class="geom-line geom-overlay" d="M 825.97 62.20 L 1004.63 127.08 L 1183.30 191.96" />
+    <path data-ref="/ A B /" data-id="/ A B /" class="geom-line geom-overlay" d="M 87.34 191.96 L 211.11 191.96 L 334.88 191.96" />
+    <path data-ref="/ B D /" data-id="/ B D /" class="geom-line geom-overlay" d="M 334.88 191.96 L 430.20 191.96 L 525.52 191.96" />
+    <path data-ref="/ A1 B1 /" data-id="/ A1 B1 /" class="geom-line geom-overlay" d="M 750.11 191.96 L 874.88 191.96 L 999.64 191.96" />
+    <path data-ref="/ B1 D1 /" data-id="/ B1 D1 /" class="geom-line geom-overlay" d="M 999.64 191.96 L 1091.47 191.96 L 1183.30 191.96" />
+    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" class="geom-ang-arc geom-overlay" d="M 299.53 191.96 A 35.35 35.35 0 0 1 301.42 180.59 A 35.35 35.35 0 0 1 306.87 170.40" />
+    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" class="geom-ang-arc geom-overlay" d="M 306.87 170.40 A 35.35 35.35 0 0 1 346.25 158.50 A 35.35 35.35 0 0 1 370.23 191.96" />
+    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" class="geom-arc geom-overlay" d="M 313.46 175.47 A 27.03 27.03 0 0 1 343.59 166.36 A 27.03 27.03 0 0 1 361.91 191.96" />
+    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" class="geom-ang-arc geom-overlay" d="M 964.29 191.96 A 35.35 35.35 0 0 1 966.10 180.82 A 35.35 35.35 0 0 1 971.32 170.81" />
+    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" class="geom-ang-arc geom-overlay" d="M 971.32 170.81 A 35.35 35.35 0 0 1 1010.79 158.42 A 35.35 35.35 0 0 1 1034.99 191.96" />
+    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" class="geom-arc geom-overlay" d="M 978.00 175.78 A 27.03 27.03 0 0 1 1008.17 166.30 A 27.03 27.03 0 0 1 1026.68 191.96" />
   </g>
   <g data-layer="elements" id="elements">
-    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" data-type="angle-arc" class="geom-arc" d="M 143.8 96.16 A 17 17 0 0 1 144.71 90.69 A 17 17 0 0 1 147.33 85.79" />
-    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="angle-arc" class="geom-arc" d="M 147.33 85.79 A 17 17 0 0 1 166.27 80.07 A 17 17 0 0 1 177.8 96.16" />
-    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="arc" class="geom-arc" d="M 150.5 88.23 A 13 13 0 0 1 164.99 83.85 A 13 13 0 0 1 173.8 96.16" />
-    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" data-type="angle-arc" class="geom-arc" d="M 463.48 96.16 A 17 17 0 0 1 464.35 90.8 A 17 17 0 0 1 466.86 85.99" />
-    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="angle-arc" class="geom-arc" d="M 466.86 85.99 A 17 17 0 0 1 485.84 80.03 A 17 17 0 0 1 497.48 96.16" />
-    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="arc" class="geom-arc" d="M 470.07 88.38 A 13 13 0 0 1 484.58 83.82 A 13 13 0 0 1 493.48 96.16" />
+    <path data-ref="&lt; A B C )" data-id="&lt; A B C )" data-type="angle-arc" class="geom-arc" d="M 299.53 191.96 A 35.35 35.35 0 0 1 301.42 180.59 A 35.35 35.35 0 0 1 306.87 170.40" />
+    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="angle-arc" class="geom-arc" d="M 306.87 170.40 A 35.35 35.35 0 0 1 346.25 158.50 A 35.35 35.35 0 0 1 370.23 191.96" />
+    <path data-ref="&lt; C B D )" data-id="&lt; C B D )" data-type="arc" class="geom-arc" d="M 313.46 175.47 A 27.03 27.03 0 0 1 343.59 166.36 A 27.03 27.03 0 0 1 361.91 191.96" />
+    <path data-ref="&lt; A1 B1 C1 )" data-id="&lt; A1 B1 C1 )" data-type="angle-arc" class="geom-arc" d="M 964.29 191.96 A 35.35 35.35 0 0 1 966.10 180.82 A 35.35 35.35 0 0 1 971.32 170.81" />
+    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="angle-arc" class="geom-arc" d="M 971.32 170.81 A 35.35 35.35 0 0 1 1010.79 158.42 A 35.35 35.35 0 0 1 1034.99 191.96" />
+    <path data-ref="&lt; C1 B1 D1 )" data-id="&lt; C1 B1 D1 )" data-type="arc" class="geom-arc" d="M 978.00 175.78 A 27.03 27.03 0 0 1 1008.17 166.30 A 27.03 27.03 0 0 1 1026.68 191.96" />
   </g>
   <g data-layer="points" id="points">
-    <circle data-ref="A" data-id="A" data-type="point" cx="41.76" cy="96.16" r="2.3" class="geom-point" />
-    <circle data-ref="B" data-id="B" data-type="point" cx="160.8" cy="96.16" r="2.3" class="geom-point" />
-    <circle data-ref="C" data-id="C" data-type="point" cx="79.68" cy="33.76" r="2.3" class="geom-point" />
-    <circle data-ref="D" data-id="D" data-type="point" cx="252.48" cy="96.16" r="2.3" class="geom-point" />
-    <circle data-ref="A1" data-id="A1" data-type="point" cx="360.48" cy="96.16" r="2.3" class="geom-point" />
-    <circle data-ref="B1" data-id="B1" data-type="point" cx="480.48" cy="96.16" r="2.3" class="geom-point" />
-    <circle data-ref="C1" data-id="C1" data-type="point" cx="396.96" cy="33.76" r="2.3" class="geom-point" />
-    <circle data-ref="D1" data-id="D1" data-type="point" cx="568.8" cy="96.16" r="2.3" class="geom-point" />
+    <circle data-ref="A" data-id="A" data-type="point" cx="87.34" cy="191.96" r="4.1" class="geom-point" />
+    <circle data-ref="B" data-id="B" data-type="point" cx="334.88" cy="191.96" r="4.1" class="geom-point" />
+    <circle data-ref="C" data-id="C" data-type="point" cx="166.19" cy="62.20" r="4.1" class="geom-point" />
+    <circle data-ref="D" data-id="D" data-type="point" cx="525.52" cy="191.96" r="4.1" class="geom-point" />
+    <circle data-ref="A1" data-id="A1" data-type="point" cx="750.11" cy="191.96" r="4.1" class="geom-point" />
+    <circle data-ref="B1" data-id="B1" data-type="point" cx="999.64" cy="191.96" r="4.1" class="geom-point" />
+    <circle data-ref="C1" data-id="C1" data-type="point" cx="825.97" cy="62.20" r="4.1" class="geom-point" />
+    <circle data-ref="D1" data-id="D1" data-type="point" cx="1183.30" cy="191.96" r="4.1" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
-    <text data-ref="A" data-id="A" x="25.76" y="102.16" text-anchor="middle" class="geom-label">A</text>
-    <text data-ref="B" data-id="B" x="160.8" y="116.16" text-anchor="middle" class="geom-label">B</text>
-    <text data-ref="C" data-id="C" x="75.68" y="23.76" text-anchor="middle" class="geom-label">C</text>
-    <text data-ref="D" data-id="D" x="266.48" y="102.16" text-anchor="middle" class="geom-label">D</text>
-    <text data-ref="A1" data-id="A1" x="342.48" y="102.16" text-anchor="middle" class="geom-label">A′</text>
-    <text data-ref="B1" data-id="B1" x="482.48" y="116.16" text-anchor="middle" class="geom-label">B′</text>
-    <text data-ref="C1" data-id="C1" x="394.96" y="23.76" text-anchor="middle" class="geom-label">C′</text>
-    <text data-ref="D1" data-id="D1" x="584.8" y="102.16" text-anchor="middle" class="geom-label">D′</text>
+    <text data-ref="A" data-id="A" x="54.07" y="204.44" text-anchor="middle" class="geom-label">A</text>
+    <text data-ref="B" data-id="B" x="334.88" y="233.55" text-anchor="middle" class="geom-label">B</text>
+    <text data-ref="C" data-id="C" x="157.87" y="41.41" text-anchor="middle" class="geom-label">C</text>
+    <text data-ref="D" data-id="D" x="554.64" y="204.44" text-anchor="middle" class="geom-label">D</text>
+    <text data-ref="A1" data-id="A1" x="712.68" y="204.44" text-anchor="middle" class="geom-label">A′</text>
+    <text data-ref="B1" data-id="B1" x="1003.80" y="233.55" text-anchor="middle" class="geom-label">B′</text>
+    <text data-ref="C1" data-id="C1" x="821.81" y="41.41" text-anchor="middle" class="geom-label">C′</text>
+    <text data-ref="D1" data-id="D1" x="1216.57" y="204.44" text-anchor="middle" class="geom-label">D′</text>
   </g>
 </svg>

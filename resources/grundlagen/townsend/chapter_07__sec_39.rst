@@ -70,7 +70,7 @@ The truth of theorem 44 for the general case depends upon whether or not theorem
 
 As an example of the application of theorem 44, we may consider the regular polygons which may be constructed by means of a compass. In this case, the arbitrary parameter, :math:`p` does not occur, and the expressions to be constructed all represent algebraic numbers. We easily see that the criterion of theorem 44 is fulfilled, and, consequently, it follows that the above-mentioned regular polygons can be constructed by the drawing of straight lines and the laying off of segments. We might deduce this result also directly from the theory of the division of the circle (*Kreisteilung*).
 
-Concerning the other known problems of construction in the elementary geometry, we will here only mention that the problem of Malfatti may be constructed by means of a straight-edge and a transferer of segments. This is, however, not the case with the contact problems of Appolonius.
+Concerning the other known problems of construction in the elementary geometry, we will here only mention that the problem of :person:`Malfatti <malfatti>` may be constructed by means of a straight-edge and a transferer of segments. This is, however, not the case with the contact problems of :person:`Appolonius <apollonius>`.
 
 ----
 

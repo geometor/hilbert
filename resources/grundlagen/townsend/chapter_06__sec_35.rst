@@ -19,7 +19,7 @@ If, for all the points and straight lines which occur in connection with any the
 
 Since, according to § 32, Desargues's theorem holds for the geometry in question, it follows that we certainly can make use of the algebra of segments introduced in § 24, and because Pascal's theorem is equally valid in this case, the commutative law of multiplication is also. Hence, for this algebra of segments, all of the laws 7–12 of § 13 are valid.
 
-If we take as our axes in this new algebra of segments the co-ordinate axes already used and consider the unit points :math:`E`, :math:`E'` as suitably established, we see that the new algebra of segments is nothing else than the system of co-ordinates previously employed.
+If we take as our axes in this new algebra of segments the co-ordinate axes already used and consider the unit points :g:`E`, :g:`E'` as suitably established, we see that the new algebra of segments is nothing else than the system of co-ordinates previously employed.
 
 In order to show that, for the new algebra of segments, the expression :math:`A(p_1,\ p_2,\ \ldots,\ p_r)` vanishes identically, it is sufficient to apply the theorems of Pascal and Desargues. Consequently we see that:
 

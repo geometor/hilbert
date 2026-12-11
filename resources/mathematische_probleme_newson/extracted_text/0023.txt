@@ -1,0 +1,48 @@
+1902. ]      HILBERT : MATHEMATICAL          PROBLEMS.            459
+
+existence of those equations which have a given degree, a
+given abelian group and a given discriminant with respect
+to the realm of rational numbers.
+   Second. It states that the roots of such equations form
+a realm of algebraic numbers which coincides with the
+realm obtained by assigning to the argument z in the expo-
+nential function e* all rational numerical values in suc-
+cession.
+   The first statement is concerned with the question of the
+determination of certain algebraic numbers by their groups
+and their branching. This question corresponds, therefore,
+to the known problem of the determination of algebraic
+functions corresponding to given Riemann surfaces. The
+second statement furnishes the required numbers by trans-
+cendental means, namely, by the exponential function e'™*.
+   Since the realm of the imaginary quadratic number fields
+is the simplest after the realm of rational numbers, the
+problem arises, to extend Kronecker’s theorem to this case.
+Kronecker himself has made the assertion that the abelian
+equations in the realm of a quadratic field are given by the
+equations of transformation of elliptic functions with sin-
+gular moduli, so that the elliptic function assumes here the
+same role as the exponential function in the former case.
+The proof of Kronecker’s conjecture has not yet been
+furnished ; but I believe that it must be obtainable without
+very great difficulty on the basis of the theory of complex
+multiplication developed by H. Weber * with the help of the
+purely arithmetical theorems on class fields which I have
+established.
+   Finally, the extension of Kronecker’s theorem to the case
+that, in place of the realm of rational numbers or of the imaginary
+quadratic field, any algebraic field whatever is laid down as realm
+of rationality, seems to me of the greatest importance.        I re-
+gard this problem as one of the most profound and far-
+reaching in the theory of numbers and of functions.
+   The problem is found to be accessible from many stand-
+points. I regard as the most important key to the arithmet-
+ical part of this problem the general law of reciprocity for
+residues of /th powers within any given number field.
+   As to the function-theoretical part of the problem, the in-
+vestigator in this attractive region will be guided by the
+remarkable analogies which are noticeable between the
+theory of algebraic functions of one variable and the theory
+
+   *Elliptische Functionen   und algebraische Zahlen.    Braunschweig,
+ 891.

@@ -18,41 +18,41 @@
 
 Wir werden die Unabhängigkeit der Congruenzaxiome erkennen, indem wir den Nachweis führen, dass das Axiom IV 6 oder, was auf das nämliche hinausläuft, der erste Congruenzsatz für Dreiecke, d. i. Satz 10 durch logische Schlüsse nicht aus den übrigen Axiomen I, II, III, IV 1—5, V abgeleitet werden kann.
 
-Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Elemente der neuen räumlichen Geometrie und definiren das Abtragen der Winkel ebenfalls wie in der gewöhnlichen Geometrie, etwa in der Weise, wie in § 9 auseinandergesetzt worden ist; dagegen definiren wir das Abtragen der Strecken auf andere Art. Die zwei Punkte :math:`A_1, A_2` mögen in der gewöhnlichen Geometrie die Coordinaten :math:`x_1, y_1, z_1` bez. :math:`x_2, y_2, z_2` haben; dann bezeichnen wir den positiven Wert von
+Wir wählen die Punkte, Geraden, Ebenen der gewöhnlichen Geometrie auch als Elemente der neuen räumlichen Geometrie und definiren das Abtragen der Winkel ebenfalls wie in der gewöhnlichen Geometrie, etwa in der Weise, wie in § 9 auseinandergesetzt worden ist; dagegen definiren wir das Abtragen der Strecken auf andere Art. Die zwei Punkte :g:`A_1`, :g:`A_2` mögen in der gewöhnlichen Geometrie die Coordinaten :math:`x_1, y_1, z_1` bez. :math:`x_2, y_2, z_2` haben; dann bezeichnen wir den positiven Wert von
 
 .. math::
 
    \sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}
 
-als die *Länge* der Strecke :math:`A_1A_2` und nun sollen zwei beliebige Strecken :math:`A_1A_2` und :math:`A'_1A'_2` einander congruent heissen, wenn sie im eben festgesetzten Sinne gleiche Längen haben.
+als die *Länge* der Strecke :g:`A_1A_2` und nun sollen zwei beliebige Strecken :g:`A_1A_2` und :math:`A'_1A'_2` einander congruent heissen, wenn sie im eben festgesetzten Sinne gleiche Längen haben.
 
 Es leuchtet unmittelbar ein, dass in der so hergestellten räumlichen Geometrie die Axiome I, II, III, IV 1—2, 4—5, V gültig sind.
 
-Um zu zeigen, dass auch das Axiom IV 3 erfüllt ist, wählen wir eine beliebige Gerade :math:`a` und auf ihr drei Punkte :math:`A_1, A_2, A_3`, sodass :math:`A_2` zwischen :math:`A_1` und :math:`A_3` liegt. Die Punkte :math:`x, y, z` der Geraden :math:`a` seien durch die Gleichungen
+Um zu zeigen, dass auch das Axiom IV 3 erfüllt ist, wählen wir eine beliebige Gerade :math:`a` und auf ihr drei Punkte :g:`A_1`, :g:`A_2`, :g:`A_3`, sodass :g:`A_2` zwischen :g:`A_1` und :g:`A_3` liegt. Die Punkte :math:`x, y, z` der Geraden :math:`a` seien durch die Gleichungen
 
 .. math::
 
    x = \lambda t + \lambda', \quad y = \mu t + \mu', \quad z = \nu t + \nu'
 
-gegeben, worin :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` gewisse Constante und :math:`t` einen Parameter bedeutet. Sind :math:`t_1, t_2 \; (< t_1), t_3 \; (< t_2)` die Parameterwerte, die den Punkten :math:`A_1, A_2, A_3` entsprechen, so finden wir für die Längen der drei Strecken :math:`A_1A_2`, :math:`A_2A_3` und :math:`A_1A_3` bez. die Ausdrücke:
+gegeben, worin :math:`\lambda, \lambda', \mu, \mu', \nu, \nu'` gewisse Constante und :math:`t` einen Parameter bedeutet. Sind :math:`t_1, t_2 \; (< t_1), t_3 \; (< t_2)` die Parameterwerte, die den Punkten :g:`A_1`, :g:`A_2`, :g:`A_3` entsprechen, so finden wir für die Längen der drei Strecken :g:`A_1A_2`, :g:`A_2A_3` und :g:`A_1A_3` bez. die Ausdrücke:
 
 .. math::
 
    (t_1 - t_2)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|, \quad (t_2 - t_3)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|, \quad (t_1 - t_3)|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}|,
 
-und mithin ist die Summe der Längen der Strecken :math:`A_1A_2` und :math:`A_2A_3` gleich der Länge der Strecke :math:`A_1A_3`; dieser Umstand bedingt die Gültigkeit des Axioms IV 3.
+und mithin ist die Summe der Längen der Strecken :g:`A_1A_2` und :math:`A_2A_3` gleich der Länge der Strecke :math:`A_1A_3`; dieser Umstand bedingt die Gültigkeit des Axioms IV 3.
 
 Das Axiom IV 6 oder vielmehr der erste Congruenzsatz für Dreiecke ist in unserer Geometrie nicht immer erfüllt. Betrachten wir nämlich in der Ebene :math:`z = 0` die vier Punkte
 
-| :math:`O` mit den Coordinaten :math:`x = 0, \quad y = 0`,
-| :math:`A` mit den Coordinaten :math:`x = 1, \quad y = 0`,
-| :math:`B` mit den Coordinaten :math:`x = 0, \quad y = 1`,
-| :math:`C` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
+| :g:`O <0030.g1:O>` mit den Coordinaten :math:`x = 0, \quad y = 0`,
+| :g:`A <0030.g1:A>` mit den Coordinaten :math:`x = 1, \quad y = 0`,
+| :g:`B <0030.g1:B>` mit den Coordinaten :math:`x = 0, \quad y = 1`,
+| :g:`C <0030.g1:C>` mit den Coordinaten :math:`x = \frac{1}{2}, \quad y = \frac{1}{2}`,
 
 .. picture:: 0030.g1.svg
-   :alt: Fig. 15 — Fig. 15
-   :caption: **Fig. 15.** Fig. 15
+   :alt: Fig. 15 — Ebene Geometrie mit veränderter Längenmessung (Unabhängigkeit von Axiom IV 6).
+   :caption: **Fig. 15.** Nicht-congruentes Modell zur Unabhängigkeit des Axioms IV 6 (§ 11).
 
-so sind in den beiden (rechtwinkligen) Dreiecken :math:`OAC` und :math:`OBC` die Winkel bei :math:`C` und die anliegenden Seiten entsprechend congruent, da die Seite :math:`OC` beiden Dreiecken gemeinsam ist und die Strecken :math:`AC` und :math:`BC` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :math:`OA` und :math:`OB` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
+so sind in den beiden (rechtwinkligen) Dreiecken :g:`OAC <0030.g1:< O A C >>` und :g:`OBC <0030.g1:< O B C >>` die Winkel bei :g:`C <0030.g1:C>` und die anliegenden Seiten entsprechend congruent, da die Seite :g:`OC <0030.g1:/ O C />` beiden Dreiecken gemeinsam ist und die Strecken :g:`AC <0030.g1:/ A C />` und :g:`BC <0030.g1:/ B C />` die gleiche Länge :math:`\frac{1}{2}` besitzen. Dagegen haben die dritten Seiten :g:`OA <0030.g1:/ O A />` und :g:`OB <0030.g1:/ O B />` die Länge :math:`1`, bez. :math:`\sqrt{2}` und sind daher nicht einander congruent.
 
 Es ist auch nicht schwer, in dieser Geometrie zwei Dreiecke zu finden, für welche das Axiom IV 6 selbst nicht erfüllt ist.

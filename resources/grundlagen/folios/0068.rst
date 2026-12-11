@@ -18,9 +18,9 @@ sein muss; mithin ist auch
 
 Endlich betrachten wir die Figur :math:`F''H_2C'C''H_1F'F''`. Da in derselben
 
-| :math:`F''H_2` parallel :math:`C'F'` parallel :math:`C''H_1`,
-| :math:`H_2C'` parallel :math:`F''C''` parallel :math:`H_1F'`,
-| :math:`C'C''` parallel :math:`H_1H_2`
+| :g:`F''H_2` parallel :g:`C'F'` parallel :g:`C''H_1`,
+| :g:`H_2C'` parallel :g:`F''C''` parallel :g:`H_1F'`,
+| :g:`C'C'' <0067.g1:/ C1 C2 />` parallel :g:`H_1H_2`
 
 ausfällt, so erkennen wir hierin die Figur 41 wieder, die wir in § 25 zum Beweise für das commutative Gesetz der Addition benutzt haben. Die entsprechenden Schlüsse wie dort zeigen dann, dass
 
@@ -48,15 +48,15 @@ Zum Beweise der *zweiten* Formel des distributiven Gesetzes dient die völlig ve
 
 und es läuft
 
-| :math:`GH` parallel :math:`G'H'` parallel zur festen Geraden :math:`OA`,
-| :math:`AH` parallel :math:`A'H'` parallel zur festen Geraden :math:`OB`
+| :g:`GH <0069.g1:/ G H />` parallel :g:`G'H' <0069.g1:/ G1 H1 />` parallel zur festen Geraden :g:`OA <0069.g1:[ O A ]>`,
+| :g:`AH <0069.g1:/ A H />` parallel :g:`A'H' <0069.g1:/ A1 H1 />` parallel zur festen Geraden :g:`OB <0069.g1:[ O B ]>`
 
 und ferner
 
-| :math:`AB` parallel :math:`A'B'`,
-| :math:`BD` parallel :math:`B'D'`,
-| :math:`DG` parallel :math:`D'G'`,
-| :math:`HJ` parallel :math:`H'J'`.
+| :g:`AB <0069.g1:/ A B />` parallel :g:`A'B' <0069.g1:/ A1 B1 />`,
+| :g:`BD <0069.g1:/ B D />` parallel :g:`B'D' <0069.g1:/ B1 D1 />`,
+| :g:`DG <0069.g1:/ G D />` parallel :g:`D'G' <0069.g1:/ G1 D1 />`,
+| :g:`HJ <0069.g1:/ H J />` parallel :g:`H'J' <0069.g1:/ H1 J1 />`.
 
 Die Behauptung läuft darauf hinaus, dass dann auch
 
@@ -66,4 +66,4 @@ Die Behauptung läuft darauf hinaus, dass dann auch
 
 sein muss.
 
-Wir bezeichnen die Punkte, in denen :math:`BD` und :math:`GD` die Gerade :math:`AH` treffen, bez. mit :math:`C` und :math:`F` und ferner die Punkte, in denen :math:`B'D'` und :math:`G'D'` die Gerade :math:`A'H'` treffen, bez. mit :math:`C'` und :math:`F'`;
+Wir bezeichnen die Punkte, in denen :g:`BD <0069.g1:/ B D />` und :g:`GD <0069.g1:/ G D />` die Gerade :g:`AH <0069.g1:/ A H />` treffen, bez. mit :g:`C <0069.g1:C>` und :g:`F <0069.g1:F>` und ferner die Punkte, in denen :g:`B'D' <0069.g1:/ B1 D1 />` und :g:`G'D' <0069.g1:/ G1 D1 />` die Gerade :g:`A'H' <0069.g1:/ A1 H1 />` treffen, bez. mit :g:`C' <0069.g1:C1>` und :g:`F' <0069.g1:F1>`;

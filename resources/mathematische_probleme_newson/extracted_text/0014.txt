@@ -1,0 +1,48 @@
+450            HILBERT: MATHEMATICAL    PROBLEMS.       [July,
+
+ euclidean geometry.     If we require further that that axiom
+ be not satisfied whereby, of three points of a straight
+ line, one and only one lies between the other two, we obtain
+ Riemann’s (elliptic) geometry, so that this geometry ap-
+ pears to be the next after Lobachevsky’s.       If we wish to
+ carry out a similar investigation with respect to the axiom
+ of Archimedes, we must look upon this as not satisfied, and
+ we arrive thereby at the non-archimedean geometries which
+ have been investigated by Veronese and myself. The more
+ general question now arises: Whether from other sugges-
+ tive standpoints geometries may not be devised which, with
+ equal right, stand next to euclidean geometry. Here I
+ should like to direct your attention to a theorem which
+has, indeed, been employed by many authors as a defini-
+tion of a straight line, viz., that the straight line is the
+ shortest distance between two points. The essential con-
+tent of this statement reduces to the theorem of Euclid that
+in a triangle the sum of two sides is always greater than the
+third side—a theorem which, as is easily seen, deals solely
+with elementary concepts, i. ¢., with such as are de-
+rived directly from the axioms, and is therefore more acces-
+sible to logical investigation.   Euclid proved this theorem,
+with the help of the theorem of the exterior angle, on the
+basis of the congruence theorems.      Now it is readily shown
+that this theorem of Euclid cannot be proved solely on
+the basis of those congruence theorems which relate to the
+application of segments and angles, but that one of the
+theorems on the congruence of triangles is necessary.       We
+are asking, then, for a geometry in which all the axioms of
+ordinary euclidean geometry hold, and in particular all
+the congruence axioms except the one of the congruence of
+triangles (or all except the theorem of the equality of the
+base angles in the isosceles triangle), and in which, besides,
+the proposition that in every triangle the sum of two sides is
+greater than the third is assumed as a particular axiom.
+   One finds that such a geometry really exists and is no
+other than that which Minkowski constructed in his book,
+Geometrie der Zahlen,* and made the basis of his arith-
+metical investigations.     Minkowski’s is therefore also a
+geometry standing next to the ordinary euclidean geometry;
+it is essentially characterized by the following stipulations :
+   1. The points which are at equal distances from a fixed
+point O lie on a convex closed surface of the ordinary eucli-
+dean space with O as a center.
+
+  * Leipzig, 1896.

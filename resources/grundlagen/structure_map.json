@@ -1720,18 +1720,18 @@
       "breadcrumb_title": "Foundations of Geometry",
       "title": "Foundations of Geometry",
       "book_title": "Foundations of Geometry",
-      "book_subtitle": "Grundlagen der Geometrie — David Hilbert (1899)",
+      "book_subtitle": "Grundlagen der Geometrie",
       "author": "David Hilbert",
       "publisher": "Verlag von B. G. Teubner, Leipzig",
       "location": "Leipzig / Göttingen",
       "year": 1899,
       "languages": "English, German",
-      "tracks": "English: index | German (1899): title-de | Summary: summary",
+      "tracks": "English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary",
       "folios": "0005, 0007",
       "kicker": "Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures",
       "description": "David Hilbert's 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend's 1902 historical translation.",
-      "excerpt": "David Hilbert's 1899 axiomatic foundation of Euclidean geometry across five axiom groups, consistency and independence models, segment arithmetic, plane area, Desargues, Pascal, and ruler-and-gauge constructions.",
-      "card_image": "grundlagen/chapter_01/sec_03/0013.g1.svg",
+      "excerpt": "An axiomatic investigation of Euclidean geometry across five groups of axioms, independence models, segment arithmetic, plane area, Desargues's and Pascal's theorems, and constructions by straightedge and segment-transporter.",
+      "card_image": "grundlagen/chapter_05/sec_23/0059.g1.svg",
       "media_style": "vector",
       "featured": 1,
       "anchors": [
@@ -1764,9 +1764,9 @@
       "breadcrumb_title": "Chapter I",
       "order": 2,
       "title": "Chapter I",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025",
-      "excerpt": "Establishes the primitive elements (points, lines, planes) and Hilbert's five independent axiom groups—incidence, order, parallels, congruence, and Archimedean continuity—across §§ 1–8 with Figures 1–13.",
+      "excerpt": "Points, straight lines, and planes bounded by the five axiom groups—incidence, order, parallels, congruence, and continuity.",
       "card_image": "sec_03/0013.g1.svg",
       "media_style": "vector",
       "anchors": [
@@ -1775,7 +1775,7 @@
         "grundlagen-chapter-1-de",
         "grundlagen-chapter-1-notes"
       ],
-      "rubric": "*Kapitel I: Die fünf Axiomgruppen* — §§ 1–8 (pp. 4–19 · Figs. 1–13)",
+      "rubric": "*Die fünf Axiomgruppen*",
       "collection": {
         "sort": "order"
       },
@@ -1788,9 +1788,9 @@
       "breadcrumb_title": "Chapter II",
       "order": 3,
       "title": "Chapter II",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032",
-      "excerpt": "Proves relative consistency via the countable Pythagorean field Omega and constructs non-Euclidean, non-congruence, and non-Archimedean models across §§ 9–12 with Figures 14–15.",
+      "excerpt": "Relative consistency of the axiom system and the mutual independence of parallels, congruence, and Archimedean continuity.",
       "card_image": "sec_09/0027.g1.svg",
       "media_style": "vector",
       "anchors": [
@@ -1799,7 +1799,7 @@
         "grundlagen-chapter-2-de",
         "grundlagen-chapter-2-notes"
       ],
-      "rubric": "*Kapitel II: Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome* — §§ 9–12 (pp. 19–26 · Figs. 14–15)",
+      "rubric": "*Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome*",
       "collection": {
         "sort": "order"
       },
@@ -1812,9 +1812,9 @@
       "breadcrumb_title": "Chapter III",
       "order": 4,
       "title": "Chapter III",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
-      "excerpt": "Establishes Euclidean proportion and similarity without the Archimedean axiom by proving Pascal's theorem and building a commutative segment calculus across §§ 13–17 with Figures 16–27.",
+      "excerpt": "Pascal's theorem, the geometric calculus of segments, and the theory of proportion without Archimedes's Axiom.",
       "card_image": "sec_14/0034.g1.svg",
       "media_style": "vector",
       "anchors": [
@@ -1823,7 +1823,7 @@
         "grundlagen-chapter-3-de",
         "grundlagen-chapter-3-notes"
       ],
-      "rubric": "*Kapitel III: Die Lehre von den Proportionen* — §§ 13–17 (pp. 26–39 · Figs. 16–27)",
+      "rubric": "*Die Lehre von den Proportionen*",
       "collection": {
         "sort": "order"
       },
@@ -1836,9 +1836,9 @@
       "breadcrumb_title": "Chapter IV",
       "order": 5,
       "title": "Chapter IV",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
-      "excerpt": "Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35.",
+      "excerpt": "Equidecomposability, equal polygonal content, finite additivity of triangular measure, and plane area without continuity.",
       "card_image": "sec_18/0047.g1.svg",
       "media_style": "vector",
       "anchors": [
@@ -1847,7 +1847,7 @@
         "grundlagen-chapter-4-de",
         "grundlagen-chapter-4-notes"
       ],
-      "rubric": "*Kapitel IV: Die Lehre von den Flächeninhalten in der Ebene* — §§ 18–21 (pp. 40–49 · Figs. 28–35)",
+      "rubric": "*Die Lehre von den Flächeninhalten in der Ebene*",
       "collection": {
         "sort": "order"
       },
@@ -1860,10 +1860,10 @@
       "breadcrumb_title": "Chapter V",
       "order": 6,
       "title": "Chapter V",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076",
-      "excerpt": "Proves the unprovability of Desargues's theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across §§ 22–30 with Figures 35a–47.",
-      "card_image": "sec_23/0059.g1.svg",
+      "excerpt": "Planar unprovability of Desargues's theorem without congruence, skew-field segment arithmetic, and spatial embeddability.",
+      "card_image": "sec_22/0056.g1.svg",
       "media_style": "vector",
       "anchors": [
         "grundlagen-chapter-5",
@@ -1871,7 +1871,7 @@
         "grundlagen-chapter-5-de",
         "grundlagen-chapter-5-notes"
       ],
-      "rubric": "*Kapitel V: Der Desarguessche Satz* — §§ 22–30 (pp. 49–70 · Figs. 35a–47)",
+      "rubric": "*Der Desarguessche Satz*",
       "collection": {
         "sort": "order"
       },
@@ -1884,9 +1884,9 @@
       "breadcrumb_title": "Chapter VI",
       "order": 7,
       "title": "Chapter VI",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0077, 0078, 0079, 0080, 0081, 0082, 0083",
-      "excerpt": "Establishes that Pascal's theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.",
+      "excerpt": "Equivalence of Pascal's theorem with commutative multiplication, its Archimedean proof, and its non-Archimedean failure.",
       "card_image": "../chapter_03/sec_14/0037.g1.svg",
       "media_style": "vector",
       "anchors": [
@@ -1895,7 +1895,7 @@
         "grundlagen-chapter-6-de",
         "grundlagen-chapter-6-notes"
       ],
-      "rubric": "*Kapitel VI: Der Pascalsche Satz* — §§ 31–35 (pp. 71–77)",
+      "rubric": "*Der Pascalsche Satz*",
       "collection": {
         "sort": "order"
       },
@@ -1908,9 +1908,9 @@
       "breadcrumb_title": "Chapter VII",
       "order": 8,
       "title": "Chapter VII",
-      "tracks": "English: index | Summary: summary",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
       "folios": "0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094",
-      "excerpt": "Characterizes exact constructions feasible by straightedge and segment-transporter alone through totally positive algebraic extensions and sums of four squares across §§ 36–39 with Figures 48–50.",
+      "excerpt": "Geometric constructions using straightedge and segment-transporter, totally positive fields, and finite criterion of solvability.",
       "card_image": "sec_36/0085.g2.svg",
       "media_style": "vector",
       "anchors": [
@@ -1919,11 +1919,314 @@
         "grundlagen-chapter-7-de",
         "grundlagen-chapter-7-notes"
       ],
-      "rubric": "*Kapitel VII: Die geometrischen Konstruktionen auf Grund der Axiome I–V* — §§ 36–39 (pp. 78–88 · Figs. 48–50)",
+      "rubric": "*Die geometrischen Konstruktionen auf Grund der Axiome I–V*",
       "collection": {
         "sort": "order"
       },
       "subtitle": "Geometrical Constructions Based on Axioms I–V"
+    },
+    {
+      "path": "townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "order": 1,
+      "nav_title": "Foundations of Geometry (Townsend 1902)",
+      "breadcrumb_title": "Foundations of Geometry (1902)",
+      "title": "The Foundations of Geometry",
+      "tracks": "English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0005, 0007",
+      "excerpt": "Authorized 1902 English translation of Hilbert's Göttingen Festschrift by Edgar Jerome Townsend.",
+      "card_image": "grundlagen/chapter_05/sec_23/0059.g1.svg",
+      "media_style": "vector",
+      "anchors": [
+        "grundlagen-townsend"
+      ],
+      "rubric": "*Authorized Translation by Edgar Jerome Townsend, Ph.D.* (The Open Court Publishing Company, Chicago, 1902)",
+      "collection_heading": "Contents",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_01/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel I",
+      "breadcrumb_title": "Kapitel I",
+      "order": 2,
+      "title": "Kapitel I",
+      "subtitle": "Die fünf Axiomgruppen",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025",
+      "excerpt": "Die Grundelemente der Geometrie — Punkte, Gerade, Ebenen — und die fünf Gruppen der Verknüpfungs-, Anordnungs-, Parallelen-, Congruenz- und Stetigkeitsaxiome.",
+      "card_image": "sec_03/0013.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Die fünf Axiomgruppen*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_01/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter I (1902)",
+      "breadcrumb_title": "Chapter I (1902)",
+      "order": 2,
+      "title": "Chapter I",
+      "subtitle": "The Five Groups of Axioms",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025",
+      "excerpt": "The three systems of elements—points, straight lines, and planes—and the five groups of axioms of connection, order, parallels, congruence, and continuity.",
+      "card_image": "sec_03/0013.g1.svg",
+      "media_style": "vector",
+      "rubric": "*The Five Groups of Axioms* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_02/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel II",
+      "breadcrumb_title": "Kapitel II",
+      "order": 3,
+      "title": "Kapitel II",
+      "subtitle": "Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032",
+      "excerpt": "Der arithmetische Nachweis der Widerspruchslosigkeit und die Unabhängigkeit des Parallelen-, Congruenz- und Archimedischen Axioms.",
+      "card_image": "sec_09/0027.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_02/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter II (1902)",
+      "breadcrumb_title": "Chapter II (1902)",
+      "order": 3,
+      "title": "Chapter II",
+      "subtitle": "The Compatibility and Mutual Independence of the Axioms",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032",
+      "excerpt": "Proof of the compatibility of the axioms and of the mutual independence of parallels, congruence, and Archimedean continuity.",
+      "card_image": "sec_09/0027.g1.svg",
+      "media_style": "vector",
+      "rubric": "*The Compatibility and Mutual Independence of the Axioms* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_03/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel III",
+      "breadcrumb_title": "Kapitel III",
+      "order": 4,
+      "title": "Kapitel III",
+      "subtitle": "Die Lehre von den Proportionen",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "excerpt": "Der Pascalsche Satz, die geometrische Streckenrechnung und die Proportionenlehre ohne Benutzung des Archimedischen Axioms.",
+      "card_image": "sec_14/0034.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Die Lehre von den Proportionen*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_03/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter III (1902)",
+      "breadcrumb_title": "Chapter III (1902)",
+      "order": 4,
+      "title": "Chapter III",
+      "subtitle": "The Theory of Proportion",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "excerpt": "Pascal's theorem, an algebra of segments, and the fundamental theorems of proportion established without Archimedes's axiom.",
+      "card_image": "sec_14/0034.g1.svg",
+      "media_style": "vector",
+      "rubric": "*The Theory of Proportion* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_04/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel IV",
+      "breadcrumb_title": "Kapitel IV",
+      "order": 5,
+      "title": "Kapitel IV",
+      "subtitle": "Die Lehre von den Flächeninhalten in der Ebene",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "excerpt": "Flächengleichheit und Inhaltsgleichheit der Polygone sowie das Flächenmass der Dreiecke ohne das Archimedische Axiom.",
+      "card_image": "sec_18/0047.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Die Lehre von den Flächeninhalten in der Ebene*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_04/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter IV (1902)",
+      "breadcrumb_title": "Chapter IV (1902)",
+      "order": 5,
+      "title": "Chapter IV",
+      "subtitle": "The Theory of Plane Areas",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "excerpt": "Equal area and equal content of polygons, triangular area measure, and Comparison of bases and altitudes without Archimedes's axiom.",
+      "card_image": "sec_18/0047.g1.svg",
+      "media_style": "vector",
+      "rubric": "*The Theory of Plane Areas* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_05/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel V",
+      "breadcrumb_title": "Kapitel V",
+      "order": 6,
+      "title": "Kapitel V",
+      "subtitle": "Der Desarguessche Satz",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076",
+      "excerpt": "Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Congruenzaxiome, die neue Streckenrechnung und der räumliche Aufbau.",
+      "card_image": "sec_22/0056.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Der Desarguessche Satz*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_05/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter V (1902)",
+      "breadcrumb_title": "Chapter V (1902)",
+      "order": 6,
+      "title": "Chapter V",
+      "subtitle": "Desargues's Theorem",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076",
+      "excerpt": "Demonstration of Desargues's theorem by space axioms, its impossibility in the plane without congruence, and a new algebra of segments.",
+      "card_image": "sec_22/0056.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Desargues's Theorem* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_06/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel VI",
+      "breadcrumb_title": "Kapitel VI",
+      "order": 7,
+      "title": "Kapitel VI",
+      "subtitle": "Der Pascalsche Satz",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0077, 0078, 0079, 0080, 0081, 0082, 0083",
+      "excerpt": "Der Zusammenhang des Pascalschen Satzes mit dem commutativen Gesetz der Multiplikation in Archimedischen und nicht-Archimedischen Zahlensystemen.",
+      "card_image": "../chapter_03/sec_14/0037.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Der Pascalsche Satz*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_06/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter VI (1902)",
+      "breadcrumb_title": "Chapter VI (1902)",
+      "order": 7,
+      "title": "Chapter VI",
+      "subtitle": "Pascal's Theorem",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0077, 0078, 0079, 0080, 0081, 0082, 0083",
+      "excerpt": "Two theorems on the possibility of proving Pascal's theorem and the commutative law of multiplication in Archimedean and non-Archimedean number-systems.",
+      "card_image": "../chapter_03/sec_14/0037.g1.svg",
+      "media_style": "vector",
+      "rubric": "*Pascal's Theorem* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
+    },
+    {
+      "path": "chapter_07/de.rst",
+      "type": "de",
+      "language": "de",
+      "canonical_id": "Kapitel VII",
+      "breadcrumb_title": "Kapitel VII",
+      "order": 8,
+      "title": "Kapitel VII",
+      "subtitle": "Die geometrischen Construktionen auf Grund der Axiome I–V",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094",
+      "excerpt": "Construktionen allein mit Lineal und Streckenübertrager, Summen von Quadraten und das Kriterium für die Ausführbarkeit.",
+      "card_image": "sec_36/0085.g2.svg",
+      "media_style": "vector",
+      "rubric": "*Die geometrischen Construktionen auf Grund der Axiome I–V*",
+      "collection": {
+        "sort": "order",
+        "track": "de"
+      }
+    },
+    {
+      "path": "chapter_07/townsend.rst",
+      "type": "translation",
+      "language": "en",
+      "canonical_id": "Chapter VII (1902)",
+      "breadcrumb_title": "Chapter VII (1902)",
+      "order": 8,
+      "title": "Chapter VII",
+      "subtitle": "Geometrical Constructions Based Upon Axioms I–V",
+      "tracks": "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+      "folios": "0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094",
+      "excerpt": "Constructions executed with straight-edge and transferer of segments alone, representations as sums of squares, and conditions for their possibility.",
+      "card_image": "sec_36/0085.g2.svg",
+      "media_style": "vector",
+      "rubric": "*Geometrical Constructions Based Upon Axioms I–V* (Townsend, 1902)",
+      "collection": {
+        "sort": "order",
+        "track": "townsend"
+      }
     }
   ]
 }

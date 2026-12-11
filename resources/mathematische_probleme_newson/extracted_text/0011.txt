@@ -1,0 +1,47 @@
+1902.]        HILBERT : MATHEMATICAL           PROBLEMS.             447
+
+partial. assemblage may have a first element, i. ¢., whether
+the continuum cannot be considered as a well ordered
+assemblage—a question which Cantor thinks must be an-
+swered in the affirmative.  It appears to me most desirable
+to obtain a direct proof of this remarkable statement of
+Cantor’s, perhaps by actually giving an arrangement of
+numbers such that in every partial system a first number
+can be pointed out.
+
+  2. Tue    CoMPATIBILITY       OF THE ARITHMETIOAL           AxtoMs.
+   When we are engaged in investigating the foundations of
+@ science, we must set up a system of axioms which con-
+tains an exact and complete description of the relations
+subsisting between the elementary ideas of that science.
+The axioms so set up are at the same time the definitions
+of those elementary ideas; and no statement within the
+realm of the science whose foundation we are testing is held
+to be correct unless it can be derived from those axioms by
+means of a finite number of logical steps. Upon closer con-
+sideration the question arises: Whether, in any way, certain
+statements of single axioms depend upon one another, and whether
+the axioms may not therefore contain certain parts in common,
+which must be isolated if one wishes to arrive at a system of
+axioms that shall be altogether independent of one another.
+   But above all I wish to designate the following as the
+most important among the numerous questions which can
+be asked with regard to the axioms: To prove that they are
+not contradictory, that is, that a finite number of logical steps based
+upon them can never lead to contradictory results.
+   In geometry, the proof of the compatibility of the axioms
+can be effected by constructing a suitable field of numbers,
+such that analogous relations between the numbers of this
+field correspond to the geometrical axioms.          Any contradic-
+tion in the deductionsfrom thegeometrical axioms mustthere-
+upon be recognizable in the arithmetic of this field of num-
+bers. In this way the desired proof for the compatibility of
+the geometrical axioms is made to depend upon the theorem
+of the compatibility of the arithmetical axioms.
+   On the other hand a direct method is needed for the
+proof of the compatibility of the arithmetical axioms. The
+axioms of arithmetic are essentially nothing else than the
+known rules of calculation, with the addition of the axiom
+of continuity. I recently collected them * and in so doing
+   * Jahresbericht der Deutschen Mathematiker-Vereinigung, vol. 8 (1900),
+p. 180.

@@ -5,7 +5,7 @@
 
 .. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
 
-The question of the possibility of geometrical constructions by the aid of a straight-edge and a transferer of segments necessitates, for its complete treatment, particular theorems of an arithmetical and algebraic character, which, it appears to me, are themselves of interest. Since the time of Fermat, it has been known that every positive integral rational number can be represented as the sum of four squares. This theorem of Fermat permits the following remarkable generalization:
+The question of the possibility of geometrical constructions by the aid of a straight-edge and a transferer of segments necessitates, for its complete treatment, particular theorems of an arithmetical and algebraic character, which, it appears to me, are themselves of interest. Since the time of :person:`Fermat <fermat>`, it has been known that every positive integral rational number can be represented as the sum of four squares. This theorem of Fermat permits the following remarkable generalization:
 
 **Definition**. Let :math:`k` be an arbitrary number field and let :math:`m` be its degree. We will denote by :math:`k^{\prime}`, :math:`k^{\prime\prime}`, ..., :math:`k^{(m-1)}` the :math:`m-1` number fields conjugate to :math:`k`. If, among the :math:`m` fields :math:`k`, :math:`k^{\prime}, k^{\prime\prime}, \ldots, k^{(m-1)}` there is one or more formed entirely of real numbers, then we call these fields real. Suppose that the fields :math:`k`, :math:`k^\prime`, ..., :math:`k^{(s-1)}` are such. A number :math:`\alpha` of the field :math:`k` is called in this case *totally positive in* :math:`k`, whenever the :math:`s` numbers conjugate to :math:`\alpha`, contained respectively in :math:`k`, :math:`k^\prime`, :math:`k^{\prime\prime}`, ..., :math:`k^{(s-1)}` are all positive. However, if in each of the :math:`m` fields :math:`k`, :math:`k^\prime`, :math:`k^{\prime\prime}`, ..., :math:`k^{(m-1)}` there are also imaginary numbers present, we call every number :math:`\alpha` in :math:`k` *totally positive*.
 
@@ -69,9 +69,9 @@ represents, necessarily, an integral rational function of :math:`x` which is div
 
 It would be perhaps difficult to formulate and to demonstrate the corresponding proposition for integral functions of two or more variables. However, I will here merely remark that I have demonstrated in an entirely different manner the possibility of representing any “definite” integral rational function of two variables as the quotient of sums of squares of integral functions, upon the hypothesis that the functions represented may have as coefficients not only rational but *any* real numbers. [#fn2]_
 
-.. [#fn1] “Ueber die Theorie der relativquadratischen Zahlkörper,” *Jahresbericht der Deutschen Math. Vereinigung*, Vol. 6, 1899, and *Math. Annalen*, Vol. 51. See, also, “Ueber die Theorie der relativ-Abelschen Zahlkörper” *Nachr.\ der K. Ges.\ der Wiss.\ zu Göttingen*, 1898.
+.. [#fn1] :cite:`“Ueber die Theorie der relativquadratischen Zahlkörper,” *Jahresbericht der Deutschen Math. Vereinigung*, Vol. 6, 1899, and *Math. Annalen*, Vol. 51 <hilbert:1899:relativquadratisch>`. See, also, :cite:`“Ueber die Theorie der relativ-Abelschen Zahlkörper” *Nachr. der K. Ges. der Wiss. zu Göttingen*, 1898 <hilbert:1898:relativabelsch>`.
 
-.. [#fn2] See “Ueber ternäre definite Formen,” *Acta mathematica*, Vol. 17.
+.. [#fn2] See :cite:`“Ueber ternäre definite Formen,” *Acta mathematica*, Vol. 17 <hilbert:1893:ternaere>`.
 
 .. toctree::
    :hidden:

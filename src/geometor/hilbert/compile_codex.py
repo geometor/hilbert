@@ -164,7 +164,7 @@ def _build_grundlagen_index() -> str:
         ":order: 1",
         ":nav_title: Foundations of Geometry",
         ":book_title: Foundations of Geometry",
-        ":book_subtitle: Grundlagen der Geometrie — David Hilbert (1899 / 1902)",
+        ":book_subtitle: Grundlagen der Geometrie",
         ":author: David Hilbert",
         ":year: 1899",
         "",

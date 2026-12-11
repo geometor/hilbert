@@ -1,4 +1,4 @@
-:excerpt: Axiom Group IV replaces Euclidean superposition with six relational axioms of congruence—three linear axioms for segment transport and addition (IV 1–3), two for angle transport and transitivity (IV 4–5), and Axiom IV 6 linking segments and angles in triangles.
+:excerpt: Segment and angle transport, addition of segments, and the fundamental triangle congruence axiom linking length and angle.
 :subtitle: Axiom Group IV: Axioms of Congruence
 
 .. _grundlagen-en-s6:
@@ -10,7 +10,7 @@ The axioms of this group define the concept of :term:`congruence <congruenz>` or
 
 **Explanation.** Segments stand in certain mutual relations to one another, for the description of which the word “congruent” serves us in particular.
 
-**IV 1.** If :math:`A, B` are two points upon a straight line :math:`a`, and :math:`A'` is a point upon the same or another straight line :math:`a'`, then on a given side of the straight line :math:`a'` from :math:`A'` one can always find one and only one point :math:`B'` such that the segment :math:`AB` (or :math:`BA`) is congruent to the segment :math:`A'B'`, in symbols:
+**IV 1.** If :g:`A <0017.g1:A>`, :g:`B <0017.g1:B>` are two points upon a straight line :g:`a <0017.g1:a>`, and :g:`A' <0017.g1:A1>` is a point upon the same or another straight line :g:`a' <0017.g1:a1>`, then on a given side of the straight line :g:`a' <0017.g1:a1>` from :g:`A' <0017.g1:A1>` one can always find one and only one point :g:`B' <0017.g1:B1>` such that the segment :g:`AB <0017.g1:/ A B />` (or :g:`BA <0017.g1:/ A B />`) is congruent to the segment :g:`A'B' <0017.g1:/ A1 B1 />`, in symbols:
 
 .. math::
 
@@ -24,7 +24,7 @@ Every segment is congruent to itself; that is, we always have
 
 We also say more briefly that every segment can be *laid off* in a uniquely determined manner from a given point upon a given side of a given straight line.
 
-**IV 2.** If a segment :math:`AB` is congruent both to the segment :math:`A'B'` and to the segment :math:`A''B''`, then :math:`A'B'` is also congruent to the segment :math:`A''B''`; that is, if :math:`AB \equiv A'B'` and :math:`AB \equiv A''B''`, then :math:`A'B' \equiv A''B''` as well.
+**IV 2.** If a segment :g:`AB <0017.g1:/ A B />` is congruent both to the segment :g:`A'B' <0017.g1:/ A1 B1 />` and to the segment :g:`A''B''`, then :g:`A'B' <0017.g1:/ A1 B1 />` is also congruent to the segment :g:`A''B''`; that is, if :math:`AB \equiv A'B'` and :math:`AB \equiv A''B''`, then :math:`A'B' \equiv A''B''` as well.
 
 **IV 3.** Let :g:`AB <0017.g1:/ A B />` and :g:`BC <0017.g1:/ B C />` be two segments without common points upon the straight line :g:`a <0017.g1:a>`, and furthermore let :g:`A'B' <0017.g1:/ A1 B1 />` and :g:`B'C' <0017.g1:/ B1 C1 />` be two segments upon the same or another straight line :g:`a' <0017.g1:a1>` likewise without common points; if then :g:`AB <0017.g1:/ A B />` :math:`\equiv` :g:`A'B' <0017.g1:/ A1 B1 />` and :g:`BC <0017.g1:/ B C />` :math:`\equiv` :g:`B'C' <0017.g1:/ B1 C1 />`, then we always have :g:`AC <0017.g1:/ A C />` :math:`\equiv` :g:`A'C' <0017.g1:/ A1 C1 />` as well.
 
@@ -32,9 +32,9 @@ We also say more briefly that every segment can be *laid off* in a uniquely dete
    :alt: Fig. 8 — Two straight lines a and a' carrying collinear points A, B, C and A', B', C' illustrating segment addition (Axiom IV 3).
    :caption: **Fig. 8.** Addition of adjacent collinear congruent segments (Axiom IV 3).
 
-**Definition.** Let :math:`\alpha` be an arbitrary plane, and let :math:`h, k` be any two distinct :term:`half-rays <halbstrahl>` in :math:`\alpha` emanating from a point :math:`O` and belonging to different straight lines. The system of these two half-rays :math:`h, k` we call an *angle* and denote by :math:`\angle(h, k)` or :math:`\angle(k, h)`. From Axioms II 1–5 it is easily inferred that the half-rays :math:`h` and :math:`k`, taken together with the point :math:`O`, separate the remaining points of the plane :math:`\alpha` into two regions of the following character: if :math:`A` is a point of the one region and :math:`B` is a point of the other, then every polygonal chain connecting :math:`A` with :math:`B` either passes through :math:`O` or has at least one point in common with :math:`h` or :math:`k`; if, on the other hand, :math:`A, A'` are points of the same region, then there always exists a polygonal chain connecting :math:`A` with :math:`A'` that passes neither through :math:`O` nor through any point of the half-rays :math:`h, k`. One of these two regions is distinguished from the other in that every segment connecting any two points of this distinguished region lies wholly within it; this distinguished region shall be called the *interior* of the angle :math:`(h, k)`, in distinction from the other region, which shall be called the *exterior* of the angle :math:`(h, k)`. The half-rays :math:`h, k` are called the *sides* of the angle, and the point :math:`O` is called the *vertex* of the angle.
+**Definition.** Let :g:`α` be an arbitrary plane, and let :g:`h`, :g:`k` be any two distinct :term:`half-rays <halbstrahl>` in :g:`α` emanating from a point :g:`O` and belonging to different straight lines. The system of these two half-rays :g:`h`, :g:`k` we call an *angle* and denote by :math:`\angle(h, k)` or :math:`\angle(k, h)`. From Axioms II 1–5 it is easily inferred that the half-rays :g:`h` and :g:`k`, taken together with the point :g:`O`, separate the remaining points of the plane :g:`α` into two regions of the following character: if :g:`A <0017.g1:A>` is a point of the one region and :g:`B <0017.g1:B>` is a point of the other, then every polygonal chain connecting :g:`A <0017.g1:A>` with :g:`B <0017.g1:B>` either passes through :g:`O` or has at least one point in common with :g:`h` or :g:`k`; if, on the other hand, :g:`A <0017.g1:A>`, :g:`A' <0017.g1:A1>` are points of the same region, then there always exists a polygonal chain connecting :g:`A <0017.g1:A>` with :g:`A' <0017.g1:A1>` that passes neither through :g:`O` nor through any point of the half-rays :g:`h`, :g:`k`. One of these two regions is distinguished from the other in that every segment connecting any two points of this distinguished region lies wholly within it; this distinguished region shall be called the *interior* of the angle :g:`(h, k)`, in distinction from the other region, which shall be called the *exterior* of the angle :g:`(h, k)`. The half-rays :g:`h`, :g:`k` are called the *sides* of the angle, and the point :g:`O` is called the *vertex* of the angle.
 
-**IV 4.** Let an angle :math:`\angle(h, k)` in a plane :math:`\alpha` and a straight line :math:`a'` in a plane :math:`\alpha'`, together with a definite side of :math:`a'` in :math:`\alpha'`, be given. Let :math:`h'` denote a half-ray of the straight line :math:`a'` emanating from a point :math:`O'`: then in the plane :math:`\alpha'` there exists one and only one half-ray :math:`k'` such that the angle :math:`(h, k)` (or :math:`(k, h)`) is congruent to the angle :math:`(h', k')` and at the same time all interior points of the angle :math:`(h', k')` lie on the given side of :math:`a'`, in symbols:
+**IV 4.** Let an angle :math:`\angle(h, k)` in a plane :g:`α` and a straight line :g:`a' <0017.g1:a1>` in a plane :g:`α'`, together with a definite side of :g:`a' <0017.g1:a1>` in :g:`α'`, be given. Let :g:`h'` denote a half-ray of the straight line :g:`a' <0017.g1:a1>` emanating from a point :g:`O'`: then in the plane :g:`α'` there exists one and only one half-ray :g:`k'` such that the angle :g:`(h, k)` (or :g:`(k, h)`) is congruent to the angle :g:`(h', k')` and at the same time all interior points of the angle :g:`(h', k')` lie on the given side of :g:`a' <0017.g1:a1>`, in symbols:
 
 .. math::
 
@@ -48,11 +48,11 @@ Every angle is congruent to itself; that is, we always have
 
 We also say briefly that every angle can be *laid off* in a uniquely determined manner in a given plane upon a given side of a given half-ray.
 
-**IV 5.** If an angle :math:`(h, k)` is congruent both to the angle :math:`(h', k')` and to the angle :math:`(h'', k'')`, then the angle :math:`(h', k')` is also congruent to the angle :math:`(h'', k'')`; that is, if :math:`\angle(h, k) \equiv \angle(h', k')` and :math:`\angle(h, k) \equiv \angle(h'', k'')`, then we always have :math:`\angle(h', k') \equiv \angle(h'', k'')`.
+**IV 5.** If an angle :g:`(h, k)` is congruent both to the angle :g:`(h', k')` and to the angle :g:`(h'', k'')`, then the angle :g:`(h', k')` is also congruent to the angle :g:`(h'', k'')`; that is, if :math:`\angle(h, k) \equiv \angle(h', k')` and :math:`\angle(h, k) \equiv \angle(h'', k'')`, then we always have :math:`\angle(h', k') \equiv \angle(h'', k'')`.
 
-**Explanation.** Let a triangle :math:`ABC` be given; we denote the two half-rays emanating from :math:`A` and passing through :math:`B` and :math:`C` by :math:`h` and :math:`k` respectively. The angle :math:`(h, k)` is then called the angle of triangle :math:`ABC` *included by the sides* :math:`AB` *and* :math:`AC`, or *opposite the side* :math:`BC`; it contains in its interior all interior points of triangle :math:`ABC` and is denoted by :math:`\angle BAC` or :math:`\angle A`.
+**Explanation.** Let a triangle :g:`ABC` be given; we denote the two half-rays emanating from :g:`A <0017.g1:A>` and passing through :g:`B <0017.g1:B>` and :g:`C <0017.g1:C>` by :g:`h` and :g:`k` respectively. The angle :g:`(h, k)` is then called the angle of triangle :g:`ABC` *included by the sides* :g:`AB <0017.g1:/ A B />` *and* :g:`AC <0017.g1:/ A C />`, or *opposite the side* :g:`BC <0017.g1:/ B C />`; it contains in its interior all interior points of triangle :g:`ABC` and is denoted by :g:`∠BAC` or :g:`∠A <0017.g1:A>`.
 
-**IV 6.** If for two triangles :math:`ABC` and :math:`A'B'C'` the congruences
+**IV 6.** If for two triangles :g:`ABC` and :g:`A'B'C'` the congruences
 
 .. math::
 

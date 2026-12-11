@@ -1,0 +1,68 @@
+{
+  "edition": "naturerkennen_und_logik",
+  "title": "Naturerkennen und Logik (Königsberg Lecture, 1930)",
+  "author": "David Hilbert",
+  "publisher": "Verlag von Julius Springer, Berlin (Die Naturwissenschaften, Vol. 18, Heft 47–49)",
+  "year": 1930,
+  "witness": "Die Naturwissenschaften, Vol. 18, Heft 47–49 (28 November 1930), pp. 959–963",
+  "total_scans": 5,
+  "content_folios": 5,
+  "non_content_folios": 0,
+  "folios": {
+    "0001": {
+      "role": "content",
+      "content": true,
+      "printed_page": "959",
+      "unit": "address",
+      "kind": "body",
+      "notes": "Opening page of Königsberg address (p. 959): title, physics survey, axiomatic method, Drosophila genetics opening; signature 72*"
+    },
+    "0002": {
+      "role": "content",
+      "content": true,
+      "printed_page": "960",
+      "unit": "address",
+      "kind": "body",
+      "notes": "p. 960: Drosophila linear axioms, finiteness vs. infinite, pre-established harmony, spectral theory"
+    },
+    "0003": {
+      "role": "content",
+      "content": true,
+      "printed_page": "961",
+      "unit": "address",
+      "kind": "body",
+      "notes": "p. 961: Critique of Hegel and Kant's a priori; Riemann–Helmholtz physical geometry"
+    },
+    "0004": {
+      "role": "content",
+      "content": true,
+      "printed_page": "962",
+      "unit": "address",
+      "kind": "body",
+      "notes": "p. 962: Geometry as physics, Einstein relativity vs. absolute time, finite attitude (fn. 1), mathematics as mediator"
+    },
+    "0005": {
+      "role": "content",
+      "content": true,
+      "printed_page": "963",
+      "unit": "address",
+      "kind": "body",
+      "notes": "p. 963: Pure mathematics (Gauss, Poincaré, Jacobi), Comte & spectral analysis, 'Wir müssen wissen. Wir werden wissen.'"
+    }
+  },
+  "collections": [],
+  "units": [
+    {
+      "path": "address.rst",
+      "unit": "address",
+      "type": "en",
+      "language": "en",
+      "order": 1,
+      "title": "Logic and the Knowledge of Nature",
+      "subtitle": "Naturerkennen und Logik (Königsberg, 8 September 1930)",
+      "tracks": "English: index | German (1930): de | Summary: summary",
+      "folios": "0001, 0002, 0003, 0004, 0005",
+      "excerpt": "Hilbert's 1930 Königsberg lecture on the axiomatic method, pre-established harmony between thought and nature, Kant's finite a priori, and 'Wir müssen wissen. Wir werden wissen!'"
+    }
+  ]
+}

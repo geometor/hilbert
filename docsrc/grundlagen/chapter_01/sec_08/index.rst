@@ -6,7 +6,7 @@
 :folios: 0025
 :page: 19
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Axiom Group V introduces Archimedes's Axiom as a single linear continuity axiom guaranteeing that finitely many repeated copies of any segment eventually surpass any given point along a straight line.
+:excerpt: Repeated layings-off of a given segment surpassing every point on a line.
 :card_image: 0025.g1.svg
 :media_style: vector
 

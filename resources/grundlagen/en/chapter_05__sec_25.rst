@@ -1,4 +1,4 @@
-:excerpt: Proves the commutative law a + b = b + a and the associative law a + (b + c) = (a + b) + c for the congruence-free segment calculus by applying Desargues's theorem to parallel-sided triangle configurations.
+:excerpt: Commutative and associative laws of addition in the congruence-free segment calculus via parallel-sided triangles.
 :subtitle: The Commutative and Associative Laws of Addition in the New Segment Calculus
 
 .. _grundlagen-en-s25:

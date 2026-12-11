@@ -4,13 +4,13 @@
 :language: de
 :status: verified
 
-gilt; dann ist nach einem bekannten Satze aus der Lehre vom Kreise :math:`CBD'A'` ein Kreisviereck und mithin gilt nach dem Satze von der Congruenz der Peripheriewinkel auf der nämlichen Sehne die Congruenz
+gilt; dann ist nach einem bekannten Satze aus der Lehre vom Kreise :g:`CBD'A' <0037.g1:( A1 C B )>` ein Kreisviereck und mithin gilt nach dem Satze von der Congruenz der Peripheriewinkel auf der nämlichen Sehne die Congruenz
 
 .. math::
 
    (2^*)\quad \angle OBA' \equiv \angle OD'C.
 
-Da :math:`CA'` und :math:`AC'` nach Voraussetzung einander parallel sind, so ist
+Da :g:`CA' <0037.g1:/ C A1 />` und :g:`AC' <0037.g1:/ A C1 />` nach Voraussetzung einander parallel sind, so ist
 
 .. math::
 
@@ -22,13 +22,13 @@ aus :math:`(1^*)` und :math:`(3^*)` folgern wir die Congruenz
 
    \angle OD'B \equiv \angle OAC';
 
-dann aber ist auch :math:`BAD'C'` ein Kreisviereck und mithin gilt nach dem Satze von den Winkeln im Kreisviereck die Congruenz
+dann aber ist auch :g:`BAD'C' <0037.g1:B; 0037.g1:A; 0037.g1:D1; 0037.g1:C1>` ein Kreisviereck und mithin gilt nach dem Satze von den Winkeln im Kreisviereck :just:`[Euclid III.21] <euclid:iii.21>` die Congruenz
 
 .. math::
 
    (4^*)\quad \angle OAD' \equiv \angle OC'B.
 
-Da ferner nach Voraussetzung :math:`CB'` parallel :math:`BC'` ist, so haben wir auch
+Da ferner nach Voraussetzung :g:`CB' <0037.g1:/ C B1 />` parallel :g:`BC' <0037.g1:/ B C1 />` ist, so haben wir auch
 
 .. math::
 
@@ -40,7 +40,7 @@ aus :math:`(4^*)` und :math:`(5^*)` folgern wir die Congruenz
 
    \angle OAD' \equiv \angle OB'C;
 
-diese endlich lehrt, dass :math:`CAD'B'` ein Kreisviereck ist, und mithin gilt auch die Congruenz
+diese endlich lehrt, dass :g:`CAD'B' <0037.g1:C; 0037.g1:A; 0037.g1:D1; 0037.g1:B1>` ein Kreisviereck ist, und mithin gilt auch die Congruenz
 
 .. math::
 
@@ -52,9 +52,9 @@ Aus :math:`(2^*)` und :math:`(6^*)` folgt
 
    \angle OBA' \equiv \angle OAB'
 
-und die Congruenz lehrt, dass :math:`BA'` und :math:`AB'` einander parallel sind, wie es der Pascalsche Satz verlangt.
+und die Congruenz lehrt, dass :g:`BA' <0037.g1:/ B A1 />` und :g:`AB' <0037.g1:/ A B1 />` einander parallel sind, wie es der Pascalsche Satz verlangt.
 
-Fällt :math:`D'` mit einem der Punkte :math:`A', B', C'` zusammen, so wird eine Abänderung dieses Schlussverfahrens nothwendig, die leicht ersichtlich ist.
+Fällt :g:`D' <0037.g1:D1>` mit einem der Punkte :g:`A' <0037.g1:A1>`, :g:`B' <0037.g1:B1>`, :g:`C' <0037.g1:C1>` zusammen, so wird eine Abänderung dieses Schlussverfahrens nothwendig, die leicht ersichtlich ist.
 
 .. unit-break:: grundlagen/chapter_03/sec_15
 

@@ -1,0 +1,48 @@
+446         HILBERT : MATHEMATIOAL        PROBLEMS.        {July,
+
+nite number of the other. The investigations of Cantor
+on such assemblages of points suggest a very plausible
+theorem, which nevertheless, in spite of the most strenu-
+ous efforts, no one has succeeded in proving. This is the
+theorem :
+   Every system of infinitely many real numbers, i. e., every
+assemblage of numbers (or points), is either equivalent to
+the assemblage of natural integers, 1, 2, 3,--- or to the assem-
+blage of all real numbers and therefore to the continuum,
+that is, to the points of a line ; as regards equivalence there
+are, therefore, only two assemblages of numbers, the countable as-
+semblage and the continuum.
+   From this theorem it would follow at once that the con-
+tinuum has the next cardinal number beyond that of the
+countable assemblage; the proof of this theorem would,
+therefore, form a new bridge between the countable assem-
+blage and the continuum.
+   Let me mention another very remarkable statement of
+Cantor’s which stands in the closest connection with the
+theorem mentioned and which, perhaps, offers the key to
+its proof. Any system of real numbers is said to be ordered,
+if for every two numbers of the system it is determined which
+one is the earlier and which the later, and if at the same time
+this determination is of such a kind that, if ais before 6 and
+b is before c, then a always comes before ec. The natural
+arrangement of numbers of a system is defined to be that
+in which the smaller precedes the larger. But there are,
+as is easily seen, infinitely many other ways in which the
+numbers of a system may be arranged.
+   If we think of a definite arrangement of numbers and
+select from them a particular system of these numbers, a
+so-called partial system or assemblage, this partial system
+will also prove to be ordered. Now Cantor considers a
+particular kind of ordered assemblage which he designates
+as a well ordered assemblage and which is characterized
+in this way, that not only in the assemblage itself but
+also in every partial assemblage there exists a first number.
+The system of integers 1, 2, 3, --- in their natural order is
+evidently a well ordered assemblage. On the other hand
+the system of all real numbers, i. e., the continuum in its
+natural order, is evidently not well ordered.       For, if we
+think of the points of a segment of a straight line, with its
+initial point excluded, as our partial assemblage, it will have
+no first element.
+   The question now arises whether the totality of all num-
+bers may not be arranged in another manner so that every

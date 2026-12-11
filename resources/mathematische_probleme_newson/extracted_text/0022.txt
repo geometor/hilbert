@@ -1,0 +1,46 @@
+458            HILBERT :MATHEMATICAL             PROBLEMS.           [July,
+
+   The law, as well as the means essential to its proof, will,
+I believe, result by suitably generalizing the theory of the
+field of the [th roots of unity,* developed by me, and my
+theory of relative quadratic fields.+
+
+10.    DETERMINATION        OF THE SOLVABILITY          OF A    DIOPHAN-
+                            TINE EQUATION.
+   Given a diophantine equation with any number of un-
+known quantities and with rational integral numerical
+coefficients : To devise a process according to which it ean be deter-
+mined by a finite number of operations whether the equation is
+solvable in rational integers.
+11.    QuaprRatic       Forms   WitH    Any    ALGEBRAIC       NUMERICAL
+                          CoEFFICIENTS.
+   Our present knowledge of the theory of quadratic number
+fields {puts us in a position to attack successfully the theory of
+quadratic forms with any number of variables and with any alge-
+braic numerical coefficients. This leads   in particular to the
+interesting problem : to solve a given quadratic equation
+with algebraic numerical coefficients in any number of
+variables by integral or fractional numbers belonging to the
+algebraic realm of rationality determined by the coefficients.
+   The following important problem may form a transition
+to algebra and the theory of functions :
+12.     EXTENSION OF KRONECKER’S THEOREM ON ABELIAN
+      FIeELDs To ANY ALGEBRAIC REALM OF RATIONALITY.
+   The theorem that every abelian number field arises
+from the realm of rational numbers by the composition of
+fields of roots of unity is due to Kronecker. This funda-
+mental theorem in the theory of integral equations con-
+tains two statements, namely :
+   First. It answers the question as to the number and
+   * Jahresber. d. Deutschen Math.-Vereinigung, ‘‘ Ueber die Theorie der
+algebraischen Zahlkorper,’’ vol. 4 (1897), Part V.
+   + Math. Annalen, vol. 51 and Nachrichten d. K. Ges. d. Wiss. zu Got-
+tingen, 1898.
+    t Hilbert, ‘‘ Ueber den Dirichlet’schen biquadratischen Zahlenkorper,”’
+Math. Annalen, vol. 45; ‘‘Ueber die Theorie der relativquadratischen
+Zablkorper,’’ Jahresber. d. Deutschen Mathematiker-Vereinigung, 1897, and
+Math. Annalen, vol. 51; ‘‘ Ueber die Theorie der relativ-Abelschen
+Korper,’’ Nachrichten d. K. Ges. d. Wiss. zu Gottingen, 1898 ;Grundlagen
+der Geometrie, Leipzig, 1899, Chap. VIII, 283 [Translation by Town-
+send, Chicago, 1902].    Cf. also the dissertation of G. Riickle, Gottingen,
+1901.

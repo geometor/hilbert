@@ -1,0 +1,48 @@
+1902.]        HILBERT:   MATHEMATICAL PROBLEMS.           443
+
+axes? Or who would give up the representation of the
+vector field, or the picture of a family of curves or surfaces
+with its envelope which plays so important a part in differ-
+ential geometry, in the theory of differential equations, in
+the foundation of the calculus of variations and in other
+purely mathematical sciences ?
+   The arithmetical symbols are written diagrams and the
+geometrical figures are graphic formulas ; and no mathemati-
+cian could spare these graphic formulas, any more than in
+calculation the insertion and removal of parentheses or the
+use of other analytical signs.
+   The use of geometrical signs as a means of strict proof
+presupposes the exact knowledge and complete mastery of
+the axioms which underlie those figures ; and in order that
+these geometrical figures may be incorporated in the general
+treasure of mathematical signs, there is necessary a rigor-
+ous axiomatic investigation of their conceptual content.
+Just as in adding two numbers, one must place the digits
+under each other in the right order, so that only the rules
+of calculation, 7. e., the axioms of arithmetic, determine the
+correct use of the digits, so the use of geometrical signs is
+determined by the axioms of geometrical concepts and their
+combinations.
+   The agreement between geometrical and arithmetical
+thought is shown also in that we do not habitually follow
+the chain of reasoning back to the axioms in arithmetical,
+any more than in geometrical discussions. On the contrary
+we apply, especially in first attacking a problem, a rapid,
+unconscious, not absolutely sure combination, trusting to a
+certain arithmetical feeling for the behavior of the arith-
+metical symbols, which we could dispense with as little in
+arithmetic as with the geometrical imagination in geometry.
+Asan example of an arithmetical theory operating rigorously
+with geometrical ideas and signs, I may mention Min-
+kowski’s work, Die Geometrie der Zahlen. *
+   Some remarks upon the difficulties which mathematical
+problems may offer, and the means of surmounting them,
+may be in place here.
+   If we do not succeed in solving a mathematical problem,
+the reason frequently consists in our failure to recognize
+the more general standpoint from which the problem before
+us appears only as a single link in a chain of related prob-
+lems. After finding this standpoint, not only is this prob-
+lem frequently more accessible to our investigation, but at
+the same time we come into possession of a method which
+  * Leipzig, 1896.

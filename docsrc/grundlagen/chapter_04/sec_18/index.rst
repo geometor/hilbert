@@ -6,7 +6,7 @@
 :folios: 0046, 0047
 :page: 40–41
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Introduces Hilbert's planar theory of areas without Archimedes's Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving transitivity of both relations in Theorem 24.
+:excerpt: Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes's axiom (Theorem 24).
 :card_image: 0047.g1.svg
 :media_style: vector
 
@@ -21,7 +21,7 @@ The theory of proportion set forth in Chapter III and the :term:`calculus of seg
 
 Since, by the developments in Chapter III, the theory of proportion rests essentially upon :term:`Pascal's Theorem <pascalscher-satz>` (Theorem 21), the same holds also for the theory of areas; this foundation of the theory of areas appears to me as one of the most remarkable applications of Pascal's Theorem in elementary geometry.
 
-**Explanation.** (:term:`Erklärung <erklaerung>`.) If one joins two points of a polygon :math:`P` by any broken line that runs entirely in the interior of the polygon, two new polygons :math:`P_1` and :math:`P_2` arise whose interior points all lie in the interior of :math:`P`; we say that :math:`P` *decomposes* into :math:`P_1` and :math:`P_2`, or that :math:`P_1` and :math:`P_2` *compose* :math:`P`.
+**Explanation.** (:term:`Erklärung <erklaerung>`.) If one joins two points of a polygon :g:`P` by any broken line that runs entirely in the interior of the polygon, two new polygons :g:`P_1 <0047.g1:P1>` and :g:`P_2 <0047.g1:P2>` arise whose interior points all lie in the interior of :g:`P`; we say that :g:`P` *decomposes* into :g:`P_1 <0047.g1:P1>` and :g:`P_2 <0047.g1:P2>`, or that :g:`P_1 <0047.g1:P1>` and :g:`P_2 <0047.g1:P2>` *compose* :g:`P`.
 
 **Definition.** Two polygons are called :term:`equidecomposable <flaechengleich>` (*flächengleich*) if they can be decomposed into a finite number of triangles that are pairwise congruent to one another.
 

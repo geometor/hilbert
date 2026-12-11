@@ -1,4 +1,4 @@
-:excerpt: Proves Theorem 21 (the affine two-line Pascal or Pappus Hexagon Theorem) solely from the planar axioms of incidence, order, parallels, and congruence without Archimedes's Axiom, giving both a right-triangle operator commutativity proof and a cyclic-quadrilateral proof.
+:excerpt: Two-line affine Pascal's theorem (Theorem 21) derived directly from planar incidence, order, parallels, and congruence without Archimedes's axiom.
 :subtitle: Proof of Pascal's Theorem
 
 .. _grundlagen-en-s14:
@@ -16,7 +16,9 @@ For this purpose we first prove a fact that is a special case of the well-known 
 
 .. _grundlagen-en-thm-21:
 
-**Theorem 21** [#fn_en_s14_1]_ **(Pascal's Theorem).** *Let* :g:`A <0034.g1:A>`, :g:`B <0034.g1:B>`, :g:`C <0034.g1:C>` *and* :g:`A′ <0034.g1:A1>`, :g:`B′ <0034.g1:B1>`, :g:`C′ <0034.g1:C1>` *be, respectively, three points on each of two intersecting straight lines, all distinct from the point of intersection of the lines; if then* :g:`CB′ <0034.g1:/ C B1 />` *is parallel to* :g:`BC′ <0034.g1:/ B C1 />` *and* :g:`CA′ <0034.g1:/ C A1 />` *is parallel to* :g:`AC′ <0034.g1:/ A C1 />`, *then* :g:`BA′ <0034.g1:/ B A1 />` *is also parallel to* :g:`AB′ <0034.g1:/ A B1 />`.
+.. enunciation::
+
+   **Theorem 21** [#fn_en_s14_1]_ **(Pascal's Theorem).** *Let* :g:`A <0034.g1:A>`, :g:`B <0034.g1:B>`, :g:`C <0034.g1:C>` *and* :g:`A′ <0034.g1:A1>`, :g:`B′ <0034.g1:B1>`, :g:`C′ <0034.g1:C1>` *be, respectively, three points on each of two intersecting straight lines, all distinct from the point of intersection of the lines; if then* :g:`CB′ <0034.g1:/ C B1 />` *is parallel to* :g:`BC′ <0034.g1:/ B C1 />` *and* :g:`CA′ <0034.g1:/ C A1 />` *is parallel to* :g:`AC′ <0034.g1:/ A C1 />`, *then* :g:`BA′ <0034.g1:/ B A1 />` *is also parallel to* :g:`AB′ <0034.g1:/ A B1 />`.
 
 In order to carry out the proof of this theorem, we first introduce the following notation. In a right-angled triangle (:g:`Fig. 17 <0035.g1:< A B C >>`), the leg :g:`a <0035.g1:a>` is evidently uniquely determined by the hypotenuse :g:`c <0035.g1:c>` and the base angle :g:`α <0035.g1:alpha>` included by :g:`a <0035.g1:a>` and :g:`c <0035.g1:c>`; we write briefly
 
@@ -24,21 +26,21 @@ In order to carry out the proof of this theorem, we first introduce the followin
 
    a = \alpha c,
 
-so that the symbol :math:`\alpha c` always denotes a definite :term:`segment <strecke>` whenever :math:`c` is an arbitrarily given segment and :math:`\alpha` is an arbitrarily given acute angle.
+so that the symbol :g:`αc <0035.g1:c>` always denotes a definite :term:`segment <strecke>` whenever :g:`c <0035.g1:c>` is an arbitrarily given segment and :g:`α <0035.g1:alpha>` is an arbitrarily given acute angle.
 
 .. picture:: 0035.g1.svg
    :alt: Fig. 17 — Right-angled triangle defining the projection operator a = αc from hypotenuse c and acute base angle α
    :caption: **Fig. 17.** Right-angled triangle defining the segment-angle operator :math:`a = \alpha c`.
 
-Now let :math:`c` denote an arbitrary segment and let :math:`\alpha, \beta` denote any two acute angles; we assert that the segment congruence
+Now let :g:`c <0035.g1:c>` denote an arbitrary segment and let :g:`α <0035.g1:alpha>`, :g:`β <0035.g2:< B A D )>` denote any two acute angles; we assert that the segment congruence
 
 .. math::
 
    \alpha\beta c \equiv \beta\alpha c
 
-always holds, and hence that the symbols :math:`\alpha, \beta` are always interchangeable with each other.
+always holds, and hence that the symbols :g:`α <0035.g1:alpha>`, :g:`β <0035.g2:< B A D )>` are always interchangeable with each other.
 
-To prove this assertion, we take the segment :math:`c =` :g:`AB <0035.g2:/ A B />` and lay off at :g:`A <0035.g2:A>` to both sides of this segment the angles :g:`α <0035.g2:< B A C )>` and :g:`β <0035.g2:< B A D )>`. Then from :g:`B <0035.g2:B>` we drop the perpendiculars :g:`BC <0035.g2:/ B C />` and :g:`BD <0035.g2:/ B D />` onto the other sides of these angles, join :g:`C <0035.g2:C>` with :g:`D <0035.g2:D>`, and finally drop from :g:`A <0035.g2:A>` the perpendicular :g:`AE <0035.g2:/ A E />` onto :g:`CD <0035.g2:/ C D />`.
+To prove this assertion, we take the segment :g:`c = <0035.g1:c>` :g:`AB <0035.g2:/ A B />` and lay off at :g:`A <0035.g2:A>` to both sides of this segment the angles :g:`α <0035.g2:< B A C )>` and :g:`β <0035.g2:< B A D )>`. Then from :g:`B <0035.g2:B>` we drop the perpendiculars :g:`BC <0035.g2:/ B C />` and :g:`BD <0035.g2:/ B D />` onto the other sides of these angles, join :g:`C <0035.g2:C>` with :g:`D <0035.g2:D>`, and finally drop from :g:`A <0035.g2:A>` the perpendicular :g:`AE <0035.g2:/ A E />` onto :g:`CD <0035.g2:/ C D />`.
 
 .. picture:: 0035.g2.svg
    :alt: Fig. 18 — Cyclic-quadrilateral right-triangle construction with hypotenuse AB = c, perpendiculars BC and BD, chord CD, and altitude AE proving αβc ≡ βαc
@@ -67,7 +69,7 @@ We now obtain immediately the segment congruences
 
 and from this follows the correctness of the congruence asserted above.
 
-We now return to the figure of :term:`Pascal's Theorem <pascalscher-satz>` and denote the point of intersection of the two straight lines by :g:`O <0036.g1:O>`, and the segments :math:`OA, OB, OC, OA', OB', OC', CB', BC', CA', AC', BA', AB'` by :g:`a <0036.g1:a>`, :g:`b <0036.g1:b>`, :g:`c <0036.g1:c>`, :g:`a′ <0036.g1:a1>`, :g:`b′ <0036.g1:b1>`, :g:`c′ <0036.g1:c1>`, :g:`l <0036.g1:l>`, :g:`l* <0036.g1:lstar>`, :g:`m <0036.g1:m>`, :g:`m* <0036.g1:mstar>`, :g:`n <0036.g1:n>`, :g:`n* <0036.g1:nstar>`, respectively.
+We now return to the figure of :term:`Pascal's Theorem <pascalscher-satz>` and denote the point of intersection of the two straight lines by :g:`O <0036.g1:O>`, and the segments :g:`OA <0036.g1:[ O a ]>`, :g:`OB`, :g:`OC`, :g:`OA' <0036.g1:[ O c1 ]>`, :g:`OB'`, :g:`OC'`, :g:`CB' <0034.g1:/ C B1 />`, :g:`BC' <0034.g1:/ B C1 />`, :g:`CA' <0034.g1:/ C A1 />`, :g:`AC' <0034.g1:/ A C1 />`, :g:`BA' <0034.g1:/ B A1 />`, :g:`AB' <0034.g1:/ A B1 />` by :g:`a <0036.g1:a>`, :g:`b <0036.g1:b>`, :g:`c <0036.g1:c>`, :g:`a′ <0036.g1:a1>`, :g:`b′ <0036.g1:b1>`, :g:`c′ <0036.g1:c1>`, :g:`l <0036.g1:l>`, :g:`l* <0036.g1:lstar>`, :g:`m <0036.g1:m>`, :g:`m* <0036.g1:mstar>`, :g:`n <0036.g1:n>`, :g:`n* <0036.g1:nstar>`, respectively.
 
 .. picture:: 0036.g1.svg
    :alt: Fig. 19 — Labeled Pascal configuration with intersection point O, segments c, b, a and a′, b′, c′, and parallel pairs l ∥ l*, m ∥ m*, n ∥ n*
@@ -134,7 +136,7 @@ and from this
 
    (6)\quad \nu b' \equiv \nu' a.
 
-If we now fix our attention upon the perpendicular dropped from :g:`O <0036.g1:O>` onto :g:`n <0036.g1:n>`, and drop perpendiculars onto it from :g:`a <0036.g1:a>` (:math:`A`) and :g:`b′ <0036.g1:b1>` (:math:`B'`), congruence (6) shows that the feet of the latter two perpendiculars coincide—that is, the straight line :g:`n* <0036.g1:nstar>` (:math:`= AB'`) stands perpendicular to the perpendicular onto :g:`n <0036.g1:n>` and is therefore parallel to :g:`n <0036.g1:n>`. With this the proof of :term:`Pascal's Theorem <pascalscher-satz>` is completed.
+If we now fix our attention upon the perpendicular dropped from :g:`O <0036.g1:O>` onto :g:`n <0036.g1:n>`, and drop perpendiculars onto it from :g:`a <0036.g1:a>` (:g:`A <0034.g1:A>`) and :g:`b′ <0036.g1:b1>` (:g:`B' <0034.g1:B1>`), congruence (6) shows that the feet of the latter two perpendiculars coincide—that is, the straight line :g:`n* <0036.g1:nstar>` (:g:`= AB' <0034.g1:/ A B1 />`) stands perpendicular to the perpendicular onto :g:`n <0036.g1:n>` and is therefore parallel to :g:`n <0036.g1:n>`. With this the proof of :term:`Pascal's Theorem <pascalscher-satz>` is completed.
 
 When any straight line, a point outside it, and any angle are given, one can evidently, by laying off this angle and drawing a parallel, find a straight line that passes through the given point and intersects the given straight line under the given angle. In view of this circumstance, we may also avail ourselves for the proof of Pascal's Theorem of the following simple line of reasoning, which I owe to a communication from another quarter.
 
@@ -166,7 +168,7 @@ from :math:`(1^*)` and :math:`(3^*)` we infer the congruence
 
    \angle OD'B \equiv \angle OAC';
 
-but then :math:`BAD'C'` is also a cyclic quadrilateral, and hence by the theorem on the angles in a cyclic quadrilateral the congruence
+but then :g:`BAD'C'` is also a cyclic quadrilateral, and hence by the theorem on the angles in a cyclic quadrilateral the congruence
 
 .. math::
 
@@ -184,7 +186,7 @@ from :math:`(4^*)` and :math:`(5^*)` we infer the congruence
 
    \angle OAD' \equiv \angle OB'C;
 
-this finally shows that :math:`CAD'B'` is a cyclic quadrilateral, and hence the congruence
+this finally shows that :g:`CAD'B'` is a cyclic quadrilateral, and hence the congruence
 
 .. math::
 

@@ -8,13 +8,24 @@
       "kind": "diagram",
       "label": "Fig. 1",
       "caption": "Fig. 1.",
-      "bbox": [248, 1182, 764, 86],
-      "bbox_xyxy": [248, 1182, 1012, 1268],
+      "bbox": [
+        248,
+        1182,
+        764,
+        86
+      ],
+      "bbox_xyxy": [
+        248,
+        1182,
+        1012,
+        1268
+      ],
       "file": "0012.g1.png",
       "png_file": "0012.g1.png",
       "svg_file": "0012.g1.svg",
       "publish_png": false,
-      "invert_png": false
+      "invert_png": false,
+      "white_point": 226
     },
     {
       "id": "g2",
@@ -22,13 +33,24 @@
       "kind": "diagram",
       "label": "Fig. 2",
       "caption": "Fig. 2.",
-      "bbox": [244, 1498, 842, 86],
-      "bbox_xyxy": [244, 1498, 1086, 1584],
+      "bbox": [
+        244,
+        1498,
+        842,
+        86
+      ],
+      "bbox_xyxy": [
+        244,
+        1498,
+        1086,
+        1584
+      ],
       "file": "0012.g2.png",
       "png_file": "0012.g2.png",
       "svg_file": "0012.g2.svg",
       "publish_png": false,
-      "invert_png": false
+      "invert_png": false,
+      "white_point": 225
     }
   ]
 }

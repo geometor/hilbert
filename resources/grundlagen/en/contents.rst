@@ -1,4 +1,5 @@
-:excerpt: Complete English rendering of the authentic 1899 Teubner printed Table of Contents (Inhalt, pp. 91–92), linking every chapter, section, introduction, and conclusion of the editio princeps with its original printed page number.
+:excerpt: Complete structure of the 1899 Festschrift across all seven chapters and thirty-nine sections.
+:subtitle: Inhalt (1899)
 
 .. _grundlagen-en-contents:
 

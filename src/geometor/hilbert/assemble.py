@@ -53,20 +53,6 @@ EDITION_SLUG = "grundlagen"
 GITHUB_BLOB_BASE = "https://github.com/geometor/hilbert/blob/main/resources/grundlagen/folios"
 _UNIT_BREAK_RE = re.compile(r"^\.\.\s+unit-break::\s*(\S+)\s*$")
 
-# Chapter fallback iconic SVGs (relative to `<book>/chapter_XX/sec_YY/`) when a section has no figure
-_CHAPTER_FALLBACK_SVG: dict[str, str] = {
-    "introduction": "chapter_01/sec_03/0013.g1.svg",
-    "chapter_01": "../sec_03/0013.g1.svg",
-    "chapter_02": "../sec_09/0027.g1.svg",
-    "chapter_03": "../sec_14/0034.g1.svg",
-    "chapter_04": "../sec_18/0047.g1.svg",
-    "chapter_05": "../sec_23/0059.g1.svg",
-    "chapter_06": "../../chapter_03/sec_14/0037.g1.svg",
-    "chapter_07": "../sec_36/0085.g2.svg",
-    "conclusion": "chapter_07/sec_36/0085.g2.svg",
-    "contents": "chapter_01/sec_03/0012.g1.svg",
-}
-
 __all__ = ["EDITION_SLUG", "assemble_edition"]
 
 
@@ -183,7 +169,23 @@ def _inject_de_anchors(unit_path: str, de_body: str) -> str:
             thm_num = int(m.group(1))
             if 1 <= thm_num <= 44 and thm_num not in seen_thms:
                 seen_thms.add(thm_num)
-                out_blocks.append(f".. _grundlagen-de-thm-{thm_num}:")
+                anchor_blk = f".. _grundlagen-de-thm-{thm_num}:"
+                # Never wedge an anchor between ``.. enunciation::`` / ``.. assertion::`` and its indented body.
+                if blk[:1].isspace() and out_blocks:
+                    insert_idx = len(out_blocks)
+                    while insert_idx > 0:
+                        prev = out_blocks[insert_idx - 1]
+                        prev_first = prev.lstrip().splitlines()[0] if prev.strip() else ""
+                        if prev_first.startswith((".. enunciation::", ".. assertion::")):
+                            insert_idx -= 1
+                            break
+                        if prev[:1].isspace():
+                            insert_idx -= 1
+                            continue
+                        break
+                    out_blocks.insert(insert_idx, anchor_blk)
+                else:
+                    out_blocks.append(anchor_blk)
         out_blocks.append(blk)
     body = "\n\n".join(out_blocks)
     sec_anchor = _de_section_anchor(unit_path)
@@ -365,11 +367,11 @@ def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> lis
         ":layout: book\n"
         ":type: book_title\n"
         ":language: de\n"
+        ":breadcrumb_title: Grundlagen der Geometrie (1899)\n"
         ":folios: 0005, 0007\n"
         ":page: Title, 1\n"
-        ":tracks: English: index | German (1899): title-de | Summary: summary\n"
-        ":excerpt: Original 1899 B. G. Teubner Festschrift title page and half-title "
-        "for David Hilbert's Grundlagen der Geometrie.\n\n"
+        ":tracks: English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary\n"
+        ":excerpt: Ursprünglicher Leipziger Teubner-Druck der Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen (1899).\n\n"
         ".. _grundlagen-title-de:\n\n"
         "Grundlagen der Geometrie (1899)\n"
         "===============================\n\n"
@@ -390,13 +392,190 @@ def _render_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool) -> lis
         "   | **LEIPZIG, VERLAG VON B. G. TEUBNER, 1899.**\n\n"
         ".. picture:: 0005.g1.png\n"
         "   :class: archival-plate\n"
-        "   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page "
-        "of Hilbert's Grundlagen der Geometrie.\n"
-        "   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival "
-        "publisher emblem inverted for the Nocturnal Codex.\n"
+        "   :alt: B. G. Teubner Verlagssignet (BGT) auf dem Titelblatt der Festschrift (Leipzig 1899).\n"
+        "   :caption: **Verlagssignet B. G. Teubner (Titelblatt 1899).** Archivplatte.\n\n"
+        "----\n\n"
+        "Inhalt der Festschrift\n"
+        "----------------------\n\n"
+        ".. collection::\n"
+        "   :sort: order\n"
+        "   :track: de\n"
     )
     if _write_if_changed(book_docsrc / "title-de.rst", content, write=write):
         changed.append("title-de.rst")
+    return changed
+
+
+def _parse_death_year(dates: str) -> tuple[int | None, str | None]:
+    """Extract numeric ``:death_year:`` and ``:death_label:`` from a lifespan string."""
+    s = (dates or "").strip()
+    m = re.search(r"(?:–|-|fl\.?)\s*(?:c\.\s*)?(\d{1,4})\s*(AD|BC)?$", s)
+    if not m:
+        return None, None
+    yr = int(m.group(1))
+    is_bc = m.group(2) == "BC"
+    return (-yr if is_bc else yr), (f"{yr} BC" if is_bc else str(yr))
+
+
+def _render_person_rst(key: str, item: dict[str, Any]) -> str:
+    """Render a deterministic ``docsrc/grundlagen/people/<slug>.rst`` page from JSON."""
+    slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+    title = " ".join(w.capitalize() for w in slug.split("-"))
+    name = str(item.get("name") or title)
+    dates = str(item.get("dates") or "").strip()
+    role = str(item.get("role") or "").strip()
+    bio = str(item.get("bio") or "").strip()
+    death_yr, death_lbl = _parse_death_year(dates)
+
+    header_parts = [f"**{name}**"]
+    plain_parts = [name]
+    if dates:
+        header_parts.append(f"({dates})")
+        plain_parts.append(f"({dates})")
+    excerpt = " ".join(plain_parts)
+    if role:
+        excerpt += f" — {role}"
+        rst_header = f"{' '.join(header_parts)} — *{role}*"
+    else:
+        rst_header = " ".join(header_parts)
+
+    lines = [":type: person", ":layout: book"]
+    if death_yr is not None and death_lbl:
+        lines.append(f":death_year: {death_yr}")
+        lines.append(f":death_label: {death_lbl}")
+    if dates:
+        lines.append(f":lifespan: {dates}")
+    if item.get("site_url"):
+        lines.append(f":site_url: {item['site_url']}")
+    if item.get("github_url"):
+        lines.append(f":github_url: {item['github_url']}")
+    lines.append(f":excerpt: {excerpt}")
+    lines.extend(["", f".. _person-{slug}:", "", title, "=" * len(title), "", rst_header])
+    if bio:
+        lines.append(f"   {bio}")
+    if item.get("site_url") or item.get("github_url"):
+        lines.append("")
+        if item.get("site_url"):
+            lines.append(f"* **GEOMETOR Website**: `{title} <{item['site_url']}>`_")
+        if item.get("github_url"):
+            gh = str(item["github_url"])
+            lines.append(f"* **GitHub Repository**: `{gh} <{gh}>`_")
+    return "\n".join(lines) + "\n"
+
+
+def _truncate_desc(text: str, limit: int = 220) -> str:
+    s = " ".join((text or "").split())
+    if len(s) <= limit:
+        return s
+    cut = s[: limit - 1].rsplit(" ", 1)[0].rstrip(",.;:")
+    return f"{cut}…"
+
+
+def _render_citation_rst(
+    key: str,
+    item: dict[str, Any],
+    *,
+    existing_text: str = "",
+) -> str:
+    """Render a deterministic ``docsrc/bibliography/<slug>.rst`` page from JSON."""
+    slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+    cite_key = slug.replace("-", "_")
+    author = str(item.get("author") or "").strip()
+    work = str(item.get("work") or key).strip()
+    locus = str(item.get("locus") or "").strip()
+    year_str = str(item.get("year") or "").strip()
+    publisher = str(item.get("publisher") or "").strip()
+    note = str(item.get("note") or "").strip()
+
+    # Preserve curated integer sort year / edition_year when present in existing RST
+    sort_year = ""
+    edition_year = ""
+    if existing_text:
+        m_y = re.search(r"^:year:\s*(.+)$", existing_text, re.MULTILINE)
+        m_ey = re.search(r"^:edition_year:\s*(.+)$", existing_text, re.MULTILINE)
+        if m_y:
+            sort_year = m_y.group(1).strip()
+        if m_ey:
+            edition_year = m_ey.group(1).strip()
+    if not sort_year:
+        yrs = [int(y) for y in re.findall(r"\b(\d{3,4})\b", year_str)]
+        is_bc = "BC" in year_str
+        if yrs:
+            sort_year = str(-yrs[0] if is_bc else yrs[0])
+            if len(yrs) > 1 and not edition_year and yrs[-1] != yrs[0]:
+                edition_year = str(-yrs[-1] if is_bc else yrs[-1])
+        else:
+            sort_year = year_str
+
+    pub_parts = [p for p in (locus, publisher, year_str) if p]
+    pub_line = ", ".join(pub_parts) + ("." if pub_parts else "")
+    desc_src = f"{author} — {work} {pub_line} {note}".strip()
+    desc = _truncate_desc(desc_src, limit=215)
+
+    lines = [":type: reference"]
+    if author:
+        lines.append(f":author: {author}")
+    if sort_year:
+        lines.append(f":year: {sort_year}")
+    if edition_year:
+        lines.append(f":edition_year: {edition_year}")
+    lines.append(f":citation_key: {cite_key}")
+    lines.append(f":description: {desc}")
+    lines.extend(["", f".. _cite-{slug}:", "", work, "=" * len(work), ""])
+    lines.append(f"**{author}** — *{work}*")
+    if pub_line:
+        lines.append(f"   {pub_line}")
+    if note:
+        lines.extend(["", f"   {note}"])
+    lines.extend(["", ".. citation-formats::", "", ".. backlinks::", ""])
+    return "\n".join(lines)
+
+
+def _sync_apparatus_pages(
+    root: Path,
+    ed_dir: Path,
+    book_docsrc: Path,
+    *,
+    write: bool,
+) -> list[str]:
+    """Synchronize top-level JSON copies plus ``people/*.rst`` and ``bibliography/*.rst``."""
+    changed: list[str] = []
+    for fname in ("persons.json", "glossary.json", "citations.json"):
+        src_j = ed_dir / fname
+        dst_j = root / "resources" / fname
+        if _copy_if_changed(src_j, dst_j, write=write):
+            changed.append(f"resources/{fname}")
+
+    persons_path = ed_dir / "persons.json"
+    if persons_path.is_file():
+        persons = json.loads(persons_path.read_text(encoding="utf-8"))
+        people_dir = book_docsrc / "people"
+        for key, item in persons.items():
+            slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+            dst = people_dir / f"{slug}.rst"
+            content = _render_person_rst(key, item)
+            if _write_if_changed(dst, content, write=write):
+                changed.append(f"people/{slug}.rst")
+
+    cites_path = ed_dir / "citations.json"
+    if cites_path.is_file():
+        citations = json.loads(cites_path.read_text(encoding="utf-8"))
+        bib_dir = root / "docsrc" / "bibliography"
+        external_cites = "\n".join(
+            p.read_text(encoding="utf-8", errors="ignore")
+            for sub in ("sources", "concordance")
+            for p in (root / "docsrc" / sub).glob("*.rst")
+        )
+        for key, item in citations.items():
+            slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+            if f".. _cite-{slug}:" in external_cites:
+                continue
+            dst = bib_dir / f"{slug}.rst"
+            if dst.is_file():
+                continue
+            content = _render_citation_rst(key, item)
+            if _write_if_changed(dst, content, write=write):
+                changed.append(f"bibliography/{slug}.rst")
     return changed
 
 
@@ -429,6 +608,9 @@ def assemble_edition(
         if cr.get("changed"):
             diffs.append(str(cr.get("path") or "index.rst"))
 
+    # 1b. Sync top-level registry JSON copies + people/*.rst & bibliography/*.rst
+    diffs.extend(_sync_apparatus_pages(root, ed_dir, book_docsrc, write=write))
+
     # 2. Build Book Root & Chapter summaries + 1899 German title page
     diffs.extend(_render_title_de(folios_dir, book_docsrc, write=write))
     sum_dir = ed_dir / "summaries"
@@ -436,11 +618,16 @@ def assemble_edition(
         (
             "",
             "book_root.rst",
-            "English: index | German (1899): title-de | Summary: summary",
+            "English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary",
             "0005, 0007",
         ),
         *[
-            (f"chapter_0{i}", f"chapter_0{i}.rst", "English: index | Summary: summary", "")
+            (
+                f"chapter_0{i}",
+                f"chapter_0{i}.rst",
+                "English: index | German (1899): de | Townsend (1902): townsend | Summary: summary",
+                "",
+            )
             for i in range(1, 8)
         ],
     ]:
@@ -494,11 +681,11 @@ def assemble_edition(
                 svg_copied += 1
                 changed_files.append(svg_name)
 
-        if unit_figures and unit_figures[0].get("svg"):
-            card_img = str(unit_figures[0]["svg"])
-        else:
-            top_key = unit_path.split("/", 1)[0]
-            card_img = _CHAPTER_FALLBACK_SVG.get(top_key, "")
+        card_img = (
+            str(unit_figures[0]["svg"])
+            if unit_figures and unit_figures[0].get("svg")
+            else ""
+        )
 
         has_townsend = (tw_dir / slug_fn).is_file()
         is_contents = unit_path == "contents"

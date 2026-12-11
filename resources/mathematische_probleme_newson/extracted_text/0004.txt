@@ -1,0 +1,48 @@
+440          HILBERT : MATHEMATICAL PROBLEMS.            (July,
+
+    Having now recalled to .mind the general importance
+ of problems in mathematics, let us turn to the question
+ from what sources this science derives its problems. Surely
+ the first and oldest problems in every branch of mathe-
+ matics spring from experience and are suggested by the
+ world of external phenomena.       Even the rules of calcu-
+ lation with integers must have been discovered in this fash-
+ ion in a lower stage of human civilization, just as the child
+ of to-day learns the application of these laws by empirical
+ methods.    The same is true of the first problems of geom-
+ etry, the problems bequeathed us by antiquity, such as the
+ duplication of the cube, the squaring of the circle ; also the
+ oldest problems in the theory of the solution of numerical
+ equations, in the theory of curves and the differential
+ and integral calculus, in the calculus of variations, the
+ theory of Fourier series and the theory of potential—to
+ say nothing of the further abundance of problems properly
+ belonging to mechanics, astronomy and physics.
+    But, in the further development of a branch ‘of mathe-
+ matics, the human mind, encouraged by the success of its
+ solutions, becomes conscious of itsindependence. It evolves
+ from itself alone, often without appreciable influence from
+ without, by means of logical combination, generalization,
+specialization, by separating and collecting ideas in fortu-
+nate ways, new and fruitful problems, and appears then it-
+self asthe real questioner. Thus arose the problem of prime
+numbers and the other problems of number theory, Galois’s
+theory of equations, the theory of algebraic invariants, the
+theory of abelian and automorphic functions; indeed almost
+all the nicer questions of modern arithmetic and function
+theory arise in this way.
+   In the meantime, while the creative power of pure reason
+is at work, the outer world again comes into play, forces
+upon us new questions from actual experience, opens up
+new branches of mathematics, and while we seek to conquer
+these new fields of knowledge for the realm of pure thought,
+we often find the answers to old unsolved problems and thus
+at the same time advance most successfully the old theories.
+And it seems to me that the numerous and surprising anal-
+ogies and that apparently prearranged harmony which the
+mathematician so often perceives in the questions, methods
+and ideas of the various branches of his science, have their
+origin in this ever-recurring interplay between thought and
+experience.
+   It remains to discuss briefly what general requirements
+may be justly laid down for the solution of a mathematical

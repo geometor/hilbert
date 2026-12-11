@@ -1,4 +1,4 @@
-:excerpt: Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1 remains strictly less than t.
+:excerpt: A countable non-Archimedean geometry over the function field Omega(t) satisfying Axioms I–IV while violating continuity.
 :subtitle: Independence of the Axiom of Continuity V (Non-Archimedean Geometry)
 
 .. _grundlagen-en-s12:
@@ -30,4 +30,4 @@ Indeed, we can lay off the segment :math:`1` along the segment :math:`t` arbitra
 
 .. rubric:: Footnotes
 
-.. [#fn_en_s12_1] :person:`G. Veronese <veronese>`, in his profound work :cite:`*Grundzüge der Geometrie* <veronese:1894>`, translated into German by A. Schepp, Leipzig 1894, likewise made the attempt to build up a geometry that is independent of the Axiom of Archimedes.
+.. [#fn_en_s12_1] :person:`G. Veronese <veronese>`, in his profound work :cite:`*Grundzüge der Geometrie* <veronese:1894>`, translated into German by :person:`A. Schepp <schepp>`, Leipzig 1894, likewise made the attempt to build up a geometry that is independent of the Axiom of Archimedes.

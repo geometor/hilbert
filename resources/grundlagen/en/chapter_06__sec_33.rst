@@ -1,4 +1,4 @@
-:excerpt: Proves Theorem 39 by constructing the countable non-Archimedean Desarguesian number system Omega(s, t) of iterated formal Laurent series whose multiplication fails to commute, governed in the 1899 edition by the twist relation ts = -st.
+:excerpt: The countable non-Archimedean skew-field Omega(s, t) with non-commutative multiplication ts = -st (Theorem 39).
 :subtitle: The Commutative Law of Multiplication in a Non-Archimedean Number System
 
 .. _grundlagen-en-s33:
@@ -8,7 +8,9 @@
 
 .. _grundlagen-en-thm-39:
 
-**Theorem 39.** *For a non-Archimedean number system, the commutative law of multiplication is* **not** *a necessary consequence of the remaining laws of calculation; that is, there exists a number system possessing the properties* 1–11, 13–16 *enumerated in § 13—a* :term:`Desarguesian number system <desarguessches-zahlensystem>` *in the sense of § 28—in which the commutative law* (12) *of multiplication does* **not** *hold.*
+.. enunciation::
+
+   **Theorem 39.** *For a non-Archimedean number system, the commutative law of multiplication is* **not** *a necessary consequence of the remaining laws of calculation; that is, there exists a number system possessing the properties* 1–11, 13–16 *enumerated in § 13—a* :term:`Desarguesian number system <desarguessches-zahlensystem>` *in the sense of § 28—in which the commutative law* (12) *of multiplication does* **not** *hold.*
 
 **Proof.** Let :math:`t` be a parameter and :math:`T` any expression with a finite or infinite number of terms of the form
 

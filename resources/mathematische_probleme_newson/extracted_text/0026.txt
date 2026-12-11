@@ -1,0 +1,48 @@
+ 462             HILBERT :MATHEMATICAL            PROBLEMS.           [July,
+
+ be reduced to a form where the coefficients depend upon two
+ parameters only.
+    Now it is probable that the root of the equation of the
+ seventh degree is a function of its coefficients which does
+not belong to this class of functions capable of nomographic
+construction, i. e.. that it cannot be constructed by a finite
+number of insertions of functions of two arguments. In
+order to prove this, the proof would be necessary that the
+equation of the seventh degree f'+2f*+yf? +zf+1=0                is
+not solvable with the help of any continuous functions of only two
+arguments.    I may be allowed to add that I have satisfied
+myself by a rigorous process that there exist analytical
+functions of three arguments z, y, z which cannot be ob-
+tained by a finite chain of functions of only two arguments.
+   By employing auxiliary movable elements, nomography
+succeeds in constructing functions of more than two argu-
+ments, as d’Ocagne has recently proved in the case of the
+equation of the 7th degree.*
+
+   14.     Proor   oF THE FINITENESS OF CERTAIN                COMPLETE
+                       Systems oF FUNCTIONS.
+   In the theory of algebraic invariants, questions as to the
+finiteness of complete systems of forms deserve, as it seems
+to me, particular interest.     L. Maurer? has lately suc-
+ceeded in extending the theorems on finiteness in invariant
+theory proved by P. Gordan and myself, to the case where,
+instead of the general projective group, any subgroup is
+chosen as the basis for the definition of invariants.
+   An important step in this direction had been taken al-
+ready by A. Hurwitz,{ who, by an ingenious process, suc-
+ceeded in effecting the proof, in its entire generality, of the
+finiteness of the system of orthogonal invariants of an ar-
+bitrary ground form.
+   The study of the question as to the finiteness of invari-
+ants has led me toa simple problem which includes that
+question as a particular case and whose solution probably
+requires a decidedly more minutely detailed study of the
+theory of elimination and of Kronecker’s algebraic modular
+systems than has yet been made.
+
+   *Sor      la résolution   nomographique   de   l’équation    du   septiéme
+degré.’’    Comptes rendus, Paris, 1900.
+    + Cf. Sitzungsber. d. K. Acad. d. Wiss. zu Miinchen, 1899, and an ar-
+ticle about to appear in the Math. Annalen.
+    t ‘* Ueber die Erzeugung der Invarianten durch Integration,’’ Nach-
+richten d. K. Gesellschaft d. Wiss. zu Gottingen, 1897.

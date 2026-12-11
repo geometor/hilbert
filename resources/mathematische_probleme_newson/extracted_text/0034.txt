@@ -1,0 +1,45 @@
+470           HILBERT :MATHEMATICAL            PROBLEMS.           [July,
+
+and yet are not analytic ; while on the other hand it is prob-
+able that every surface whose gaussian curvature is con-
+stant and positive is necessarily an analytic surface. And we
+know that the surfaces of positive constant curvature are
+most closely related to this regular variation problem: To
+pass through a closed curve in space a surface of minimal
+area which shall inclose, in connection with a fixed surface
+through the same closed curve, a volume of given magnitude.
+   20.    THe    GENERAL      PROBLEM     OF BouNDARY         VALUES.
+   An important problem closely connected with the fore-
+going is the question concerning the existence of solutions
+of partial differential equations when the values on the
+boundary of the region are prescribed. This problem is
+solved in the main by the keen methods of H. A. Schwarz,
+C. Neumann, and Poincaré for the differential equation of
+the potential. These methods, however, seem to be gener-
+ally not capable of direct extension to the case where along
+the boundary there are prescribed either the differential
+coefficients or any relations between these and the values of
+the function.    Nor can they be extended immediately to the
+case where the inquiry is not for potential surfaces but, say,
+for surfaces of least area, or surfaces of constant positive
+gaussian curvature, which are to pass through a prescribed
+twisted curve or to stretch over a given ring surface. It
+is my conviction that it will be possible to prove these
+existence theorems by means of a general principle whose
+nature is indicated by Dirichlet’s principle. This general
+principle will then perhaps enable us to approach the
+question : Has not every regular variation problem a solution,
+provided certain assumptions regarding the given boundary con-
+ditions are satisfied (say that the functions concerned in
+these boundary conditions are continuous and have in
+sections one or more derivatives), and provided also if need
+be that the notion of a solution shall be suitably extended # *
+21. Proor oF THE EXISTENCE OF LINEAR DIFFERENTIAL
+  Equations Hayine A PRESCRIBED Monopromic
+   In the theory of linear differential equations with one
+independent variable z, I wish to indicate an important
+problem, one which very likely Riemann himself may have
+had in mind. This problem is as follows: To show that there
+always exists a linear differential equation of the Fuchsian class,
+   * Cf. my lectureZon Dirichlet’s principle in the Jahresber. d. Deutschen
+Math.-Vereinigung, vol. 8 (1900), p. 184.

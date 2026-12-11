@@ -6,9 +6,7 @@
 :folios: 0081
 :page: 75
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves Theorems 36 and 37 by identifying multiplicative commutativity in the segment calculus with Pascal's theorem and constructing a non-Pascalian, necessarily non-Archimedean spatial geometry over the skew-field Omega(s, t).
-:card_image: ../../chapter_03/sec_14/0037.g1.svg
-:media_style: vector
+:excerpt: Equivalence of Pascal's theorem and multiplicative commutativity, and non-Pascalian spatial geometry (Theorems 36–37).
 
 .. _grundlagen-en-s34:
 

@@ -1,0 +1,49 @@
+1902.]        HILBERT:      MATHEMATICAL      PROBLEMS.            445
+
+ever helpless we stand before them, we have, nevertheless,
+the firm conviction that their solution must follow by a
+finite number of purely logical processes.
+   Is this axiom of the solvability of every problem a pecu-
+liarity cha» teristic of mathematical thought alone, or is it
+possibly a general law inherent in the nature of the mind,
+that all quesvions which it asks must be answerable? For in
+other sciences also one meets old problems which have been
+settled in a manner most satisfactory and most useful to
+science by the proof of their impossibility.    I instance the
+problem of perpetual motion.     After seeking in vain for the
+construction of a perpetual motion machine, the relations
+were investigated which must subsist between the forces of
+nature if such a machine is to be impossible ; * and this in-
+verted question led to the discovery of the law of the con-
+servation   of energy, which,       again, explained the impossi-
+bility of perpetual motion in the sense originally intended.
+   This conviction of the solvability of every mathematical
+problem is a powerful incentive to the worker. We hear
+within us the perpetual call: There is the problem. Seek
+its solution. You can find it by pure reason, for in mathe-
+matics there is no ignorabimus.
+   The supply of problems in mathematics is inexhaustible,
+and as soon as one problem is solved numerous others come
+forth in its place. Permit me in the following, tentatively
+as it were, to mention particular definite problems, drawn
+from various branches of mathematics, from the discussion
+of which an advancement of science may be expected.
+   Let us look at the principles of analysis and geometry.
+The most suggestive and notable achievements of the last
+century in this field are, as it seems to me, the arith-
+metical formulation of the concept of the continuum in the
+works of Cauchy, Bolzano and Cantor, and the discovery
+of non-euclidean geometry by Gauss, Bolyai, and Loba-
+chevsky.    I therefore first direct your attention to some
+problems belonging to these fields.
+   1. CanToR’s        PROBLEM     OF THE CARDINAL      NUMBER     OF
+                          THE     CONTINUUM.
+   Two systems, i. e , two assemblages of ordinary real num-
+bers or points, are said to be (according to Cantor) equiva-
+lent or of equal cardinal number, if they can be brought into
+a relation to one another such that to every number of
+the one assemblage corresponds one and only one defi-
+  *See   Helmholtz,    ‘‘ Ueber die Wechselwirkung der Naturkraefte und
+die darauf beziiglichen neuesten Ermittelungen der Physik
+                                                        ’’; Vortrag,
+gehalten in Konigsberg,   1854.

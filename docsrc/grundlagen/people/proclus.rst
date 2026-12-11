@@ -1,6 +1,8 @@
 :type: person
 :layout: book
-:lifespan: Diadochus
+:death_year: 485
+:death_label: 485
+:lifespan: 412 – 485 AD
 :site_url: https://geometor.github.io/proclus/
 :github_url: https://github.com/geometor/proclus
 :excerpt: Proclus Lycius (Diadochus) (412 – 485 AD) — Neoplatonic Philosopher & Commentator on Euclid Book I

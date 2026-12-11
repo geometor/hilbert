@@ -1,4 +1,4 @@
-:excerpt: Orders the congruence-free segment calculus by the six linear four-point orderings of Axiom II 4 and defines a Desarguesian number system satisfying all rules of § 13 except commutative multiplication and the Archimedean axiom.
+:excerpt: Linear ordering of segments and properties of a non-commutative Desarguesian number system.
 :subtitle: The Totality of Segments Conceived as a Complex Number System
 
 .. _grundlagen-en-s28:
@@ -10,7 +10,7 @@ We see immediately that for our new :term:`segment calculus <streckenrechnung>` 
 
 Furthermore, we have recognized in § 25 and § 26, with the aid of :term:`Desargues's theorem <desarguesscher-satz>`, that the laws of calculation 7–11 of § 13 are valid for this segment calculus; thus all the laws of combination hold, apart from the commutative law of multiplication.
 
-Finally, in order to make possible an :term:`order <anordnung>` of the segments, we make the following stipulation. Let :math:`A, B` be any two distinct points of the straight line :math:`OE`; then in accordance with Axiom II 4 we arrange the four points :math:`O, E, A, B` in a sequence. If this is possible in one of the following six ways,
+Finally, in order to make possible an :term:`order <anordnung>` of the segments, we make the following stipulation. Let :g:`A`, :g:`B` be any two distinct points of the straight line :g:`OE`; then in accordance with Axiom II 4 we arrange the four points :g:`O`, :g:`E`, :g:`A`, :g:`B` in a sequence. If this is possible in one of the following six ways,
 
 .. math::
 
@@ -34,6 +34,6 @@ takes place, we call the segment :math:`a = OA` *greater* than the segment :math
 
    a > b.
 
-This stipulation remains in force also when :math:`A` or :math:`B` coincides with :math:`O` or :math:`E`, except that the coinciding points are then to be regarded as a single point, so that only the order of three points comes into question.
+This stipulation remains in force also when :g:`A` or :g:`B` coincides with :g:`O` or :g:`E`, except that the coinciding points are then to be regarded as a single point, so that only the order of three points comes into question.
 
 We readily recognize that now, on the basis of Axioms II, the laws of calculation 13–16 of § 13 are also fulfilled in our segment calculus; consequently the totality of all distinct segments forms a complex number system for which Laws 1–11, 13–16 of § 13—*that is, all the rules except the commutative law of multiplication and the theorem of Archimedes*—are certainly valid. We designate such a number system henceforth briefly as a :term:`Desarguesian number system <desarguessches-zahlensystem>`.

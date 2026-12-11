@@ -1,0 +1,48 @@
+1902.]       HILBERT : MATHEMATICAL PROBLEMS.               441
+
+problem.    I should say first of all, this: that it shall be
+possible to establish the correctness of the solution by means
+of a finite number of steps based upon a finite number of
+hypotheses which are implied in the statement of the prob-
+lem and which must always be exactly formulated.            This
+requirement of logical deduction by means of a finite num-
+ber of processes is simply the requirement of rigor in reason-
+ing. Indeed the requirement of rigor, which has become
+proverbial in mathematics, corresponds to a universal philo-
+sophical necessity of our understanding ; and, on the other
+hand, only by satisfying this requirement do the thought
+content and the suggestiveness of the problem attain their
+full effect. A new problem, especially when it comes from
+the world of outer experieuce, is like a young twig, which
+thrives and bears fruit-only when it is grafted carefully and
+in accordance with strict horticultural rules upon the old
+stem, the established achievements of our mathematical
+science.
+   Besides it is an error to believe that rigor in the proof is
+the enemy of simplicity. On the contrary we find it con-
+firmed by numerous examples that the rigorous method is
+at the same time the simpler and the more easily com-
+prehended.     The very effort for rigor forces us to find out
+simpler methods of proof. It also frequently leads the way
+to methods which are more capable of development than the
+old methods of less rigor. Thus the theory of algebraic
+curves experienced a considerable simplification and attained
+greater unity by means of the more rigorous function-theo-
+retical methods and the consistent introduction of transcen-
+dental devices. Further, the proof that the power series
+permits the application of the four elementary arithmetical
+operations as well as the term by term differentiation and
+integration, and the recognition of the utility of the power
+series depending upon this proof contributed materially to
+the simplification of all analysis, particularly of the theory
+of elimination and the theory of differential equations, and
+also of the existence proofs demanded in those theories.
+But the most striking example for my statement is the cal-
+culus of variations. The treatment of the first and second
+variations of definite integrals required in part extremely
+complicated calculations, and the processes applied by the old
+mathematicians had not the needful rigor.            Weierstrass
+showed us the way to a new and sure foundation of the
+calculus of variations.    By the examples of the simple and
+double integral I will show briefly, at the close of my lecture,
+how this way leads at once to a surprising simplification of

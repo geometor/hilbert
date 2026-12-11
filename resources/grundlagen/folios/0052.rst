@@ -7,7 +7,7 @@
 :language: de
 :status: verified
 
-dem aus :math:`Q` und :math:`Q'` zusammengesetzten Polygon flächengleich ausfällt. Aus den beiden Gleichungen:
+dem aus :g:`Q` und :g:`Q'` zusammengesetzten Polygon flächengleich ausfällt. Aus den beiden Gleichungen:
 
 .. math::
 
@@ -22,7 +22,7 @@ schliessen wir leicht
 
 d. h. *inhaltsgleiche Polygone haben gleiches Flächenmass.*
 
-Aus der letzteren Thatsache entnehmen wir unmittelbar den Beweis des Satzes 28. Bezeichnen wir nämlich die gleiche Grundlinie der beiden Dreiecke mit :math:`g`, die zugehörigen Höhen mit :math:`h` und :math:`h'`, so schliessen wir aus der angenommenen Inhaltsgleichheit der beiden Dreiecke, dass dieselben auch gleiches Flächenmass haben müssen, d. h. es folgt:
+Aus der letzteren Thatsache entnehmen wir unmittelbar den Beweis des Satzes 28. Bezeichnen wir nämlich die gleiche Grundlinie der beiden Dreiecke mit :g:`g`, die zugehörigen Höhen mit :g:`h` und :g:`h'`, so schliessen wir aus der angenommenen Inhaltsgleichheit der beiden Dreiecke, dass dieselben auch gleiches Flächenmass haben müssen, d. h. es folgt:
 
 .. math::
 

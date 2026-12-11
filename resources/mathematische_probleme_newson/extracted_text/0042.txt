@@ -1,0 +1,45 @@
+478          HILBERT : MATHEMATICAL          PROBLEMS.        [July,
+
+(IV)       F(t, 2,)de— FG,, 3,)dw=f E(2., % p,
+  [E(2.;        7) =          %) — F(p, 2) —          — p)F,(p,
+                                  q) F,(p, q)],
+
+which plays the same réle for the variation of double in-
+tegrals as the previously given formula (4) for simple inte-
+grals. With the help of this formula we can now answer the
+question how far Jacobi’s condition in conjunction with
+Weierstrass’s condition E > 0 is necessary and sufficient for
+the occurrence of a minimum.
+   Connected with these developments is the modified form
+in which A. Kneser,* beginning from other points of view,
+has presented Weierstrass’stheory. While Weierstrass em-
+ployed to derive sufficient conditions for the extreme tehos
+integral curves of equation (1) which pass through a fixed
+point, Kneser on the other hand makes use of any simple
+family of such curves and constructs for every such family
+a solution, characteristic for that family, of that partial
+differential equation which is to be considered as a generali-
+zation of the Jacobi-Hamilton equation.
+
+   The problems mentioned are merely samples of problems,
+yet they will suffice to show how rich, how manifold and
+how extensive the mathematical science of to-day is, and
+the question is urged upon us whether mathematics is
+doomed to the fate of those other sciences that have split
+up into separate branches, whose representatives scarcely un-
+derstand one another and whose connection becomes ever
+more loose. I do not believe this nor wish it. Mathe-
+matical science is in my opinion an indivisible whole, an
+organism whose vitality is conditioned upon the connection
+of its parts. For with all the variety of mathematical
+knowledge, we are still clearly conscious of the similarity
+of the logical devices, the relationship of the ideas in mathe-
+matics as a whole and the numerous analogies in its differ-
+ent departments.       We also notice that, the farther a mathe-
+matical theory is developed, the more harmoniously and
+uniformly does its construction proceed, and unsuspected
+relations are disclosed between hitherto separate branches
+of the science. So it happens that, with the extension of
+mathematics, its organic character is not lost but only
+manifests itself the more clearly.
+  * Cf. his above-mentioned textbook, 72 14, 15, 19 and 20.

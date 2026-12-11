@@ -10,11 +10,11 @@ Wir wollen vor Allem beweisen, dass für die eben definirte Multiplikation der S
 
    ab = ba
 
-gültig ist. Zu dem Zwecke construiren wir zuerst auf die oben festgesetzte Weise die Strecke ab. Ferner tragen wir auf dem ersten Schenkel des rechten Winkels die Strecke a und auf dem anderen Schenkel die Strecke b ab, verbinden den Endpunkt der Strecke 1 mit dem Endpunkt von b auf dem anderen Schenkel durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt von a auf dem ersten Schenkel eine Parallele: dieselbe schneidet auf dem anderen Schenkel die Strecke ba ab; in der That fällt diese Strecke ba, wie die Figur 22 zeigt, wegen der Parallelität der punktirten Hülfslinien nach dem Pascalschen Satze (Satz 21) mit der vorhin construirten Strecke ab zusammen.
+gültig ist. Zu dem Zwecke construiren wir zuerst auf die oben festgesetzte Weise die Strecke ab. Ferner tragen wir auf dem ersten Schenkel des rechten Winkels die Strecke :g:`a <0040.g1:a>` und auf dem anderen Schenkel die Strecke :g:`b <0040.g1:bv>` ab, verbinden den Endpunkt der Strecke :g:`1 <0040.g1:1>` mit dem Endpunkt von :g:`b <0040.g1:bv>` auf dem anderen Schenkel durch eine Gerade und ziehen zu dieser Geraden durch den Endpunkt von :g:`a <0040.g1:a>` auf dem ersten Schenkel eine Parallele: dieselbe schneidet auf dem anderen Schenkel die Strecke ba ab; in der That fällt diese Strecke ba, wie die Figur 22 zeigt, wegen der Parallelität der punktirten Hülfslinien nach dem Pascalschen Satze (Satz 21) mit der vorhin construirten Strecke ab zusammen.
 
 .. picture:: 0040.g1.svg
-   :alt: Fig. 22 — Fig. 22
-   :caption: **Fig. 22.** Fig. 22
+   :alt: Fig. 22 — Beweis des commutativen Gesetzes ab = ba nach dem Pascalschen Satz.
+   :caption: **Fig. 22.** Commutatives Gesetz der Streckenmultiplikation (ab = ba).
 
 Um für unsere Multiplikation der Strecken das associative Gesetz
 
@@ -23,7 +23,7 @@ Um für unsere Multiplikation der Strecken das associative Gesetz
    a(bc) = (ab)c
 
 .. picture:: 0040.g2.svg
-   :alt: Fig. 23 — Fig. 23
-   :caption: **Fig. 23.** Fig. 23
+   :alt: Fig. 23 — Beweis des associativen Gesetzes a(bc) = (ab)c mittels Pascalschen Satzes.
+   :caption: **Fig. 23.** Associatives Gesetz der Streckenmultiplikation a(bc) = (ab)c.
 
-zu beweisen, construiren wir erst die Strecke :math:`d = bc`, dann :math:`da`, ferner die Strecke :math:`e = ba` und dann :math:`ec`. Dass die Endpunkte von :math:`da` und :math:`ec` zusammenfallen, ist wiederum auf Grund des Pascalschen
+zu beweisen, construiren wir erst die Strecke :g:`d = bc <0040.g2:d>`, dann :g:`da <0040.g2:da>`, ferner die Strecke :g:`e = ba <0040.g2:e>` und dann :math:`ec`. Dass die Endpunkte von :g:`da <0040.g2:da>` und :math:`ec` zusammenfallen, ist wiederum auf Grund des Pascalschen

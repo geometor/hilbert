@@ -1,4 +1,4 @@
-:excerpt: Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality, addition, and multiplication by parallel projections.
+:excerpt: Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms.
 :subtitle: Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues's Theorem
 
 .. _grundlagen-en-s24:
@@ -14,19 +14,19 @@ We adopt in the plane two fixed straight lines :g:`OE <0062.g1:[ O E ]>` and :g:
 
    OO = 0 \quad \text{or} \quad 0 = OO.
 
-Let :g:`E <0062.g1:E>` and :g:`E′ <0062.g1:E1>` each be a definite point on the fixed straight lines through :g:`O <0062.g1:O>`; then we designate the two segments :g:`OE <0062.g1:/ O E />` and :math:`OE'` as the segments :math:`1`, in symbols:
+Let :g:`E <0062.g1:E>` and :g:`E′ <0062.g1:E1>` each be a definite point on the fixed straight lines through :g:`O <0062.g1:O>`; then we designate the two segments :g:`OE <0062.g1:/ O E />` and :g:`OE' <0062.g1:[ O E1 ]>` as the segments :math:`1`, in symbols:
 
 .. math::
 
    OE = OE' = 1 \quad \text{or} \quad 1 = OE = OE'.
 
-We call the straight line :g:`EE′ <0062.g1:/ E E1 />` briefly the *unit line* (*Einheitsgerade*). Further, if :g:`A <0062.g1:A>` and :g:`A′ <0062.g1:A1>` are points on the straight lines :g:`OE <0062.g1:[ O E ]>` and :g:`OE′ <0062.g1:[ O E1 ]>` respectively, and the joining line :g:`AA′ <0062.g1:/ A A1 />` runs parallel to :g:`EE′ <0062.g1:/ E E1 />`, we call the segments :g:`OA <0062.g1:/ O A />` and :math:`OA'` equal to one another, in symbols:
+We call the straight line :g:`EE′ <0062.g1:/ E E1 />` briefly the *unit line* (*Einheitsgerade*). Further, if :g:`A <0062.g1:A>` and :g:`A′ <0062.g1:A1>` are points on the straight lines :g:`OE <0062.g1:[ O E ]>` and :g:`OE′ <0062.g1:[ O E1 ]>` respectively, and the joining line :g:`AA′ <0062.g1:/ A A1 />` runs parallel to :g:`EE′ <0062.g1:/ E E1 />`, we call the segments :g:`OA <0062.g1:/ O A />` and :g:`OA' <0062.g1:O; 0062.g1:A1>` :eq:`equal <0062.g1:/ O A / = 0062.g1:/ O E />` to one another, in symbols:
 
 .. math::
 
    OA = OA' \quad \text{or} \quad OA' = OA.
 
-To define first the sum of the segments :math:`a =` :g:`OA <0062.g1:/ O A />` and :math:`b =` :g:`OB <0062.g1:/ O B />`, construct :g:`AA′ <0062.g1:/ A A1 />` parallel to the unit line :g:`EE′ <0062.g1:/ E E1 />`, and draw through :g:`A′ <0062.g1:A1>` a :g:`parallel <0062.g1:/ A1 A2 />` to :g:`OE <0062.g1:[ O E ]>` and through :g:`B <0062.g1:B>` a :g:`parallel <0062.g1:/ B A2 />` to :g:`OE′ <0062.g1:[ O E1 ]>`. Let these two parallels intersect at :g:`A″ <0062.g1:A2>`. Finally, draw through :g:`A″ <0062.g1:A2>` a :g:`parallel <0062.g1:/ C C1 />` to the unit line :g:`EE′ <0062.g1:/ E E1 />`; let it meet the fixed straight lines :g:`OE <0062.g1:[ O E ]>` and :g:`OE′ <0062.g1:[ O E1 ]>` at :g:`C <0062.g1:C>` and :g:`C′ <0062.g1:C1>`: then :math:`c =` :g:`OC <0062.g1:/ O C />` :math:`= OC'` is called the *sum* of the segment :math:`a =` :g:`OA <0062.g1:/ O A />` with the segment :math:`b =` :g:`OB <0062.g1:/ O B />`, in symbols:
+To define first the sum of the segments :math:`a =` :g:`OA <0062.g1:/ O A />` and :math:`b =` :g:`OB <0062.g1:/ O B />`, construct :g:`AA′ <0062.g1:/ A A1 />` parallel to the unit line :g:`EE′ <0062.g1:/ E E1 />`, and draw through :g:`A′ <0062.g1:A1>` a :g:`parallel <0062.g1:/ A1 A2 />` to :g:`OE <0062.g1:[ O E ]>` and through :g:`B <0062.g1:B>` a :g:`parallel <0062.g1:/ B A2 />` to :g:`OE′ <0062.g1:[ O E1 ]>`. Let these two parallels intersect at :g:`A″ <0062.g1:A2>`. Finally, draw through :g:`A″ <0062.g1:A2>` a :g:`parallel <0062.g1:/ C C1 />` to the unit line :g:`EE′ <0062.g1:/ E E1 />`; let it meet the fixed straight lines :g:`OE <0062.g1:[ O E ]>` and :g:`OE′ <0062.g1:[ O E1 ]>` at :g:`C <0062.g1:C>` and :g:`C′ <0062.g1:C1>`: then :math:`c =` :g:`OC <0062.g1:/ O C />` :g:`= OC' <0063.g1:/ O C1 />` is called the *sum* of the segment :math:`a =` :g:`OA <0062.g1:/ O A />` with the segment :math:`b =` :g:`OB <0062.g1:/ O B />`, in symbols:
 
 .. math::
 

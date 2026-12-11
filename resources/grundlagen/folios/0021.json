@@ -8,13 +8,24 @@
       "kind": "diagram",
       "label": "Fig. 11",
       "caption": "Fig. 11.",
-      "bbox": [32, 1538, 1430, 339],
-      "bbox_xyxy": [32, 1538, 1462, 1877],
+      "bbox": [
+        32,
+        1538,
+        1430,
+        339
+      ],
+      "bbox_xyxy": [
+        32,
+        1538,
+        1462,
+        1877
+      ],
       "file": "0021.g1.png",
       "png_file": "0021.g1.png",
       "svg_file": "0021.g1.svg",
       "publish_png": false,
-      "invert_png": false
+      "invert_png": false,
+      "white_point": 226
     }
   ]
 }

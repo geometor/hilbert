@@ -34,16 +34,16 @@ und hieraus
 
    (6)\quad \nu b' \equiv \nu' a.
 
-Fassen wir nun das von :math:`O` auf :math:`n` gefällte Lot in's Auge und fällen auf dasselbe Lote von :math:`A` und :math:`B'` aus, so zeigt die Congruenz (6), dass die Fusspunkte der letzteren beiden Lote zusammenfallen, d. h. die Gerade :math:`n^* = AB'` steht zu dem Lote auf :math:`n` senkrecht und ist mithin zu :math:`n` parallel. Damit ist der Beweis für den Pascalschen Satz erbracht.
+Fassen wir nun das von :g:`O <0036.g1:O>` auf :g:`n <0036.g1:n>` gefällte Lot in's Auge und fällen auf dasselbe Lote von :g:`A <0034.g1:A>` und :g:`B' <0034.g1:B1>` aus, so zeigt die Congruenz (6), dass die Fusspunkte der letzteren beiden Lote zusammenfallen, d. h. die Gerade :math:`n^* = AB'` steht zu dem Lote auf :g:`n <0036.g1:n>` senkrecht und ist mithin zu :g:`n <0036.g1:n>` parallel. Damit ist der Beweis für den Pascalschen Satz erbracht.
 
 Wenn irgend eine Gerade, ein Punkt ausserhalb derselben und irgend ein Winkel gegeben ist, so kann man offenbar durch Abtragen dieses Winkels und Ziehen einer Parallelen eine Gerade finden, die durch den gegebenen Punkt geht und die gegebene Gerade unter dem gegebenen Winkel schneidet. Im Hinblick auf diesen Umstand dürfen wir uns zum Beweise des Pascalschen Satzes auch des folgenden einfachen Schlussverfahrens bedienen, das ich einer Mittheilung von anderer Seite verdanke.
 
-Man ziehe durch :math:`B` eine Gerade, die :math:`OA'` im Punkte :math:`D'` unter dem Winkel :math:`OCA'` trifft, so dass die Congruenz
+Man ziehe durch :g:`B <0037.g1:B>` eine Gerade, die :g:`OA' <0037.g1:[ O D1 ]>` im Punkte :g:`D' <0037.g1:D1>` unter dem Winkel :g:`OCA' <0037.g1:< O C A1 )>` trifft, so dass die Congruenz
 
 .. math::
 
    (1^*)\quad \angle OCA' \equiv \angle OD'B
 
 .. picture:: 0037.g1.svg
-   :alt: Fig. 20 — Fig. 20
-   :caption: **Fig. 20.** Fig. 20
+   :alt: Fig. 20 — Abschlussfigur des zweiten Beweises für den Pascalschen Satz.
+   :caption: **Fig. 20.** Parallelismus von BC' und B'C nach dem zweiten Beweis (Satz 21).

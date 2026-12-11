@@ -1,0 +1,53 @@
+    444          HILBERT:   MATHEMATICAL     PROBLEMS,        [July,
+
+     is applicable also to related problems. The introduction of
+     complex paths of integration by Cauchy and of the notion
+     of the 1pEALs in number theory by Kummer may serve as
+     examples. This way for finding general methods is certainly
+     the most practicable and the most certain ; for he who seeks
+     for methods without having a definite problem in mind seeks
+     for the most part in vain.
+        In dealing with mathematical problems, specialization
+     plays, as I believe, a still more important part than general-
+     ization. Perhaps in most cases where we seek in vain the
+     answer to a question, the cause of the failure lies in the
+     fact that problems simpler and easier than the one in hand
+     have been either not at all or incompletely solved. All
+     depends, then, on finding out these easier problems, and
+     on solving them by means of devices as perfect as possible
+    and of concepts capable of generalization.       This rule is one
+     of the most important levers for overcoming mathematical
+     difficulties and it seems to me that it is used almost always,
+    though perhaps unconsciously.
+        Occasionally it happens that we seek the solution under
+    insufficient hypotheses or in an incorrect sense, and for this
+    reason do not succeed.        The problem then arises: to show
+    the impossibility of the solution under the given hypotheses,
+    or in the sense contemplated.      Such proofs of impossibility
+    were effected by the ancients, for instance when they showed
+    that the ratio of the hypotenuse to the side of an isosceles
+    right triangle is irrational. In later mathematics, the ques-
+    tion as to the impossibility of certain solutions plays a
+    preéminent part, and we perceive in this way that old and
+    difficult problems, such as the proof of the axiom of paral-
+    lels, the squaring of the circle, or the solution of equa-
+    tions of the fifth degree by radicals have finally found
+    fully satisfactory and rigorous solutions, although in another
+    sense {than that originally intended.       It is probably this
+    important fact along with other philosophical reasons that
+    gives rise to the conviction (which every mathematician
+    shares, but which no one has as yet supported by a proof) that
+    every definite mathematical problem must necessarily be sus-
+    ceptible of an exact settlement, either in the form of an
+    actual answer to the question asked, or by the proof of the
+    impossibility of its solution and therewith the necessary fail-
+    ure of all attempts. Take any definite unsolved problem,
+    such as the question as to the irrationality of the Euler-
+    Mascheroni constant C, or the existence of an infinite
+    number of prime numbers of the form 2*+1.              However
+    unapproachable these problems may seem to us and how-
+
+
+
+
+-

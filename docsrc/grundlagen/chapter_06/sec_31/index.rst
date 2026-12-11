@@ -6,9 +6,7 @@
 :folios: 0077
 :page: 71
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Announces two fundamental theorems on the provability of Pascal's theorem without congruence: it follows from Axioms I, II, III, and V together with the Archimedean axiom, but is unprovable from Axioms I, II, and III alone.
-:card_image: ../../chapter_03/sec_14/0037.g1.svg
-:media_style: vector
+:excerpt: Two fundamental theorems separating Archimedean provability of Pascal's theorem from its non-Archimedean independence.
 
 .. _grundlagen-en-s31:
 
@@ -21,11 +19,15 @@ In § 14, :term:`Pascal's theorem <pascalscher-satz>` (Theorem 21)—and with it
 
 .. _grundlagen-en-thm-36:
 
-**Theorem 36.** *Pascal's theorem* (Theorem 21) *is provable on the basis of Axioms* I, II, III, V—*that is, excluding the congruence axioms while calling upon the Archimedean axiom.*
+.. enunciation::
+
+   **Theorem 36.** *Pascal's theorem* (Theorem 21) *is provable on the basis of Axioms* I, II, III, V—*that is, excluding the congruence axioms while calling upon the Archimedean axiom.*
 
 .. _grundlagen-en-thm-37:
 
-**Theorem 37.** *Pascal's theorem* (Theorem 21) *is* **not** *provable on the basis of Axioms* I, II, III—*that is, excluding both the congruence axioms and the Archimedean axiom.*
+.. enunciation::
+
+   **Theorem 37.** *Pascal's theorem* (Theorem 21) *is* **not** *provable on the basis of Axioms* I, II, III—*that is, excluding both the congruence axioms and the Archimedean axiom.*
 
 In the formulation of both theorems, by the general Theorem 35, the spatial axioms I 3–7 may also be replaced by the planar requirement that Desargues's theorem (Theorem 32) shall hold.
 

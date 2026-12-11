@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-mögen die Punkte :math:`A, B, C` in dieser Reihenfolge und die Punkte :math:`A', B', C'` in dieser Reihenfolge je auf einer Geraden unserer neuen Geometrie liegen; :math:`D` sei ein Punkt ausserhalb der Geraden :math:`ABC` und :math:`D'` ein Punkt ausserhalb der Geraden :math:`A'B'C'`: dann mögen für die Winkel zwischen diesen Geraden in unserer neuen Geometrie die Congruenzen
+mögen die Punkte :g:`A <0060.g1:A>`, :g:`B <0060.g1:B>`, :g:`C <0060.g1:C>` in dieser Reihenfolge und die Punkte :g:`A' <0060.g1:A1>`, :g:`B' <0060.g1:B1>`, :g:`C' <0060.g1:C1>` in dieser Reihenfolge je auf einer Geraden unserer neuen Geometrie liegen; :g:`D <0060.g1:D>` sei ein Punkt ausserhalb der Geraden :g:`ABC <0060.g1:/ A B /; 0060.g1:/ B C />` und :g:`D' <0060.g1:D1>` ein Punkt ausserhalb der Geraden :g:`A'B'C' <0060.g1:/ A1 B1 /; 0060.g1:/ B1 C1 />`: dann mögen für die Winkel zwischen diesen Geraden in unserer neuen Geometrie die Congruenzen
 
 .. math::
 
@@ -22,4 +22,4 @@ erfüllt ist. Bei diesen Festsetzungen sind auch die Axiome IV 1—5 und V gült
    :alt: Fig. 37 — Winkelcongruenz am Scheitel B im Inneren und am Ellipsenrandpunkt B'
    :caption: **Fig. 37.**
 
-Um einzusehen, dass in unserer neu hergestellten Geometrie der Desarguessche Satz nicht gilt, betrachten wir folgende drei gewöhnliche gerade Linien in der :math:`XY`-Ebene: die :math:`X`-Axe, die :math:`Y`-Axe und die Gerade, welche die beiden Ellipsenpunkte :math:`x = \tfrac{3}{5}, y = \tfrac{2}{5}` und :math:`x = -\tfrac{3}{5}, y = -\tfrac{2}{5}` mit einander verbindet. Da diese drei gewöhnlichen geraden Linien durch den Nullpunkt :math:`O` laufen, so können wir leicht zwei solche Dreiecke angeben, deren Ecken bez. auf jenen drei Geraden liegen, deren entsprechende Seiten paarweise einander parallel laufen und die sämtlich ausserhalb der Ellipse gelegen sind. Da die Linienzüge, welche aus den genannten drei geraden Linien entspringen, sich, wie Figur 38
+Um einzusehen, dass in unserer neu hergestellten Geometrie der Desarguessche Satz nicht gilt, betrachten wir folgende drei gewöhnliche gerade Linien in der :g:`XY <0061.g1:X; 0061.g1:Y_eucl>`-Ebene: die :g:`X <0061.g1:X>`-Axe, die :g:`Y <0061.g1:Y>`-Axe und die Gerade, welche die beiden Ellipsenpunkte :math:`x = \tfrac{3}{5}, y = \tfrac{2}{5}` und :math:`x = -\tfrac{3}{5}, y = -\tfrac{2}{5}` mit einander verbindet. Da diese drei gewöhnlichen geraden Linien durch den Nullpunkt :g:`O <0061.g1:O>` laufen, so können wir leicht zwei solche Dreiecke angeben, deren Ecken bez. auf jenen drei Geraden liegen, deren entsprechende Seiten paarweise einander parallel laufen und die sämtlich ausserhalb der Ellipse gelegen sind. Da die Linienzüge, welche aus den genannten drei geraden Linien entspringen, sich, wie Figur 38

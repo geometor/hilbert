@@ -1,0 +1,47 @@
+452               HILBERT : MATHEMATICAL     PROBLEMS.         [July,
+
+   Lie defines a finite continuous group of transformations
+as a system of transformations
+
+
+having the property that any two arbitrarily chosen trans-
+formations of the system, as
+
+
+
+applied sucessively result in a transformation which also
+belongs to the system, and which is therefore expressible in
+the form
+
+
+where ¢,, ---, ¢, are certain functions of a,, ---, a, and b,, ---, b,.
+The group property thus finds its full expression in a sys-
+tem of functional equations and of itself imposes no ad-
+ditional restrictions upon the functions f,, ---,          ¢,       ¢.
+Yet Lie’s further treatment of these functional equations,
+viz., the derivation of the well-known fundamental differ-
+ential equations, assumes necessarily the continuity and dif-
+ferentiability of the functions defining the group.
+   As regards continuity: this postulate will certainly be
+retained for the present—if only with a view to the geo-
+metrical] and arithmetical applications, in which the contin-
+uity of the functions in question appears as a consequence of
+the axiom of continuity. On the other hand the differenti-
+ability of the functions defining the group contains a postu-
+late which, in the geometrical axioms, can be expressed
+only in a rather foreed and complicated manner.        Hence
+there arises the question whether, through the introduction
+of suitable new variables and parameters, the group can
+always be transformed into one whose defining func-
+tions are differentiable;    or whether,    at least with the help
+of certain simple assumptions, a transformation is possible
+into groups admitting Lie’s methods. A reduction to anal-
+ytic groups is, according to a theorem announced by Lie * but
+first proved by Schur,+ always possible when the group is
+transitive and the existence of the first and certain second
+derivatives of the functions defining the group is assumed.
+         Engel, Theorie der Transformationsgruppen, vol. 3, Leipzig,
+1893, 27.82, 144.
+   +e Ueber den analytischen Charakter der eine endliche Kontinuier-
+liche Transformationsgruppen darstellenden Funktionen,’ Dfath. An-
+nalen, vol. 41.

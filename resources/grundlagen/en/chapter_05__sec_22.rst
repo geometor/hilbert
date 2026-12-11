@@ -1,4 +1,4 @@
-:excerpt: Formulates affine Desargues's theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence.
+:excerpt: Desargues's theorem (Theorem 32) and its necessity for embedding a plane in three-dimensional space.
 :subtitle: Desargues's Theorem and Its Proof in the Plane Using the Congruence Axioms
 
 .. _grundlagen-en-s22:
@@ -12,9 +12,11 @@ On the basis of the axioms of Groups I–III it is, as is well known, readily po
 
 .. _grundlagen-en-thm-32:
 
-**Theorem 32 (Desargues's Theorem).** If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that each pair of :g:`corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` are parallel to one another, then the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`one and the same point <0056.g1:O>` or are parallel to one another; and conversely:
+.. enunciation::
 
-If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`a point <0056.g1:O>` or are parallel to one another, and if moreover :g:`two pairs of corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 />` in the triangles are parallel to one another, then the :g:`third sides <0056.g1:/ C A /; 0056.g1:/ C1 A1 />` of the two triangles are also parallel to one another.
+   **Theorem 32 (Desargues's Theorem).** If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that each pair of :g:`corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` are parallel to one another, then the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`one and the same point <0056.g1:O>` or are parallel to one another; and conversely:
+
+   If :g:`two triangles <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` lie in a plane in such a way that the :g:`lines joining the corresponding vertices <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` pass through :g:`a point <0056.g1:O>` or are parallel to one another, and if moreover :g:`two pairs of corresponding sides <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 />` in the triangles are parallel to one another, then the :g:`third sides <0056.g1:/ C A /; 0056.g1:/ C1 A1 />` of the two triangles are also parallel to one another.
 
 .. picture:: 0056.g1.svg
    :alt: Unnumbered Desargues configuration — Two homothetic triangles in perspective from a common point with all three pairs of corresponding sides parallel

@@ -22,7 +22,7 @@ FOLIOS_DIR = REPO_ROOT / "resources" / "grundlagen" / "folios"
 
 def test_package_version() -> None:
     """Package exposes a semantic version string."""
-    assert __version__ == "0.2.1"
+    assert __version__ == "0.2.2"
 
 
 def test_sources_manifest_sha256_integrity() -> None:
@@ -221,11 +221,13 @@ def test_no_residual_latex_or_embedded_python_and_valid_rst_math() -> None:
         r"emph\{|textit\{|textbf\{|scshape\b|pageref\{|footnote\{|rfa\{|S\b|[!,])"
     )
     inline_math_re = re.compile(r":math:`([^`]+)`")
+    inline_geom_re = re.compile(r":g:`([^`]+)`")
     display_math_re = re.compile(
         r"(?m)^([ \t]*)\.\. math::\s*\n\n((?:\1[ \t]+[^\n]*\n|\n)+)"
     )
 
     inline_count = 0
+    geom_count = 0
     display_count = 0
 
     for rst_path in sorted(GRUNDLAGEN_DIR.rglob("*.rst")):
@@ -253,13 +255,19 @@ def test_no_residual_latex_or_embedded_python_and_valid_rst_math() -> None:
                 )
                 inline_count += 1
 
+            for gm in inline_geom_re.finditer(line):
+                assert gm.group(1).strip(), f"Empty :g: role at {rst_path.name}:{lineno}"
+                geom_count += 1
+
             prose_only = inline_math_re.sub("INLINEMATH", line)
             match = forbidden_latex.search(prose_only)
             assert match is None, (
                 f"Residual LaTeX {match.group(0)!r} in {rst_path.name}:{lineno}"
             )
 
-    assert inline_count >= 5000, f"Expected >= 5000 :math: roles, found {inline_count}"
+    assert inline_count + geom_count >= 5000, (
+        f"Expected >= 5000 :math:/:g: roles, found {inline_count} + {geom_count}"
+    )
     assert display_count >= 350, f"Expected >= 350 .. math:: blocks, found {display_count}"
 
 

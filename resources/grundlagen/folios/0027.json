@@ -8,13 +8,24 @@
       "kind": "diagram",
       "label": "Fig. 14",
       "caption": "Fig. 14.",
-      "bbox": [735, 540, 681, 537],
-      "bbox_xyxy": [735, 540, 1416, 1077],
+      "bbox": [
+        735,
+        540,
+        681,
+        537
+      ],
+      "bbox_xyxy": [
+        735,
+        540,
+        1416,
+        1077
+      ],
       "file": "0027.g1.png",
       "png_file": "0027.g1.png",
       "svg_file": "0027.g1.svg",
       "publish_png": false,
-      "invert_png": false
+      "invert_png": false,
+      "white_point": 228
     }
   ]
 }

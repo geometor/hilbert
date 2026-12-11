@@ -1,0 +1,45 @@
+1902.]        HILBERT : MATHEMATICAL         PROBLEMS.             473
+
+In this sense, Poincaré’s investigations on the problem of
+three bodies, for example, form a chapter in the calculus of
+variations, in so far as Poincaré derives from known orbits
+by the principle of variation new orbits of similar character.
+   I add here a short justification of the general remarks
+upon the calculus of variations made at the beginning of
+my lecture.
+   The simplest problem in the caiculus of variations proper
+is known to consist in finding a function y of a variable z
+such that the definite integral
+
+                 J= [Fin9;2d,                       d:
+
+
+assumes @ minimum value as compared with the values it
+takes when y is replaced by other functions of z with the
+same initial and final values.
+  The vanishing of the first variation in the usual sense
+
+                                éJ
+                                 =0
+
+gives for the desired function y the well-known differential
+equation
+
+(1)                    dF.
+                                — F,=0,
+                             OF             oF
+
+
+   In order to investigate more closely the necessary and
+sufficient criteria for the occurrence of the required min-
+imum, we consider the integral
+
+                               + (y,—p) Ede,
+
+
+Now we inquire how p is to be chosen as function of x, y in order
+that the value ofthis integral J* shall be independent of the path
+ofintegration, i. e., of the choice of the function y of the variable x.
+The integral J* has the form
+
+                                          Bidz,

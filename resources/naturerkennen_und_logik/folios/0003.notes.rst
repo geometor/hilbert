@@ -1,0 +1,13 @@
+Folio 0003 — Philological Notes
+===============================
+
+- **Printed page**: ``961`` (running header: ``Heft 47/48/49. 28. II. 1930]`` / ``HILBERT: Naturerkennen und Logik.`` / ``961``).
+- **Section / Unit**: ``address`` (*Naturerkennen und Logik*).
+- **Page Boundary Cues**:
+  - **Start cue**: ``esse entwickelt und dabei sogar die Bezeichnungen`` (completes ``Inter-esse`` from folio ``0002``, p. 960)
+  - **End cue**: ``Beziehungen der starren Körper gegeneinander in`` (continues mid-phrase onto folio ``0004``, p. 962: ``der Welt der wirklichen Dinge abbildet.``)
+- **Figures**: None.
+- **Footnotes**: None on this page.
+- **1930 Orthography & Typography**:
+  - Pre-1996 orthography: ``daß``, ``bloß``, ``müßte``, ``müssen``, ``Anstoß``.
+  - Thematic structure: mathematical elimination method (*Ruhepunkte und Stationen*); critique of Hegel's *a priori* deduction of nature against experimental physics (Democritus's atoms, Michelson, Bohr atomic models); critical salvage of Kant's *a priori* restricted to intuitive prerequisites of arithmetic/logic; Riemann and Helmholtz refuting Kant's Euclidean space as empirical physical geometry.

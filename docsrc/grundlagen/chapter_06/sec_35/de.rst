@@ -30,6 +30,6 @@ Führen wir für alle Punkte und Geraden, die in einem beliebigen ebenen Schnitt
 
 Da in der vorgelegten Geometrie nach § 22 der Desarguessche Satz gilt, so können wir gewiss auch die in § 24 eingeführte Streckenrechnung benutzen, und wegen der Gültigkeit des Pascalschen Satzes trifft für diese Streckenrechnung auch das commutative Gesetz der Multiplikation zu, sodass in dieser Streckenrechnung sämtliche Rechnungsgesetze 7—12 in § 13 gültig sind.
 
-Indem wir die Axen des bisher benutzten Axenkreuzes auch als Axen dieser neuen Streckenrechnung gewählt und die Einheitspunkte :math:`E` und :math:`E'` geeignet festgesetzt denken, erkennen wir die Uebereinstimmung der neuen Streckenrechnung mit der früheren Coordinatenrechnung.
+Indem wir die Axen des bisher benutzten Axenkreuzes auch als Axen dieser neuen Streckenrechnung gewählt und die Einheitspunkte :g:`E` und :g:`E'` geeignet festgesetzt denken, erkennen wir die Uebereinstimmung der neuen Streckenrechnung mit der früheren Coordinatenrechnung.
 
 Um in der neuen Streckenrechnung das identische Verschwinden des Ausdruckes :math:`A(p_1, \dots, p_r)` nachzuweisen, genügt die Anwendung des Desarguesschen und Pascalschen Satzes und damit erkennen wir, dass jeder in der vorgelegten Geometrie geltende Schnittpunktsatz durch Konstruktion geeigneter Hülfspunkte und Hülfsgeraden sich stets als eine Kombination des Desarguesschen und Pascalschen Satzes herausstellen muss. Zum Nachweise der Richtigkeit des Schnittpunktsatzes brauchen wir also *nicht* auf die Congruenzsätze zurückzugreifen.

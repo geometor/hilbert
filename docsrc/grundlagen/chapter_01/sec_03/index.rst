@@ -6,7 +6,7 @@
 :folios: 0012, 0013
 :page: 6–7
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Axiom Group II defines the primitive ternary relation of betweenness through four linear order axioms (II 1–4), defines line segments and their interior and exterior points, and introduces Pasch's planar separation axiom (II 5).
+:excerpt: Linear ordering of points through the relation 'between', line segments, and Pasch's planar separation axiom.
 :card_image: 0012.g1.svg
 :media_style: vector
 
@@ -33,9 +33,9 @@ The axioms of this group\ [#fn_en_s3_1]_ define the concept “:term:`between <z
 
 **II 3.** Among any three points of a straight line, there is always one and only one that lies between the other two.
 
-**II 4.**\ [#fn_en_s3_2]_ Any four points :math:`A, B, C, D` of a straight line can always be ordered so that :math:`B` lies between :math:`A` and :math:`C` and also between :math:`A` and :math:`D`, and furthermore :math:`C` lies between :math:`A` and :math:`D` and also between :math:`B` and :math:`D`.
+**II 4.**\ [#fn_en_s3_2]_ Any four points :g:`A <0012.g1:A>`, :g:`B <0012.g1:B>`, :g:`C <0012.g1:C>`, :g:`D <0012.g2:D>` of a straight line can always be ordered so that :g:`B <0012.g1:B>` lies between :g:`A <0012.g1:A>` and :g:`C <0012.g1:C>` and also between :g:`A <0012.g1:A>` and :g:`D <0012.g2:D>`, and furthermore :g:`C <0012.g1:C>` lies between :g:`A <0012.g1:A>` and :g:`D <0012.g2:D>` and also between :g:`B <0012.g1:B>` and :g:`D <0012.g2:D>`.
 
-**Definition.** The system of two points :math:`A` and :math:`B` lying upon a straight line :math:`a` we call a :term:`segment <strecke>` and denote by :math:`AB` or :math:`BA`. The points between :math:`A` and :math:`B` are called *points of the segment* :math:`AB`, or are also said to lie *within* the segment :math:`AB`; all remaining points of the straight line :math:`a` are said to lie *outside* the segment :math:`AB`. The points :math:`A, B` are called the *endpoints* of the segment :math:`AB`.
+**Definition.** The system of two points :g:`A <0012.g1:A>` and :g:`B <0012.g1:B>` lying upon a straight line :g:`a <0013.g1:a>` we call a :term:`segment <strecke>` and denote by :g:`AB <0012.g1:/ A B />` or :g:`BA <0012.g1:/ A B />`. The points between :g:`A <0012.g1:A>` and :g:`B <0012.g1:B>` are called *points of the segment* :g:`AB <0012.g1:/ A B />`, or are also said to lie *within* the segment :g:`AB <0012.g1:/ A B />`; all remaining points of the straight line :g:`a <0013.g1:a>` are said to lie *outside* the segment :g:`AB <0012.g1:/ A B />`. The points :g:`A <0012.g1:A>`, :g:`B <0012.g1:B>` are called the *endpoints* of the segment :g:`AB <0012.g1:/ A B />`.
 
 **II 5.** Let :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>` be three points not lying in a straight line, and let :g:`a <0013.g1:a>` be a straight line in the plane :g:`ABC <0013.g1:< A B C >>` that meets none of the points :g:`A <0013.g1:A>`, :g:`B <0013.g1:B>`, :g:`C <0013.g1:C>`: if the straight line :g:`a <0013.g1:a>` passes through a point within the segment :g:`AB <0013.g1:/ A B />`, then it always passes either through a point of the segment :g:`BC <0013.g1:/ B C />` or through a point of the segment :g:`AC <0013.g1:/ A C />`.\ [#fn_en_s3_3]_
 

@@ -8,4 +8,6 @@
 Section Overview
 ----------------
 
-* **§ 13 — Complex Number Systems**: Catalogues 17 algebraic axioms (`1–12` field laws, `13–16` ordered ring laws, `17` Archimedean property), framing the central question of geometric algebra: which geometric axioms correspond to which algebraic field laws?
+Section 13 catalogues 17 algebraic properties governing an abstract number domain—**1–12** (commutative ring with unity, division, and commutative multiplication), **13–16** (total ordering compatible with addition and multiplication), and **17** (the Archimedean property)—observing that the rationalized coordinate field :math:`\Omega(t)` from § 12 satisfies **1–16** while violating **17**.
+
+By framing geometry's axiomatic hierarchy in algebraic terms, :person:`Hilbert <hilbert>` sets up the central architectural correspondence of Chapters III–VI: translating every geometric incidence or congruence theorem (Pascal, Desargues) directly into an algebraic identity (commutativity or associativity of multiplication) inside the intrinsic segment calculus.

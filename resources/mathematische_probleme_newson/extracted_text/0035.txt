@@ -1,0 +1,46 @@
+1902.]       HILBERT:     MATHEMATICAL       PROBLEMS.            471
+
+with given singular points and monodromic group. The problem
+requires the production of n functions of the variable z,
+regular throughout the complex z plane except at the
+given singular points; at these points the functions may
+become infinite of only finite order, and when z describes
+circuits about these points the functions shall undergo the
+prescribed linear substitutions. The existence of such dif-
+ferential equations has been shown to be probable by count-
+ing the constants, but the rigorous proof has been obtained
+up to this time only in the particular case where the fun-
+damental equations of the given substitutions have roots
+all of absolute magnitude unity. L. Schlesinger has given
+this proof,* based upon Poincaré’s theory of the Fuchsian
+¢-functions. The theory of linear differential equations
+would evidently have a more finished appearance if the
+problem here sketched could be disposed of by some per-
+fectly general method.
+ 22. UNIFORMIZATION OF ANALYTIC RELATIONS BY MEANS
+              oF AUTOMORPHIC FUNCTIONS.
+   As Poincaré was the first to prove, it is always possible to
+reduce any algebraic relation between two variables to uni-
+formity by the use of automorphic functions of one variable.
+That is, if any algebraic equation in two variables be given,
+there can always be found for these variables two such
+single valued automorphic functions of a single variable
+that their substitution renders the given algebraic equation
+an identity. The generalization of this fundamental theorem
+to any analytic non-algebraic relations whatever between
+two variables has likewise been attempted with success by
+Poincaré,+ though by a way entirely different from that
+which served him in the special problem first mentioned.
+From Poincaré’s proof of the possibility of reducing to
+uniformity an arbitrary analytic relation between two
+variables, however, it does not become apparent whether
+the resolving functions can be determined to meet certain
+additional conditions.     Namely, it is not shown whether
+the two single valued functions of the one new variable can
+be so chosen that, while this variable traverses the regular
+domain of those functions, the totality of all regular points
+of the given analytic field are actually reached and repre-
+sented. On the contrary it seems to be the case, from Poin-
+   * Handbuch der Theorie der linearen Differentialgleichungen, vol. 2,
+part 2, No. 366.                                 ;
+   {Bull. de la Soc. Math. de France, vol. 11 (1883).

@@ -4,33 +4,33 @@
 :language: de
 :status: verified
 
-zunächst folgende Bezeichnungsweise ein. In einem rechtwinkligen Dreiecke ist offenbar die Kathete :math:`a` durch die Hypotenuse :math:`c` und den von :math:`a` und :math:`c` eingeschlossenen Basiswinkel :math:`\alpha` eindeutig bestimmt: wir setzen kurz
+zunächst folgende Bezeichnungsweise ein. In einem rechtwinkligen Dreiecke ist offenbar die Kathete :g:`a <0035.g1:a>` durch die Hypotenuse :g:`c <0035.g1:c>` und den von :g:`a <0035.g1:a>` und :g:`c <0035.g1:c>` eingeschlossenen Basiswinkel :g:`α <0035.g1:alpha>` eindeutig bestimmt: wir setzen kurz
 
 .. math::
 
    a = \alpha c,
 
-sodass das Symbol :math:`\alpha c` stets eine bestimmte Strecke bedeutet, sobald :math:`c` eine beliebig gegebene Strecke und :math:`\alpha` ein beliebig gegebener spitzer Winkel ist.
+sodass das Symbol :math:`\alpha c` stets eine bestimmte Strecke bedeutet, sobald :g:`c <0035.g1:c>` eine beliebig gegebene Strecke und :g:`α <0035.g1:alpha>` ein beliebig gegebener spitzer Winkel ist.
 
 .. picture:: 0035.g1.svg
-   :alt: Fig. 17 — Fig. 17
-   :caption: **Fig. 17.** Fig. 17
+   :alt: Fig. 17 — Rechtwinkliges Dreieck zum Operatoren-Beweis des Pascalschen Satzes.
+   :caption: **Fig. 17.** Erster Beweis des Pascalschen Satzes über das rechtwinklige Dreieck.
 
-Nunmehr möge :math:`c` eine beliebige Strecke und :math:`\alpha, \beta` mögen zwei beliebige spitze Winkel bedeuten; wir behaupten, dass allemal die Streckencongruenz
+Nunmehr möge :g:`c <0035.g1:c>` eine beliebige Strecke und :g:`α <0035.g1:alpha>`, :g:`β <0035.g2:< B A D )>` mögen zwei beliebige spitze Winkel bedeuten; wir behaupten, dass allemal die Streckencongruenz
 
 .. math::
 
    \alpha\beta c \equiv \beta\alpha c
 
-besteht und somit die Symbole :math:`\alpha, \beta` stets mit einander vertauschbar sind.
+besteht und somit die Symbole :g:`α <0035.g1:alpha>`, :g:`β <0035.g2:< B A D )>` stets mit einander vertauschbar sind.
 
-Um diese Behauptung zu beweisen, nehmen wir die Strecke :math:`c = AB` und tragen an diese Strecke in :math:`A` zu beiden Seiten die Winkel :math:`\alpha` und :math:`\beta` an. Dann fällen wir von :math:`B` aus auf die anderen Schenkel dieser Winkel die Lote :math:`BC` und :math:`BD`, verbinden :math:`C` mit :math:`D` und fällen schliesslich von :math:`A` aus das Lot :math:`AE` auf :math:`CD`.
+Um diese Behauptung zu beweisen, nehmen wir die Strecke :math:`c = AB` und tragen an diese Strecke in :g:`A <0035.g2:A>` zu beiden Seiten die Winkel :g:`α <0035.g2:< B A C )>` und :g:`β <0035.g2:< B A D )>` an. Dann fällen wir von :g:`B <0035.g2:B>` aus auf die anderen Schenkel dieser Winkel die Lote :g:`BC <0035.g2:/ B C />` und :g:`BD <0035.g2:/ B D />`, verbinden :g:`C <0035.g2:C>` mit :g:`D <0035.g2:D>` und fällen schliesslich von :g:`A <0035.g2:A>` aus das Lot :g:`AE <0035.g2:/ A E />` auf :g:`CD <0035.g2:/ C D />`.
 
 .. picture:: 0035.g2.svg
-   :alt: Fig. 18 — Fig. 18
-   :caption: **Fig. 18.** Fig. 18
+   :alt: Fig. 18 — Zweiter Beweis des Pascalschen Satzes mit Hülfspunkt O und Kreiswinkelübertragung.
+   :caption: **Fig. 18.** Hülfsfigur zum zweiten Beweis des Pascalschen Satzes (Satz 21).
 
-Da die Winkel :math:`\angle ACB` und :math:`\angle ADB` Rechte sind, so liegen die vier Punkte :math:`A, B, C, D` auf einem Kreise und demnach sind die beiden Winkel :math:`\angle ACD` und :math:`\angle ABD` als Peripheriewinkel auf derselben Sehne :math:`AD` einander congruent. Nun ist einerseits :math:`\angle ACD` zusammen mit dem :math:`\angle CAE` und andererseits :math:`\angle ABD` zusammen mit :math:`\angle BAD` je ein Rechter und folglich sind auch die Winkel :math:`\angle CAE` und :math:`\angle BAD` einander congruent, d. h. es ist
+Da die Winkel :g:`∠ACB <0035.g2:< A C B )>` und :g:`∠ADB <0035.g2:< A D B )>` Rechte sind, so liegen die vier Punkte :g:`A <0035.g2:A>`, :g:`B <0035.g2:B>`, :g:`C <0035.g2:C>`, :g:`D <0035.g2:D>` auf einem Kreise und demnach sind die beiden Winkel :g:`∠ACD <0035.g2:< A C D )>` und :g:`∠ABD <0035.g2:< A B D )>` als Peripheriewinkel auf derselben Sehne :g:`AD <0035.g2:/ A D />` einander congruent. Nun ist einerseits :g:`∠ACD <0035.g2:< A C D )>` zusammen mit dem :g:`∠CAE <0035.g2:< C A E )>` und andererseits :g:`∠ABD <0035.g2:< A B D )>` zusammen mit :g:`∠BAD <0035.g2:< B A D )>` je ein Rechter und folglich sind auch die Winkel :g:`∠CAE <0035.g2:< C A E )>` und :g:`∠BAD <0035.g2:< B A D )>` einander congruent, d. h. es ist
 
 .. math::
 

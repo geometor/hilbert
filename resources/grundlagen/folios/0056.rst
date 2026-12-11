@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-laufen oder einander parallel sind, und wenn ferner zwei Paare entsprechender Seiten in den Dreiecken einander parallel sind, so sind auch die dritten Seiten der beiden Dreiecke einander parallel.
+laufen oder einander parallel sind, und wenn ferner zwei Paare entsprechender Seiten in den Dreiecken einander parallel sind, so sind auch die :g:`dritten Seiten <0056.g1:/ C A /; 0056.g1:/ C1 A1 />` der beiden Dreiecke einander parallel.
 
 .. picture:: 0056.g1.svg
    :alt: Desarguessche Konfiguration — Zwei perspektive Dreiecke mit paarweise parallelen entsprechenden Seiten

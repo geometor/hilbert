@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-dem Winkel :math:`(h', k')` ist und zugleich alle inneren Punkte des Winkels :math:`(h', k')` auf der gegebenen Seite von :math:`a'` liegen, in Zeichen:
+dem Winkel :g:`(h', k')` ist und zugleich alle inneren Punkte des Winkels :g:`(h', k')` auf der gegebenen Seite von :g:`a' <0017.g1:a1>` liegen, in Zeichen:
 
 .. math::
 
@@ -18,11 +18,11 @@ Jeder Winkel ist sich selbst congruent, d. h. es ist stets
 
 Wir sagen auch kurz, dass ein jeder Winkel in einer gegebenen Ebene nach einer gegebenen Seite an einen gegebenen Halbstrahl auf eine eindeutig bestimmte Weise *abgetragen* werden kann.
 
-**IV 5.** Wenn ein Winkel :math:`(h, k)` sowohl dem Winkel :math:`(h', k')` als auch dem Winkel :math:`(h'', k'')` congruent ist, so ist auch der Winkel :math:`(h', k')` dem Winkel :math:`(h'', k'')` congruent, d. h. wenn :math:`\angle(h, k) \equiv \angle(h', k')` und :math:`\angle(h, k) \equiv \angle(h'', k'')` ist, so ist auch stets :math:`\angle(h', k') \equiv \angle(h'', k'')`.
+**IV 5.** Wenn ein Winkel :g:`(h, k)` sowohl dem Winkel :g:`(h', k')` als auch dem Winkel :g:`(h'', k'')` congruent ist, so ist auch der Winkel :g:`(h', k')` dem Winkel :g:`(h'', k'')` congruent, d. h. wenn :math:`\angle(h, k) \equiv \angle(h', k')` und :math:`\angle(h, k) \equiv \angle(h'', k'')` ist, so ist auch stets :math:`\angle(h', k') \equiv \angle(h'', k'')`.
 
-**Erklärung.** Es sei ein Dreieck :math:`ABC` vorgelegt; wir bezeichnen die beiden von :math:`A` ausgehenden durch :math:`B` und :math:`C` laufenden Halbstrahlen mit :math:`h` bez. :math:`k`. Der Winkel :math:`(h, k)` heisst dann der von den Seiten :math:`AB` und :math:`AC` eingeschlossene oder der der Seite :math:`BC` gegenüberliegende Winkel des Dreieckes :math:`ABC`; er enthält in seinem Inneren sämtliche innere Punkte des Dreieckes :math:`ABC` und wird mit :math:`\angle BAC` oder :math:`\angle A` bezeichnet.
+**Erklärung.** Es sei ein Dreieck :g:`ABC` vorgelegt; wir bezeichnen die beiden von :g:`A <0017.g1:A>` ausgehenden durch :g:`B <0017.g1:B>` und :g:`C <0017.g1:C>` laufenden Halbstrahlen mit :g:`h` bez. :g:`k`. Der Winkel :g:`(h, k)` heisst dann der von den Seiten :g:`AB <0017.g1:/ A B />` und :g:`AC <0017.g1:/ A C />` eingeschlossene oder der der Seite :g:`BC <0017.g1:/ B C />` gegenüberliegende Winkel des Dreieckes :g:`ABC`; er enthält in seinem Inneren sämtliche innere Punkte des Dreieckes :g:`ABC` und wird mit :g:`∠BAC` oder :g:`∠A <0017.g1:A>` bezeichnet.
 
-**IV 6.** Wenn für zwei Dreiecke :math:`ABC` und :math:`A'B'C'` die Congruenzen
+**IV 6.** Wenn für zwei Dreiecke :g:`ABC` und :g:`A'B'C'` die Congruenzen
 
 .. math::
 
@@ -43,4 +43,4 @@ Die Axiome IV 1—3 enthalten nur Aussagen über die Congruenz von Strecken auf 
 § 7. Folgerungen aus den Axiomen der Congruenz.
 ===============================================
 
-**Erklärung.** Es sei die Strecke AB congruent der Strecke A'B'. Da nach Axiom IV 1 auch die Strecke AB congruent AB
+**Erklärung.** Es sei die Strecke :g:`AB <0020.g1:/ A B />` congruent der Strecke :g:`A'B' <0020.g1:/ A1 B1 />`. Da nach Axiom IV 1 auch die Strecke :g:`AB <0020.g1:/ A B />` congruent :g:`AB <0020.g1:/ A B />`

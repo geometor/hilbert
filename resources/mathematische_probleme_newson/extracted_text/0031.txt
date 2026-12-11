@@ -1,0 +1,48 @@
+1902.]        HILBERT:    MATHEMATICAL        PROBLEMS.             467
+
+essentially different kinds of finite groups of linear substitu-
+tions in n variables does not surpass a certain finite limit
+dependent upon ». The groups of motions with funda-
+mental regions in hyperbolic space have been investigated
+by Fricke and Klein in the lectures on the theory of auto-
+morphic functions,* and finally Fedorov,{ Schoenflies and
+lately Rohn § have given the proof that there are, in eucli-
+dean space, only a finite number of essentially different
+kinds of groups of motions with a fundamental region.
+Now, while the results and methods of proof applicable to
+elliptic and hyperbolic space hold directly for n-dimensional
+space also, the generalization of the theorem for euclidean
+space seems to offer decided difficulties. The investigation
+of the following question is therefore desirable: Is there in
+n-dimensional euclidean space also only a finite number of essen-
+tially different kinds of groups of motions with a fundamental
+region?
+   A fundamental region of each group of motions, together
+with the congruent regions arising from the group, evidently
+fills up space completely. The question arises: Whether poly-
+hedra also exist which do not appear as fundamental regions oj
+groups of motions, by means of which nevertheless by a suitable
+juataposition of congruent copies a complete filling up of all
+space is possible. I point out the following question, related
+to the preceding one, and important to number theory and
+perhaps sometimes useful to physics and chemistry: How
+can one arrange most densely in space an infinite number of
+equal solids of given form, e. g., spheres with given radii
+ or regular tetrahedra with given edges (or in prescribed
+position),that is, how can one so fit them          together that the
+ratio of the filled to the unfilled space may be as great as
+possible?
+
+   If we look over the development of the theory of func-
+tions in the last century, we notice above all the funda-
+mental importance of that class of functions which we now
+designate as analytic functions—a class of functions which
+will probably stand permanently in the center of mathe-
+matical interest.
+   There are many different standpoints from which we
+might choose, out of the totality of all conceivable func-
+tions, extensive classes worthy of a particularly thorough
+   * Leipzig, 1897. Cf. especially Abschnitt I, Chapters 2 and 3.
+   +Symmetrie der regelmassigen Systeme von Figuren, 1890.
+   { Krystallsysteme und Krystallstruktur, Leipzig, 1891.
+   § Math. Annalen, vol. 53.

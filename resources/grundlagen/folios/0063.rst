@@ -4,7 +4,7 @@
 :language: de
 :status: verified
 
-binde :math:`E` mit :math:`A'` und ziehe durch :math:`B` eine Parallele zu :math:`EA'`; trifft diese Parallele die feste Gerade :math:`OE'` im Punkte :math:`C'`, so heisst :math:`c = OC'` das *Produkt* der Strecke :math:`a = OA` in die Strecke :math:`b = OB`, in Zeichen:
+binde :g:`E <0063.g1:E>` mit :g:`A' <0063.g1:A1>` und ziehe durch :g:`B <0063.g1:B>` eine Parallele zu :g:`EA' <0063.g1:/ E A1 />`; trifft diese Parallele die feste Gerade :g:`OE' <0063.g1:[ O E1 ]>` im Punkte :g:`C' <0063.g1:C1>`, so heisst :math:`c = OC'` das *Produkt* der Strecke :math:`a = OA` in die Strecke :math:`b = OB`, in Zeichen:
 
 .. math::
 
@@ -34,4 +34,4 @@ gilt. Es sei
    a &= OA = OA', \\
    b &= OB = OB',
 
-wobei unserer Festsetzung entsprechend :math:`AA'` und :math:`BB'` der Einheitsgeraden parallel sind. Nun construiren wir die Punkte :math:`A''` und :math:`B''`, indem wir :math:`A'A''` sowie :math:`B'B''` parallel :math:`OA` und ferner :math:`AB''` und :math:`BA''` parallel :math:`OA'` ziehen; wie man sofort sieht, sagt dann unsere Behauptung aus, dass die Verbindungslinie :math:`A''B''` parallel mit :math:`AA'` läuft. Die Richtigkeit dieser Behauptung erkennen wir auf Grund des Desarguesschen Satzes (Satz 32) wie folgt.
+wobei unserer Festsetzung entsprechend :g:`AA' <0064.g1:/ A A1 />` und :g:`BB' <0064.g1:/ B B1 />` der Einheitsgeraden parallel sind. Nun construiren wir die Punkte :g:`A'' <0064.g1:A2>` und :g:`B'' <0064.g1:B2>`, indem wir :g:`A'A'' <0064.g1:/ A1 A2 />` sowie :g:`B'B'' <0064.g1:/ B1 B2 />` parallel :g:`OA <0064.g1:[ O A ]>` und ferner :g:`AB'' <0064.g1:/ A B2 />` und :g:`BA'' <0064.g1:/ B A2 />` parallel :g:`OA' <0064.g1:[ O A1 ]>` ziehen; wie man sofort sieht, sagt dann unsere Behauptung aus, dass die Verbindungslinie :g:`A''B'' <0064.g1:/ B2 A2 />` parallel mit :g:`AA' <0064.g1:/ A A1 />` läuft. Die Richtigkeit dieser Behauptung erkennen wir auf Grund des Desarguesschen Satzes (Satz 32) wie folgt.

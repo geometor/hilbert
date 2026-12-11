@@ -6,7 +6,7 @@
 :folios: 0065, 0066, 0067, 0068, 0069
 :page: 59–63
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves the associative law of multiplication a(bc) = (ab)c and both the left and right distributive laws a(b + c) = ab + ac and (a + b)c = ac + bc in the Desarguesian segment calculus using Figures 43–45, with Dr. von Schaper's distributive-law proofs.
+:excerpt: Associative multiplication and both distributive laws in the Desarguesian segment calculus.
 :card_image: 0065.g1.svg
 :media_style: vector
 
@@ -87,7 +87,7 @@ We construct the following auxiliary lines:
 
 let the intersection points of the straight lines :g:`C″D_1 <0067.g1:/ C2 D1 />` and :g:`C′D_2 <0067.g1:/ C1 D2 />`, :g:`C″D_1 <0067.g1:/ C2 D1 />` and :g:`F′J <0067.g1:/ F1 J />`, :g:`C′D_2 <0067.g1:/ C1 D2 />` and :g:`F″J <0067.g1:/ F2 J />` be called :g:`G <0067.g1:G>`, :g:`H_1 <0067.g1:H1>`, :g:`H_2 <0067.g1:H2>`; finally, we obtain the further auxiliary lines drawn dotted in Figure 44 by joining points already constructed.
 
-In the two triangles :math:`A'B''C''` and :math:`F'D_2G`, the straight lines joining corresponding vertices run parallel to one another; by the second statement of Desargues's theorem it therefore follows that
+In the two triangles :g:`A'B''C''` and :g:`F'D_2G`, the straight lines joining corresponding vertices run parallel to one another; by the second statement of Desargues's theorem it therefore follows that
 
 .. math::
 
@@ -97,7 +97,7 @@ In the two triangles :math:`A'B''C''` and :math:`F'D_2G`, the straight lines joi
    :alt: Fig. 44 — Hans von Schaper's proof of the left distributive law a(b + c) = ab + ac with horizontally hatched triangles OA′F″, JH₂F′ and diagonally hatched triangles OA″F′, JH₁F″
    :caption: **Fig. 44.** :math:`a(b + c) = ab + ac`. Horizontally hatched triangles :g:`OA′F″ <0067.g1:< O A1 F2 >>`, :g:`JH_2F′ <0067.g1:< J H2 F1 >>` and diagonally hatched triangles :g:`OA″F′ <0067.g1:< O A2 F1 >>`, :g:`JH_1F″ <0067.g1:< J H1 F2 >>` yield :g:`F′F″ <0067.g1:/ F1 F2 />` :math:`\parallel` :g:`A′A″ <0067.g1:/ A1 A2 />`.
 
-In the two triangles :math:`A'C''F''` and :math:`F'GH_2`, the straight lines joining corresponding vertices likewise run parallel to one another; on account of the fact just found, it follows by the second statement of Desargues's theorem that
+In the two triangles :g:`A'C''F''` and :g:`F'GH_2`, the straight lines joining corresponding vertices likewise run parallel to one another; on account of the fact just found, it follows by the second statement of Desargues's theorem that
 
 .. math::
 
@@ -109,7 +109,7 @@ Since thus in the two horizontally hatched triangles :g:`OA′F″ <0067.g1:< O 
 
    OJ, \quad A'H_2, \quad F''F'
 
-meet in one and the same point, say at :math:`P`.
+meet in one and the same point, say at :g:`P`.
 
 In the same way we find that also
 
@@ -123,9 +123,9 @@ and since thus in the two diagonally hatched triangles :g:`OA″F′ <0067.g1:< 
 
    OJ, \quad A''H_1, \quad F'F''
 
-likewise meet in a single point—the point :math:`P`.
+likewise meet in a single point—the point :g:`P`.
 
-Now, for the triangles :math:`OA'A''` and :math:`JH_2H_1`, the straight lines joining corresponding vertices pass through the same point :math:`P`, and consequently it follows that
+Now, for the triangles :g:`OA'A''` and :g:`JH_2H_1`, the straight lines joining corresponding vertices pass through the same point :g:`P`, and consequently it follows that
 
 .. math::
 
@@ -188,7 +188,7 @@ We denote the points in which :g:`BD <0069.g1:/ B D />` and :g:`GD <0069.g1:/ G 
    :alt: Fig. 45 — Hans von Schaper's homothetic proof of the right distributive law (a + b)c = ac + bc with outer primed configuration scaled by c from O and dashed auxiliary lines FJ ∥ F′J′
    :caption: **Fig. 45.** :math:`(a + b)c = ac + bc`. Perspective triangles from :g:`O <0069.g1:O>` yield :g:`FJ <0069.g1:/ F J />` :math:`\parallel` :g:`F′J′ <0069.g1:/ F1 J1 />` and then triangles :g:`DFJ <0069.g1:< D F J >>`, :g:`D′F′J′ <0069.g1:< D1 F1 J1 >>` yield :g:`DJ <0069.g1:/ D J />` :math:`\parallel` :g:`D′J′ <0069.g1:/ D1 J1 />`.
 
-In the triangles :math:`ABC` and :math:`A'B'C'` the corresponding sides run parallel; consequently, by Desargues's theorem, the three points :g:`O <0069.g1:O>`, :g:`C <0069.g1:C>`, :g:`C′ <0069.g1:C1>` lie on a straight line. In the same way it then follows from considering the triangles :math:`CDF` and :math:`C'D'F'` that :g:`O <0069.g1:O>`, :g:`F <0069.g1:F>`, :g:`F′ <0069.g1:F1>` lie on a straight line, and considering the triangles :math:`FGH` and :math:`F'G'H'` teaches that :g:`O <0069.g1:O>`, :g:`H <0069.g1:H>`, :g:`H′ <0069.g1:H1>` are points of a straight line. Now in the triangles :math:`FHJ` and :math:`F'H'J'` the lines joining corresponding vertices pass through the same point :g:`O <0069.g1:O>`, and consequently by the second statement of Desargues's theorem the straight lines :g:`FJ <0069.g1:/ F J />` and :g:`F′J′ <0069.g1:/ F1 J1 />` are parallel to one another. Finally, consideration of the triangles :g:`DFJ <0069.g1:< D F J >>` and :g:`D′F′J′ <0069.g1:< D1 F1 J1 >>` shows that the straight lines :g:`DJ <0069.g1:/ D J />` and :g:`D′J′ <0069.g1:/ D1 J1 />` are parallel to one another, and with this the proof of our assertion is completely accomplished.
+In the triangles :g:`ABC` and :g:`A'B'C'` the corresponding sides run parallel; consequently, by Desargues's theorem, the three points :g:`O <0069.g1:O>`, :g:`C <0069.g1:C>`, :g:`C′ <0069.g1:C1>` lie on a straight line. In the same way it then follows from considering the triangles :g:`CDF <0065.g1:< C D F >>` and :g:`C'D'F' <0065.g1:< C1 D1 F1 >>` that :g:`O <0069.g1:O>`, :g:`F <0069.g1:F>`, :g:`F′ <0069.g1:F1>` lie on a straight line, and considering the triangles :g:`FGH` and :g:`F'G'H'` teaches that :g:`O <0069.g1:O>`, :g:`H <0069.g1:H>`, :g:`H′ <0069.g1:H1>` are points of a straight line. Now in the triangles :g:`FHJ` and :g:`F'H'J'` the lines joining corresponding vertices pass through the same point :g:`O <0069.g1:O>`, and consequently by the second statement of Desargues's theorem the straight lines :g:`FJ <0069.g1:/ F J />` and :g:`F′J′ <0069.g1:/ F1 J1 />` are parallel to one another. Finally, consideration of the triangles :g:`DFJ <0069.g1:< D F J >>` and :g:`D′F′J′ <0069.g1:< D1 F1 J1 >>` shows that the straight lines :g:`DJ <0069.g1:/ D J />` and :g:`D′J′ <0069.g1:/ D1 J1 />` are parallel to one another, and with this the proof of our assertion is completely accomplished.
 
 ----
 

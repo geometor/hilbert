@@ -1,0 +1,48 @@
+460           HILBERT :MATHEMATICAL             PROBLEMS.           [July,
+
+of algebraic numbers.    Hensel* has proposed and investi-
+gated the analogue in the theory of algebraic numbers to
+the development in power series of an algebraic func-
+tion; and Landsberg+ has treated the analogue of the
+Riemann-Roch theorem.      The analogy between the defi-
+ciency of a Riemann surface and that of the class number of
+a field of numbers is also evident. Consider a Riemann
+surface of deficiency p = 1 (to touch on the simplest case
+only) and on the other hand a number field of class h =2.
+To the proof       of the existence      of an integral everywhere
+finite on the Riemann surface, corresponds the proof of
+the existence of an integer « in the number field such that
+the number “a represents a quadratic field, relatively un-
+branched with respect to the fundamental field. In the
+theory of algebraic functions, the method of boundary values
+(Randwerthaufgabe) serves, as is well known, for the proof
+of Riemann’s existence theorem. In the theory of number
+fields also, the proof of the existence of just this number 2
+offers the greatest difficulty. This proof succeeds with in-
+dispensable assistance from the theorem that in the number
+field there are always prime ideals corresponding to given
+residual properties. This latter fact is therefore the ana-
+logue in number theory to the problem of boundary values.
+   The equation of Abel’s theorem in the theory of algebraic
+functions expresses, as is well known, the necessary and
+sufficient condition that the points in question on the
+Riemann surface are the zero points of an algebraic
+function belonging to the surface.      The exact analogue of
+Abel’s theorem, in the theory of the number field of class
+h = 2, is the equation of the law of quadratic reciprocity {
+
+
+
+
+which declares that the ,ideal 7 is then and only then a
+principal ideal of the number field when the quadratic resi-
+due of the number « with respect to the ideal 7 is positive.
+   It will be seen that in the problem just sketched the three
+fundamental branches of mathematics, number theory, al-
+gebra and function theory, come into closest touch with
+  * Jahresber. d. Deutschen Math.-Vereinigung, vol. 6, and an article soon
+to appear in the Math. Annalen [Vol. 58, p. 301]: ‘‘ Ueber die Entwickel-
+ung der algebraischen Zahlen in Potenzreihen.”’
+    + Math. Annalen, vol. 50 (1898).
+          Hilbert, ‘‘ Ueber die Theorie der relativ-Abelschen Zahlkorper,’’
+Gott. Nachrichten, 1898.

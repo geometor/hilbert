@@ -1,0 +1,48 @@
+1902. ]         HILBERT : MATHEMATICAL             PROBLEMS.              449
+
+the sense I have described ; unlike the system of all car-
+dinal numbers or of all Cantor’s alephs, for which, as may be
+shown, a system of axioms, compatible in my sense, cannot
+be set up. Either of these systems is, therefore, according
+to my terminology, mathematically non-existent.
+   From the field of the foundations of geometry I should
+like to mention the following problem :
+
+8. THE EQuaLiTy OF THE VOLUMES OF Two TETRAHEDRA
+        oF Equat Basses AND     ALTITUDES.
+   In two letters to Gerling, Gauss * expresses his regret that
+certain theorems of solid geometry depend upon the method
+of exhaustion, i. e., in modern phraseology, upon the axiom
+of continuity (or upon the axiom of Archimedes).            Gauss
+mentions in particular the theorem of Euclid, that triangular
+pyramids of equal altitudes are to each other as their bases.
+Now the analogous problem in the plane has been solved.+
+Gerling also succeeded in proving the equality of volume of
+symmetrical polyhedra by dividing them into congruent
+parts. Nevertheless, it seems to me probable that a general
+proof of this kind for the theorem of Euclid just mentioned
+is impossible, and it should be our task to give a rigor-
+ous proof of its impossibility.      This would be obtained, as
+soon as we succeeded in specifying two tetrahedra of equal
+bases and equal altitudes which can in no way be split up into con-
+gruent tetrahedra, and which cannot be combined with congruent
+tetrahedra to form two polyhedra which themselves could be split up
+into congruent tetrahedra.
+
+4.    PROBLEM OF THE STRAIGHT LINE AS THE SHORTEST Di1s-
+                TANCE BETWEEN Two Points.
+   Another problem relating to the foundations of geom-
+etry is this: If from among the axioms necessary to
+establish ordinary euclidean geometry, we exclude the
+axiom of parallels, or assume it as not satisfied, but retain
+all other axioms, we obtain, as is well known, the geom-
+etry of Lobachevsky (hyperbolic geometry).           We may
+therefore say that this is a geometry standing next to
+
+     * Werke, vol. 8, pp. 241 and 244.
+     t Cf., beside earlier literature, Hilbert, Grundlagen der Geometrie, Leip-
+zig, 1899, ch. 4.   [Translation by Townsend, Chicago, 1902.
+     tSince this was written Herr Dehn has succeeded in proving this im-
+possibility.  See his note: ‘‘ Ueber raumgleiche Polyeder,’’ in Nach-
+richten d. K. Gesellsch. d. Wiss. zu Gottingen, 1900, and a paper soon to
+appear in the Math. Annalen [vol. 55, pp. 465-478].

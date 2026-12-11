@@ -18,13 +18,15 @@ und folglich mit Rücksicht auf das commutative Gesetz der Multiplikation
 
 Aus dem eben bewiesenen Satze 22 entnehmen wir leicht den Fundamentalsatz in der Lehre von den Proportionen, der wie folgt lautet:
 
-**Satz 23.** Schneiden zwei Parallele auf den Schenkeln eines beliebigen Winkels die Strecken :math:`a, b` bez. :math:`a', b'` ab, so gilt die Proportion
+.. enunciation::
 
-.. math::
+   **Satz 23.** Schneiden zwei Parallele auf den Schenkeln eines beliebigen Winkels die Strecken :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>` bez. :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` ab, so gilt die Proportion
 
-   a : b = a' : b'.
+   .. math::
 
-Umgekehrt, wenn vier Strecken :math:`a, b, a', b'` diese Proportion erfüllen und :math:`a, a'` und :math:`b, b'` je auf einem Schenkel eines beliebigen Winkels abgetragen werden, so sind die Verbindungsgeraden der Endpunkte von :math:`a, b` bez. von :math:`a', b'` einander parallel.
+      a : b = a' : b'.
+
+   Umgekehrt, wenn vier Strecken :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>`, :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` diese Proportion erfüllen und :g:`a <0042.g1:a>`, :g:`a' <0042.g1:a1>` und :g:`b <0042.g1:b>`, :g:`b' <0042.g1:b1>` je auf einem Schenkel eines beliebigen Winkels abgetragen werden, so sind die Verbindungsgeraden der Endpunkte von :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>` bez. von :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` einander parallel. :just:`[Euclid VI.2] <euclid:vi.2>`
 
 .. unit-break:: grundlagen/chapter_03/sec_17
 
@@ -37,4 +39,4 @@ Zu dem bisherigen System von Strecken fügen wir noch ein zweites ebensolches Sy
 * Wenn :math:`ab = 0`, so ist entweder :math:`a = 0` oder :math:`b = 0`.
 * Wenn :math:`a > b` und :math:`c > 0`, so folgt stets :math:`ac > bc`.
 
-Wir nehmen nun in einer Ebene :math:`\alpha` durch einen Punkt :math:`O` zwei zu einander senkrechte Gerade als festes rechtwinkliges Axenkreuz an und tragen dann die beliebigen Strecken :math:`x, y` von :math:`O` aus auf den beiden Geraden ab, und zwar nach der einen oder nach der anderen Seite hin, jenachdem die abzutragende Strecke :math:`x` bez. :math:`y` positiv oder negativ ist; sodann errichten wir die Lote
+Wir nehmen nun in einer Ebene :math:`\alpha` durch einen Punkt :g:`O <0044.g1:O>` zwei zu einander senkrechte Gerade als festes rechtwinkliges Axenkreuz an und tragen dann die beliebigen Strecken :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>` von :g:`O <0044.g1:O>` aus auf den beiden Geraden ab, und zwar nach der einen oder nach der anderen Seite hin, jenachdem die abzutragende Strecke :g:`x <0044.g1:x>` bez. :g:`y <0044.g1:y>` positiv oder negativ ist; sodann errichten wir die Lote

@@ -16,19 +16,19 @@ sein muss.
    :alt: Fig. 44 — Beweis des ersten distributiven Gesetzes a(b + c) = ab + ac nach Dr. von Schaper
    :caption: **Fig. 44.** :math:`a(b + c) = ab + ac`.
 
-In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
+In den beiden Dreiecken :g:`A'C''F''` und :g:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
 
 .. math::
 
    A'F'' \;\text{parallel}\; F'H_2
 
-sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :math:`OA'F''` und :math:`JH_2F'` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
+sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :g:`OA'F'' <0067.g1:< O A1 F2 >>` und :g:`JH_2F' <0067.g1:< J H2 F1 >>` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
 
 .. math::
 
    OJ, \quad A'H_2, \quad F''F'
 
-sich in einem und demselben Punkte, etwa in :math:`P`, treffen.
+sich in einem und demselben Punkte, etwa in :g:`P`, treffen.
 
 Auf dieselbe Weise finden wir, dass auch
 
@@ -36,12 +36,12 @@ Auf dieselbe Weise finden wir, dass auch
 
    A''F' \;\text{parallel}\; F''H_1
 
-sein muss und da somit in den beiden schräg schraffierten Dreiecken :math:`OA''F'` und :math:`JH_1F''` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
+sein muss und da somit in den beiden schräg schraffierten Dreiecken :g:`OA''F' <0067.g1:< O A2 F1 >>` und :g:`JH_1F'' <0067.g1:< J H1 F2 >>` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
 
 .. math::
 
    OJ, \quad A''H_1, \quad F'F''
 
-ebenfalls in einem Punkte — dem Punkte :math:`P`.
+ebenfalls in einem Punkte — dem Punkte :g:`P`.
 
-Nunmehr laufen für die Dreiecke :math:`OA'A''` und :math:`JH_2H_1` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt
+Nunmehr laufen für die Dreiecke :g:`OA'A''` und :g:`JH_2H_1` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt

@@ -53,3 +53,5 @@ for _sister_repo in ("euclid", "elements", "hoenen", "pappus"):
             f"https://geometor.github.io/{_sister_repo}",
             (str(_local_inv), None),
         )
+
+suppress_warnings = ["autoapi.python_import_resolution"]

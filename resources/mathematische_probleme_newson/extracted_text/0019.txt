@@ -1,0 +1,47 @@
+1902.]       HILBERT:     MATHEMATICAL          PROBLEMS.          455
+
+   Further, the mathematician has the duty to test exactly in
+each instance whether the new axioms are compatible with
+the previous ones. The physicist, as his theories develop,
+often finds himself forced by the results of his experiments
+to make new hypotheses, while he depends, with respect
+to the compatibility of the new hypotheses with the old
+axioms, solely upon these experiments or upon a certain
+physical intuition, a practice which in the rigorously logical
+building up of a theory is not admissible. The desired proof
+of the compatibility of all assumptions seems to me also of
+importance, because the effort to obtain such proof always
+forces us most effectually to an exact formulation of the
+axioms.
+
+   So far we have considered only questions concerning the
+foundations of the mathematical sciences. Indeed, the study
+of the foundations of a science is always particularly attrac-
+tive, and the testing of these foundations will always be
+among the foremost problems of the investigator. Weier-
+strass once said, ‘‘ The final object always to be kept in
+mind is to arrive at a correct understanding of the founda-
+tions of the science. * * * But to make any progress in
+the sciences the study of particular problems is, of course,
+indispensable.’’ In fact, a thorough understanding of its
+special theories is necessary to the successful treatment of
+the foundations of the science. Only that architect is in the
+position to lay a sure foundation for a structure who knows
+its purpose thoroughly and in detail. So we turn now to
+the special problems of the separate branches of mathematics
+and consider first arithmetic and algebra.
+
+   7. IRRATIONALITY        AND TRANSCENDENCE          OF CERTAIN
+                             NUMBERS.
+   Hermite’s arithmetical theorems on the exponential func-
+tion and their extension by Lindemann are certain of the
+admiration of all generations of mathematicians.    Thus the
+task at once presents itself to penetrate further along the
+path here entered, as A. Hurwitz has already done in
+two interesting papers,* ‘‘ Ueber arithmetische Eigen-
+schaften gewisser transzendenter Funktionen.’’      I should
+like, therefore, to sketch a class of problems which, in my
+opinion, should be attacked as here next in order. That
+certain special transcendental functions, important in analy-
+
+  * Math. Annalen, vols. 22, 32 (1883, 1888).

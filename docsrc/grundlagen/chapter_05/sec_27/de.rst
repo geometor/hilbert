@@ -18,31 +18,33 @@
 
 Wir haben in § 24 bis § 26 mittelst der in § 24 angeführten Axiome und unter Voraussetzung der Gültigkeit des Desarguesschen Satzes in der Ebene eine Streckenrechnung eingeführt, in welcher das commutative Gesetz der Addition, die associativen Gesetze der Addition und Multiplikation, sowie die beiden distributiven Gesetze gültig sind. Wir wollen in diesem Paragraphen zeigen, in welcher Weise auf Grund dieser Streckenrechnung eine analytische Darstellung der Punkte und Geraden in der Ebene möglich ist.
 
-Definition. Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt :math:`O` als die :math:`X`- und :math:`Y`-Axe und denken uns irgend einen Punkt :math:`P` der Ebene durch die Strecken :math:`x, y` bestimmt, die man auf der :math:`X`- bez. :math:`Y`-Axe erhält, wenn man durch :math:`P` zu diesen Axen Parallelen zieht. Diese Strecken :math:`x, y` heissen *Coordinaten* des Punktes :math:`P`. Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
+Definition. Wir bezeichnen in der Ebene die beiden angenommenen festen Geraden durch den Punkt :g:`O <0070.g1:O>` als die :g:`X <0070.g1:X>`- und :g:`Y <0070.g1:Y>`-Axe und denken uns irgend einen Punkt :g:`P <0070.g1:P>` der Ebene durch die Strecken :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` bestimmt, die man auf der :g:`X <0070.g1:X>`- bez. :g:`Y <0070.g1:Y>`-Axe erhält, wenn man durch :g:`P <0070.g1:P>` zu diesen Axen Parallelen zieht. Diese Strecken :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` heissen *Coordinaten* des Punktes :g:`P <0070.g1:P>`. Auf Grund der neuen Streckenrechnung und mit Hülfe des Desarguesschen Satzes gelangen wir zu der folgenden Thatsache:
 
 .. _grundlagen-de-thm-34:
 
-Satz 34. *Die Coordinaten* :math:`x, y` *der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:*
+.. enunciation::
 
-.. math::
+   **Satz 34.** *Die Coordinaten* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` *der Punkte auf einer beliebigen Geraden erfüllen stets eine Streckengleichung von der Gestalt:*
 
-   ax + by + c = 0;
+   .. math::
 
-*in dieser Gleichung stehen die Strecken* :math:`a, b` *notwendig* **linksseitig** *von den Coordinaten* :math:`x, y`; *die Strecken* :math:`a, b` *sind niemals beide Null und* :math:`c` *ist eine beliebige Strecke.*
+      ax + by + c = 0;
 
-*Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.*
+   *in dieser Gleichung stehen die Strecken* :math:`a, b` *notwendig* **linksseitig** *von den Coordinaten* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; *die Strecken* :math:`a, b` *sind niemals beide Null und* :math:`c` *ist eine beliebige Strecke.*
+
+   *Umgekehrt: jede Streckengleichung der beschriebenen Art stellt stets eine Gerade in der zu Grunde gelegten ebenen Geometrie dar.*
 
 .. picture:: 0070.g1.svg
    :alt: Fig. 46 — Gleichung ex = y einer Geraden l durch den Nullpunkt O in den Coordinatenaxen X, Y
    :caption: **Fig. 46.**
 
-Beweis. Wir nehmen zunächst an, die Gerade :math:`l` gehe durch :math:`O`. Ferner sei :math:`C` ein bestimmter von :math:`O` verschiedener Punkt auf :math:`l` und :math:`P` ein beliebiger Punkt auf :math:`l`; :math:`C` habe die Coordinaten :math:`OA, OB` und :math:`P` habe die Coordinaten :math:`x, y`; wir bezeichnen die Verbindungsgerade der Endpunkte von :math:`x, y` mit :math:`g`. Endlich ziehen wir durch den Endpunkt der Strecke :math:`1` auf der :math:`X`-Axe eine Parallele :math:`h` zu :math:`AB`; diese Parallele schneide auf der :math:`Y`-Axe die Strecke :math:`e` ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade :math:`g` stets parallel zu :math:`AB` läuft. Da somit auch :math:`g` stets zu :math:`h` parallel ist, so folgt für die Coordinaten :math:`x, y` des beliebigen Punktes :math:`P` auf :math:`l` die Streckengleichung
+Beweis. Wir nehmen zunächst an, die Gerade :g:`l <0070.g1:l>` gehe durch :g:`O <0070.g1:O>`. Ferner sei :g:`C <0070.g1:C>` ein bestimmter von :g:`O <0070.g1:O>` verschiedener Punkt auf :g:`l <0070.g1:l>` und :g:`P <0070.g1:P>` ein beliebiger Punkt auf :g:`l <0070.g1:l>`; :g:`C <0070.g1:C>` habe die Coordinaten :g:`OA <0070.g1:O; 0070.g1:A>`, :g:`OB <0070.g1:O; 0070.g1:B>` und :g:`P <0070.g1:P>` habe die Coordinaten :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; wir bezeichnen die Verbindungsgerade der Endpunkte von :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` mit :g:`g <0070.g1:g>`. Endlich ziehen wir durch den Endpunkt der Strecke :g:`1 <0070.g1:1>` auf der :g:`X <0070.g1:X>`-Axe eine Parallele :g:`h <0070.g1:h>` zu :g:`AB <0070.g1:/ A B />`; diese Parallele schneide auf der :g:`Y <0070.g1:Y>`-Axe die Strecke :g:`e <0070.g1:e>` ab. Aus der zweiten Aussage des Desarguesschen Satzes folgt leicht, dass die Gerade :g:`g <0070.g1:g>` stets parallel zu :g:`AB <0070.g1:/ A B />` läuft. Da somit auch :g:`g <0070.g1:g>` stets zu :g:`h <0070.g1:h>` parallel ist, so folgt für die Coordinaten :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` des beliebigen Punktes :g:`P <0070.g1:P>` auf :g:`l <0070.g1:l>` die Streckengleichung
 
 .. math::
 
    ex = y.
 
-Nunmehr sei :math:`l'` eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der :math:`X`-Axe die Strecke :math:`c = OO'` ab. Wir ziehen ferner die Gerade :math:`l` durch :math:`O` parallel zu :math:`l'`. Es sei :math:`P'` ein beliebiger Punkt auf :math:`l'`; die Parallele durch :math:`P'` zur :math:`X`-Axe treffe die Gerade :math:`l` in :math:`P` und schneide auf der :math:`Y`-Axe die Strecke :math:`y = OB` ab; ferner mögen die Parallelen durch :math:`P` und :math:`P'` zur :math:`Y`-Axe auf der :math:`X`-Axe die Strecken :math:`x = OA` und :math:`x' = OA'` abschneiden.
+Nunmehr sei :g:`l' <0071.g1:l1>` eine beliebige Gerade in unserer Ebene; dieselbe schneide auf der :g:`X <0071.g1:X>`-Axe die Strecke :math:`c = OO'` ab. Wir ziehen ferner die Gerade :g:`l <0071.g1:l>` durch :g:`O <0071.g1:O>` parallel zu :g:`l' <0071.g1:l1>`. Es sei :g:`P' <0071.g1:P1>` ein beliebiger Punkt auf :g:`l' <0071.g1:l1>`; die Parallele durch :g:`P' <0071.g1:P1>` zur :g:`X <0071.g1:X>`-Axe treffe die Gerade :g:`l <0071.g1:l>` in :g:`P <0071.g1:P>` und schneide auf der :g:`Y <0071.g1:Y>`-Axe die Strecke :math:`y = OB` ab; ferner mögen die Parallelen durch :g:`P <0071.g1:P>` und :g:`P' <0071.g1:P1>` zur :g:`Y <0071.g1:Y>`-Axe auf der :g:`X <0071.g1:X>`-Axe die Strecken :math:`x = OA` und :math:`x' = OA'` abschneiden.
 
 Wir wollen nun beweisen, dass die Streckengleichung
 
@@ -50,7 +52,7 @@ Wir wollen nun beweisen, dass die Streckengleichung
 
    x' = x + c
 
-besteht. Zu diesem Zwecke ziehen wir :math:`O'C` parallel zur Einheitsgeraden, ferner :math:`CD` parallel zur :math:`X`-Axe und :math:`AD` parallel zur :math:`Y`-Axe; dann läuft unsere Behauptung darauf hinaus, dass
+besteht. Zu diesem Zwecke ziehen wir :g:`O'C <0071.g1:/ O1 C />` parallel zur Einheitsgeraden, ferner :g:`CD <0071.g1:/ C D />` parallel zur :g:`X <0071.g1:X>`-Axe und :g:`AD <0071.g1:/ A D />` parallel zur :g:`Y <0071.g1:Y>`-Axe; dann läuft unsere Behauptung darauf hinaus, dass
 
 .. math::
 
@@ -62,9 +64,9 @@ sein muss.
    :alt: Fig. 47 — Beweis von x' = x + c für eine beliebige Gerade l' parallel l nach Dr. von Schaper
    :caption: **Fig. 47.**
 
-Wir construiren noch :math:`D'` als Schnittpunkt der Geraden :math:`CD` und :math:`A'P'` und ziehen :math:`O'C'` parallel zur :math:`Y`-Axe.
+Wir construiren noch :g:`D' <0071.g1:D1>` als Schnittpunkt der Geraden :g:`CD <0071.g1:/ C D />` und :g:`A'P' <0071.g1:/ A1 D1 />` und ziehen :g:`O'C' <0071.g1:/ O1 C1 />` parallel zur :g:`Y <0071.g1:Y>`-Axe.
 
-Da in den Dreiecken :math:`OCP` und :math:`O'C'P'` die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
+Da in den Dreiecken :g:`OCP <0071.g1:< O C P >>` und :g:`O'C'P' <0071.g1:< O1 C1 P1 >>` die Verbindungsgeraden entsprechender Ecken parallel laufen, so folgt mittelst der zweiten Aussage des Desarguesschen Satzes, dass
 
 .. math::
 
@@ -76,7 +78,7 @@ sein muss; auf gleiche Weise lehrt die Betrachtung der Dreiecke :math:`ACP` und 
 
    AC \;\text{parallel}\; A'C'
 
-ist. Da somit in den Dreiecken :math:`ACD` und :math:`C'A'O'` die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden :math:`AC', CA', DO'` in einem Punkte und die Betrachtung der beiden Dreiecke :math:`C'A'D` und :math:`ACO'` zeigt dann, dass :math:`A'D` und :math:`CO'` einander parallel sind.
+ist. Da somit in den Dreiecken :g:`ACD <0071.g1:< A C D >>` und :g:`C'A'O' <0071.g1:< O1 A1 C1 >>` die entsprechenden Seiten einander parallel laufen, so treffen sich die Geraden :g:`AC' <0071.g1:A; 0071.g1:C1>`, :g:`CA' <0071.g1:C; 0071.g1:A1>`, :g:`DO' <0071.g1:D; 0071.g1:O1>` in einem Punkte und die Betrachtung der beiden Dreiecke :g:`C'A'D <0071.g1:C1; 0071.g1:A1; 0071.g1:D>` und :g:`ACO' <0071.g1:A; 0071.g1:C; 0071.g1:O1>` zeigt dann, dass :g:`A'D <0071.g1:/ A1 D />` und :g:`CO' <0071.g1:/ O1 C />` einander parallel sind.
 
 Aus den beiden bisher gefundenen Streckengleichungen
 

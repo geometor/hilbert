@@ -5,7 +5,7 @@
 
 .. rubric:: David Hilbert — *The Foundations of Geometry* (Authorized Translation by E. J. Townsend, 1902)
 
-To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will call them “*negative*” segments in contradistinction to the “*positive*” segments already considered. If we introduce also the segment :math:`O`, which is determined by a single point, and make other appropriate conventions, then all of the rules deduced in § 13 for calculating with real numbers will hold equally well here for calculating with segments. We call special attention to the following particular propositions:
+To the system of segments already discussed, let us now add a second system. We will distinguish the segments of the new system from those of the former one by means of a special sign, and will call them “*negative*” segments in contradistinction to the “*positive*” segments already considered. If we introduce also the segment :g:`O <0044.g1:O>`, which is determined by a single point, and make other appropriate conventions, then all of the rules deduced in § 13 for calculating with real numbers will hold equally well here for calculating with segments. We call special attention to the following particular propositions:
 
 * We have always :math:`a\cdot 1 = 1\cdot a=a`.
 
@@ -13,15 +13,15 @@ To the system of segments already discussed, let us now add a second system. We 
 
 * If :math:`a>b` and :math:`c>0`, then :math:`ac>bc`.
 
-In a plane :math:`\alpha`, we now take two straight lines cutting each other in :math:`O` at right angles as the fixed axes of rectangular co-ordinates, and lay off from :math:`O` upon these two straight lines the arbitrary segments :math:`x` and :math:`y`. We lay off these segments upon the one side or upon the other side of :math:`O`, according as they are positive or negative. At the extremities of :math:`x` and :math:`y`, erect perpendiculars and determine the point :math:`P` of their intersection. The segments :math:`x` and :math:`y` are called the co-ordinates of :math:`P`. Every point of the plane :math:`\alpha` is uniquely determined by its co-ordinates :math:`x`, :math:`y`, which may be positive, negative, or zero.
+In a plane :math:`\alpha`, we now take two straight lines cutting each other in :g:`O <0044.g1:O>` at right angles as the fixed axes of rectangular co-ordinates, and lay off from :g:`O <0044.g1:O>` upon these two straight lines the arbitrary segments :g:`x <0044.g1:x>` and :g:`y <0044.g1:y>`. We lay off these segments upon the one side or upon the other side of :g:`O <0044.g1:O>`, according as they are positive or negative. At the extremities of :g:`x <0044.g1:x>` and :g:`y <0044.g1:y>`, erect perpendiculars and determine the point :g:`P <0044.g1:P>` of their intersection. The segments :g:`x <0044.g1:x>` and :g:`y <0044.g1:y>` are called the co-ordinates of :g:`P <0044.g1:P>`. Every point of the plane :math:`\alpha` is uniquely determined by its co-ordinates :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>`, which may be positive, negative, or zero.
 
 .. picture:: 0044.g1.svg
    :alt: Fig. 27 — Rectangular coordinate axes OX and OY with lines l and l′
    :caption: **Fig. 27.**
 
-Let :math:`l` be a straight line in the plane :math:`\alpha`, such that it shall pass through :math:`O` and also through a point :math:`C` having the co-ordinates :math:`a,b`. If :math:`x,y` are the co-ordinates
+Let :g:`l <0044.g1:l>` be a straight line in the plane :math:`\alpha`, such that it shall pass through :g:`O <0044.g1:O>` and also through a point :g:`C <0044.g1:C>` having the co-ordinates :g:`a <0044.g1:a>`, :g:`b <0044.g1:b>`. If :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>` are the co-ordinates
 
-of any point on :math:`l`, it follows at once from theorem 22 that
+of any point on :g:`l <0044.g1:l>`, it follows at once from theorem 22 that
 
 .. math::
 
@@ -33,19 +33,19 @@ or
 
    bx-ay = 0,
 
-is the equation of the straight line :math:`l`. If :math:`l'` is a straight line parallel to :math:`l` and cutting off from the :math:`x`-axis the segment :math:`c`, then we may obtain the equation of the straight line :math:`l'` by replacing, in the equation for :math:`l`, the segment :math:`x` by the segment :math:`x-c`. The desired equation will then be of the form
+is the equation of the straight line :g:`l <0044.g1:l>`. If :g:`l' <0044.g1:l1>` is a straight line parallel to :g:`l <0044.g1:l>` and cutting off from the :g:`x <0044.g1:x>`-axis the segment :g:`c <0044.g1:c>`, then we may obtain the equation of the straight line :g:`l' <0044.g1:l1>` by replacing, in the equation for :g:`l <0044.g1:l>`, the segment :g:`x <0044.g1:x>` by the segment :math:`x-c`. The desired equation will then be of the form
 
 .. math::
 
    bx-ay-bc=0.
 
-From these considerations, we may easily conclude, independently of the axiom of Archimedes, that every straight line of a plane is represented by an equation which is linear in the co-ordinates :math:`x`, :math:`y`, and, conversely, every such linear equation represents a straight line when the co-ordinates are segments appertaining to the geometry in question. The corresponding results for the geometry of space may be easily deduced.
+From these considerations, we may easily conclude, independently of the axiom of Archimedes, that every straight line of a plane is represented by an equation which is linear in the co-ordinates :g:`x <0044.g1:x>`, :g:`y <0044.g1:y>`, and, conversely, every such linear equation represents a straight line when the co-ordinates are segments appertaining to the geometry in question. The corresponding results for the geometry of space may be easily deduced.
 
 The remaining parts of geometry may now be developed by the usual methods of analytic geometry.
 
 So far in this chapter, we have made absolutely no use of the axiom of Archimedes. If now we assume the validity of this axiom, we can arrange a definite correspondence between the points on any straight line in space and the real numbers. This may be accomplished in the following manner.
 
-We first select on a straight line any two points, and assign to these points the numbers :math:`0` and :math:`1`. Then, bisect the segment :math:`(0,1)` thus determined and denote the middle point by the number :math:`\frac{1}{2}`. In the same way, we denote the middle of :math:`(0, \frac{1}{2})` by :math:`\frac{1}{4}`, etc. After applying this process :math:`n` times, we obtain a point which corresponds to :math:`\frac{1}{2^n}`.  Now, lay off :math:`m` times in both directions from the point :math:`O` the segment :math:`(O,\frac{1}{2^n})`. We obtain in this manner a point corresponding to the numbers :math:`\frac{m}{2^n})` and :math:`-\frac{m}{2^n})`. From the axiom of Archimedes, we now easily see that, upon the basis of this association, to each arbitrary point of a straight line there corresponds a single, definite, real number, and, indeed, such that this correspondence possesses the following property: If :math:`A`, :math:`B`, :math:`C` are any three points on a straight line and :math:`\alpha`, :math:`\beta`, :math:`\gamma` are the corresponding real numbers, and, if :math:`B` lies between :math:`A` and :math:`C`, then one of the inequalities,
+We first select on a straight line any two points, and assign to these points the numbers :math:`0` and :math:`1`. Then, bisect the segment :math:`(0,1)` thus determined and denote the middle point by the number :math:`\frac{1}{2}`. In the same way, we denote the middle of :math:`(0, \frac{1}{2})` by :math:`\frac{1}{4}`, etc. After applying this process :math:`n` times, we obtain a point which corresponds to :math:`\frac{1}{2^n}`.  Now, lay off :math:`m` times in both directions from the point :g:`O <0044.g1:O>` the segment :math:`(O,\frac{1}{2^n})`. We obtain in this manner a point corresponding to the numbers :math:`\frac{m}{2^n})` and :math:`-\frac{m}{2^n})`. From the axiom of Archimedes, we now easily see that, upon the basis of this association, to each arbitrary point of a straight line there corresponds a single, definite, real number, and, indeed, such that this correspondence possesses the following property: If :g:`A`, :g:`B`, :g:`C <0044.g1:C>` are any three points on a straight line and :math:`\alpha`, :math:`\beta`, :math:`\gamma` are the corresponding real numbers, and, if :g:`B` lies between :g:`A` and :g:`C <0044.g1:C>`, then one of the inequalities,
 
 .. math::
 
