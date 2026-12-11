@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/" />
-  <meta name="description" content="Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles…" />
+  <meta name="description" content="An anisotropic coordinate model satisfying all axioms except triangle congruence IV 6." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 11 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles…" />
+  <meta property="og:description" content="An anisotropic coordinate model satisfying all axioms except triangle congruence IV 6." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 11 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles…" />
+  <meta name="twitter:description" content="An anisotropic coordinate model satisfying all axioms except triangle congruence IV 6." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -125,19 +125,19 @@
         <span id="id1"></span><h1>§ 11<a class="headerlink" href="#grundlagen-en-s11" title="Link to this heading">¶</a></h1>
         <p class="book-page-subtitle">Independence of the Axioms of Congruence</p>
         <p>We shall recognize the <a class="term-ref glossary-term" id="occ-term-unabhaengigkeit-1" href="../../glossary.html#term-unabhaengigkeit" data-term="unabhaengigkeit" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">independence</a> of the <a class="term-ref glossary-term" id="occ-term-congruenz-1" href="../../glossary.html#term-congruenz" data-term="congruenz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">axioms of congruence</a> by carrying out the proof that Axiom IV 6—or, what comes to the same thing, the first congruence theorem for triangles, namely Theorem 10—cannot be derived by logical inference from the remaining axioms I, II, III, IV 1–5, and V.</p>
-        <p>We select the points, straight lines, and planes of ordinary geometry also as the elements of the new spatial geometry, and we define the laying off of angles likewise as in ordinary geometry—for instance, in the manner set forth in § 9; by contrast, we define the laying off of <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> in a different way. Let two points <span class="math notranslate nohighlight">\(A_1, A_2\)</span> have in ordinary geometry the coordinates <span class="math notranslate nohighlight">\(x_1, y_1, z_1\)</span> and <span class="math notranslate nohighlight">\(x_2, y_2, z_2\)</span>, respectively; we then designate the positive value of</p>
+        <p>We select the points, straight lines, and planes of ordinary geometry also as the elements of the new spatial geometry, and we define the laying off of angles likewise as in ordinary geometry—for instance, in the manner set forth in § 9; by contrast, we define the laying off of <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> in a different way. Let two points <span class="geom-ref" data-ref="A_1" title="A_1">A<sub>1</sub></span>, <span class="geom-ref" data-ref="A_2" title="A_2">A<sub>2</sub></span> have in ordinary geometry the coordinates <span class="math notranslate nohighlight">\(x_1, y_1, z_1\)</span> and <span class="math notranslate nohighlight">\(x_2, y_2, z_2\)</span>, respectively; we then designate the positive value of</p>
         <div class="math notranslate nohighlight">
         \[\sqrt{(x_1 - x_2 + y_1 - y_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}\]</div>
         <p>as the <em>length</em> of the segment <span class="math notranslate nohighlight">\(A_1 A_2\)</span>, and we now call any two segments <span class="math notranslate nohighlight">\(A_1 A_2\)</span> and <span class="math notranslate nohighlight">\(A'_1 A'_2\)</span> congruent to each other if they have equal lengths in the sense just stipulated.</p>
         <p>It is immediately evident that in the spatial geometry thus constructed the axioms I, II, III, IV 1–2, 4–5, and V are valid.</p>
-        <p>To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line <span class="math notranslate nohighlight">\(a\)</span> and upon it three points <span class="math notranslate nohighlight">\(A_1, A_2, A_3\)</span> such that <span class="math notranslate nohighlight">\(A_2\)</span> lies <a class="term-ref glossary-term" id="occ-term-zwischen-1" href="../../glossary.html#term-zwischen" data-term="zwischen" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">between</a> <span class="math notranslate nohighlight">\(A_1\)</span> and <span class="math notranslate nohighlight">\(A_3\)</span>. Let the points <span class="math notranslate nohighlight">\((x, y, z)\)</span> of the straight line <span class="math notranslate nohighlight">\(a\)</span> be given by the equations</p>
+        <p>To show that Axiom IV 3 is also fulfilled, we choose an arbitrary straight line <span class="math notranslate nohighlight">\(a\)</span> and upon it three points <span class="geom-ref" data-ref="A_1" title="A_1">A<sub>1</sub></span>, <span class="geom-ref" data-ref="A_2" title="A_2">A<sub>2</sub></span>, <span class="geom-ref" data-ref="A_3" title="A_3">A<sub>3</sub></span> such that <span class="geom-ref" data-ref="A_2" title="A_2">A<sub>2</sub></span> lies <a class="term-ref glossary-term" id="occ-term-zwischen-1" href="../../glossary.html#term-zwischen" data-term="zwischen" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">between</a> <span class="geom-ref" data-ref="A_1" title="A_1">A<sub>1</sub></span> and <span class="geom-ref" data-ref="A_3" title="A_3">A<sub>3</sub></span>. Let the points <span class="math notranslate nohighlight">\((x, y, z)\)</span> of the straight line <span class="math notranslate nohighlight">\(a\)</span> be given by the equations</p>
         <div class="math notranslate nohighlight">
         \[\begin{split}\begin{aligned}
         x &amp;= \lambda t + \lambda', \\
         y &amp;= \mu t + \mu', \\
         z &amp;= \nu t + \nu',
         \end{aligned}\end{split}\]</div>
-        <p>in which <span class="math notranslate nohighlight">\(\lambda, \lambda', \mu, \mu', \nu, \nu'\)</span> denote certain constants and <span class="math notranslate nohighlight">\(t\)</span> a parameter. If <span class="math notranslate nohighlight">\(t_1\)</span>, <span class="math notranslate nohighlight">\(t_2 \; (&lt; t_1)\)</span>, and <span class="math notranslate nohighlight">\(t_3 \; (&lt; t_2)\)</span> are the parameter values corresponding to the points <span class="math notranslate nohighlight">\(A_1, A_2, A_3\)</span>, then we find for the lengths of the three segments <span class="math notranslate nohighlight">\(A_1 A_2\)</span>, <span class="math notranslate nohighlight">\(A_2 A_3\)</span>, and <span class="math notranslate nohighlight">\(A_1 A_3\)</span>, respectively, the expressions</p>
+        <p>in which <span class="math notranslate nohighlight">\(\lambda, \lambda', \mu, \mu', \nu, \nu'\)</span> denote certain constants and <span class="math notranslate nohighlight">\(t\)</span> a parameter. If <span class="math notranslate nohighlight">\(t_1\)</span>, <span class="math notranslate nohighlight">\(t_2 \; (&lt; t_1)\)</span>, and <span class="math notranslate nohighlight">\(t_3 \; (&lt; t_2)\)</span> are the parameter values corresponding to the points <span class="geom-ref" data-ref="A_1" title="A_1">A<sub>1</sub></span>, <span class="geom-ref" data-ref="A_2" title="A_2">A<sub>2</sub></span>, <span class="geom-ref" data-ref="A_3" title="A_3">A<sub>3</sub></span>, then we find for the lengths of the three segments <span class="math notranslate nohighlight">\(A_1 A_2\)</span>, <span class="math notranslate nohighlight">\(A_2 A_3\)</span>, and <span class="math notranslate nohighlight">\(A_1 A_3\)</span>, respectively, the expressions</p>
         <div class="math notranslate nohighlight">
         \[\begin{split}\begin{aligned}
         &amp;(t_1 - t_2)\left|\sqrt{(\lambda + \mu)^2 + \mu^2 + \nu^2}\right|, \\
@@ -165,7 +165,7 @@
             svg[data-svg-scope="s-6766ae7d"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
             svg[data-svg-scope="s-6766ae7d"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
             svg[data-svg-scope="s-6766ae7d"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-6766ae7d"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-6766ae7d"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-6766ae7d"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-6766ae7d"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-6766ae7d"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
@@ -352,7 +352,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

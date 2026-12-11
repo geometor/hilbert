@@ -6,9 +6,7 @@
 :folios: 0032, 0033, 0034
 :page: 26–28
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Introduces complex number systems through seventeen algebraic axioms covering field operations, linear ordering, and the Archimedean property, framing the logical dependence questions of Chapters III and VI.
-:card_image: ../sec_14/0034.g1.svg
-:media_style: vector
+:excerpt: Seventeen algebraic laws for complex number systems—field operations, linear ordering, and the Archimedean property.
 
 .. _grundlagen-en-s13:
 

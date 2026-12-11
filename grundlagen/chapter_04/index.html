@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_04/" />
-  <meta name="description" content="Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35." />
+  <meta name="description" content="Equidecomposability, equal polygonal content, finite additivity of triangular measure, and plane area without continuity." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Chapter IV — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35." />
+  <meta property="og:description" content="Equidecomposability, equal polygonal content, finite additivity of triangular measure, and plane area without continuity." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_04/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chapter IV — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35." />
+  <meta name="twitter:description" content="Equidecomposability, equal polygonal content, finite additivity of triangular measure, and plane area without continuity." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -83,7 +83,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_04/index" data-folio="0046" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_04/index" data-folio="0046" data-canonical-id="Chapter IV" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -101,6 +101,10 @@
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
+                <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
               </nav>
               <span class="book-track-divider" aria-hidden="true">|</span>
@@ -115,7 +119,8 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="chapter-iv">
         <span id="grundlagen-chapter-4-notes"></span><span id="grundlagen-chapter-4-de"></span><span id="grundlagen-chapter-4-en"></span><span id="grundlagen-chapter-4"></span><h1>Chapter IV<a class="headerlink" href="#chapter-iv" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Kapitel IV: Die Lehre von den Flächeninhalten in der Ebene</em> — §§ 18–21 (pp. 40–49 · Figs. 28–35)</p>
+        <p class="book-page-subtitle">The Theory of Plane Areas</p>
+        <p class="rubric"><em>Die Lehre von den Flächeninhalten in der Ebene</em></p>
             <section class="collection  ">
         <article class="card excerpt"
                  data-card-id="grundlagen/chapter_04/sec_18/index"
@@ -128,7 +133,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 18 Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving transitivity of both relations in Theorem 24. English|German">
+                 data-search="§ 18 Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24). English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_18/index.html" aria-label="Fig. 28 — Common-refinement dissection of polygons P1, P2, and P3 into 16 pairwise congruent numbered triangles proving transitivity in Theorem 24">
@@ -143,24 +148,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving transitivity of both relations in Theorem 24.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_18/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24).</p>
               </div>
             </section>
           </div>
@@ -176,7 +164,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 19 Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and states Theorem 28 analyzing Euclid I.39 and… English|German">
+                 data-search="§ 19 The well-known line of reasoning of Euclid illustrated in the accompanying figures yields the theorem: English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_19/index.html" aria-label="Fig. 29 — Two-panel Euclidean diagram showing overlapping (left) and far-sheared (right) pairs of parallelograms on a common base and between the same parallels">
@@ -191,24 +179,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and states Theorem 28 analyzing Euclid I.39 and…</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_19/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>The well-known <span class="xref std std-ref">line of reasoning of Euclid</span> illustrated in the accompanying figures yields the theorem:</p>
               </div>
             </section>
           </div>
@@ -224,7 +195,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 20 Defines the measure of area F(Delta) of a triangle in the segment calculus, proves finite additivity under arbitrary triangulations via chains of transversal splits (Theorem 29), and proves Theorem 28 without Archimedes’s Axiom. English|German">
+                 data-search="§ 20 Definition. If in a triangle ABC with sides a, b, c we construct the two altitudes h_a = AD and h_b = BE, then from the similarity of the right-angled triangles BCE (with right angle ∠BEC) and ACD (with right angle ∠ADC) there follows by… English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_20/index.html" aria-label="Fig. 31 — Triangle ABC with sides a, b, c and perpendicular altitudes ha = AD and hb = BE proving invariance of base times altitude">
@@ -239,24 +210,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Defines the measure of area F(Delta) of a triangle in the segment calculus, proves finite additivity under arbitrary triangulations via chains of transversal splits (Theorem 29), and proves Theorem 28 without Archimedes’s Axiom.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_20/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p><strong>Definition.</strong> If in a triangle <span class="geom-ref" data-ref="0049.g1:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> with sides <span class="geom-ref" data-ref="0049.g1:a" title="a">a</span>, <span class="geom-ref" data-ref="0049.g1:b" title="b">b</span>, <span class="geom-ref" data-ref="0049.g1:c" title="c">c</span> we construct the two altitudes <span class="geom-ref" data-ref="0049.g1:ha" title="ha">h<sub>a</sub> = AD</span> and <span class="geom-ref" data-ref="0049.g1:hb" title="hb">h<sub>b</sub> = BE</span>, then from the similarity of the right-angled triangles <span class="geom-ref" data-ref="0049.g1:&lt; B C E &gt;" title="&lt; B C E &gt;">BCE</span> (with right angle <span class="geom-ref" data-ref="0049.g1:&lt; B E C )" title="&lt; B E C )">∠BEC</span>) and <span class="geom-ref" data-ref="0049.g1:&lt; A C D &gt;" title="&lt; A C D &gt;">ACD</span> (with right angle <span class="geom-ref" data-ref="0049.g1:&lt; A D C )" title="&lt; A D C )">∠ADC</span>) there follows by Theorem 22 the proportion</p>
               </div>
             </section>
           </div>
@@ -272,7 +226,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 21 Proves the converse equivalence between equal polygonal content and equal segment-valued area measure (Theorem 30) and deduces De Zolt’s theorem (Theorem 31) independently of the Archimedean axiom. English|German">
+                 data-search="§ 21 In § 20 we found that polygons of equal content always have the same measure of area. This statement can also be inverted. English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_21/index.html" aria-label="Fig. 34 — Two right-angled triangles ABC and AB′C′ sharing a common right angle at A, with parallel connecting lines BC′ and B′C">
@@ -287,24 +241,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Proves the converse equivalence between equal polygonal content and equal segment-valued area measure (Theorem 30) and deduces De Zolt’s theorem (Theorem 31) independently of the Archimedean axiom.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_21/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>In § 20 we found that polygons of <span class="glossary-term" data-term="inhaltsgleich" title="inhaltsgleich (later also: ergänzungsgleich) (Of equal content / Equicomplementable): In § 18, two polygons are inhaltsgleich if it is possible to adjoin flächengleich (equidecomposable) polygons to them so that the resulting composite polygons are themselves flächengleich. Without Archimedes&#x27;s Axiom, inhaltsgleich is strictly weaker than flächengleich (§ 21, Theorem 31).">equal content</span> always have the same <span class="glossary-term" data-term="flaechenmass" title="Flächenmass (Inhaltsmass) (Measure of Area): Signed segment-product value assigned to oriented triangles and polygons in § 20 (half the product of base and altitude in Hilbert&#x27;s Streckenrechnung), enabling Hilbert to prove De Zolt&#x27;s postulate (Euclid C.N. 5, Theorem 30) without Archimedes&#x27;s Axiom.">measure of area</span>. This statement can also be inverted.</p>
               </div>
             </section>
           </div>
@@ -430,7 +367,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

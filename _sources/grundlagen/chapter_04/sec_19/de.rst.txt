@@ -20,31 +20,37 @@ Die bekannte in den nebenstehenden Figuren illustrirte Schlussweise *Euklids* li
 
 .. _grundlagen-de-thm-25:
 
-**Satz 25.** Zwei Parallelogramme mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
+.. enunciation::
+
+   **Satz 25.** Zwei Parallelogramme mit gleicher Grundlinie und Höhe sind einander inhaltsgleich. :just:`[Euclid I.35] <euclid:i.35>`
 
 .. picture:: 0048.g1.svg
-   :alt: Fig. 29 — Fig. 29
-   :caption: **Fig. 29.** Fig. 29
+   :alt: Fig. 29 — Parallelogramme gleicher Grundlinie und Höhe mit congruenten Restdreiecken (Satz 25).
+   :caption: **Fig. 29.** Inhaltsgleichheit zweier Parallelogramme auf gleicher Grundlinie (Satz 25).
 
 Ferner gilt die bekannte Thatsache:
 
 .. picture:: 0048.g2.svg
-   :alt: Fig. 30 — Fig. 30
-   :caption: **Fig. 30.** Fig. 30
+   :alt: Fig. 30 — Mittelparallelen-Zerlegung eines Dreiecks ABC in ein inhaltsgleiches Parallelogramm (Satz 26).
+   :caption: **Fig. 30.** Ueberführung des Dreiecks ABC in ein Parallelogramm (Satz 26).
 
 .. _grundlagen-de-thm-26:
 
-**Satz 26.** Ein jedes Dreieck ABC ist stets einem gewissen Parallelogramm mit gleicher Grundlinie und halber Höhe flächengleich.
+.. enunciation::
 
-**Beweis:** Halbirt man AC in D und BC in E und verlängert dann DE um sich selbst bis F, so sind die Dreiecke DEC und FBE einander congruent und folglich sind Dreieck ABC und Parallelogramm ABFD einander inhaltsgleich.
+   **Satz 26.** Ein jedes Dreieck :g:`ABC <0048.g2:< A B C >>` ist stets einem gewissen Parallelogramm mit gleicher Grundlinie und halber Höhe flächengleich.
+
+**Beweis:** Halbirt man :g:`AC <0048.g2:/ A C />` in :g:`D <0048.g2:D>` und :g:`BC <0048.g2:/ B C />` in :g:`E <0048.g2:E>` und verlängert dann :g:`DE <0048.g2:/ D E />` um sich selbst bis :g:`F <0048.g2:F>`, so sind die Dreiecke :g:`DEC <0048.g2:< D E C >>` und :g:`FBE <0048.g2:< F B E >>` einander :eq:`congruent <0048.g2:< D E C > = 0048.g2:< F B E >>` und folglich sind Dreieck :g:`ABC <0048.g2:< A B C >>` und Parallelogramm :g:`ABFD <0048.g2:< A B F D >>` einander inhaltsgleich.
 
 Aus Satz 25 und Satz 26 folgt mit Hinzuziehung von Satz 24 unmittelbar:
 
 .. _grundlagen-de-thm-27:
 
-**Satz 27.** Zwei Dreiecke mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
+.. enunciation::
 
-Bekanntlich zeigt man gewöhnlich, dass zwei Dreiecke mit gleicher Grundlinie und Höhe auch stets flächengleich sind. Wir bemerken jedoch, dass *dieser Nachweis ohne Benutzung des Archimedischen Axioms nicht möglich ist*; in der That lassen sich in unserer Nicht-Archimedischen Geometrie (vgl. Kap. II § 12) ohne Schwierigkeit solche zwei Dreiecke angeben, die gleiche Grundlinie und Höhe besitzen und folglich dem Satze 27 entsprechend inhaltsgleich, aber die dennoch nicht flächengleich sind. Als Beispiel mögen zwei Dreiecke :math:`ABC` und :math:`ABD` mit der gemeinsamen Grundlinie AB = 1 und der gleichen Höhe 1 dienen, wenn die Spitze C des ersteren Dreiecks senkrecht über A und im zweiten Dreiecke der Fusspunkt F der von der Spitze D gefällten Höhe so gelegen ist, dass AF = t wird.
+   **Satz 27.** Zwei Dreiecke mit gleicher Grundlinie und Höhe sind einander inhaltsgleich.
+
+Bekanntlich zeigt man gewöhnlich, dass zwei Dreiecke mit gleicher Grundlinie und Höhe auch stets flächengleich sind. Wir bemerken jedoch, dass *dieser Nachweis ohne Benutzung des Archimedischen Axioms nicht möglich ist*; in der That lassen sich in unserer Nicht-Archimedischen Geometrie (vgl. Kap. II § 12) ohne Schwierigkeit solche zwei Dreiecke angeben, die gleiche Grundlinie und Höhe besitzen und folglich dem Satze 27 entsprechend inhaltsgleich, aber die dennoch nicht flächengleich sind. Als Beispiel mögen zwei Dreiecke :g:`ABC <0048.g2:< A B C >>` und :g:`ABD` mit der gemeinsamen Grundlinie :g:`AB <0048.g1:/ A B />` = 1 und der gleichen Höhe 1 dienen, wenn die Spitze :g:`C <0048.g2:C>` des ersteren Dreiecks senkrecht über :g:`A <0048.g2:A>` und im zweiten Dreiecke der Fusspunkt :g:`F <0048.g2:F>` der von der Spitze :g:`D <0048.g2:D>` gefällten Höhe so gelegen ist, dass :g:`AF` = t wird.
 
 Die übrigen Sätze aus der elementaren Geometrie über die Inhaltsgleichheit von Polygonen, insbesondere der Pythagoräische Lehrsatz sind leichte Folgerungen der eben aufgestellten Sätze. Wir begegnen aber dennoch bei der weiteren Durchführung der Theorie der Flächeninhalte einer wesentlichen Schwierigkeit. Insbesondere lassen es unsere bisherigen Betrachtungen dahingestellt, ob nicht etwa alle Polygone stets einander inhaltsgleich sind. In diesem Falle wären die sämtlichen vorhin aufgestellten Sätze nichtssagend und ohne Bedeutung. Weiter entsteht die allgemeinere Frage, ob zwei inhaltsgleiche Rechtecke mit einer gemeinschaftlichen Seite auch notwendig in der anderen Seite übereinstimmen, d. h., ob ein Rechteck durch eine Seite und den Flächeninhalt eindeutig bestimmt ist.
 
@@ -52,7 +58,9 @@ Wie die nähere Ueberlegung zeigt, bedarf man zur Beantwortung der aufgeworfenen
 
 .. _grundlagen-de-thm-28:
 
-**Satz 28.** Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe.
+.. enunciation::
+
+   **Satz 28.** Wenn zwei inhaltsgleiche Dreiecke gleiche Grundlinie haben, so haben sie auch gleiche Höhe. :just:`[Euclid I.39] <euclid:i.39>`
 
 Dieser fundamentale Satz 28 findet sich im ersten Buch der Elemente des *Euklid* als 39ster Satz; beim Beweise desselben beruft sich jedoch Euklid auf den allgemeinen Grössensatz: „*Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν*“ — ein Verfahren, welches auf die Einführung eines neuen geometrischen Axioms über Flächeninhalte hinausläuft.
 

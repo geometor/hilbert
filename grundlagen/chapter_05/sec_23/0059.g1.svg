@@ -48,10 +48,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 16px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -59,7 +59,7 @@
       font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
       font-size: 12.5px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -138,7 +138,7 @@
     <path id="el-ray-R-top" data-id="g2" data-ref="g2" data-type="line" class="geom-line" d="M 70.00 126.56 L 98.00 168.96 L 126.00 211.36" />
     <path id="el-ray-R-bot" data-id="g2" data-ref="g2" data-type="line" class="geom-line" d="M 204.84 330.74 L 243.82 389.77 L 282.80 448.80" />
     <path id="el-arc-R" data-id="g2" data-ref="g2" data-type="arc" class="geom-arc" d="M 126.00 211.36 A 162.24 162.24 0 0 0 204.84 330.74" />
-    <path id="el-arc-R-dash1" data-id="c_R" data-ref="c_R" data-type="arc" class="geom-dashed" d="M 204.84 330.74 A 162.24 162.24 0 0 0 448.96 182.32" />
+    <path id="el-arc-R-dash1" data-id="c_R" data-ref="c_R" data-type="arc" class="geom-dashed" d="M 204.84 330.74 A 164.00 164.00 0 0 0 449.50 182.32" />
     <path id="el-arc-R-dash2" data-id="c_R" data-ref="c_R" data-type="arc" class="geom-dashed" d="M 126.00 211.36 A 162.24 162.24 0 0 1 166.37 82.25" />
     <!-- Refracted Line 3: steep ascending through S1, S2 + solid arc inside ellipse -->
     <path id="el-ray-S-top" data-id="g3" data-ref="g3" data-type="line" class="geom-line" d="M 198.40 110.00 L 178.68 154.10 L 158.97 198.19" />

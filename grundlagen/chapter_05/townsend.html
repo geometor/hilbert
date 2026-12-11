@@ -1,0 +1,517 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Chapter V (1902): Chapter V — Foundations of Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_05/townsend.html" />
+  <meta name="description" content="Demonstration of Desargues’s theorem by space axioms, its impossibility in the plane without congruence, and a new algebra of segments." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Chapter V (1902): Chapter V — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Demonstration of Desargues’s theorem by space axioms, its impossibility in the plane without congruence, and a new algebra of segments." />
+  <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_05/townsend.html" />
+  <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chapter V (1902): Chapter V — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Demonstration of Desargues’s theorem by space axioms, its impossibility in the plane without congruence, and a new algebra of segments." />
+  <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0055">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR hilbert"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">hilbert</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Foundations of Geometry</a>
+        </li>
+        <li>
+          <a href="../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_05/townsend" data-folio="0055" data-canonical-id="Chapter V (1902)" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../townsend.html">Foundations of Geometry (1902)</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="index.html">Chapter V (1902)</a>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../chapter_04/sec_21/townsend.html" title="§ 21">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">English</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">Townsend (1902)</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_22/townsend.html" title="§ 22"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="chapter-v">
+        <h1>Chapter V<a class="headerlink" href="#chapter-v" title="Link to this heading">¶</a></h1>
+        <p class="book-page-subtitle">Desargues’s Theorem</p>
+        <p class="rubric"><em>Desargues’s Theorem</em> (Townsend, 1902)</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_22/townsend"
+                 data-card-type="translation"
+                 data-title="§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the significance of these axioms of space, let us assume… English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_22/townsend.html" aria-label="Unnumbered Desargues configuration — Two perspective triangles with pairwise parallel sides">
+                <img src="sec_22/0056.g1.svg" alt="Unnumbered Desargues configuration — Two perspective triangles with pairwise parallel sides" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_22/townsend.html">§ 22: Desargues’s Theorem and Its Demonstration for Plane Geometry by Aid of the Axioms of Congruence</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Of the axioms given in §§ 1–8, pp. 1–26, those of groups II–V are in part linear and in part plane axioms. Axioms 3–7 of group I are the only space axioms. In order to show clearly the significance of these axioms of space, let us assume a plane geometry and investigate, in general, the conditions for which this plane geometry may be regarded as a part of a geometry of space in which at least the axioms of groups I–III are all fulfilled.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_23/townsend"
+                 data-card-type="translation"
+                 data-title="§ 23: The Impossibility of Demonstrating Desargues’s Theorem for the Plane Without the Help of the Axioms of Congruence"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 23: The Impossibility of Demonstrating Desargues’s Theorem for the Plane Without the Help of the Axioms of Congruence We shall now investigate the question whether or no in plane geometry Desargues’s theorem may be deduced without the assistance of the axioms of congruence. This leads us to the following result: English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_23/townsend.html" aria-label="Fig. 36 — Hilbert&#39;s 1899 non-Desarguesian ellipse-refraction plane with fixed ellipse and circumcircles through F">
+                <img src="sec_23/0059.g1.svg" alt="Fig. 36 — Hilbert&#39;s 1899 non-Desarguesian ellipse-refraction plane with fixed ellipse and circumcircles through F" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_23/townsend.html">§ 23: The Impossibility of Demonstrating Desargues’s Theorem for the Plane Without the Help of the Axioms of Congruence</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>We shall now investigate the question whether or no in plane geometry Desargues’s theorem may be deduced without the assistance of the axioms of congruence. This leads us to the following result:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_24/townsend"
+                 data-card-type="translation"
+                 data-title="§ 24: Introduction of an Algebra of Segments Based Upon Desargues’s Theorem and Independent of the Axioms of Congruence"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 24: Introduction of an Algebra of Segments Based Upon Desargues’s Theorem and Independent of the Axioms of Congruence In order to see fully the significance of Desargues’s theorem (theorem 32), let us take as the basis of our consideration a plane geometry where all of the axioms I 1–2, II–III are valid, that is to say, where all of the plane axioms of… English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_24/townsend.html" aria-label="Fig. 39 — Affine Desarguesian segment addition c = a + b">
+                <img src="sec_24/0062.g1.svg" alt="Fig. 39 — Affine Desarguesian segment addition c = a + b" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_24/townsend.html">§ 24: Introduction of an Algebra of Segments Based Upon Desargues’s Theorem and Independent of the Axioms of Congruence</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>In order to see fully the significance of Desargues’s theorem (theorem 32), let us take as the basis of our consideration a plane geometry where all of the axioms I 1–2, II–III are valid, that is to say, where all of the plane axioms of the first three groups hold, and then introduce into this geometry, in the following manner, a new algebra of segments independent of the axioms of congruence.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_25/townsend"
+                 data-card-type="translation"
+                 data-title="§ 25: The Commutative and the Associative Law of Addition for Our New Algebra of Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 25: The Commutative and the Associative Law of Addition for Our New Algebra of Segments In this section, we shall investigate the laws of operation, as enumerated in § 13, in order to see which of these hold for our new algebra of segments, when we base our considerations upon a plane geometry in which axioms I 1–2, II–III… English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_25/townsend.html" aria-label="Fig. 41 — Proof of the commutative law of addition a + b = b + a">
+                <img src="sec_25/0064.g1.svg" alt="Fig. 41 — Proof of the commutative law of addition a + b = b + a" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_25/townsend.html">§ 25: The Commutative and the Associative Law of Addition for Our New Algebra of Segments</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>In this section, we shall investigate the laws of operation, as enumerated in § 13, in order to see which of these hold for our new algebra of segments, when we base our considerations upon a plane geometry in which axioms I 1–2, II–III are all fulfilled, and, moreover, in which Desargues’s theorem also holds.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_26/townsend"
+                 data-card-type="translation"
+                 data-title="§ 26: The Associative Law of Multiplication and the Two Distributive Laws for the New Algebra of Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 26: The Associative Law of Multiplication and the Two Distributive Laws for the New Algebra of Segments The associative law of multiplication English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_26/townsend.html" aria-label="Fig. 43 — Proof of the associative law of multiplication a(bc) = (ab)c">
+                <img src="sec_26/0065.g1.svg" alt="Fig. 43 — Proof of the associative law of multiplication a(bc) = (ab)c" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_26/townsend.html">§ 26: The Associative Law of Multiplication and the Two Distributive Laws for the New Algebra of Segments</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>The associative law of multiplication</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_27/townsend"
+                 data-card-type="translation"
+                 data-title="§ 27: Equation of the Straight Line, Based Upon the New Algebra of Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 27: Equation of the Straight Line, Based Upon the New Algebra of Segments In §§ 24–26, we have introduced into the plane geometry an algebra of segments in which the commutative law of addition and that of multiplication, as well as the two distributive laws, hold. This was done upon the assumption that the… English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_27/townsend.html" aria-label="Fig. 46 — Equation ex = y of a straight line l through O">
+                <img src="sec_27/0070.g1.svg" alt="Fig. 46 — Equation ex = y of a straight line l through O" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_27/townsend.html">§ 27: Equation of the Straight Line, Based Upon the New Algebra of Segments</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>In §§ 24–26, we have introduced into the plane geometry an algebra of segments in which the commutative law of addition and that of multiplication, as well as the two distributive laws, hold. This was done upon the assumption that the axioms cited in § 24, as also the theorem of Desargues, were valid. In this section, we shall show how an analytical representation of the point and straight line in the plane is possible upon the basis of this algebra of segments.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_28/townsend"
+                 data-card-type="translation"
+                 data-title="§ 28: The Totality of Segments Regarded as a Complex Number System"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 28: The Totality of Segments Regarded as a Complex Number System We see immediately that, for the new algebra of segments established in Section 24, theorems 1–6 of Section 13 are fulfilled. Moreover, by aid of Desargues’s theorem, we have already shown in Sections 25 and 26 that the laws 7–11 of… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_28/townsend.html">§ 28: The Totality of Segments Regarded as a Complex Number System</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>We see immediately that, for the new algebra of segments established in Section 24, theorems 1–6 of Section 13 are fulfilled. Moreover, by aid of Desargues’s theorem, we have already shown in Sections 25 and 26 that the laws 7–11 of operation, as given in Section 13, are all valid in this algebra of segments. With the single exception of the commutative law of multiplication, therefore, all of the theorems of connection hold.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_29/townsend"
+                 data-card-type="translation"
+                 data-title="§ 29: Construction of a Geometry of Space by Aid of a Desarguesian Number System"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 29: Construction of a Geometry of Space by Aid of a Desarguesian Number System Suppose we have given a desarguesian number system D. Such a system makes possible the construction of a geometry of space in which axioms I, II, III are all fulfilled. English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_29/townsend.html">§ 29: Construction of a Geometry of Space by Aid of a Desarguesian Number System</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Suppose we have given a desarguesian number system <span class="math notranslate nohighlight">\(D\)</span>. Such a system makes possible the construction of a geometry of space in which axioms I, II, III are all fulfilled.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_05/sec_30/townsend"
+                 data-card-type="translation"
+                 data-title="§ 30: Significance of Desargues’s Theorem"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 30: Significance of Desargues’s Theorem If, in a plane geometry, axioms I, 1–2, II, III are all fulfilled and, moreover, if the theorem of Desargues holds, then, according to §§ 24–28, it is always possible to introduce into this geometry an algebra of segments to which the… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_30/townsend.html">§ 30: Significance of Desargues’s Theorem</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>If, in a plane geometry, axioms I, 1–2, II, III are all fulfilled and, moreover, if the theorem of Desargues holds, then, according to §§ 24–28, it is always possible to introduce into this geometry an algebra of segments to which the laws 1–11, 13–16 of § 13 are applicable. We will now consider the totality of these segments as a complex number system and construct, upon the basis of this system, a geometry of space, in accordance with § 29, in which all of the axioms I, II, III hold.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../chapter_04/sec_21/townsend.html" title="§ 21">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Foundations of Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_22/townsend.html" title="§ 22"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0055.png" target="_blank" rel="noopener" title="View Folio 0055 PNG" data-folio="0055">0055</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0056.png" target="_blank" rel="noopener" title="View Folio 0056 PNG" data-folio="0056">0056</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0057.png" target="_blank" rel="noopener" title="View Folio 0057 PNG" data-folio="0057">0057</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0058.png" target="_blank" rel="noopener" title="View Folio 0058 PNG" data-folio="0058">0058</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0059.png" target="_blank" rel="noopener" title="View Folio 0059 PNG" data-folio="0059">0059</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0060.png" target="_blank" rel="noopener" title="View Folio 0060 PNG" data-folio="0060">0060</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0061.png" target="_blank" rel="noopener" title="View Folio 0061 PNG" data-folio="0061">0061</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0062.png" target="_blank" rel="noopener" title="View Folio 0062 PNG" data-folio="0062">0062</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0063.png" target="_blank" rel="noopener" title="View Folio 0063 PNG" data-folio="0063">0063</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0064.png" target="_blank" rel="noopener" title="View Folio 0064 PNG" data-folio="0064">0064</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0065.png" target="_blank" rel="noopener" title="View Folio 0065 PNG" data-folio="0065">0065</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0066.png" target="_blank" rel="noopener" title="View Folio 0066 PNG" data-folio="0066">0066</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0067.png" target="_blank" rel="noopener" title="View Folio 0067 PNG" data-folio="0067">0067</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0068.png" target="_blank" rel="noopener" title="View Folio 0068 PNG" data-folio="0068">0068</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0069.png" target="_blank" rel="noopener" title="View Folio 0069 PNG" data-folio="0069">0069</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0070.png" target="_blank" rel="noopener" title="View Folio 0070 PNG" data-folio="0070">0070</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0071.png" target="_blank" rel="noopener" title="View Folio 0071 PNG" data-folio="0071">0071</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0072.png" target="_blank" rel="noopener" title="View Folio 0072 PNG" data-folio="0072">0072</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0073.png" target="_blank" rel="noopener" title="View Folio 0073 PNG" data-folio="0073">0073</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0074.png" target="_blank" rel="noopener" title="View Folio 0074 PNG" data-folio="0074">0074</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0075.png" target="_blank" rel="noopener" title="View Folio 0075 PNG" data-folio="0075">0075</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0076.png" target="_blank" rel="noopener" title="View Folio 0076 PNG" data-folio="0076">0076</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Foundations of Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/chapter.html">chapter</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/de.html">de</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+        <li><a href="../../types/translation.html">translation</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/hilbert" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/hilbert/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1899 B. G. Teubner · 1902 Open Court · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=000c92bf"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

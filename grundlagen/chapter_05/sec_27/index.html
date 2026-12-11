@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_27/" />
-  <meta name="description" content="Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa…" />
+  <meta name="description" content="In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that Desargues’s theorem holds in the plane, we have introduced a segment calculus in which the commutative law of…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 27 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa…" />
+  <meta property="og:description" content="In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that Desargues’s theorem holds in the plane, we have introduced a segment calculus in which the commutative law of…" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_27/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 27 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa…" />
+  <meta name="twitter:description" content="In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that Desargues’s theorem holds in the plane, we have introduced a segment calculus in which the commutative law of…" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -126,19 +126,21 @@
         <p class="book-page-subtitle">The Equation of the Straight Line Based on the New Segment Calculus</p>
         <p>In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that <a class="term-ref glossary-term" id="occ-term-desarguesscher-satz-1" href="../../glossary.html#term-desarguesscher-satz" data-term="desarguesscher-satz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Desargues's theorem</a> holds in the plane, we have introduced a <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segment calculus</a> in which the commutative law of addition, the associative laws of addition and multiplication, and both distributive laws are valid. In the present section we shall show in what manner an analytic representation of the points and straight lines in the plane is possible on the basis of this segment calculus.</p>
         <p><strong>Definition.</strong> We designate the two adopted fixed straight lines through the point <span class="geom-ref" data-ref="0070.g1:O" title="O">O</span> in the plane as the <span class="geom-ref" data-ref="0070.g1:X" title="X">X</span>- and <span class="geom-ref" data-ref="0070.g1:Y" title="Y">Y</span>-axes, and imagine any point <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> of the plane determined by the segments <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> obtained on the <span class="geom-ref" data-ref="0070.g1:X" title="X">X</span>- and <span class="geom-ref" data-ref="0070.g1:Y" title="Y">Y</span>-axes, respectively, when one draws <span class="geom-ref" data-ref="0070.g1:/ x P /; 0070.g1:/ y P /" title="/ x P /; / y P /">parallels</span> through <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> to these axes. These segments <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> are called the <em>coordinates</em> of the point <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span>. On the basis of the new segment calculus and with the aid of Desargues’s theorem, we arrive at the following fact:</p>
-        <p id="grundlagen-en-thm-34"><strong>Theorem 34.</strong> <em>The coordinates</em> <span class="math notranslate nohighlight">\(x, y\)</span> <em>of the points on an arbitrary straight line always satisfy a segment equation of the form:</em></p>
+        <div class="enunciation" id="grundlagen-en-thm-34">
+        <p><strong>Theorem 34.</strong> <em>The coordinates</em> <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> <em>of the points on an arbitrary straight line always satisfy a segment equation of the form:</em></p>
         <div class="math notranslate nohighlight">
         \[ax + by + c = 0;\]</div>
-        <p><em>in this equation the segments</em> <span class="math notranslate nohighlight">\(a, b\)</span> <em>stand necessarily</em> <strong>on the left</strong> <em>of the coordinates</em> <span class="math notranslate nohighlight">\(x, y\)</span>; <em>the segments</em> <span class="math notranslate nohighlight">\(a, b\)</span> <em>are never both zero, and</em> <span class="math notranslate nohighlight">\(c\)</span> <em>is an arbitrary segment.</em></p>
+        <p><em>in this equation the segments</em> <span class="math notranslate nohighlight">\(a, b\)</span> <em>stand necessarily</em> <strong>on the left</strong> <em>of the coordinates</em> <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span>; <em>the segments</em> <span class="math notranslate nohighlight">\(a, b\)</span> <em>are never both zero, and</em> <span class="math notranslate nohighlight">\(c\)</span> <em>is an arbitrary segment.</em></p>
         <p><em>Conversely: every segment equation of the kind described always represents a straight line in the underlying planar geometry.</em></p>
-        <p><strong>Proof.</strong> We assume first that the straight line <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span> passes through <span class="geom-ref" data-ref="0070.g1:O" title="O">O</span>. Further, let <span class="geom-ref" data-ref="0070.g1:C" title="C">C</span> be a definite point on <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span> distinct from <span class="geom-ref" data-ref="0070.g1:O" title="O">O</span>, and let <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> be an arbitrary point on <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span>; let <span class="geom-ref" data-ref="0070.g1:C" title="C">C</span> have coordinates <span class="math notranslate nohighlight">\(OA, OB\)</span> (with endpoints <span class="geom-ref" data-ref="0070.g1:A" title="A">A</span>, <span class="geom-ref" data-ref="0070.g1:B" title="B">B</span>) and let <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> have coordinates <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span>; we denote the straight line joining the endpoints of <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> by <span class="geom-ref" data-ref="0070.g1:g" title="g">g</span>. Finally, through the endpoint of the segment <span class="geom-ref" data-ref="0070.g1:1" title="1">1</span> on the <span class="geom-ref" data-ref="0070.g1:X" title="X">X</span>-axis we draw a parallel <span class="geom-ref" data-ref="0070.g1:h" title="h">h</span> to <span class="geom-ref" data-ref="0070.g1:/ A B /" title="/ A B /">AB</span>; let this parallel cut off the segment <span class="geom-ref" data-ref="0070.g1:e" title="e">e</span> on the <span class="geom-ref" data-ref="0070.g1:Y" title="Y">Y</span>-axis.</p>
+        </div>
+        <p><strong>Proof.</strong> We assume first that the straight line <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span> passes through <span class="geom-ref" data-ref="0070.g1:O" title="O">O</span>. Further, let <span class="geom-ref" data-ref="0070.g1:C" title="C">C</span> be a definite point on <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span> distinct from <span class="geom-ref" data-ref="0070.g1:O" title="O">O</span>, and let <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> be an arbitrary point on <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span>; let <span class="geom-ref" data-ref="0070.g1:C" title="C">C</span> have coordinates <span class="geom-ref" data-ref="0071.g1:/ O A /" title="/ O A /">OA</span>, <span class="geom-ref" data-ref="0070.g1:O; 0070.g1:B" title="O; B">OB</span> (with endpoints <span class="geom-ref" data-ref="0070.g1:A" title="A">A</span>, <span class="geom-ref" data-ref="0070.g1:B" title="B">B</span>) and let <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> have coordinates <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span>; we denote the straight line joining the endpoints of <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> by <span class="geom-ref" data-ref="0070.g1:g" title="g">g</span>. Finally, through the endpoint of the segment <span class="geom-ref" data-ref="0070.g1:1" title="1">1</span> on the <span class="geom-ref" data-ref="0070.g1:X" title="X">X</span>-axis we draw a parallel <span class="geom-ref" data-ref="0070.g1:h" title="h">h</span> to <span class="geom-ref" data-ref="0070.g1:/ A B /" title="/ A B /">AB</span>; let this parallel cut off the segment <span class="geom-ref" data-ref="0070.g1:e" title="e">e</span> on the <span class="geom-ref" data-ref="0070.g1:Y" title="Y">Y</span>-axis.</p>
         <figure class="photon-picture photon-svg">
             <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 489 305" width="489" height="305" data-coord-space="pixel" data-graphic-id="0070.g1" data-folio="0070" data-graphic="g1" data-svg-scope="s-9c260ac7">
           <style>
             svg[data-svg-scope="s-9c260ac7"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-9c260ac7"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
             svg[data-svg-scope="s-9c260ac7"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-9c260ac7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-9c260ac7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-9c260ac7"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
             svg[data-svg-scope="s-9c260ac7"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
             svg[data-svg-scope="s-9c260ac7"] [data-ref]:hover, svg[data-svg-scope="s-9c260ac7"] [data-id]:hover, svg[data-svg-scope="s-9c260ac7"] .highlight, svg[data-svg-scope="s-9c260ac7"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
@@ -218,7 +220,7 @@
         <p>From the second statement of Desargues’s theorem it follows easily that the straight line <span class="geom-ref" data-ref="0070.g1:g" title="g">g</span> always runs parallel to <span class="geom-ref" data-ref="0070.g1:/ A B /" title="/ A B /">AB</span>. Since thus <span class="geom-ref" data-ref="0070.g1:g" title="g">g</span> is also always parallel to <span class="geom-ref" data-ref="0070.g1:h" title="h">h</span>, there follows for the coordinates <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span> of the arbitrary point <span class="geom-ref" data-ref="0070.g1:P" title="P">P</span> on <span class="geom-ref" data-ref="0070.g1:l" title="l">l</span> the segment equation</p>
         <div class="math notranslate nohighlight">
         \[ex = y.\]</div>
-        <p>Now let <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span> be an arbitrary straight line in our plane; let it cut off on the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis the segment <span class="math notranslate nohighlight">\(c =\)</span> <span class="geom-ref" data-ref="0071.g1:/ O O1 /" title="/ O O1 /">OO′</span>. We further draw the straight line <span class="geom-ref" data-ref="0071.g1:l" title="l">l</span> through <span class="geom-ref" data-ref="0071.g1:O" title="O">O</span> parallel to <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span>. Let <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> be an arbitrary point on <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span>; let the <span class="geom-ref" data-ref="0071.g1:/ B P1 /" title="/ B P1 /">parallel</span> through <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> to the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis meet the straight line <span class="geom-ref" data-ref="0071.g1:l" title="l">l</span> at <span class="geom-ref" data-ref="0071.g1:P" title="P">P</span> and cut off on the <span class="geom-ref" data-ref="0071.g1:Y" title="Y">Y</span>-axis the segment <span class="math notranslate nohighlight">\(y = OB\)</span> (endpoint <span class="geom-ref" data-ref="0071.g1:B" title="B">B</span>); further, let the parallels through <span class="geom-ref" data-ref="0071.g1:P" title="P">P</span> and <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> to the <span class="geom-ref" data-ref="0071.g1:Y" title="Y">Y</span>-axis cut off on the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis the segments <span class="math notranslate nohighlight">\(x =\)</span> <span class="geom-ref" data-ref="0071.g1:/ O A /" title="/ O A /">OA</span> and <span class="math notranslate nohighlight">\(x' =\)</span> <span class="geom-ref" data-ref="0071.g1:/ O A1 /" title="/ O A1 /">OA′</span>.</p>
+        <p>Now let <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span> be an arbitrary straight line in our plane; let it cut off on the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis the segment <span class="math notranslate nohighlight">\(c =\)</span> <span class="geom-ref" data-ref="0071.g1:/ O O1 /" title="/ O O1 /">OO′</span>. We further draw the straight line <span class="geom-ref" data-ref="0071.g1:l" title="l">l</span> through <span class="geom-ref" data-ref="0071.g1:O" title="O">O</span> parallel to <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span>. Let <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> be an arbitrary point on <span class="geom-ref" data-ref="0071.g1:l1" title="l1">l′</span>; let the <span class="geom-ref" data-ref="0071.g1:/ B P1 /" title="/ B P1 /">parallel</span> through <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> to the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis meet the straight line <span class="geom-ref" data-ref="0071.g1:l" title="l">l</span> at <span class="geom-ref" data-ref="0071.g1:P" title="P">P</span> and cut off on the <span class="geom-ref" data-ref="0071.g1:Y" title="Y">Y</span>-axis the segment <span class="math notranslate nohighlight">\(y = OB\)</span> (endpoint <span class="geom-ref" data-ref="0071.g1:B" title="B">B</span>); further, let the parallels through <span class="geom-ref" data-ref="0071.g1:P" title="P">P</span> and <span class="geom-ref" data-ref="0071.g1:P1" title="P1">P′</span> to the <span class="geom-ref" data-ref="0071.g1:Y" title="Y">Y</span>-axis cut off on the <span class="geom-ref" data-ref="0071.g1:X" title="X">X</span>-axis the segments <span class="geom-ref" data-ref="0070.g1:x" title="x">x =</span> <span class="geom-ref" data-ref="0071.g1:/ O A /" title="/ O A /">OA</span> and <span class="geom-ref" data-ref="0071.g1:x1" title="x1">x' =</span> <span class="geom-ref" data-ref="0071.g1:/ O A1 /" title="/ O A1 /">OA′</span>.</p>
         <p>We now wish to prove that the segment equation</p>
         <div class="math notranslate nohighlight">
         \[x' = x + c\]</div>
@@ -234,7 +236,7 @@
             svg[data-svg-scope="s-579fad82"] .geom-hatch { stroke: var(--geom-fg); stroke-width: 0.8; stroke-opacity: 0.45; fill: none }
             svg[data-svg-scope="s-579fad82"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
             svg[data-svg-scope="s-579fad82"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-579fad82"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 14.5px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-579fad82"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 14.5px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-579fad82"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
             svg[data-svg-scope="s-579fad82"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
             svg[data-svg-scope="s-579fad82"] [data-ref]:hover, svg[data-svg-scope="s-579fad82"] [data-id]:hover, svg[data-svg-scope="s-579fad82"] .highlight, svg[data-svg-scope="s-579fad82"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
@@ -262,38 +264,38 @@
             <polygon id="el-tri-O1A1C1" data-id="&lt; O1 A1 C1 &gt;" data-ref="&lt; O1 A1 C1 &gt;" data-type="polygon" points="285.60,228.48 332.64,228.48 349.77,125.76" class="geom-polygon" />
             <polygon id="el-tri-OCP" data-id="&lt; O C P &gt;" data-ref="&lt; O C P &gt;" data-type="polygon" points="45.12,228.48 109.29,125.76 135.64,158.88" class="geom-polygon" />
             <polygon id="el-tri-O1C1P1" data-id="&lt; O1 C1 P1 &gt;" data-ref="&lt; O1 C1 P1 &gt;" data-type="polygon" points="285.60,228.48 349.77,125.76 376.12,158.88" class="geom-polygon" />
-            <line x1="93.17" y1="222.44" x2="95.93" y2="222.44" class="geom-hatch" />
-            <line x1="289.37" y1="222.44" x2="333.65" y2="222.44" class="geom-hatch" />
-            <line x1="94.18" y1="216.40" x2="99.71" y2="216.40" class="geom-hatch" />
-            <line x1="293.15" y1="216.40" x2="334.66" y2="216.40" class="geom-hatch" />
-            <line x1="95.18" y1="210.35" x2="103.48" y2="210.35" class="geom-hatch" />
-            <line x1="296.92" y1="210.35" x2="335.66" y2="210.35" class="geom-hatch" />
-            <line x1="96.19" y1="204.31" x2="107.26" y2="204.31" class="geom-hatch" />
-            <line x1="300.70" y1="204.31" x2="336.67" y2="204.31" class="geom-hatch" />
-            <line x1="97.20" y1="198.27" x2="111.03" y2="198.27" class="geom-hatch" />
-            <line x1="304.47" y1="198.27" x2="337.68" y2="198.27" class="geom-hatch" />
-            <line x1="98.21" y1="192.23" x2="114.81" y2="192.23" class="geom-hatch" />
-            <line x1="308.25" y1="192.23" x2="338.69" y2="192.23" class="geom-hatch" />
-            <line x1="99.21" y1="186.18" x2="118.58" y2="186.18" class="geom-hatch" />
-            <line x1="312.02" y1="186.18" x2="339.69" y2="186.18" class="geom-hatch" />
-            <line x1="100.22" y1="180.14" x2="122.36" y2="180.14" class="geom-hatch" />
-            <line x1="315.80" y1="180.14" x2="340.70" y2="180.14" class="geom-hatch" />
-            <line x1="101.23" y1="174.10" x2="126.13" y2="174.10" class="geom-hatch" />
-            <line x1="319.57" y1="174.10" x2="341.71" y2="174.10" class="geom-hatch" />
-            <line x1="102.24" y1="168.06" x2="129.91" y2="168.06" class="geom-hatch" />
-            <line x1="323.35" y1="168.06" x2="342.72" y2="168.06" class="geom-hatch" />
-            <line x1="103.24" y1="162.01" x2="133.68" y2="162.01" class="geom-hatch" />
-            <line x1="327.12" y1="162.01" x2="343.72" y2="162.01" class="geom-hatch" />
-            <line x1="104.25" y1="155.97" x2="137.46" y2="155.97" class="geom-hatch" />
-            <line x1="330.90" y1="155.97" x2="344.73" y2="155.97" class="geom-hatch" />
-            <line x1="105.26" y1="149.93" x2="141.23" y2="149.93" class="geom-hatch" />
-            <line x1="334.67" y1="149.93" x2="345.74" y2="149.93" class="geom-hatch" />
-            <line x1="106.27" y1="143.89" x2="145.01" y2="143.89" class="geom-hatch" />
-            <line x1="338.45" y1="143.89" x2="346.75" y2="143.89" class="geom-hatch" />
-            <line x1="107.27" y1="137.84" x2="148.78" y2="137.84" class="geom-hatch" />
-            <line x1="342.22" y1="137.84" x2="347.75" y2="137.84" class="geom-hatch" />
-            <line x1="108.28" y1="131.80" x2="152.55" y2="131.80" class="geom-hatch" />
-            <line x1="345.99" y1="131.80" x2="348.76" y2="131.80" class="geom-hatch" />
+            <path x1="93.17" class="geom-hatch" d="M 93.17 222.44 L 94.55 222.44 L 95.93 222.44" />
+            <path x1="289.37" class="geom-hatch" d="M 289.37 222.44 L 311.51 222.44 L 333.65 222.44" />
+            <path x1="94.18" class="geom-hatch" d="M 94.18 216.4 L 96.945 216.4 L 99.71 216.4" />
+            <path x1="293.15" class="geom-hatch" d="M 293.15 216.4 L 313.905 216.4 L 334.66 216.4" />
+            <path x1="95.18" class="geom-hatch" d="M 95.18 210.35 L 99.33 210.35 L 103.48 210.35" />
+            <path x1="296.92" class="geom-hatch" d="M 296.92 210.35 L 316.29 210.35 L 335.66 210.35" />
+            <path x1="96.19" class="geom-hatch" d="M 96.19 204.31 L 101.725 204.31 L 107.26 204.31" />
+            <path x1="300.70" class="geom-hatch" d="M 300.7 204.31 L 318.685 204.31 L 336.67 204.31" />
+            <path x1="97.20" class="geom-hatch" d="M 97.2 198.27 L 104.115 198.27 L 111.03 198.27" />
+            <path x1="304.47" class="geom-hatch" d="M 304.47 198.27 L 321.075 198.27 L 337.68 198.27" />
+            <path x1="98.21" class="geom-hatch" d="M 98.21 192.23 L 106.51 192.23 L 114.81 192.23" />
+            <path x1="308.25" class="geom-hatch" d="M 308.25 192.23 L 323.47 192.23 L 338.69 192.23" />
+            <path x1="99.21" class="geom-hatch" d="M 99.21 186.18 L 108.895 186.18 L 118.58 186.18" />
+            <path x1="312.02" class="geom-hatch" d="M 312.02 186.18 L 325.855 186.18 L 339.69 186.18" />
+            <path x1="100.22" class="geom-hatch" d="M 100.22 180.14 L 111.29 180.14 L 122.36 180.14" />
+            <path x1="315.80" class="geom-hatch" d="M 315.8 180.14 L 328.25 180.14 L 340.7 180.14" />
+            <path x1="101.23" class="geom-hatch" d="M 101.23 174.1 L 113.68 174.1 L 126.13 174.1" />
+            <path x1="319.57" class="geom-hatch" d="M 319.57 174.1 L 330.64 174.1 L 341.71 174.1" />
+            <path x1="102.24" class="geom-hatch" d="M 102.24 168.06 L 116.075 168.06 L 129.91 168.06" />
+            <path x1="323.35" class="geom-hatch" d="M 323.35 168.06 L 333.035 168.06 L 342.72 168.06" />
+            <path x1="103.24" class="geom-hatch" d="M 103.24 162.01 L 118.46 162.01 L 133.68 162.01" />
+            <path x1="327.12" class="geom-hatch" d="M 327.12 162.01 L 335.42 162.01 L 343.72 162.01" />
+            <path x1="104.25" class="geom-hatch" d="M 104.25 155.97 L 120.855 155.97 L 137.46 155.97" />
+            <path x1="330.90" class="geom-hatch" d="M 330.9 155.97 L 337.815 155.97 L 344.73 155.97" />
+            <path x1="105.26" class="geom-hatch" d="M 105.26 149.93 L 123.245 149.93 L 141.23 149.93" />
+            <path x1="334.67" class="geom-hatch" d="M 334.67 149.93 L 340.205 149.93 L 345.74 149.93" />
+            <path x1="106.27" class="geom-hatch" d="M 106.27 143.89 L 125.64 143.89 L 145.01 143.89" />
+            <path x1="338.45" class="geom-hatch" d="M 338.45 143.89 L 342.6 143.89 L 346.75 143.89" />
+            <path x1="107.27" class="geom-hatch" d="M 107.27 137.84 L 128.025 137.84 L 148.78 137.84" />
+            <path x1="342.22" class="geom-hatch" d="M 342.22 137.84 L 344.985 137.84 L 347.75 137.84" />
+            <path x1="108.28" class="geom-hatch" d="M 108.28 131.8 L 130.415 131.8 L 152.55 131.8" />
+            <path x1="345.99" class="geom-hatch" d="M 345.99 131.8 L 347.375 131.8 L 348.76 131.8" />
           </g>
           <g data-layer="highlights" id="highlights" style="pointer-events: none;">
             <polygon id="hl-tri-ACD" data-id="&lt; A C D &gt;" data-ref="&lt; A C D &gt;" points="92.16,228.48 109.29,125.76 156.33,125.76" class="geom-polygon geom-overlay" />
@@ -343,7 +345,7 @@
             <circle id="el-pt-D1" data-id="D1" data-ref="D1" data-type="point" cx="396.81" cy="125.76" r="2.2" class="geom-point" />
           </g>
           <g data-layer="labels" id="labels">
-            <text id="lbl-X" data-id="X" data-ref="X" x="523.76" y="233.48" text-anchor="middle" class="geom-label">X</text>
+            <text id="lbl-X" data-id="X" data-ref="X" x="518.00" y="233.48" text-anchor="middle" class="geom-label">X</text>
             <text id="lbl-Y" data-id="Y" data-ref="Y" x="177.28" y="16.53" text-anchor="middle" class="geom-label">Y</text>
             <text id="lbl-O" data-id="O" data-ref="O" x="27.12" y="234.48" text-anchor="middle" class="geom-label">O</text>
             <text id="lbl-A" data-id="A" data-ref="A" x="88.16" y="244.48" text-anchor="middle" class="geom-label">A</text>
@@ -352,9 +354,9 @@
             <text id="lbl-c" data-id="c" data-ref="/ O O1 /" x="283.60" y="259.48" text-anchor="middle" class="geom-label">c</text>
             <text id="lbl-A1" data-id="A1" data-ref="A1" x="336.64" y="244.48" text-anchor="middle" class="geom-label">A&#x2032;</text>
             <text id="lbl-x1" data-id="x1" data-ref="/ O A1 /" x="336.64" y="259.48" text-anchor="middle" class="geom-label">x&#x2032;</text>
-            <text id="lbl-B" data-id="B" data-ref="B" x="68.60" y="162.88" text-anchor="middle" class="geom-label">y, B</text>
-            <text id="lbl-C" data-id="C" data-ref="C" x="91.29" y="127.76" text-anchor="middle" class="geom-label">c, C</text>
-            <text id="lbl-Yx1" data-id="x1" data-ref="x1" x="107.84" y="107.67" text-anchor="middle" class="geom-label">x&#x2032;</text>
+            <text id="lbl-B" data-id="B" data-ref="B" x="60.00" y="161.00" text-anchor="middle" class="geom-label">y, B</text>
+            <text id="lbl-C" data-id="C" data-ref="C" x="83.00" y="127.00" text-anchor="middle" class="geom-label">c, C</text>
+            <text id="lbl-Yx1" data-id="x1" data-ref="x1" x="102.00" y="104.00" text-anchor="middle" class="geom-label">x&#x2032;</text>
             <text id="lbl-D" data-id="D" data-ref="D" x="160.33" y="117.76" text-anchor="middle" class="geom-label">D</text>
             <text id="lbl-P" data-id="P" data-ref="P" x="139.64" y="174.88" text-anchor="middle" class="geom-label">P</text>
             <text id="lbl-C1" data-id="C1" data-ref="C1" x="353.77" y="117.76" text-anchor="middle" class="geom-label">C&#x2032;</text>
@@ -370,17 +372,17 @@
         <p>Since in the triangles <span class="geom-ref" data-ref="0071.g1:&lt; O C P &gt;" title="&lt; O C P &gt;">OCP</span> and <span class="geom-ref" data-ref="0071.g1:&lt; O1 C1 P1 &gt;" title="&lt; O1 C1 P1 &gt;">O′C′P′</span> the straight lines joining corresponding vertices run parallel, it follows by means of the second statement of Desargues’s theorem that</p>
         <div class="math notranslate nohighlight">
         \[CP \;\text{must be parallel to}\; C'P';\]</div>
-        <p>in the same way, consideration of the triangles <span class="math notranslate nohighlight">\(ACP\)</span> and <span class="math notranslate nohighlight">\(A'C'P'\)</span> teaches that</p>
+        <p>in the same way, consideration of the triangles <span class="geom-ref" data-ref="0071.g1:A; 0071.g1:C; 0071.g1:P" title="A; C; P">ACP</span> and <span class="geom-ref" data-ref="0071.g1:A1; 0071.g1:C1; 0071.g1:P1" title="A1; C1; P1">A'C'P'</span> teaches that</p>
         <div class="math notranslate nohighlight">
         \[AC \;\text{is parallel to}\; A'C'.\]</div>
-        <p>Since thus in the triangles <span class="geom-ref" data-ref="0071.g1:&lt; A C D &gt;" title="&lt; A C D &gt;">ACD</span> and <span class="geom-ref" data-ref="0071.g1:&lt; O1 A1 C1 &gt;" title="&lt; O1 A1 C1 &gt;">C′A′O′</span> the corresponding sides run parallel to one another, the straight lines <span class="math notranslate nohighlight">\(AC'\)</span>, <span class="math notranslate nohighlight">\(CA'\)</span>, <span class="math notranslate nohighlight">\(DO'\)</span> meet in a single point, and consideration of the two triangles <span class="math notranslate nohighlight">\(C'A'D\)</span> and <span class="math notranslate nohighlight">\(ACO'\)</span> then shows that <span class="geom-ref" data-ref="0071.g1:/ A1 D /" title="/ A1 D /">A′D</span> and <span class="geom-ref" data-ref="0071.g1:/ O1 C /" title="/ O1 C /">CO′</span> are parallel to one another.</p>
+        <p>Since thus in the triangles <span class="geom-ref" data-ref="0071.g1:&lt; A C D &gt;" title="&lt; A C D &gt;">ACD</span> and <span class="geom-ref" data-ref="0071.g1:&lt; O1 A1 C1 &gt;" title="&lt; O1 A1 C1 &gt;">C′A′O′</span> the corresponding sides run parallel to one another, the straight lines <span class="geom-ref" data-ref="0071.g1:A; 0071.g1:C1" title="A; C1">AC'</span>, <span class="geom-ref" data-ref="0071.g1:C; 0071.g1:A1" title="C; A1">CA'</span>, <span class="geom-ref" data-ref="0071.g1:D; 0071.g1:O1" title="D; O1">DO'</span> meet in a single point, and consideration of the two triangles <span class="geom-ref" data-ref="0071.g1:C1; 0071.g1:A1; 0071.g1:D" title="C1; A1; D">C'A'D</span> and <span class="geom-ref" data-ref="0071.g1:A; 0071.g1:C; 0071.g1:O1" title="A; C; O1">ACO'</span> then shows that <span class="geom-ref" data-ref="0071.g1:/ A1 D /" title="/ A1 D /">A′D</span> and <span class="geom-ref" data-ref="0071.g1:/ O1 C /" title="/ O1 C /">CO′</span> are parallel to one another.</p>
         <p>From the two segment equations found thus far,</p>
         <div class="math notranslate nohighlight">
         \[ex = y \quad \text{and} \quad x' = x + c,\]</div>
         <p>there follows immediately the further equation</p>
         <div class="math notranslate nohighlight">
         \[ex' = y + ec.\]</div>
-        <p>Finally, if we denote by <span class="math notranslate nohighlight">\(n\)</span> the segment which, added to the segment <span class="math notranslate nohighlight">\(1\)</span>, yields the segment <span class="math notranslate nohighlight">\(0\)</span>, then as one easily proves, there follows from the last equation</p>
+        <p>Finally, if we denote by <span class="math notranslate nohighlight">\(n\)</span> the segment which, added to the segment <span class="geom-ref" data-ref="0070.g1:1" title="1">1</span>, yields the segment <span class="math notranslate nohighlight">\(0\)</span>, then as one easily proves, there follows from the last equation</p>
         <div class="math notranslate nohighlight">
         \[ex' + ny + nec = 0,\]</div>
         <p>and this equation is of the form asserted by Theorem 34.</p>
@@ -394,7 +396,7 @@
         <p>Let it also be expressly noted that under our assumptions a segment equation of the form</p>
         <div class="math notranslate nohighlight">
         \[xa + yb + c = 0,\]</div>
-        <p>in which the segments <span class="math notranslate nohighlight">\(a, b\)</span> stand <em>on the right</em> of the coordinates <span class="math notranslate nohighlight">\(x, y\)</span>, does <em>not</em> in general represent a straight line.</p>
+        <p>in which the segments <span class="math notranslate nohighlight">\(a, b\)</span> stand <em>on the right</em> of the coordinates <span class="geom-ref" data-ref="0070.g1:x" title="x">x</span>, <span class="geom-ref" data-ref="0070.g1:y" title="y">y</span>, does <em>not</em> in general represent a straight line.</p>
         <p>In § 30 we shall make an important application of Theorem 34.</p>
         <div class="toctree-wrapper compound">
         </div>
@@ -511,7 +513,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

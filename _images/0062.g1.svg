@@ -39,10 +39,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 15px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -128,16 +128,16 @@
   <g data-layer="labels" id="labels">
     <text id="lbl-O" data-id="O" data-ref="O" x="23.50" y="199.50" text-anchor="middle" class="geom-label">O</text>
     <text id="lbl-A" data-id="A" data-ref="A" x="99.50" y="199.50" text-anchor="middle" class="geom-label">A</text>
-    <text id="lbl-a" data-id="a" data-ref="/ O A /" x="99.50" y="215.50" text-anchor="middle" class="geom-label">a</text>
+    <text id="lbl-a" data-id="a" data-ref="/ O A /" x="99.50" y="219.00" text-anchor="middle" class="geom-label">a</text>
     <text id="lbl-E" data-id="E" data-ref="E" x="194.50" y="199.50" text-anchor="middle" class="geom-label">E</text>
-    <text id="lbl-1" data-id="1" data-ref="/ O E /" x="194.50" y="215.50" text-anchor="middle" class="geom-label">1</text>
+    <text id="lbl-1" data-id="1" data-ref="/ O E /" x="194.50" y="219.00" text-anchor="middle" class="geom-label">1</text>
     <text id="lbl-B" data-id="B" data-ref="B" x="242.50" y="199.50" text-anchor="middle" class="geom-label">B</text>
-    <text id="lbl-b" data-id="b" data-ref="/ O B /" x="242.50" y="215.50" text-anchor="middle" class="geom-label">b</text>
+    <text id="lbl-b" data-id="b" data-ref="/ O B /" x="242.50" y="219.00" text-anchor="middle" class="geom-label">b</text>
     <text id="lbl-C" data-id="C" data-ref="C" x="312.50" y="199.50" text-anchor="middle" class="geom-label">C</text>
-    <text id="lbl-ab" data-id="c" data-ref="/ O C /" x="312.50" y="215.50" text-anchor="middle" class="geom-label">a+b</text>
-    <text id="lbl-A1" data-id="A1" data-ref="A1" x="34.74" y="148.12" text-anchor="middle" class="geom-label">a, A&#x2032;</text>
-    <text id="lbl-E1" data-id="E1" data-ref="E1" x="67.00" y="100.10" text-anchor="middle" class="geom-label">1, E&#x2032;</text>
-    <text id="lbl-C1" data-id="C1" data-ref="C1" x="99.55" y="40.46" text-anchor="middle" class="geom-label">a+b, C&#x2032;</text>
+    <text id="lbl-ab" data-id="c" data-ref="/ O C /" x="312.50" y="219.00" text-anchor="middle" class="geom-label">a+b</text>
+    <text id="lbl-A1" data-id="A1" data-ref="A1" x="29.00" y="146.00" text-anchor="middle" class="geom-label">a, A&#x2032;</text>
+    <text id="lbl-E1" data-id="E1" data-ref="E1" x="60.00" y="98.00" text-anchor="middle" class="geom-label">1, E&#x2032;</text>
+    <text id="lbl-C1" data-id="C1" data-ref="C1" x="94.00" y="35.00" text-anchor="middle" class="geom-label">a+b, C&#x2032;</text>
     <text id="lbl-A2" data-id="A2" data-ref="A2" x="285.74" y="140.12" text-anchor="middle" class="geom-label">A&#x2033;</text>
   </g>
 </svg>

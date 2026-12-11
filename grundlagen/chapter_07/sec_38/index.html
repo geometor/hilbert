@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_38/" />
-  <meta name="description" content="Proves Theorems 42 and 43, generalizing Fermat’s four-square theorem to totally positive algebraic numbers in any number field k and proving that every positive-definite univariate rational…" />
+  <meta name="description" content="Totally positive algebraic numbers and positive rational polynomials expressed as sums of squares (Theorems 42–43)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 38 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Proves Theorems 42 and 43, generalizing Fermat’s four-square theorem to totally positive algebraic numbers in any number field k and proving that every positive-definite univariate rational…" />
+  <meta property="og:description" content="Totally positive algebraic numbers and positive rational polynomials expressed as sums of squares (Theorems 42–43)." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_38/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 38 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Proves Theorems 42 and 43, generalizing Fermat’s four-square theorem to totally positive algebraic numbers in any number field k and proving that every positive-definite univariate rational…" />
+  <meta name="twitter:description" content="Totally positive algebraic numbers and positive rational polynomials expressed as sums of squares (Theorems 42–43)." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -125,7 +125,7 @@
         <span id="id1"></span><h1>§ 38<a class="headerlink" href="#grundlagen-en-s38" title="Link to this heading">¶</a></h1>
         <p class="book-page-subtitle">Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares</p>
         <p>Further treatment of the question concerning the feasibility of geometrical constructions by means of straightedge and <a class="term-ref glossary-term" id="occ-term-streckenuebertrager-1" href="../../glossary.html#term-streckenuebertrager" data-term="streckenuebertrager" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segment-transporter</a> requires several theorems of a number-theoretic and algebraic character which, as it seems to me, are also of interest in their own right.</p>
-        <p>According to <em>Fermat</em>, as is well known, every positive rational integer can be represented as a sum of four square numbers. This theorem of Fermat admits a remarkable generalization of the following kind:</p>
+        <p>According to <a class="person-ref" id="occ-person-fermat-1" href="../../people/fermat.html" data-person="fermat" title="Fermat (1607 – 1665): Pierre de Fermat (1607 – 1665) — French Mathematician &amp; Number Theorist"><em>Fermat</em></a>, as is well known, every positive rational integer can be represented as a sum of four square numbers. This theorem of Fermat admits a remarkable generalization of the following kind:</p>
         <p><strong>Definition.</strong> Let <span class="math notranslate nohighlight">\(k\)</span> be an arbitrary number field; let the degree of this field <span class="math notranslate nohighlight">\(k\)</span> be called <span class="math notranslate nohighlight">\(m\)</span>, and let the <span class="math notranslate nohighlight">\(m - 1\)</span> number fields conjugate to <span class="math notranslate nohighlight">\(k\)</span> be denoted by <span class="math notranslate nohighlight">\(k', k'', \dots, k^{(m-1)}\)</span>. If it happens that among the <span class="math notranslate nohighlight">\(m\)</span> fields <span class="math notranslate nohighlight">\(k, k', \dots, k^{(m-1)}\)</span> one or more are composed entirely of real numbers, we call these fields themselves real; let these fields be, say, <span class="math notranslate nohighlight">\(k, k', \dots, k^{(s-1)}\)</span>. A number <span class="math notranslate nohighlight">\(\alpha\)</span> of the field <span class="math notranslate nohighlight">\(k\)</span> is in this case called <a class="term-ref glossary-term" id="occ-term-total-positiv-1" href="../../glossary.html#term-total-positiv" data-term="total-positiv" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">totally positive in k</a> (<em>total positiv in</em> <span class="math notranslate nohighlight">\(k\)</span>) if the <span class="math notranslate nohighlight">\(s\)</span> numbers conjugate to <span class="math notranslate nohighlight">\(\alpha\)</span> lying respectively in <span class="math notranslate nohighlight">\(k, k', \dots, k^{(s-1)}\)</span> are all positive. If, on the other hand, imaginary numbers also occur in each of the <span class="math notranslate nohighlight">\(m\)</span> fields <span class="math notranslate nohighlight">\(k, k', \dots, k^{(m-1)}\)</span>, then every number <span class="math notranslate nohighlight">\(\alpha\)</span> in <span class="math notranslate nohighlight">\(k\)</span> is always called <em>totally positive</em>.</p>
         <p id="grundlagen-en-thm-42"><strong>Theorem 42.</strong> <em>Every totally positive number in</em> <span class="math notranslate nohighlight">\(k\)</span> <em>can be represented as a sum of four squares whose bases are integral or fractional numbers of the field</em> <span class="math notranslate nohighlight">\(k\)</span>.</p>
         <p>The proof of this theorem presents considerable difficulties; it rests essentially upon the theory of relatively quadratic number fields which I have recently developed in several papers. <a class="footnote-reference brackets" href="#fn-en-s38-1" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> Let attention be drawn here solely to that theorem of this theory which supplies the conditions for the solvability of a ternary Diophantine equation of the form <a class="footnote-reference brackets" href="#fn-en-s38-2" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p>
@@ -159,7 +159,7 @@
         <aside class="footnote-list brackets">
         <aside class="footnote brackets" id="fn-en-s38-1" role="doc-footnote">
         <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">1</a><span class="fn-bracket">]</span></span>
-        <p>“Ueber die Theorie der relativquadratischen Zahlkörper”, <em>Jahresber. d. Deutschen Math.-Vereinigung</em> Bd. 6, 1899 and <em>Math. Ann.</em> Bd. 51; further: “Ueber die Theorie der relativ-Abelschen Zahlkörper”, <em>Nachr. d. K. Ges. d. Wiss. zu Göttingen</em> 1898.</p>
+        <p><a class="citation-ref" id="occ-cite-hilbert-1899-relativquadratisch-1" href="../../../bibliography/hilbert-1899-relativquadratisch.html" data-cite="hilbert:1899:relativquadratisch" title="David Hilbert — Ueber die Theorie der relativquadratischen Zahlkörper (1899): David Hilbert — Ueber die Theorie der relativquadratischen Zahlkörper Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 6 (1899)…">“Ueber die Theorie der relativquadratischen Zahlkörper”, <em>Jahresber. d. Deutschen Math.-Vereinigung</em> Bd. 6, 1899 and <em>Math. Ann.</em> Bd. 51</a>; further: <a class="citation-ref" id="occ-cite-hilbert-1898-relativabelsch-1" href="../../../bibliography/hilbert-1898-relativabelsch.html" data-cite="hilbert:1898:relativabelsch" title="David Hilbert — Ueber die Theorie der relativ-Abelschen Zahlkörper (1898): David Hilbert — Ueber die Theorie der relativ-Abelschen Zahlkörper Nachrichten von der Königl. Gesellschaft der Wissenschaften zu…">“Ueber die Theorie der relativ-Abelschen Zahlkörper”, <em>Nachr. d. K. Ges. d. Wiss. zu Göttingen</em> 1898</a>.</p>
         </aside>
         <aside class="footnote brackets" id="fn-en-s38-2" role="doc-footnote">
         <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
@@ -167,7 +167,7 @@
         </aside>
         <aside class="footnote brackets" id="fn-en-s38-3" role="doc-footnote">
         <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">3</a><span class="fn-bracket">]</span></span>
-        <p>“Ueber ternäre definite Formen”, <em>Acta Mathematica</em> Bd. 17.</p>
+        <p><a class="citation-ref" id="occ-cite-hilbert-1893-ternaere-1" href="../../../bibliography/hilbert-1893-ternaere.html" data-cite="hilbert:1893:ternaere" title="David Hilbert — Ueber ternäre definite Formen (1893): David Hilbert — Ueber ternäre definite Formen Acta Mathematica, Bd. 17, pp. 169–197, Stockholm / F. &amp; G. Beijer, 1893. Proves that every…">“Ueber ternäre definite Formen”, <em>Acta Mathematica</em> Bd. 17</a>.</p>
         </aside>
         </aside>
         <div class="toctree-wrapper compound">
@@ -285,7 +285,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

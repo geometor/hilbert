@@ -278,6 +278,78 @@
         "cite-helmholtz-1868"
       ]
     },
+    "bibliography/hilbert-1893-ternaere": {
+      "id": "bibliography/hilbert-1893-ternaere",
+      "docname": "bibliography/hilbert-1893-ternaere",
+      "type": "reference",
+      "title": "Ueber ternäre definite Formen",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1893-ternaere.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Ueber ternäre definite Formen Acta Mathematica, Bd. 17, pp. 169–197, Stockholm / F. & G. Beijer, 1893. Proves that every positive definite ternary quartic is a sum of three squares of quadratic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber ternäre definite Formen",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893"
+      },
+      "bib": {
+        "citation_key": "hilbert_1893_ternaere"
+      },
+      "labels": [
+        "cite-hilbert-1893-ternaere"
+      ]
+    },
+    "bibliography/hilbert-1898-lectures": {
+      "id": "bibliography/hilbert-1898-lectures",
+      "docname": "bibliography/hilbert-1898-lectures",
+      "type": "reference",
+      "title": "Vorlesung über Euklidische Geometrie (Wintersemester 1898/99)",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1898-lectures.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert (ausgearbeitet von Hans von Schaper) — Vorlesung über Euklidische Geometrie (Wintersemester 1898/99) Autographierte Vorlesung, Göttingen, Universität Göttingen (lithographed lecture notes), 1899…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Vorlesung über Euklidische Geometrie (Wintersemester 1898/99)",
+      "facets": {
+        "author": "David Hilbert (ausgearbeitet von Hans von Schaper)",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1898_lectures"
+      },
+      "labels": [
+        "cite-hilbert-1898-lectures"
+      ]
+    },
+    "bibliography/hilbert-1898-relativabelsch": {
+      "id": "bibliography/hilbert-1898-relativabelsch",
+      "docname": "bibliography/hilbert-1898-relativabelsch",
+      "type": "reference",
+      "title": "Ueber die Theorie der relativ-Abelschen Zahlkörper",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1898-relativabelsch.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Ueber die Theorie der relativ-Abelschen Zahlkörper Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 370–399, Göttingen, 1898. Cited by Hilbert in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber die Theorie der relativ-Abelschen Zahlkörper",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1898",
+        "year_sort": 1898,
+        "year_display": "1898"
+      },
+      "bib": {
+        "citation_key": "hilbert_1898_relativabelsch"
+      },
+      "labels": [
+        "cite-hilbert-1898-relativabelsch"
+      ]
+    },
     "bibliography/hilbert-1899": {
       "id": "bibliography/hilbert-1899",
       "docname": "bibliography/hilbert-1899",
@@ -300,6 +372,30 @@
       },
       "labels": [
         "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/hilbert-1899-relativquadratisch": {
+      "id": "bibliography/hilbert-1899-relativquadratisch",
+      "docname": "bibliography/hilbert-1899-relativquadratisch",
+      "type": "reference",
+      "title": "Ueber die Theorie der relativquadratischen Zahlkörper",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1899-relativquadratisch.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Ueber die Theorie der relativquadratischen Zahlkörper Jahresbericht der Deutschen Mathematiker-Vereinigung, Bd. 6 (1899), pp. 88–94; Mathematische Annalen, Bd. 51 (1899), pp. 1–127, B. G. Teubner…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber die Theorie der relativquadratischen Zahlkörper",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899_relativquadratisch"
+      },
+      "labels": [
+        "cite-hilbert-1899-relativquadratisch"
       ]
     },
     "bibliography/hilbert-1900-french": {
@@ -326,6 +422,30 @@
         "cite-hilbert-1900-french"
       ]
     },
+    "bibliography/hilbert-1900-probleme": {
+      "id": "bibliography/hilbert-1900-probleme",
+      "docname": "bibliography/hilbert-1900-probleme",
+      "type": "reference",
+      "title": "Mathematische Probleme",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1900-probleme.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Mathematische Probleme Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 253–297 (p. 268 / offprint p. 17), Göttingen, 1900. Paris International…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Mathematische Probleme",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "hilbert_1900_probleme"
+      },
+      "labels": [
+        "cite-hilbert-1900-probleme"
+      ]
+    },
     "bibliography/hilbert-1900-zahlbegriff": {
       "id": "bibliography/hilbert-1900-zahlbegriff",
       "docname": "bibliography/hilbert-1900-zahlbegriff",
@@ -348,6 +468,30 @@
       },
       "labels": [
         "cite-hilbert-1900-zahlbegriff"
+      ]
+    },
+    "bibliography/hilbert-1901-grundlagen": {
+      "id": "bibliography/hilbert-1901-grundlagen",
+      "docname": "bibliography/hilbert-1901-grundlagen",
+      "type": "reference",
+      "title": "Ueber die Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/hilbert-1901-grundlagen.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "David Hilbert — Ueber die Grundlagen der Geometrie Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse, pp. 233–241, Göttingen, 1901. Preliminary Göttingen announcement of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber die Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1901",
+        "year_sort": 1901,
+        "year_display": "1901"
+      },
+      "bib": {
+        "citation_key": "hilbert_1901_grundlagen"
+      },
+      "labels": [
+        "cite-hilbert-1901-grundlagen"
       ]
     },
     "bibliography/hilbert-1902-en": {
@@ -511,6 +655,30 @@
       },
       "labels": [
         "cite-killing-1893"
+      ]
+    },
+    "bibliography/klein-1897": {
+      "id": "bibliography/klein-1897",
+      "docname": "bibliography/klein-1897",
+      "type": "reference",
+      "title": "Zur ersten Verteilung des Lobatschefskiy-Preises",
+      "url": "https://geometor.github.io/hilbert/bibliography/klein-1897.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Felix Klein — Zur ersten Verteilung des Lobatschefskiy-Preises Mathematische Annalen, Bd. 50, pp. 583–600, B. G. Teubner, Leipzig, 1898. Gutachten reviewing Sophus Lie’s transformation-group foundations of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Zur ersten Verteilung des Lobatschefskiy-Preises",
+      "facets": {
+        "author": "Felix Klein",
+        "year": "1898",
+        "year_sort": 1898,
+        "year_display": "1898"
+      },
+      "bib": {
+        "citation_key": "klein_1897"
+      },
+      "labels": [
+        "cite-klein-1897"
       ]
     },
     "bibliography/lie-1893": {
@@ -685,6 +853,30 @@
         "cite-russell-1903"
       ]
     },
+    "bibliography/schur-1892": {
+      "id": "bibliography/schur-1892",
+      "docname": "bibliography/schur-1892",
+      "type": "reference",
+      "title": "Ueber den Flächeninhalt geradlinig begrenzter ebener Figuren",
+      "url": "https://geometor.github.io/hilbert/bibliography/schur-1892.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Friedrich Schur — Ueber den Flächeninhalt geradlinig begrenzter ebener Figuren Sitzungsberichte der Dorpater Naturforscher-Gesellschaft, Bd. 10, pp. 2–6, Dorpat (Tartu), 1892. Direct proof of equal-area…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber den Flächeninhalt geradlinig begrenzter ebener Figuren",
+      "facets": {
+        "author": "Friedrich Schur",
+        "year": "1892",
+        "year_sort": 1892,
+        "year_display": "1892"
+      },
+      "bib": {
+        "citation_key": "schur_1892"
+      },
+      "labels": [
+        "cite-schur-1892"
+      ]
+    },
     "bibliography/schur-1898": {
       "id": "bibliography/schur-1898",
       "docname": "bibliography/schur-1898",
@@ -707,6 +899,30 @@
       },
       "labels": [
         "cite-schur-1898"
+      ]
+    },
+    "bibliography/schur-1901": {
+      "id": "bibliography/schur-1901",
+      "docname": "bibliography/schur-1901",
+      "type": "reference",
+      "title": "Ueber die Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/hilbert/bibliography/schur-1901.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Friedrich Schur — Ueber die Grundlagen der Geometrie Mathematische Annalen, Bd. 55, pp. 265–292, B. G. Teubner, Leipzig, 1902. Cited by E. J. Townsend in § 12 fn. 3 on the independence and equivalence of planar…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Ueber die Grundlagen der Geometrie",
+      "facets": {
+        "author": "Friedrich Schur",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "schur_1901"
+      },
+      "labels": [
+        "cite-schur-1901"
       ]
     },
     "bibliography/sommer-1900": {
@@ -872,14 +1088,36 @@
         "hilbert-concordance"
       ]
     },
+    "grundlagen/chapter_01/de": {
+      "id": "grundlagen/chapter_01/de",
+      "docname": "grundlagen/chapter_01/de",
+      "type": "de",
+      "title": "Kapitel I",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/de.html",
+      "subtitle": "Die fünf Axiomgruppen",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Die Grundelemente der Geometrie — Punkte, Gerade, Ebenen — und die fünf Gruppen der Verknüpfungs-, Anordnungs-, Parallelen-, Congruenz- und Stetigkeitsaxiome.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
+      "image_alt": "Kapitel I",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
     "grundlagen/chapter_01/index": {
       "id": "grundlagen/chapter_01/index",
       "docname": "grundlagen/chapter_01/index",
       "type": "chapter",
       "title": "Chapter I",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/",
+      "subtitle": "The Five Groups of Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Establishes the primitive elements (points, lines, planes) and Hilbert’s five independent axiom groups—incidence, order, parallels, congruence, and Archimedean continuity—across §§ 1–8 with Figures 1–13.",
+      "description": "Points, straight lines, and planes bounded by the five axiom groups—incidence, order, parallels, congruence, and continuity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
@@ -887,7 +1125,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -927,12 +1166,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_01/",
       "subtitle": "The Elements of Geometry and the Five Groups of Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Hilbert introduces three undefined systems of geometric elements—points, straight lines, and planes—bound solely by primitive mutual relations classified into five axiom groups: Incidence, Order, Parallels, Congruence, and Continuity.",
+      "description": "Three undefined systems of elements—points, straight lines, and planes—bound by five independent groups of axioms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
       "image_alt": "§ 1",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -971,7 +1208,7 @@
       "title": "§ 1: The Elements of Geometry and the Five Groups of Axioms — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_01/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "§ 1 — Primitive Systems: Replaces Euclid’s descriptive definitions of point, line, and plane (I.Def.1, I.Def.4, I.Def.7) with three unspecified systems of things bound solely by mutual relations across five axiom groups.",
+      "description": "In § 1, Hilbert sweeps away Euclid’s intuitive, material definitions of point, straight line, and plane (I.Def.1, I.Def.4, I.Def.7) and instead posits three abstract systems of objects—“points,” “straight lines,” and “planes”—whose…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "§ 1: The Elements of Geometry and the Five Groups of Axioms — Summary",
@@ -1038,12 +1275,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_02/",
       "subtitle": "Axiom Group I: Axioms of Incidence",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Axiom Group I comprises seven incidence axioms—two planar (I 1–2) and five spatial (I 3–7)—governing how points, straight lines, and planes determine one another and establishing Theorems 1 and 2 on linear and planar intersections.",
+      "description": "Two planar and five spatial axioms governing the mutual incidence of points, straight lines, and planes, with Theorems 1 and 2.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
       "image_alt": "§ 2",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1084,7 +1319,7 @@
       "title": "§ 2: Group I: Axioms of Connection — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_02/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Section 2 foundational analysis within the Hilbertian deductive hierarchy.",
+      "description": "Section 2 formulates the seven Axioms of Connection (Incidence) linking points, lines, and planes: two planar axioms (I 1–2) asserting that two distinct points uniquely determine a line, and five spatial axioms (I 3–7) governing planes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "§ 2: Group I: Axioms of Connection — Summary",
@@ -1133,7 +1368,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0012.g1.svg",
-      "image_alt": "Fig. 1 — Fig. 1.",
+      "image_alt": "Fig. 1 — Drei Punkte A, B, C auf einer Geraden, wobei B zwischen A und C liegt (Axiom II 1).",
       "facets": {
         "languages": [
           "English",
@@ -1152,7 +1387,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/",
       "subtitle": "Axiom Group II: Axioms of Order",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Axiom Group II defines the primitive ternary relation of betweenness through four linear order axioms (II 1–4), defines line segments and their interior and exterior points, and introduces Pasch’s planar separation axiom (II 5).",
+      "description": "Linear ordering of points through the relation ‘between’, line segments, and Pasch’s planar separation axiom.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0012.g1.svg",
@@ -1246,7 +1481,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_04/0013.g2.svg",
-      "image_alt": "Fig. 4 — Fig. 4.",
+      "image_alt": "Fig. 4 — Dreieck ABC mit den Punkten D, G, E auf den Seiten zum Beweis des Satzes 7.",
       "facets": {
         "languages": [
           "English",
@@ -1270,7 +1505,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_04/",
       "subtitle": "Consequences of the Axioms of Incidence and Order",
       "kicker": "GEOMETOR • hilbert",
-      "description": "From Axioms I and II alone, Hilbert deduces linear density (Theorem 3), total ordering of any finite collinear point set (Theorem 4), planar separation into half-planes (Theorem 5), half-rays, Jordan separation for simple polygons…",
+      "description": "Linear density, finite ordering, separation of plane and space, half-rays, and interior and exterior of simple polygons (Theorems 3–7).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_04/0013.g2.svg",
@@ -1393,12 +1628,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_05/",
       "subtitle": "Axiom Group III: Axiom of Parallels (Euclid’s Axiom)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Axiom Group III states Euclid’s Parallel Postulate in Playfair’s uniqueness form—through a point outside a line in a plane passes one and only one non-intersecting line—and deduces its essential equivalence with the transitivity of…",
-      "description_source": "meta",
+      "description": "The introduction of this axiom simplifies the foundations and facilitates the construction of geometry to a considerable degree; we state it as follows:",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
       "image_alt": "§ 5",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1438,7 +1671,7 @@
       "title": "§ 5: Group III: Axiom of Parallels (Euclid’s Axiom) — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_05/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Section 5 foundational analysis within the Hilbertian deductive hierarchy.",
+      "description": "Section 5 introduces Group III as a single planar axiom—Playfair’s formulation of Euclid’s Fifth Postulate (together with I.Def.23)—asserting that in a plane, through a point A outside a line a, there exists one and only one straight line…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "§ 5: Group III: Axiom of Parallels (Euclid’s Axiom) — Summary",
@@ -1486,7 +1719,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_06/0017.g1.svg",
-      "image_alt": "Fig. 8 — Fig. 8.",
+      "image_alt": "Fig. 8 — Zwei Winkel mit gemeinsamen Scheitel oder entsprechenden Schenkeln h, k und h', k' (Axiom IV 4).",
       "facets": {
         "languages": [
           "English",
@@ -1505,7 +1738,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_06/",
       "subtitle": "Axiom Group IV: Axioms of Congruence",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Axiom Group IV replaces Euclidean superposition with six relational axioms of congruence—three linear axioms for segment transport and addition (IV 1–3), two for angle transport and transitivity (IV 4–5), and Axiom IV 6 linking segments…",
+      "description": "Segment and angle transport, addition of segments, and the fundamental triangle congruence axiom linking length and angle.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_06/0017.g1.svg",
@@ -1550,7 +1783,7 @@
       "title": "§ 6: Group IV: Axioms of Congruence — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_06/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Section 6 foundational analysis within the Hilbertian deductive hierarchy.",
+      "description": "Section 6 replaces Euclid’s appeal to rigid superposition (Common Notion 4) with six explicit Axioms of Congruence (IV 1–6). Axioms IV 1–3 govern segment transport, transitivity, and segment addition along a line; IV 4–5 define angles…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_06/0017.g1.svg",
@@ -1599,7 +1832,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_07/0020.g1.svg",
-      "image_alt": "Fig. 9 — Fig. 9.",
+      "image_alt": "Fig. 9 — Congruente Dreiecke ABC und A'B'C' mit Hülfspunkt D' (erster Congruenzsatz, Satz 10).",
       "facets": {
         "languages": [
           "English",
@@ -1630,8 +1863,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_07/",
       "subtitle": "Consequences of the Axioms of Congruence",
       "kicker": "GEOMETOR • hilbert",
-      "description": "From Axioms I, II, and IV Hilbert proves Theorems 9 through 20—including SAS, ASA, and SSS triangle congruence, supplementary and vertical angles, the provability of Euclid’s Fourth Postulate on right angles, spatial rigid motion without…",
-      "description_source": "meta",
+      "description": "Explanation. Let the segment AB be congruent to the segment A’B’. Since by Axiom IV 1 the segment AB is also congruent to AB, it follows from Axiom IV 2 that A’B’ is congruent to AB; we say that the two segments AB and A’B’ are congruent…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_07/0020.g1.svg",
       "image_alt": "Fig. 9 — Triangles ABC and A'B'C' with auxiliary point D' on B'C' and dashed segment A'D' for the reductio proof of SAS congruence (Theorem 10).",
@@ -1709,7 +1942,7 @@
       "title": "§ 7: Consequences of the Axioms of Congruence",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_07/townsend.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Suppose the segment AB is congruent to the segment A'B'. Since, according to axiom IV, 1, the segment AB is congruent to itself, it follows from axiom IV, 2 that A'B' is congruent to AB; that is to say, if AB \\equiv A'B', then A'B' \\equiv…",
+      "description": "Suppose the segment AB is congruent to the segment A’B’. Since, according to axiom IV, 1, the segment AB is congruent to itself, it follows from axiom IV, 2 that A’B’ is congruent to AB; that is to say, if AB \\equiv A'B', then A'B' \\equiv…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_07/0020.g1.svg",
@@ -1748,7 +1981,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_08/0025.g1.svg",
-      "image_alt": "Fig. 13 — Fig. 13.",
+      "image_alt": "Fig. 13 — Abtragen der Strecke A1A2 bis zum Uebertreffen von B (Archimedisches Axiom V).",
       "facets": {
         "languages": [
           "English",
@@ -1767,7 +2000,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_08/",
       "subtitle": "Axiom Group V: Axiom of Continuity (Archimedes’s Axiom)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Axiom Group V introduces Archimedes’s Axiom as a single linear continuity axiom guaranteeing that finitely many repeated copies of any segment eventually surpass any given point along a straight line.",
+      "description": "Repeated layings-off of a given segment surpassing every point on a line.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_08/0025.g1.svg",
@@ -1812,7 +2045,7 @@
       "title": "§ 8: Group V: Axiom of Continuity (Archimedes’s Axiom) — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_08/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Section 8 foundational analysis within the Hilbertian deductive hierarchy.",
+      "description": "Section 8 presents the linear Axiom of Continuity (Archimedes’s Axiom, Group V): given two points A and B on a line and any intermediate point A_1, laying off equal segments AA_1 \\equiv A_1A_2 \\equiv A_2A_3 \\equiv \\cdots repeatedly along…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_08/0025.g1.svg",
@@ -1862,12 +2095,55 @@
       "image_alt": "Chapter I: The Five Groups of Axioms — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-1-summary"
       ]
+    },
+    "grundlagen/chapter_01/townsend": {
+      "id": "grundlagen/chapter_01/townsend",
+      "docname": "grundlagen/chapter_01/townsend",
+      "type": "translation",
+      "title": "Chapter I",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_01/townsend.html",
+      "subtitle": "The Five Groups of Axioms",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "The three systems of elements—points, straight lines, and planes—and the five groups of axioms of connection, order, parallels, congruence, and continuity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
+      "image_alt": "Chapter I",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_02/de": {
+      "id": "grundlagen/chapter_02/de",
+      "docname": "grundlagen/chapter_02/de",
+      "type": "de",
+      "title": "Kapitel II",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/de.html",
+      "subtitle": "Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Der arithmetische Nachweis der Widerspruchslosigkeit und die Unabhängigkeit des Parallelen-, Congruenz- und Archimedischen Axioms.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
+      "image_alt": "Kapitel II",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_02/index": {
       "id": "grundlagen/chapter_02/index",
@@ -1875,8 +2151,9 @@
       "type": "chapter",
       "title": "Chapter II",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/",
+      "subtitle": "Consistency and Mutual Independence of the Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves relative consistency via the countable Pythagorean field Omega and constructs non-Euclidean, non-congruence, and non-Archimedean models across §§ 9–12 with Figures 14–15.",
+      "description": "Relative consistency of the axiom system and the mutual independence of parallels, congruence, and Archimedean continuity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
@@ -1884,7 +2161,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -1906,7 +2184,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
-      "image_alt": "Fig. 14 — Fig. 14.",
+      "image_alt": "Fig. 14 — Drei Punkte A, B, C und Parallele im analytischen Widerspruchslosigkeitsmodell.",
       "facets": {
         "languages": [
           "English",
@@ -1925,7 +2203,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/",
       "subtitle": "Consistency of the Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Hilbert proves the relative consistency of Axiom Groups I–V by constructing a countable planar analytic model over the Pythagorean algebraic number field Omega closed under rational operations and square roots of 1 plus omega squared.",
+      "description": "A countable analytic model over the algebraic field Omega demonstrating the relative consistency of all five axiom groups.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
@@ -2037,12 +2315,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_10/",
       "subtitle": "Independence of the Parallel Axiom (Non-Euclidean Geometry)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the existence of parallels from incidence, order, and congruence alone, and demonstrates the independence of Euclid’s Parallel Axiom III via the spherical-interior model of non-Euclidean geometry.",
+      "description": "Existence of parallels from congruence and order alone, and non-Euclidean geometry proving the independence of Axiom III.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
       "image_alt": "§ 10",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -2128,7 +2404,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/0030.g1.svg",
-      "image_alt": "Fig. 15 — Fig. 15",
+      "image_alt": "Fig. 15 — Ebene Geometrie mit veränderter Längenmessung (Unabhängigkeit von Axiom IV 6).",
       "facets": {
         "languages": [
           "English",
@@ -2147,7 +2423,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/",
       "subtitle": "Independence of the Axioms of Congruence",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Establishes the independence of Congruence Axiom IV 6 (the SAS triangle congruence theorem) by replacing Euclidean length with an anisotropic coordinate norm while preserving ordinary angles and linear segment addition.",
+      "description": "An anisotropic coordinate model satisfying all axioms except triangle congruence IV 6.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/0030.g1.svg",
@@ -2192,7 +2468,7 @@
       "title": "§ 11: Independence of the Axioms of Congruence — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "§ 11 — Independence of Congruence Axiom IV 6 (SAS): Retains ordinary points, lines, planes, and angles, but redefines segment length between (x_1, y_1, z_1) and (x_2, y_2, z_2) by the anisotropic norm",
+      "description": "Section 11 proves the logical independence of Congruence Axiom IV 6 (and hence of the SAS congruence theorem, Theorem 10) from Groups I, II, III, IV 1–5, and V. Retaining ordinary Euclidean points, lines, planes, and angles in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_11/0030.g1.svg",
@@ -2259,12 +2535,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_12/",
       "subtitle": "Independence of the Axiom of Continuity V (Non-Archimedean Geometry)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the independence of the Axiom of Archimedes by constructing an ordered non-Archimedean geometry over the countable algebraic function field Omega(t) where every integer multiple of 1 remains strictly less than t.",
+      "description": "A countable non-Archimedean geometry over the function field Omega(t) satisfying Axioms I–IV while violating continuity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
       "image_alt": "§ 12",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -2351,12 +2625,55 @@
       "image_alt": "Chapter II: The Compatibility and Mutual Independence of the Axioms — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-2-summary"
       ]
+    },
+    "grundlagen/chapter_02/townsend": {
+      "id": "grundlagen/chapter_02/townsend",
+      "docname": "grundlagen/chapter_02/townsend",
+      "type": "translation",
+      "title": "Chapter II",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_02/townsend.html",
+      "subtitle": "The Compatibility and Mutual Independence of the Axioms",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Proof of the compatibility of the axioms and of the mutual independence of parallels, congruence, and Archimedean continuity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_02/sec_09/0027.g1.svg",
+      "image_alt": "Chapter II",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_03/de": {
+      "id": "grundlagen/chapter_03/de",
+      "docname": "grundlagen/chapter_03/de",
+      "type": "de",
+      "title": "Kapitel III",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/de.html",
+      "subtitle": "Die Lehre von den Proportionen",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Der Pascalsche Satz, die geometrische Streckenrechnung und die Proportionenlehre ohne Benutzung des Archimedischen Axioms.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
+      "image_alt": "Kapitel III",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_03/index": {
       "id": "grundlagen/chapter_03/index",
@@ -2364,8 +2681,9 @@
       "type": "chapter",
       "title": "Chapter III",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/",
+      "subtitle": "The Theory of Proportion",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Establishes Euclidean proportion and similarity without the Archimedean axiom by proving Pascal’s theorem and building a commutative segment calculus across §§ 13–17 with Figures 16–27.",
+      "description": "Pascal’s theorem, the geometric calculus of segments, and the theory of proportion without Archimedes’s Axiom.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
@@ -2373,7 +2691,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -2413,12 +2732,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_13/",
       "subtitle": "Complex Number Systems",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Introduces complex number systems through seventeen algebraic axioms covering field operations, linear ordering, and the Archimedean property, framing the logical dependence questions of Chapters III and VI.",
+      "description": "Seventeen algebraic laws for complex number systems—field operations, linear ordering, and the Archimedean property.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
       "image_alt": "§ 13",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -2457,7 +2774,7 @@
       "title": "§ 13: Complex Number-Systems — Summary",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_13/summary.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "§ 13 — Complex Number Systems: Catalogues 17 algebraic axioms (1–12 field laws, 13–16 ordered ring laws, 17 Archimedean property), framing the central question of geometric algebra: which geometric axioms correspond to which algebraic…",
+      "description": "Section 13 catalogues 17 algebraic properties governing an abstract number domain—1–12 (commutative ring with unity, division, and commutative multiplication), 13–16 (total ordering compatible with addition and multiplication), and 17…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "§ 13: Complex Number-Systems — Summary",
@@ -2504,7 +2821,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
-      "image_alt": "Fig. 16 — Fig. 16",
+      "image_alt": "Fig. 16 — Pascalscher Satz für zwei sich schneidende Gerade mit Parallelen (Satz 21).",
       "facets": {
         "languages": [
           "English",
@@ -2524,8 +2841,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/",
       "subtitle": "Proof of Pascal’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 21 (the affine two-line Pascal or Pappus Hexagon Theorem) solely from the planar axioms of incidence, order, parallels, and congruence without Archimedes’s Axiom, giving both a right-triangle operator commutativity proof…",
-      "description_source": "meta",
+      "description": "In this and the following chapter we take as the foundation of our investigation the planar axioms of all groups with the exception of the Axiom of Archimedes, that is, the axioms I 1–2 and II–IV. In the present Chapter III we propose to…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
       "image_alt": "Fig. 16 — Affine Pascal configuration on two intersecting lines bearing points C, B, A and A′, B′, C′ with parallel pairs CB′ ∥ BC′, CA′ ∥ AC′, and BA′ ∥ AB′",
@@ -2620,7 +2937,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_15/0039.g1.svg",
-      "image_alt": "Streckenaddition (c = a + b) — Streckenaddition (c = a + b)",
+      "image_alt": "Streckenaddition c = a + b aus aneinander gesetzten Strecken AB und BC.",
       "facets": {
         "languages": [
           "English",
@@ -2639,7 +2956,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_15/",
       "subtitle": "The Calculus of Segments Based upon Pascal’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Constructs a purely geometric calculus of segments (Streckenrechnung) using collinear addition and parallel-line multiplication, proving the commutative, associative, and distributive laws directly from Pascal’s Theorem and congruence.",
+      "description": "A purely geometric addition and multiplication of segments obeying the commutative, associative, and distributive laws.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_15/0039.g1.svg",
@@ -2733,7 +3050,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_16/0042.g1.svg",
-      "image_alt": "Fig. 25 — Fig. 25",
+      "image_alt": "Fig. 25 — Fundamentallemma der Aehnlichkeit für zwei rechtwinklige Dreiecke (Satz 22).",
       "facets": {
         "languages": [
           "English",
@@ -2754,8 +3071,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_16/",
       "subtitle": "Proportions and the Theorems of Similitude",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Defines proportion algebraically from the segment calculus without Archimedes’s Axiom and proves the Fundamental Theorems of Similitude and Proportion (Theorems 22 and 23), first for right triangles and then generally via the triangle…",
-      "description_source": "meta",
+      "description": "With the aid of the calculus of segments just set forth, Euclid’s theory of proportion can be established unobjectionably and without the Axiom of Archimedes in the following manner.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_16/0042.g1.svg",
       "image_alt": "Fig. 25 — Special right-triangle case of Theorem 22 with both triangles placed in the same right angle at O and parallel hypotenuses (1, e) ∥ (a, b) ∥ (a′, b′)",
@@ -2852,7 +3169,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/0044.g1.svg",
-      "image_alt": "Fig. 27 — Fig. 27",
+      "image_alt": "Fig. 27 — Gleichung der Geraden l und ihrer Parallele l' im Coordinatensystem.",
       "facets": {
         "languages": [
           "English",
@@ -2871,7 +3188,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/",
       "subtitle": "The Equations of Straight Lines and Planes",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Extends the segment calculus with negative and zero segments to build rectangular coordinates, derives linear equations for lines and planes without continuity, and shows how Archimedes’s Axiom embeds lines into the real numbers.",
+      "description": "Signed segment coordinates, linear equations of straight lines and planes, and Archimedean embedding in real numbers.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_17/0044.g1.svg",
@@ -2966,12 +3283,55 @@
       "image_alt": "Chapter III: The Theory of Proportion — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-3-summary"
       ]
+    },
+    "grundlagen/chapter_03/townsend": {
+      "id": "grundlagen/chapter_03/townsend",
+      "docname": "grundlagen/chapter_03/townsend",
+      "type": "translation",
+      "title": "Chapter III",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_03/townsend.html",
+      "subtitle": "The Theory of Proportion",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Pascal’s theorem, an algebra of segments, and the fundamental theorems of proportion established without Archimedes’s axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0034.g1.svg",
+      "image_alt": "Chapter III",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_04/de": {
+      "id": "grundlagen/chapter_04/de",
+      "docname": "grundlagen/chapter_04/de",
+      "type": "de",
+      "title": "Kapitel IV",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/de.html",
+      "subtitle": "Die Lehre von den Flächeninhalten in der Ebene",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Flächengleichheit und Inhaltsgleichheit der Polygone sowie das Flächenmass der Dreiecke ohne das Archimedische Axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/0047.g1.svg",
+      "image_alt": "Kapitel IV",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_04/index": {
       "id": "grundlagen/chapter_04/index",
@@ -2979,8 +3339,9 @@
       "type": "chapter",
       "title": "Chapter IV",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/",
+      "subtitle": "The Theory of Plane Areas",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Separates equidecomposability from equal content in polygons and constructs an exact, non-Archimedean polygonal area measure across §§ 18–21 with Figures 28–35.",
+      "description": "Equidecomposability, equal polygonal content, finite additivity of triangular measure, and plane area without continuity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/0047.g1.svg",
@@ -2988,7 +3349,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -3010,7 +3372,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/0047.g1.svg",
-      "image_alt": "Fig. 28 — Fig. 28",
+      "image_alt": "Fig. 28 — Zerlegung zweier Polygone in paarweise congruente Teildreiecke (Satz 24).",
       "facets": {
         "languages": [
           "English",
@@ -3030,7 +3392,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/",
       "subtitle": "Equidecomposability and Equal Content of Polygons",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving transitivity of both relations in Theorem 24.",
+      "description": "Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/0047.g1.svg",
@@ -3126,7 +3488,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_19/0048.g1.svg",
-      "image_alt": "Fig. 29 — Fig. 29",
+      "image_alt": "Fig. 29 — Parallelogramme gleicher Grundlinie und Höhe mit congruenten Restdreiecken (Satz 25).",
       "facets": {
         "languages": [
           "English",
@@ -3149,8 +3511,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_19/",
       "subtitle": "Parallelograms and Triangles with Equal Base and Altitude",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and states Theorem 28 analyzing Euclid I.39 and…",
-      "description_source": "meta",
+      "description": "The well-known line of reasoning of Euclid illustrated in the accompanying figures yields the theorem:",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_19/0048.g1.svg",
       "image_alt": "Fig. 29 — Two-panel Euclidean diagram showing overlapping (left) and far-sheared (right) pairs of parallelograms on a common base and between the same parallels",
@@ -3251,7 +3613,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_20/0049.g1.svg",
-      "image_alt": "Fig. 31 — Fig. 31",
+      "image_alt": "Fig. 31 — Dreieck ABC mit Höhen ha = AD und hb = BE zum Invarianzbeweis des Flächenmasses.",
       "facets": {
         "languages": [
           "English",
@@ -3271,8 +3633,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_20/",
       "subtitle": "The Measure of Area of Triangles and Polygons",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Defines the measure of area F(Delta) of a triangle in the segment calculus, proves finite additivity under arbitrary triangulations via chains of transversal splits (Theorem 29), and proves Theorem 28 without Archimedes’s Axiom.",
-      "description_source": "meta",
+      "description": "Definition. If in a triangle ABC with sides a, b, c we construct the two altitudes h_a = AD and h_b = BE, then from the similarity of the right-angled triangles BCE (with right angle ∠BEC) and ACD (with right angle ∠ADC) there follows by…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_20/0049.g1.svg",
       "image_alt": "Fig. 31 — Triangle ABC with sides a, b, c and perpendicular altitudes ha = AD and hb = BE proving invariance of base times altitude",
@@ -3388,8 +3750,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_21/",
       "subtitle": "Equal Content and the Measure of Area",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the converse equivalence between equal polygonal content and equal segment-valued area measure (Theorem 30) and deduces De Zolt’s theorem (Theorem 31) independently of the Archimedean axiom.",
-      "description_source": "meta",
+      "description": "In § 20 we found that polygons of equal content always have the same measure of area. This statement can also be inverted.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_21/0052.g1.svg",
       "image_alt": "Fig. 34 — Two right-angled triangles ABC and AB′C′ sharing a common right angle at A, with parallel connecting lines BC′ and B′C",
@@ -3487,12 +3849,55 @@
       "image_alt": "Chapter IV: The Theory of Plane Areas — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-4-summary"
       ]
+    },
+    "grundlagen/chapter_04/townsend": {
+      "id": "grundlagen/chapter_04/townsend",
+      "docname": "grundlagen/chapter_04/townsend",
+      "type": "translation",
+      "title": "Chapter IV",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_04/townsend.html",
+      "subtitle": "The Theory of Plane Areas",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Equal area and equal content of polygons, triangular area measure, and Comparison of bases and altitudes without Archimedes’s axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/0047.g1.svg",
+      "image_alt": "Chapter IV",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_05/de": {
+      "id": "grundlagen/chapter_05/de",
+      "docname": "grundlagen/chapter_05/de",
+      "type": "de",
+      "title": "Kapitel V",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/de.html",
+      "subtitle": "Der Desarguessche Satz",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Die Nichtbeweisbarkeit des Desarguesschen Satzes in der Ebene ohne Congruenzaxiome, die neue Streckenrechnung und der räumliche Aufbau.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/0056.g1.svg",
+      "image_alt": "Kapitel V",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_05/index": {
       "id": "grundlagen/chapter_05/index",
@@ -3500,16 +3905,18 @@
       "type": "chapter",
       "title": "Chapter V",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/",
+      "subtitle": "Desargues’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the unprovability of Desargues’s theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across §§ 22–30 with Figures 35a–47.",
+      "description": "Planar unprovability of Desargues’s theorem without congruence, skew-field segment arithmetic, and spatial embeddability.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/0056.g1.svg",
       "image_alt": "Chapter V",
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -3551,8 +3958,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/",
       "subtitle": "Desargues’s Theorem and Its Proof in the Plane Using the Congruence Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence.",
-      "description_source": "meta",
+      "description": "Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/0056.g1.svg",
       "image_alt": "Unnumbered Desargues configuration — Two homothetic triangles in perspective from a common point with all three pairs of corresponding sides parallel",
@@ -3667,8 +4074,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/",
       "subtitle": "Unprovability of Desargues’s Theorem in the Plane Without the Congruence Axioms",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the unprovability of Desargues’s theorem in the plane without triangle congruence IV 6 (Theorem 33) by constructing Hilbert’s 1899 refracted-ellipse non-Desarguesian geometry.",
-      "description_source": "meta",
+      "description": "We now investigate the question whether Desargues’s theorem can also be proved in planar geometry without the aid of the congruence axioms, and thereby arrive at the following result:",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
       "image_alt": "Fig. 36 — Hilbert's 1899 non-Desarguesian ellipse-refraction plane with ellipse x² + 4y² = 1, point F = (3/2, 0), unrefracted tangent and exterior lines, and secants refracted inside the ellipse along circumcircles through F",
@@ -3782,7 +4189,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_24/",
       "subtitle": "Introduction of a Segment Calculus Without Congruence Axioms Based on Desargues’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality, addition, and multiplication by parallel projections.",
+      "description": "Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_24/0062.g1.svg",
@@ -3895,7 +4302,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_25/",
       "subtitle": "The Commutative and Associative Laws of Addition in the New Segment Calculus",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the commutative law a + b = b + a and the associative law a + (b + c) = (a + b) + c for the congruence-free segment calculus by applying Desargues’s theorem to parallel-sided triangle configurations.",
+      "description": "Commutative and associative laws of addition in the congruence-free segment calculus via parallel-sided triangles.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_25/0064.g1.svg",
@@ -4008,7 +4415,7 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_26/",
       "subtitle": "The Associative Law of Multiplication and the Two Distributive Laws in the New Segment Calculus",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves the associative law of multiplication a(bc) = (ab)c and both the left and right distributive laws a(b + c) = ab + ac and (a + b)c = ac + bc in the Desarguesian segment calculus using Figures 43–45, with Dr. von Schaper’s…",
+      "description": "Associative multiplication and both distributive laws in the Desarguesian segment calculus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_26/0065.g1.svg",
@@ -4122,8 +4529,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_27/",
       "subtitle": "The Equation of the Straight Line Based on the New Segment Calculus",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines.",
-      "description_source": "meta",
+      "description": "In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that Desargues’s theorem holds in the plane, we have introduced a segment calculus in which the commutative law of addition, the associative laws of addition…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_27/0070.g1.svg",
       "image_alt": "Fig. 46 — Equation ex = y of a straight line l through O in affine coordinates (X, Y) with points C = (OA, OB), P = (x, y), and parallels h ∥ AB ∥ g",
@@ -4236,12 +4643,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_28/",
       "subtitle": "The Totality of Segments Conceived as a Complex Number System",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Orders the congruence-free segment calculus by the six linear four-point orderings of Axiom II 4 and defines a Desarguesian number system satisfying all rules of § 13 except commutative multiplication and the Archimedean axiom.",
+      "description": "Linear ordering of segments and properties of a non-commutative Desarguesian number system.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
       "image_alt": "§ 28",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4345,12 +4750,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_29/",
       "subtitle": "Construction of a Spatial Geometry by Means of a Desarguesian Number System",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Constructs a three-dimensional analytic geometry over any Desarguesian skew-field number system D and proves that all spatial incidence, order, and parallel axioms I, II, III are fulfilled.",
+      "description": "Analytic construction of spatial geometry satisfying Axioms I, II, III over any Desarguesian number system.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
       "image_alt": "§ 29",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4455,12 +4858,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_30/",
       "subtitle": "The Significance of Desargues’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Synthesizes Chapter V in Theorem 35: Desargues’s theorem is the exact necessary and sufficient condition for a planar geometry satisfying I 1–2, II, III to be embeddable in a spatial geometry satisfying I, II, III, and likewise unlocks…",
-      "description_source": "meta",
+      "description": "If in a planar geometry Axioms I 1–2, II, III are fulfilled and, in addition, Desargues’s theorem holds, then by §§ 24–28 it is always possible to introduce into this geometry a segment calculus to which Rules 1–11, 13–16 of § 13 are…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
       "image_alt": "§ 30",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4549,12 +4950,55 @@
       "image_alt": "Chapter V: Desargues’s Theorem — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-5-summary"
       ]
+    },
+    "grundlagen/chapter_05/townsend": {
+      "id": "grundlagen/chapter_05/townsend",
+      "docname": "grundlagen/chapter_05/townsend",
+      "type": "translation",
+      "title": "Chapter V",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_05/townsend.html",
+      "subtitle": "Desargues’s Theorem",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Demonstration of Desargues’s theorem by space axioms, its impossibility in the plane without congruence, and a new algebra of segments.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_22/0056.g1.svg",
+      "image_alt": "Chapter V",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_06/de": {
+      "id": "grundlagen/chapter_06/de",
+      "docname": "grundlagen/chapter_06/de",
+      "type": "de",
+      "title": "Kapitel VI",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/de.html",
+      "subtitle": "Der Pascalsche Satz",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Der Zusammenhang des Pascalschen Satzes mit dem commutativen Gesetz der Multiplikation in Archimedischen und nicht-Archimedischen Zahlensystemen.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
+      "image_alt": "Kapitel VI",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_06/index": {
       "id": "grundlagen/chapter_06/index",
@@ -4562,8 +5006,9 @@
       "type": "chapter",
       "title": "Chapter VI",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/",
+      "subtitle": "Pascal’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Establishes that Pascal’s theorem is equivalent to multiplicative commutativity, provable with the Archimedean axiom and independent without it via a non-commutative Laurent series skew field across §§ 31–35.",
+      "description": "Equivalence of Pascal’s theorem with commutative multiplication, its Archimedean proof, and its non-Archimedean failure.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
@@ -4571,7 +5016,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -4613,12 +5059,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/sec_31/",
       "subtitle": "Two Theorems on the Provability of Pascal’s Theorem",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Announces two fundamental theorems on the provability of Pascal’s theorem without congruence: it follows from Axioms I, II, III, and V together with the Archimedean axiom, but is unprovable from Axioms I, II, and III alone.",
-      "description_source": "meta",
+      "description": "Desargues’s theorem (Theorem 32), as is well known, can be proved from Axioms I, II, III—that is, by making essential use of the spatial axioms; in § 23 I showed that proving it without the spatial axioms of Group I and without the…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
       "image_alt": "§ 31",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4725,12 +5169,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/sec_32/",
       "subtitle": "The Commutative Law of Multiplication in an Archimedean Number System",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 38, demonstrating that in any Archimedean ordered number system satisfying laws 1 to 11 and 13 to 17 of section 13, the commutative law of multiplication follows necessarily from the remaining laws of arithmetic.",
-      "description_source": "meta",
+      "description": "The proofs of Theorems 36 and 37 rest essentially upon certain mutual relations holding among the rules of calculation and fundamental facts of arithmetic, the knowledge of which appears to be of interest on its own account. We establish…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
       "image_alt": "§ 32",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4836,12 +5278,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/sec_33/",
       "subtitle": "The Commutative Law of Multiplication in a Non-Archimedean Number System",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 39 by constructing the countable non-Archimedean Desarguesian number system Omega(s, t) of iterated formal Laurent series whose multiplication fails to commute, governed in the 1899 edition by the twist relation ts = -st.",
-      "description_source": "meta",
+      "description": "Theorem 39. For a non-Archimedean number system, the commutative law of multiplication is not a necessary consequence of the remaining laws of calculation; that is, there exists a number system possessing the properties 1–11, 13–16…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
       "image_alt": "§ 33",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -4946,12 +5386,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/sec_34/",
       "subtitle": "Proof of the Two Theorems on Pascal’s Theorem (Non-Pascalian Geometry)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorems 36 and 37 by identifying multiplicative commutativity in the segment calculus with Pascal’s theorem and constructing a non-Pascalian, necessarily non-Archimedean spatial geometry over the skew-field Omega(s, t).",
+      "description": "Equivalence of Pascal’s theorem and multiplicative commutativity, and non-Pascalian spatial geometry (Theorems 36–37).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
       "image_alt": "§ 34",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5055,12 +5493,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/sec_35/",
       "subtitle": "Proof of Any Incidence Theorem by Means of Desargues’s and Pascal’s Theorems",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Demonstrates that every planar incidence theorem valid under Axioms I 1–2 and II–V reduces via coordinates over the algebraic domain Omega and the segment calculus to a combination of Desargues’s and Pascal’s theorems without invoking…",
+      "description": "Reduction of every valid incidence theorem under Axioms I 1–2 and II–V to Desargues’s and Pascal’s theorems.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
       "image_alt": "§ 35",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5147,12 +5583,55 @@
       "image_alt": "Chapter VI: Pascal’s Theorem — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-6-summary"
       ]
+    },
+    "grundlagen/chapter_06/townsend": {
+      "id": "grundlagen/chapter_06/townsend",
+      "docname": "grundlagen/chapter_06/townsend",
+      "type": "translation",
+      "title": "Chapter VI",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_06/townsend.html",
+      "subtitle": "Pascal’s Theorem",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Two theorems on the possibility of proving Pascal’s theorem and the commutative law of multiplication in Archimedean and non-Archimedean number-systems.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_03/sec_14/0037.g1.svg",
+      "image_alt": "Chapter VI",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "grundlagen/chapter_07/de": {
+      "id": "grundlagen/chapter_07/de",
+      "docname": "grundlagen/chapter_07/de",
+      "type": "de",
+      "title": "Kapitel VII",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/de.html",
+      "subtitle": "Die geometrischen Construktionen auf Grund der Axiome I–V",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Construktionen allein mit Lineal und Streckenübertrager, Summen von Quadraten und das Kriterium für die Ausführbarkeit.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
+      "image_alt": "Kapitel VII",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/chapter_07/index": {
       "id": "grundlagen/chapter_07/index",
@@ -5160,8 +5639,9 @@
       "type": "chapter",
       "title": "Chapter VII",
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/",
+      "subtitle": "Geometrical Constructions Based on Axioms I–V",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Characterizes exact constructions feasible by straightedge and segment-transporter alone through totally positive algebraic extensions and sums of four squares across §§ 36–39 with Figures 48–50.",
+      "description": "Geometric constructions using straightedge and segment-transporter, totally positive fields, and finite criterion of solvability.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
@@ -5169,7 +5649,8 @@
       "media_style": "vector",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -5211,8 +5692,8 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/",
       "subtitle": "Geometrical Constructions Using Straightedge and Segment-Transporter",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 40, showing that every geometric construction solvable on the basis of Axioms I to V alone can be carried out using only a straightedge and a segment-transporter by reducing parallels, perpendiculars, and angle transfer to…",
-      "description_source": "meta",
+      "description": "Let a spatial geometry be given in which all of Axioms I–V hold; for the sake of simplicity, we consider in this chapter a planar geometry contained within this spatial geometry and investigate the question of which elementary problems of…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g1.svg",
       "image_alt": "Fig. 48 — Constructing the parallel PQ through P to line AB using straightedge and segment-transporter by doubling PA to C and CB to Q",
@@ -5325,12 +5806,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_37/",
       "subtitle": "Analytic Representation of the Coordinates of Constructible Points",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 41, characterizing straightedge-and-segment-transporter constructible points as those whose coordinates arise from given coordinates by rational operations and square roots of sums of two squares, and proves via a…",
-      "description_source": "meta",
+      "description": "Besides the elementary geometric problems treated in § 36, there exists a wide range of further problems whose solution requires only the drawing of straight lines and the laying-off of segments. In order to survey the domain of all…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
       "image_alt": "§ 37",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5437,12 +5916,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_38/",
       "subtitle": "Representation of Algebraic Numbers and Integral Rational Functions as Sums of Squares",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorems 42 and 43, generalizing Fermat’s four-square theorem to totally positive algebraic numbers in any number field k and proving that every positive-definite univariate rational polynomial is a quotient of two sums of squares…",
+      "description": "Totally positive algebraic numbers and positive rational polynomials expressed as sums of squares (Theorems 42–43).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
       "image_alt": "§ 38",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5549,12 +6026,10 @@
       "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_39/",
       "subtitle": "Criterion for the Feasibility of Geometrical Constructions Using Straightedge and Segment-Transporter",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Proves Theorem 44 for one-parameter constructions, establishing that a ruler-and-compass problem requiring n minimal square roots is solvable by straightedge and segment-transporter if and only if it possesses exactly 2ⁿ real solutions…",
-      "description_source": "meta",
+      "description": "Let a problem of geometrical construction be given that is executable by means of the compass; we will then attempt to establish a criterion that permits one to judge directly from the analytic nature of the problem and its solutions…",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
       "image_alt": "§ 39",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5642,12 +6117,34 @@
       "image_alt": "Chapter VII: Geometrical Constructions Based Upon Axioms I–V — Summary",
       "facets": {
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
         "grundlagen-chapter-7-summary"
       ]
+    },
+    "grundlagen/chapter_07/townsend": {
+      "id": "grundlagen/chapter_07/townsend",
+      "docname": "grundlagen/chapter_07/townsend",
+      "type": "translation",
+      "title": "Chapter VII",
+      "url": "https://geometor.github.io/hilbert/grundlagen/chapter_07/townsend.html",
+      "subtitle": "Geometrical Constructions Based Upon Axioms I–V",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Constructions executed with straight-edge and transferer of segments alone, representations as sums of squares, and conditions for their possibility.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_07/sec_36/0085.g2.svg",
+      "image_alt": "Chapter VII",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
     },
     "grundlagen/conclusion/de": {
       "id": "grundlagen/conclusion/de",
@@ -5676,13 +6173,12 @@
       "type": "section",
       "title": "Conclusion",
       "url": "https://geometor.github.io/hilbert/grundlagen/conclusion/",
+      "subtitle": "Impossibility Proofs, Purity of Method, and Acknowledgments",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Hilbert reflects on the guiding principle of impossibility proofs and purity of method across modern mathematics, and thanks Hans von Schaper, Hermann Minkowski, and Julius Sommer for preparing the figures and reading proofs of the 1899…",
+      "description": "Impossibility proofs, purity of method, and acknowledgments of the 1899 Festschrift.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0085.g2.svg",
       "image_alt": "Conclusion",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5769,7 +6265,9 @@
       "description": "Editions Aligned",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image_alt": "Concordance",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
+      "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
+      "media_style": "vector",
       "labels": [
         "concordance",
         "concordance-epigraph-intro",
@@ -5811,13 +6309,12 @@
       "type": "contents",
       "title": "Contents (1899 Printed Table of Contents)",
       "url": "https://geometor.github.io/hilbert/grundlagen/contents/",
+      "subtitle": "Inhalt (1899)",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Complete English rendering of the authentic 1899 Teubner printed Table of Contents (Inhalt, pp. 91–92), linking every chapter, section, introduction, and conclusion of the editio princeps with its original printed page number.",
+      "description": "Complete structure of the 1899 Festschrift across all seven chapters and thirty-nine sections.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0012.g1.svg",
       "image_alt": "Contents (1899 Printed Table of Contents)",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -5880,7 +6377,9 @@
       "description": "Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s planar separation axiom (II 5). Entirely implicit in Euclid, these axioms secure segment interiors…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image_alt": "Glossary",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
+      "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
+      "media_style": "vector",
       "labels": [
         "glossary",
         "term-anordnung",
@@ -5925,13 +6424,13 @@
       "type": "book",
       "title": "Foundations of Geometry",
       "url": "https://geometor.github.io/hilbert/grundlagen/",
-      "subtitle": "Grundlagen der Geometrie — David Hilbert (1899)",
+      "subtitle": "Grundlagen der Geometrie",
       "kicker": "GEOMETOR • hilbert",
       "hero_kicker": "Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures",
       "description": "David Hilbert’s 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend’s 1902 historical…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_01/sec_03/0013.g1.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
       "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
       "media_style": "vector",
       "featured": 1,
@@ -5979,13 +6478,12 @@
       "type": "section",
       "title": "Introduction",
       "url": "https://geometor.github.io/hilbert/grundlagen/introduction/",
+      "subtitle": "Spatial Intuition and the Axiomatic Method",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Hilbert opens his axiomatic reconstruction of geometry with Kant’s epistemic triad and states his program: to establish a simple, complete, and mutually independent system of geometric axioms and trace the deductive reach of each axiom…",
+      "description": "Kantian epistemic foundations and the problem of establishing a simple, complete, and independent system of geometric axioms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
-      "image": "https://geometor.github.io/hilbert/_images/0013.g1.svg",
       "image_alt": "Introduction",
-      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -6060,6 +6558,50 @@
         "grundlagen-introduction-en",
         "grundlagen-en-preface",
         "grundlagen-townsend-s0"
+      ]
+    },
+    "grundlagen/people/abel": {
+      "id": "grundlagen/people/abel",
+      "docname": "grundlagen/people/abel",
+      "type": "person",
+      "title": "Abel",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/abel.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Niels Henrik Abel (1802 – 1829) — Norwegian Mathematician & Pioneer of Algebraic Field Extensions",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Abel",
+      "facets": {
+        "death_year": "1829",
+        "death_year_sort": 1829,
+        "death_label": "1829",
+        "lifespan": "1802 – 1829"
+      },
+      "labels": [
+        "person-abel"
+      ]
+    },
+    "grundlagen/people/apollonius": {
+      "id": "grundlagen/people/apollonius",
+      "docname": "grundlagen/people/apollonius",
+      "type": "person",
+      "title": "Apollonius",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/apollonius.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Apollonius of Perga (c. 240 – c. 190 BC) — Ancient Greek Geometer (Author of the Conica and Tangencies)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Apollonius",
+      "facets": {
+        "death_year": "-190",
+        "death_year_sort": -190,
+        "death_label": "190 BC",
+        "lifespan": "c. 240 – c. 190 BC",
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius"
       ]
     },
     "grundlagen/people/archimedes": {
@@ -6255,6 +6797,27 @@
         "person-descartes"
       ]
     },
+    "grundlagen/people/engel": {
+      "id": "grundlagen/people/engel",
+      "docname": "grundlagen/people/engel",
+      "type": "person",
+      "title": "Engel",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/engel.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Friedrich Engel (1861 – 1941) — German Mathematician & Co-Author of Lie’s Transformation Groups",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Engel",
+      "facets": {
+        "death_year": "1941",
+        "death_year_sort": 1941,
+        "death_label": "1941",
+        "lifespan": "1861 – 1941"
+      },
+      "labels": [
+        "person-engel"
+      ]
+    },
     "grundlagen/people/euclid": {
       "id": "grundlagen/people/euclid",
       "docname": "grundlagen/people/euclid",
@@ -6297,6 +6860,27 @@
       },
       "labels": [
         "person-eudoxus"
+      ]
+    },
+    "grundlagen/people/fermat": {
+      "id": "grundlagen/people/fermat",
+      "docname": "grundlagen/people/fermat",
+      "type": "person",
+      "title": "Fermat",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/fermat.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Pierre de Fermat (1607 – 1665) — French Mathematician & Number Theorist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Fermat",
+      "facets": {
+        "death_year": "1665",
+        "death_year_sort": 1665,
+        "death_label": "1665",
+        "lifespan": "1607 – 1665"
+      },
+      "labels": [
+        "person-fermat"
       ]
     },
     "grundlagen/people/frege": {
@@ -6423,6 +7007,27 @@
       },
       "labels": [
         "person-helmholtz"
+      ]
+    },
+    "grundlagen/people/hermite": {
+      "id": "grundlagen/people/hermite",
+      "docname": "grundlagen/people/hermite",
+      "type": "person",
+      "title": "Hermite",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/hermite.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Charles Hermite (1822 – 1901) — French Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Hermite",
+      "facets": {
+        "death_year": "1901",
+        "death_year_sort": 1901,
+        "death_label": "1901",
+        "lifespan": "1822 – 1901"
+      },
+      "labels": [
+        "person-hermite"
       ]
     },
     "grundlagen/people/hilbert": {
@@ -6613,6 +7218,27 @@
         "person-laugel"
       ]
     },
+    "grundlagen/people/legendre": {
+      "id": "grundlagen/people/legendre",
+      "docname": "grundlagen/people/legendre",
+      "type": "person",
+      "title": "Legendre",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/legendre.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Adrien-Marie Legendre (1752 – 1833) — French Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Legendre",
+      "facets": {
+        "death_year": "1833",
+        "death_year_sort": 1833,
+        "death_label": "1833",
+        "lifespan": "1752 – 1833"
+      },
+      "labels": [
+        "person-legendre"
+      ]
+    },
     "grundlagen/people/lie": {
       "id": "grundlagen/people/lie",
       "docname": "grundlagen/people/lie",
@@ -6634,6 +7260,27 @@
         "person-lie"
       ]
     },
+    "grundlagen/people/lindemann": {
+      "id": "grundlagen/people/lindemann",
+      "docname": "grundlagen/people/lindemann",
+      "type": "person",
+      "title": "Lindemann",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/lindemann.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Ferdinand von Lindemann (1852 – 1939) — German Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Lindemann",
+      "facets": {
+        "death_year": "1939",
+        "death_year_sort": 1939,
+        "death_label": "1939",
+        "lifespan": "1852 – 1939"
+      },
+      "labels": [
+        "person-lindemann"
+      ]
+    },
     "grundlagen/people/lobachevsky": {
       "id": "grundlagen/people/lobachevsky",
       "docname": "grundlagen/people/lobachevsky",
@@ -6653,6 +7300,27 @@
       },
       "labels": [
         "person-lobachevsky"
+      ]
+    },
+    "grundlagen/people/malfatti": {
+      "id": "grundlagen/people/malfatti",
+      "docname": "grundlagen/people/malfatti",
+      "type": "person",
+      "title": "Malfatti",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/malfatti.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Gian Francesco Malfatti (1731 – 1807) — Italian Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Malfatti",
+      "facets": {
+        "death_year": "1807",
+        "death_year_sort": 1807,
+        "death_label": "1807",
+        "lifespan": "1731 – 1807"
+      },
+      "labels": [
+        "person-malfatti"
       ]
     },
     "grundlagen/people/minkowski": {
@@ -6864,7 +7532,10 @@
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "Proclus",
       "facets": {
-        "lifespan": "Diadochus",
+        "death_year": "485",
+        "death_year_sort": 485,
+        "death_label": "485",
+        "lifespan": "412 – 485 AD",
         "site_url": "https://geometor.github.io/proclus/",
         "github_url": "https://github.com/geometor/proclus"
       },
@@ -6935,6 +7606,27 @@
       },
       "labels": [
         "person-schaper"
+      ]
+    },
+    "grundlagen/people/schepp": {
+      "id": "grundlagen/people/schepp",
+      "docname": "grundlagen/people/schepp",
+      "type": "person",
+      "title": "Schepp",
+      "url": "https://geometor.github.io/hilbert/grundlagen/people/schepp.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Adolf Schepp (1837 – 1905) — German Mathematician & Mathematical Translator",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "Schepp",
+      "facets": {
+        "death_year": "1905",
+        "death_year_sort": 1905,
+        "death_label": "1905",
+        "lifespan": "1837 – 1905"
+      },
+      "labels": [
+        "person-schepp"
       ]
     },
     "grundlagen/people/schur": {
@@ -7142,7 +7834,7 @@
       "title": "Grundlagen der Geometrie (1899)",
       "url": "https://geometor.github.io/hilbert/grundlagen/title-de.html",
       "kicker": "GEOMETOR • hilbert",
-      "description": "Original 1899 B. G. Teubner Festschrift title page and half-title for David Hilbert’s Grundlagen der Geometrie.",
+      "description": "Ursprünglicher Leipziger Teubner-Druck der Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen (1899).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image": "https://geometor.github.io/hilbert/grundlagen/0005.g1_300w_357f0a9e.webp",
@@ -7152,7 +7844,7 @@
       "image_hero": "https://geometor.github.io/hilbert/_thumbs/0005_g1_300w_357f0a9e_hero_5830866861.webp",
       "image_hero_width": 123,
       "image_hero_height": 122,
-      "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.",
+      "image_alt": "B. G. Teubner Verlagssignet (BGT) auf dem Titelblatt der Festschrift (Leipzig 1899).",
       "facets": {
         "languages": [
           "English",
@@ -7161,6 +7853,29 @@
       },
       "labels": [
         "grundlagen-title-de"
+      ]
+    },
+    "grundlagen/townsend": {
+      "id": "grundlagen/townsend",
+      "docname": "grundlagen/townsend",
+      "type": "translation",
+      "title": "The Foundations of Geometry",
+      "url": "https://geometor.github.io/hilbert/grundlagen/townsend.html",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Authorized 1902 English translation of Hilbert’s Göttingen Festschrift by Edgar Jerome Townsend.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image": "https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_23/0059.g1.svg",
+      "image_alt": "The Foundations of Geometry",
+      "media_style": "vector",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "grundlagen-townsend"
       ]
     },
     "index": {
@@ -7238,6 +7953,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
       "image_alt": "geometor.hilbert.concordance"
+    },
+    "modules/api/geometor/hilbert/constructions/index": {
+      "id": "modules/api/geometor/hilbert/constructions/index",
+      "docname": "modules/api/geometor/hilbert/constructions/index",
+      "type": "article",
+      "title": "geometor.hilbert.constructions",
+      "url": "https://geometor.github.io/hilbert/modules/api/geometor/hilbert/constructions/",
+      "kicker": "GEOMETOR • hilbert",
+      "description": "Exact symbolic geometric constructions and independence proofs for Grundlagen.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hilbert/_static/medallion.svg",
+      "image_alt": "geometor.hilbert.constructions"
     },
     "modules/api/geometor/hilbert/parser_de/index": {
       "id": "modules/api/geometor/hilbert/parser_de/index",
@@ -7379,9 +8106,15 @@
     "cite-hardy-1929": "bibliography/hardy-1929",
     "cite-heath-1908": "bibliography/heath-1908",
     "cite-helmholtz-1868": "bibliography/helmholtz-1868",
+    "cite-hilbert-1893-ternaere": "bibliography/hilbert-1893-ternaere",
+    "cite-hilbert-1898-lectures": "bibliography/hilbert-1898-lectures",
+    "cite-hilbert-1898-relativabelsch": "bibliography/hilbert-1898-relativabelsch",
     "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "cite-hilbert-1899-relativquadratisch": "bibliography/hilbert-1899-relativquadratisch",
     "cite-hilbert-1900-french": "bibliography/hilbert-1900-french",
+    "cite-hilbert-1900-probleme": "bibliography/hilbert-1900-probleme",
     "cite-hilbert-1900-zahlbegriff": "bibliography/hilbert-1900-zahlbegriff",
+    "cite-hilbert-1901-grundlagen": "bibliography/hilbert-1901-grundlagen",
     "cite-hilbert-1902-en": "bibliography/hilbert-1902-en",
     "cite-hilbert-1902-lie": "bibliography/hilbert-1902-lie",
     "cite-hilbert-1930": "bibliography/hilbert-1930",
@@ -7389,6 +8122,7 @@
     "cite-jordan-1893": "bibliography/jordan-1893",
     "cite-kant-1781": "bibliography/kant-1781",
     "cite-killing-1893": "bibliography/killing-1893",
+    "cite-klein-1897": "bibliography/klein-1897",
     "cite-lie-1893": "bibliography/lie-1893",
     "cite-moore-1902": "bibliography/moore-1902",
     "cite-pappus-synagoge": "bibliography/pappus-synagoge",
@@ -7396,7 +8130,9 @@
     "cite-peano-1891": "bibliography/peano-1891",
     "cite-poincare-1902": "bibliography/poincare-1902",
     "cite-russell-1903": "bibliography/russell-1903",
+    "cite-schur-1892": "bibliography/schur-1892",
     "cite-schur-1898": "bibliography/schur-1898",
+    "cite-schur-1901": "bibliography/schur-1901",
     "cite-sommer-1900": "bibliography/sommer-1900",
     "cite-steiner-1833": "bibliography/steiner-1833",
     "cite-stolz-1894": "bibliography/stolz-1894",
@@ -7826,6 +8562,8 @@
     "grundlagen-introduction-en": "grundlagen/introduction/townsend",
     "grundlagen-en-preface": "grundlagen/introduction/townsend",
     "grundlagen-townsend-s0": "grundlagen/introduction/townsend",
+    "person-abel": "grundlagen/people/abel",
+    "person-apollonius": "grundlagen/people/apollonius",
     "person-archimedes": "grundlagen/people/archimedes",
     "person-aristotle": "grundlagen/people/aristotle",
     "person-bolyai": "grundlagen/people/bolyai",
@@ -7835,14 +8573,17 @@
     "person-dehn": "grundlagen/people/dehn",
     "person-desargues": "grundlagen/people/desargues",
     "person-descartes": "grundlagen/people/descartes",
+    "person-engel": "grundlagen/people/engel",
     "person-euclid": "grundlagen/people/euclid",
     "person-eudoxus": "grundlagen/people/eudoxus",
+    "person-fermat": "grundlagen/people/fermat",
     "person-frege": "grundlagen/people/frege",
     "person-freudenthal": "grundlagen/people/freudenthal",
     "person-gauss": "grundlagen/people/gauss",
     "person-hardy": "grundlagen/people/hardy",
     "person-heath": "grundlagen/people/heath",
     "person-helmholtz": "grundlagen/people/helmholtz",
+    "person-hermite": "grundlagen/people/hermite",
     "person-hilbert": "grundlagen/people/hilbert",
     "person-hoenen": "grundlagen/people/hoenen",
     "persons": "grundlagen/people/index",
@@ -7852,8 +8593,11 @@
     "person-klein": "grundlagen/people/klein",
     "person-lagrange": "grundlagen/people/lagrange",
     "person-laugel": "grundlagen/people/laugel",
+    "person-legendre": "grundlagen/people/legendre",
     "person-lie": "grundlagen/people/lie",
+    "person-lindemann": "grundlagen/people/lindemann",
     "person-lobachevsky": "grundlagen/people/lobachevsky",
+    "person-malfatti": "grundlagen/people/malfatti",
     "person-minkowski": "grundlagen/people/minkowski",
     "person-moore": "grundlagen/people/moore",
     "person-pappus": "grundlagen/people/pappus",
@@ -7867,6 +8611,7 @@
     "person-riemann": "grundlagen/people/riemann",
     "person-russell": "grundlagen/people/russell",
     "person-schaper": "grundlagen/people/schaper",
+    "person-schepp": "grundlagen/people/schepp",
     "person-schur": "grundlagen/people/schur",
     "person-sommer": "grundlagen/people/sommer",
     "person-steiner": "grundlagen/people/steiner",
@@ -7877,6 +8622,7 @@
     "person-wiener": "grundlagen/people/wiener",
     "grundlagen-summary": "grundlagen/summary",
     "grundlagen-title-de": "grundlagen/title-de",
+    "grundlagen-townsend": "grundlagen/townsend",
     "hilbert-home": "index",
     "source-hilbert-1899-ia": "sources/hilbert-1899-ia",
     "sources": "sources/index",

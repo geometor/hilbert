@@ -6,9 +6,7 @@
 :folios: 0091, 0092, 0093, 0094
 :page: 85–88
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves Theorem 44 for one-parameter constructions, establishing that a ruler-and-compass problem requiring n minimal square roots is solvable by straightedge and segment-transporter if and only if it possesses exactly 2ⁿ real solutions for all real parameter positions, and classifies regular polygons, Malfatti's problem, and Apollonius's tangency problem.
-:card_image: ../sec_36/0085.g2.svg
-:media_style: vector
+:excerpt: Necessary and sufficient criterion via 2ⁿ real solutions for constructions using straightedge and segment-transporter (Theorem 44).
 
 .. _grundlagen-en-s39:
 
@@ -19,7 +17,9 @@ Let a problem of geometrical construction be given that is executable by means o
 
 .. _grundlagen-en-thm-44:
 
-**Theorem 44.** *Let a problem of geometrical construction be given of such a nature that, in its analytic treatment, the coordinates of the sought points can be found from the coordinates of the given points solely by rational operations and by extracting square roots; let* :math:`n` *be the smallest number of square roots sufficient here to compute the coordinates of the points: then, in order that the given construction problem may also be carried out solely by drawing straight lines and laying off segments, it is necessary and sufficient that the geometric problem possess exactly* :math:`2^n` *real solutions for all positions of the given points—that is, for all values of the arbitrary parameters occurring in the coordinates of the given points.*
+.. enunciation::
+
+   **Theorem 44.** *Let a problem of geometrical construction be given of such a nature that, in its analytic treatment, the coordinates of the sought points can be found from the coordinates of the given points solely by rational operations and by extracting square roots; let* :math:`n` *be the smallest number of square roots sufficient here to compute the coordinates of the points: then, in order that the given construction problem may also be carried out solely by drawing straight lines and laying off segments, it is necessary and sufficient that the geometric problem possess exactly* :math:`2^n` *real solutions for all positions of the given points—that is, for all values of the arbitrary parameters occurring in the coordinates of the given points.*
 
 **Proof.** We prove this Theorem 44 exclusively for the case in which the coordinates of the given points are rational functions of *one* parameter :math:`p` with rational coefficients.
 
@@ -77,7 +77,7 @@ The general truth of Theorem 44 depends upon whether Theorem 43 can be correspon
 
 As an example of the application of Theorem 44, the regular polygons constructible by means of the compass may serve; in this case no arbitrary parameter :math:`p` occurs, and the expressions to be constructed all represent algebraic numbers. One sees easily that the criterion of Theorem 44 is fulfilled, and it thus follows that those regular polygons can also be constructed solely by drawing straight lines and laying off segments—a result that can also be drawn directly from the theory of cyclotomy (*Theorie der Kreisteilung*).
 
-As for other construction problems familiar from elementary geometry, let it only be mentioned here that Malfatti's problem, though not the tangency problem of Apollonius, can be solved solely by means of straightedge and segment-transporter.
+As for other construction problems familiar from elementary geometry, let it only be mentioned here that :person:`Malfatti <malfatti>`'s problem, though not the tangency problem of :person:`Apollonius <apollonius>`, can be solved solely by means of straightedge and segment-transporter.
 
 .. toctree::
    :hidden:

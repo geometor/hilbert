@@ -6,9 +6,7 @@
 :folios: 0086, 0087, 0088
 :page: 80–82
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves Theorem 41, characterizing straightedge-and-segment-transporter constructible points as those whose coordinates arise from given coordinates by rational operations and square roots of sums of two squares, and proves via a right-triangle counterexample that this class is strictly narrower than compass constructions.
-:card_image: ../sec_36/0085.g2.svg
-:media_style: vector
+:excerpt: Analytic characterization of straightedge-and-segment-transporter constructible points via sums of two squares (Theorem 41).
 
 .. _grundlagen-en-s37:
 
@@ -25,7 +23,9 @@ From these considerations it follows that the domain :math:`\Omega(R)` contains 
 
 .. _grundlagen-en-thm-41:
 
-**Theorem 41.** A problem of geometrical construction is solvable by drawing straight lines and laying off segments—that is, by means of straightedge and :term:`segment-transporter <streckenuebertrager>`—if and only if, in the analytic treatment of the problem, the coordinates of the sought points are functions of the coordinates of the given points whose formation requires only rational operations and the operation of extracting the square root of the sum of two squares.
+.. enunciation::
+
+   **Theorem 41.** A problem of geometrical construction is solvable by drawing straight lines and laying off segments—that is, by means of straightedge and :term:`segment-transporter <streckenuebertrager>`—if and only if, in the analytic treatment of the problem, the coordinates of the sought points are functions of the coordinates of the given points whose formation requires only rational operations and the operation of extracting the square root of the sum of two squares.
 
 From this theorem we can recognize at once that not every problem solvable by means of a compass can also be solved solely by means of straightedge and segment-transporter. To that end we take as our basis the geometry erected in § 9 with the help of the algebraic number domain :math:`\Omega`; in this geometry there exist only such segments as are constructible by means of straightedge and segment-transporter, namely the segments determined by numbers of the domain :math:`\Omega`.
 

@@ -1,10 +1,11 @@
 :layout: book
 :type: book_title
 :language: de
+:breadcrumb_title: Grundlagen der Geometrie (1899)
 :folios: 0005, 0007
 :page: Title, 1
-:tracks: English: index | German (1899): title-de | Summary: summary
-:excerpt: Original 1899 B. G. Teubner Festschrift title page and half-title for David Hilbert's Grundlagen der Geometrie.
+:tracks: English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary
+:excerpt: Ursprünglicher Leipziger Teubner-Druck der Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen (1899).
 
 .. _grundlagen-title-de:
 
@@ -30,5 +31,14 @@ Grundlagen der Geometrie (1899)
 
 .. picture:: 0005.g1.png
    :class: archival-plate
-   :alt: B. G. Teubner publisher monogram (BGT) from the 1899 Leipzig title page of Hilbert's Grundlagen der Geometrie.
-   :caption: **B. G. Teubner Monogram (1899 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.
+   :alt: B. G. Teubner Verlagssignet (BGT) auf dem Titelblatt der Festschrift (Leipzig 1899).
+   :caption: **Verlagssignet B. G. Teubner (Titelblatt 1899).** Archivplatte.
+
+----
+
+Inhalt der Festschrift
+----------------------
+
+.. collection::
+   :sort: order
+   :track: de

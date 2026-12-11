@@ -1,11 +1,13 @@
 :layout: book
 :type: chapter
+:canonical_id: Chapter II
 :order: 3
 :breadcrumb_title: Chapter II
 :title: Chapter II
-:tracks: English: index | Summary: summary
+:subtitle: Consistency and Mutual Independence of the Axioms
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary
 :folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032
-:excerpt: Proves relative consistency via the countable Pythagorean field Omega and constructs non-Euclidean, non-congruence, and non-Archimedean models across §§ 9–12 with Figures 14–15.
+:excerpt: Relative consistency of the axiom system and the mutual independence of parallels, congruence, and Archimedean continuity.
 :card_image: sec_09/0027.g1.svg
 :media_style: vector
 
@@ -17,7 +19,7 @@
 Chapter II
 ==========
 
-.. rubric:: *Kapitel II: Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome* — §§ 9–12 (pp. 19–26 · Figs. 14–15)
+.. rubric:: *Die Widerspruchslosigkeit und gegenseitige Unabhängigkeit der Axiome*
 
 .. collection::
    :sort: order

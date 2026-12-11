@@ -20,7 +20,9 @@ Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen B
 
 .. _grundlagen-de-thm-38:
 
-Satz 38. *Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1—11, 13—17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.*
+.. enunciation::
+
+   **Satz 38.** *Für ein Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation eine notwendige Folge der übrigen Rechnungsgesetze; d. h., wenn ein Zahlensystem die in § 13 aufgezählten Eigenschaften 1—11, 13—17 besitzt, so folgt notwendig, dass dasselbe auch der Formel 12 genügt.*
 
 Beweis. Zunächst bemerken wir: wenn :math:`a` eine beliebige Zahl des Zahlensystems und
 

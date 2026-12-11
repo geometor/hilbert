@@ -6,18 +6,18 @@
 :breadcrumb_title: Foundations of Geometry
 :title: Foundations of Geometry
 :book_title: Foundations of Geometry
-:book_subtitle: Grundlagen der Geometrie — David Hilbert (1899)
+:book_subtitle: Grundlagen der Geometrie
 :author: David Hilbert
 :publisher: Verlag von B. G. Teubner, Leipzig
 :location: Leipzig / Göttingen
 :year: 1899
 :languages: English, German
-:tracks: English: index | German (1899): title-de | Summary: summary
+:tracks: English: index | German (1899): title-de | Townsend (1902): townsend | Summary: summary
 :folios: 0005, 0007
 :kicker: Editio Princeps · 1899 Göttingen Festschrift · 7 Chapters · §§ 1–39 · 52 Calibrated Figures
 :description: David Hilbert's 1899 Göttingen Festschrift assembled directly from 102 archival scans and 52 calibrated vector figures, presenting our GEOMETOR semantic English translation alongside the 1899 German text and Townsend's 1902 historical translation.
-:excerpt: David Hilbert's 1899 axiomatic foundation of Euclidean geometry across five axiom groups, consistency and independence models, segment arithmetic, plane area, Desargues, Pascal, and ruler-and-gauge constructions.
-:card_image: grundlagen/chapter_01/sec_03/0013.g1.svg
+:excerpt: An axiomatic investigation of Euclidean geometry across five groups of axioms, independence models, segment arithmetic, plane area, Desargues's and Pascal's theorems, and constructions by straightedge and segment-transporter.
+:card_image: grundlagen/chapter_05/sec_23/0059.g1.svg
 :media_style: vector
 :featured: 1
 

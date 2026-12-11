@@ -2,14 +2,13 @@
 :canonical_id: Inhalt (1899)
 :breadcrumb_title: 1899 Contents
 :order: 10
+:subtitle: Inhalt (1899)
 :type: contents
 :historical_toc: true
 :folios: 0097, 0098
 :page: 91–92
 :tracks: English: index | German (1899): de | Summary: summary | Notes: notes
-:excerpt: Complete English rendering of the authentic 1899 Teubner printed Table of Contents (Inhalt, pp. 91–92), linking every chapter, section, introduction, and conclusion of the editio princeps with its original printed page number.
-:card_image: chapter_01/sec_03/0012.g1.svg
-:media_style: vector
+:excerpt: Complete structure of the 1899 Festschrift across all seven chapters and thirty-nine sections.
 
 .. _grundlagen-en-contents:
 

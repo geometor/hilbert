@@ -19,13 +19,13 @@ This axiom makes possible the introduction into geometry of the idea of continui
 
 convention, the axiom of Archimedes may be stated as follows:
 
-*V. Let* :math:`A_1` *be any point upon a straight line between the arbitrarily chosen points* :math:`A` *and* :math:`B`. *Take the points* :math:`A_2`, :math:`A_3`, :math:`A_4,\ldots` *so that* :math:`A_1` *lies between* :math:`A` *and* :math:`A_2`, :math:`A_2` *between* :math:`A_1` *and* :math:`A_3`, :math:`A_3` *between* :math:`A_2` *and* :math:`A_4` *etc. Moreover, let the segments*
+*V. Let* :g:`A_1 <0025.g1:A1>` *be any point upon a straight line between the arbitrarily chosen points* :g:`A <0025.g1:A>` *and* :g:`B <0025.g1:B>`. *Take the points* :g:`A_2 <0025.g1:A2>`, :g:`A_3 <0025.g1:A3>`, :g:`A_4 <0025.g1:A4>`, :math:`\ldots` *so that* :g:`A_1 <0025.g1:A1>` *lies between* :g:`A <0025.g1:A>` *and* :g:`A_2 <0025.g1:A2>`, :g:`A_2 <0025.g1:A2>` *between* :g:`A_1 <0025.g1:A1>` *and* :g:`A_3 <0025.g1:A3>`, :g:`A_3 <0025.g1:A3>` *between* :g:`A_2 <0025.g1:A2>` *and* :g:`A_4 <0025.g1:A4>` *etc. Moreover, let the segments*
 
 .. math::
 
    A A_1, \; A_1 A_2, \; A_2 A_3, \; A_3 A_4, \;\ldots
 
-*be equal to one another. Then, among this series of points, there always exists a certain point* :math:`A_n` *such that* :math:`B` *lies between* :math:`A` *and* :math:`A_n`.
+*be equal to one another. Then, among this series of points, there always exists a certain point* :g:`A_n <0025.g1:An>` *such that* :g:`B <0025.g1:B>` *lies between* :g:`A <0025.g1:A>` *and* :g:`A_n <0025.g1:An>`.
 
 .. picture:: 0025.g1.svg
    :alt: Fig. 13 — Points A, A1, A2, A3, A4, ..., An-1, B, An on a straight line illustrating Archimedes's Axiom (Axiom V).
@@ -43,9 +43,9 @@ This axiom gives us nothing directly concerning the existence of limiting points
 
 .. rubric:: Footnotes
 
-.. [#fn1] Added by Professor Hilbert in the French translation.—*Tr.*
+.. [#fn1] Added by Professor :person:`Hilbert <hilbert>` in the French translation (:cite:`Laugel 1900 <hilbert:1900:french>`).—*Tr.*
 
-.. [#fn2] See Hilbert, “Ueber den Zahlenbegriff,” *Berichte der deutschen Mathematiker-Vereinigung*, 1900.
+.. [#fn2] See :person:`Hilbert <hilbert>`, :cite:`“Ueber den Zahlenbegriff,” *Berichte der deutschen Mathematiker-Vereinigung*, 1900 <hilbert:1900:zahlbegriff>`.
 
 .. toctree::
    :hidden:

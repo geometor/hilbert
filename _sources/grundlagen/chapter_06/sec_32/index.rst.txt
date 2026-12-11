@@ -6,9 +6,7 @@
 :folios: 0078
 :page: 72
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves Theorem 38, demonstrating that in any Archimedean ordered number system satisfying laws 1 to 11 and 13 to 17 of section 13, the commutative law of multiplication follows necessarily from the remaining laws of arithmetic.
-:card_image: ../../chapter_03/sec_14/0037.g1.svg
-:media_style: vector
+:excerpt: Deduction of commutative multiplication from the remaining ordered-field axioms together with Archimedes's axiom (Theorem 38).
 
 .. _grundlagen-en-s32:
 
@@ -19,7 +17,9 @@ The proofs of Theorems 36 and 37 rest essentially upon certain mutual relations 
 
 .. _grundlagen-en-thm-38:
 
-**Theorem 38.** *For an Archimedean number system, the commutative law of multiplication is a necessary consequence of the remaining laws of calculation; that is, if a number system possesses the properties* 1–11, 13–17 *enumerated in § 13, it necessarily follows that it also satisfies formula* 12.
+.. enunciation::
+
+   **Theorem 38.** *For an Archimedean number system, the commutative law of multiplication is a necessary consequence of the remaining laws of calculation; that is, if a number system possesses the properties* 1–11, 13–17 *enumerated in § 13, it necessarily follows that it also satisfies formula* 12.
 
 **Proof.** First we observe that if :math:`a` is any number of the number system and
 

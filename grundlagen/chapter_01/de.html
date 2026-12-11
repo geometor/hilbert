@@ -1,0 +1,488 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kapitel I — Foundations of Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_01/de.html" />
+  <meta name="description" content="Die Grundelemente der Geometrie — Punkte, Gerade, Ebenen — und die fünf Gruppen der Verknüpfungs-, Anordnungs-, Parallelen-, Congruenz- und Stetigkeitsaxiome." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kapitel I — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Die Grundelemente der Geometrie — Punkte, Gerade, Ebenen — und die fünf Gruppen der Verknüpfungs-, Anordnungs-, Parallelen-, Congruenz- und Stetigkeitsaxiome." />
+  <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_01/de.html" />
+  <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kapitel I — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Die Grundelemente der Geometrie — Punkte, Gerade, Ebenen — und die fünf Gruppen der Verknüpfungs-, Anordnungs-, Parallelen-, Congruenz- und Stetigkeitsaxiome." />
+  <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0010">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR hilbert"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">hilbert</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Foundations of Geometry</a>
+        </li>
+        <li>
+          <a href="../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_01/de" data-folio="0010" data-canonical-id="Kapitel I" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../title-de.html">Grundlagen der Geometrie (1899)</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="index.html">Kapitel I</a>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../introduction/de.html" title="Introduction">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">English</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">German (1899)</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_01/de.html" title="§ 1"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="kapitel-i">
+        <h1>Kapitel I<a class="headerlink" href="#kapitel-i" title="Link to this heading">¶</a></h1>
+        <p class="book-page-subtitle">Die fünf Axiomgruppen</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_01/de"
+                 data-card-type="de"
+                 data-title="§ 1"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 1 Erklärung. Wir denken drei verschiedene Systeme von Dingen: die Dinge des ersten Systems nennen wir Punkte und bezeichnen sie mit A, B, C, …; die Dinge des zweiten Systems nennen wir Gerade und bezeichnen sie mit a, b, c, …; die Dinge des… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_01/de.html">§ 1</a></h2>
+                  <p class="card-subtitle"><em>Die Elemente der Geometrie und die fünf Axiomgruppen</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source"><strong>Erklärung.</strong> Wir denken drei verschiedene Systeme von Dingen: die Dinge des ersten Systems nennen wir <em>Punkte</em> und bezeichnen sie mit <span class="geom-ref" data-ref="A" title="A">A</span>, <span class="geom-ref" data-ref="B" title="B">B</span>, <span class="geom-ref" data-ref="C" title="C">C</span>, …; die Dinge des zweiten Systems nennen wir <em>Gerade</em> und bezeichnen sie mit <span class="geom-ref" data-ref="a" title="a">a</span>, <span class="geom-ref" data-ref="b" title="b">b</span>, <span class="geom-ref" data-ref="c" title="c">c</span>, …; die Dinge des dritten Systems nennen wir <em>Ebenen</em> und bezeichnen sie mit <span class="geom-ref" data-ref="α" title="α">α</span>, <span class="geom-ref" data-ref="β" title="β">β</span>, <span class="geom-ref" data-ref="γ" title="γ">γ</span>, <span class="math notranslate nohighlight">\(\dots\)</span>; die Punkte heissen auch die <em>Elemente der linearen Geometrie</em>, die Punkte und Geraden heissen die <em>Elemente der ebenen Geometrie</em> und die Punkte, Geraden und Ebenen heissen die <em>Elemente der räumlichen Geometrie</em> oder <em>des Raumes</em>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_02/de"
+                 data-card-type="de"
+                 data-title="§ 2"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 2 Die Axiome dieser Gruppe stellen zwischen den oben erklärten Begriffen Punkte, Geraden und Ebenen eine Verknüpfung her und lauten wie folgt: English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_02/de.html">§ 2</a></h2>
+                  <p class="card-subtitle"><em>Die Axiomgruppe I: Axiome der Verknüpfung</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Die Axiome dieser Gruppe stellen zwischen den oben erklärten Begriffen Punkte, Geraden und Ebenen eine <em>Verknüpfung</em> her und lauten wie folgt:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_03/de"
+                 data-card-type="de"
+                 data-title="§ 3"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 3 Die Axiome dieser Gruppe 1 definiren den Begriff „zwischen“ und ermöglichen auf Grund dieses Begriffes die Anordnung der Punkte auf einer Geraden, in einer Ebene und im Raume. English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_03/de.html" aria-label="Fig. 1 — Drei Punkte A, B, C auf einer Geraden, wobei B zwischen A und C liegt (Axiom II 1).">
+                <img src="sec_03/0012.g1.svg" alt="Fig. 1 — Drei Punkte A, B, C auf einer Geraden, wobei B zwischen A und C liegt (Axiom II 1)." loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_03/de.html">§ 3</a></h2>
+                  <p class="card-subtitle"><em>Die Axiomgruppe II: Axiome der Anordnung</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Die Axiome dieser Gruppe  definiren den Begriff „zwischen“ und ermöglichen auf Grund dieses Begriffes die <em>Anordnung</em> der Punkte auf einer Geraden, in einer Ebene und im Raume.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_04/de"
+                 data-card-type="de"
+                 data-title="§ 4"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 4 Zunächst leiten wir aus den linearen Axiomen II 1—4 ohne Mühe folgende Sätze ab: English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_04/de.html" aria-label="Fig. 4 — Dreieck ABC mit den Punkten D, G, E auf den Seiten zum Beweis des Satzes 7.">
+                <img src="sec_04/0013.g2.svg" alt="Fig. 4 — Dreieck ABC mit den Punkten D, G, E auf den Seiten zum Beweis des Satzes 7." loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_04/de.html">§ 4</a></h2>
+                  <p class="card-subtitle"><em>Folgerungen aus den Axiomen der Verknüpfung und der Anordnung</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Zunächst leiten wir aus den linearen Axiomen II 1—4 ohne Mühe folgende Sätze ab:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_05/de"
+                 data-card-type="de"
+                 data-title="§ 5"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 5 Die Einführung dieses Axioms vereinfacht die Grundlagen und erleichtert den Aufbau der Geometrie in erheblichem Masse; wir sprechen dasselbe wie folgt aus: English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_05/de.html">§ 5</a></h2>
+                  <p class="card-subtitle"><em>Die Axiomgruppe III: Axiom der Parallelen (Euklidisches Axiom)</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Die Einführung dieses Axioms vereinfacht die Grundlagen und erleichtert den Aufbau der Geometrie in erheblichem Masse; wir sprechen dasselbe wie folgt aus:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_06/de"
+                 data-card-type="de"
+                 data-title="§ 6"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 6 Die Axiome dieser Gruppe definieren den Begriff der Congruenz oder der Bewegung. English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_06/de.html" aria-label="Fig. 8 — Zwei Winkel mit gemeinsamen Scheitel oder entsprechenden Schenkeln h, k und h&#39;, k&#39; (Axiom IV 4).">
+                <img src="sec_06/0017.g1.svg" alt="Fig. 8 — Zwei Winkel mit gemeinsamen Scheitel oder entsprechenden Schenkeln h, k und h&#39;, k&#39; (Axiom IV 4)." loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_06/de.html">§ 6</a></h2>
+                  <p class="card-subtitle"><em>Die Axiomgruppe IV: Axiome der Congruenz</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Die Axiome dieser Gruppe definieren den Begriff der Congruenz oder der Bewegung.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_07/de"
+                 data-card-type="de"
+                 data-title="§ 7"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 7 Erklärung. Es sei die Strecke AB congruent der Strecke A’B’. Da nach Axiom IV 1 auch die Strecke AB congruent AB ist, so folgt aus Axiom IV 2 A’B’ congruent AB; wir sagen: die beiden Strecken AB und A’B’ sind unter einander congruent. English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_07/de.html" aria-label="Fig. 9 — Congruente Dreiecke ABC und A&#39;B&#39;C&#39; mit Hülfspunkt D&#39; (erster Congruenzsatz, Satz 10).">
+                <img src="sec_07/0020.g1.svg" alt="Fig. 9 — Congruente Dreiecke ABC und A&#39;B&#39;C&#39; mit Hülfspunkt D&#39; (erster Congruenzsatz, Satz 10)." loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_07/de.html">§ 7</a></h2>
+                  <p class="card-subtitle"><em>Folgerungen aus den Axiomen der Congruenz</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source"><strong>Erklärung.</strong> Es sei die Strecke <span class="geom-ref" data-ref="0020.g1:/ A B /" title="/ A B /">AB</span> congruent der Strecke <span class="geom-ref" data-ref="0020.g1:/ A1 B1 /" title="/ A1 B1 /">A'B'</span>. Da nach Axiom IV 1 auch die Strecke <span class="geom-ref" data-ref="0020.g1:/ A B /" title="/ A B /">AB</span> congruent <span class="geom-ref" data-ref="0020.g1:/ A B /" title="/ A B /">AB</span> ist, so folgt aus Axiom IV 2 <span class="geom-ref" data-ref="0020.g1:/ A1 B1 /" title="/ A1 B1 /">A'B'</span> congruent <span class="geom-ref" data-ref="0020.g1:/ A B /" title="/ A B /">AB</span>; wir sagen: die beiden Strecken <span class="geom-ref" data-ref="0020.g1:/ A B /" title="/ A B /">AB</span> und <span class="geom-ref" data-ref="0020.g1:/ A1 B1 /" title="/ A1 B1 /">A'B'</span> sind unter einander congruent.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_01/sec_08/de"
+                 data-card-type="de"
+                 data-title="§ 8"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 8 Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir… English|German">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="sec_08/de.html" aria-label="Fig. 13 — Abtragen der Strecke A1A2 bis zum Uebertreffen von B (Archimedisches Axiom V).">
+                <img src="sec_08/0025.g1.svg" alt="Fig. 13 — Abtragen der Strecke A1A2 bis zum Uebertreffen von B (Archimedisches Axiom V)." loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_08/de.html">§ 8</a></h2>
+                  <p class="card-subtitle"><em>Die Axiomgruppe V: Axiom der Stetigkeit (Archimedisches Axiom)</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Dieses Axiom ermöglicht die Einführung des Stetigkeitsbegriffes in die Geometrie; um dasselbe auszusprechen, müssen wir zuvor eine Festsetzung über die Gleichheit zweier Strecken auf einer Geraden treffen. Zu dem Zwecke können wir entweder die Axiome über Streckencongruenz zu Grunde legen und dementsprechend congruente Strecken als „gleiche“ bezeichnen oder auf Grund der Axiomgruppen I—II durch geeignete Constructionen (vgl. Kap. V § 24) festsetzen, wie eine Strecke von einem Punkte einer gegebenen Geraden abzutragen ist, so dass eine bestimmte neue ihr „gleiche“ Strecke entsteht. Nach einer solchen Festsetzung lautet das Archimedische Axiom, wie folgt:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../introduction/de.html" title="Introduction">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Foundations of Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_01/de.html" title="§ 1"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0010.png" target="_blank" rel="noopener" title="View Folio 0010 PNG" data-folio="0010">0010</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0011.png" target="_blank" rel="noopener" title="View Folio 0011 PNG" data-folio="0011">0011</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0012.png" target="_blank" rel="noopener" title="View Folio 0012 PNG" data-folio="0012">0012</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0013.png" target="_blank" rel="noopener" title="View Folio 0013 PNG" data-folio="0013">0013</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0014.png" target="_blank" rel="noopener" title="View Folio 0014 PNG" data-folio="0014">0014</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0015.png" target="_blank" rel="noopener" title="View Folio 0015 PNG" data-folio="0015">0015</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0016.png" target="_blank" rel="noopener" title="View Folio 0016 PNG" data-folio="0016">0016</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0017.png" target="_blank" rel="noopener" title="View Folio 0017 PNG" data-folio="0017">0017</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0018.png" target="_blank" rel="noopener" title="View Folio 0018 PNG" data-folio="0018">0018</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0019.png" target="_blank" rel="noopener" title="View Folio 0019 PNG" data-folio="0019">0019</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0020.png" target="_blank" rel="noopener" title="View Folio 0020 PNG" data-folio="0020">0020</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0021.png" target="_blank" rel="noopener" title="View Folio 0021 PNG" data-folio="0021">0021</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0022.png" target="_blank" rel="noopener" title="View Folio 0022 PNG" data-folio="0022">0022</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0023.png" target="_blank" rel="noopener" title="View Folio 0023 PNG" data-folio="0023">0023</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0024.png" target="_blank" rel="noopener" title="View Folio 0024 PNG" data-folio="0024">0024</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0025.png" target="_blank" rel="noopener" title="View Folio 0025 PNG" data-folio="0025">0025</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Foundations of Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/chapter.html">chapter</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/de.html">de</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+        <li><a href="../../types/translation.html">translation</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/hilbert" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/hilbert/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1899 B. G. Teubner · 1902 Open Court · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=000c92bf"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

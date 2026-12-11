@@ -18,7 +18,7 @@
 
 Die Frage nach der Ausführbarkeit geometrischer Konstruktionen mittelst Lineals und Streckenübertragers erfordert zu ihrer weiteren Behandlung einige Sätze zahlentheoretischen und algebraischen Charakters, die, wie mir scheint, auch an sich von Interesse sind.
 
-Nach *Fermat* ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
+Nach :person:`*Fermat* <fermat>` ist bekanntlich jede ganze rationale positive Zahl als Summe von vier Quadratzahlen darstellbar. Dieser Fermatsche Satz gestattet eine merkwürdige Verallgemeinerung von folgender Art:
 
 Definition. Es sei :math:`k` ein beliebiger Zahlkörper; der Grad dieses Körpers :math:`k` heisse :math:`m`, und die :math:`m - 1` zu :math:`k` konjugirten Zahlkörper mögen mit :math:`k', k'', \dots, k^{(m-1)}` bezeichnet werden. Trifft es sich, dass unter den :math:`m` Körpern :math:`k, k', \dots, k^{(m-1)}` einer oder mehrere aus lauter reellen Zahlen gebildet sind, so nennen wir diese Körper selbst reell; es seien diese Körper etwa :math:`k, k', \dots, k^{(s-1)}`. Eine Zahl :math:`\alpha` des Körpers :math:`k` heisst in diesem Falle *total positiv in* :math:`k`, falls die :math:`s` zu :math:`\alpha` konjugirten bez. in :math:`k, k', \dots, k^{(s-1)}` gelegenen Zahlen sämtlich positiv sind. Kommen dagegen in jedem der :math:`m` Körper :math:`k, k', \dots, k^{(m-1)}` auch imaginäre Zahlen vor, so heisst eine jede Zahl :math:`\alpha` in :math:`k` stets *total positiv*.
 
@@ -81,6 +81,6 @@ Es dürfte sehr schwierig sein, die entsprechenden Thatsachen für ganze rationa
 
 ----
 
-.. [#f0089-1] Ueber die Theorie der relativquadratischen Zahlkörper, Jahresber. d. Deutschen Math.-Vereinigung Bd. 6, 1899 und Math. Ann. Bd. 51; ferner: Ueber die Theorie der relativ-Abelschen Zahlkörper, Nachr. d. K. Ges. d. Wiss. zu Göttingen 1898.
+.. [#f0089-1] :cite:`Ueber die Theorie der relativquadratischen Zahlkörper, Jahresber. d. Deutschen Math.-Vereinigung Bd. 6, 1899 und Math. Ann. Bd. 51 <hilbert:1899:relativquadratisch>`; ferner: :cite:`Ueber die Theorie der relativ-Abelschen Zahlkörper, Nachr. d. K. Ges. d. Wiss. zu Göttingen 1898 <hilbert:1898:relativabelsch>` (vgl. :person:`Abel <abel>`).
 
-.. [#f0091-1] Ueber ternäre definite Formen, Acta Mathematica Bd. 17.
+.. [#f0091-1] :cite:`Ueber ternäre definite Formen, Acta Mathematica Bd. 17 <hilbert:1893:ternaere>`.

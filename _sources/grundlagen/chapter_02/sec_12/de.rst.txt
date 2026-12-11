@@ -36,4 +36,4 @@ ausdrücken, dass der Punkt :math:`(x, y, z)` in der Ebene :math:`(u: v: w: r)` 
 
 ----
 
-.. [#f0030-1] *G. Veronese* hat in seinem tiefsinnigen Werke, Grundzüge der Geometrie, deutsch von A. Schepp, Leipzig 1894 ebenfalls den Versuch gemacht, eine Geometrie aufzubauen, die von dem Archimedischen Axiom unabhängig ist.
+.. [#f0030-1] :person:`*G. Veronese* <veronese>` hat in seinem tiefsinnigen Werke, :cite:`Grundzüge der Geometrie <veronese:1894>`, deutsch von :person:`A. Schepp <schepp>`, Leipzig 1894 ebenfalls den Versuch gemacht, eine Geometrie aufzubauen, die von dem Archimedischen Axiom unabhängig ist (vgl. :person:`Archimedes <archimedes>`).

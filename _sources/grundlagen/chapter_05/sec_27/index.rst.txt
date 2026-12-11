@@ -6,7 +6,7 @@
 :folios: 0069, 0070, 0071, 0072
 :page: 63–66
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines.
+:excerpt: Coordinates in the Desarguesian plane and left-linear equations ax + by + c = 0 representing straight lines (Theorem 34).
 :card_image: 0070.g1.svg
 :media_style: vector
 
@@ -21,17 +21,19 @@ In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption
 
 .. _grundlagen-en-thm-34:
 
-**Theorem 34.** *The coordinates* :math:`x, y` *of the points on an arbitrary straight line always satisfy a segment equation of the form:*
+.. enunciation::
 
-.. math::
+   **Theorem 34.** *The coordinates* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` *of the points on an arbitrary straight line always satisfy a segment equation of the form:*
 
-   ax + by + c = 0;
+   .. math::
 
-*in this equation the segments* :math:`a, b` *stand necessarily* **on the left** *of the coordinates* :math:`x, y`; *the segments* :math:`a, b` *are never both zero, and* :math:`c` *is an arbitrary segment.*
+      ax + by + c = 0;
 
-*Conversely: every segment equation of the kind described always represents a straight line in the underlying planar geometry.*
+   *in this equation the segments* :math:`a, b` *stand necessarily* **on the left** *of the coordinates* :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; *the segments* :math:`a, b` *are never both zero, and* :math:`c` *is an arbitrary segment.*
 
-**Proof.** We assume first that the straight line :g:`l <0070.g1:l>` passes through :g:`O <0070.g1:O>`. Further, let :g:`C <0070.g1:C>` be a definite point on :g:`l <0070.g1:l>` distinct from :g:`O <0070.g1:O>`, and let :g:`P <0070.g1:P>` be an arbitrary point on :g:`l <0070.g1:l>`; let :g:`C <0070.g1:C>` have coordinates :math:`OA, OB` (with endpoints :g:`A <0070.g1:A>`, :g:`B <0070.g1:B>`) and let :g:`P <0070.g1:P>` have coordinates :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; we denote the straight line joining the endpoints of :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` by :g:`g <0070.g1:g>`. Finally, through the endpoint of the segment :g:`1 <0070.g1:1>` on the :g:`X <0070.g1:X>`-axis we draw a parallel :g:`h <0070.g1:h>` to :g:`AB <0070.g1:/ A B />`; let this parallel cut off the segment :g:`e <0070.g1:e>` on the :g:`Y <0070.g1:Y>`-axis.
+   *Conversely: every segment equation of the kind described always represents a straight line in the underlying planar geometry.*
+
+**Proof.** We assume first that the straight line :g:`l <0070.g1:l>` passes through :g:`O <0070.g1:O>`. Further, let :g:`C <0070.g1:C>` be a definite point on :g:`l <0070.g1:l>` distinct from :g:`O <0070.g1:O>`, and let :g:`P <0070.g1:P>` be an arbitrary point on :g:`l <0070.g1:l>`; let :g:`C <0070.g1:C>` have coordinates :g:`OA <0071.g1:/ O A />`, :g:`OB <0070.g1:O; 0070.g1:B>` (with endpoints :g:`A <0070.g1:A>`, :g:`B <0070.g1:B>`) and let :g:`P <0070.g1:P>` have coordinates :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`; we denote the straight line joining the endpoints of :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>` by :g:`g <0070.g1:g>`. Finally, through the endpoint of the segment :g:`1 <0070.g1:1>` on the :g:`X <0070.g1:X>`-axis we draw a parallel :g:`h <0070.g1:h>` to :g:`AB <0070.g1:/ A B />`; let this parallel cut off the segment :g:`e <0070.g1:e>` on the :g:`Y <0070.g1:Y>`-axis.
 
 .. picture:: 0070.g1.svg
    :alt: Fig. 46 — Equation ex = y of a straight line l through O in affine coordinates (X, Y) with points C = (OA, OB), P = (x, y), and parallels h ∥ AB ∥ g
@@ -43,7 +45,7 @@ From the second statement of Desargues's theorem it follows easily that the stra
 
    ex = y.
 
-Now let :g:`l′ <0071.g1:l1>` be an arbitrary straight line in our plane; let it cut off on the :g:`X <0071.g1:X>`-axis the segment :math:`c =` :g:`OO′ <0071.g1:/ O O1 />`. We further draw the straight line :g:`l <0071.g1:l>` through :g:`O <0071.g1:O>` parallel to :g:`l′ <0071.g1:l1>`. Let :g:`P′ <0071.g1:P1>` be an arbitrary point on :g:`l′ <0071.g1:l1>`; let the :g:`parallel <0071.g1:/ B P1 />` through :g:`P′ <0071.g1:P1>` to the :g:`X <0071.g1:X>`-axis meet the straight line :g:`l <0071.g1:l>` at :g:`P <0071.g1:P>` and cut off on the :g:`Y <0071.g1:Y>`-axis the segment :math:`y = OB` (endpoint :g:`B <0071.g1:B>`); further, let the parallels through :g:`P <0071.g1:P>` and :g:`P′ <0071.g1:P1>` to the :g:`Y <0071.g1:Y>`-axis cut off on the :g:`X <0071.g1:X>`-axis the segments :math:`x =` :g:`OA <0071.g1:/ O A />` and :math:`x' =` :g:`OA′ <0071.g1:/ O A1 />`.
+Now let :g:`l′ <0071.g1:l1>` be an arbitrary straight line in our plane; let it cut off on the :g:`X <0071.g1:X>`-axis the segment :math:`c =` :g:`OO′ <0071.g1:/ O O1 />`. We further draw the straight line :g:`l <0071.g1:l>` through :g:`O <0071.g1:O>` parallel to :g:`l′ <0071.g1:l1>`. Let :g:`P′ <0071.g1:P1>` be an arbitrary point on :g:`l′ <0071.g1:l1>`; let the :g:`parallel <0071.g1:/ B P1 />` through :g:`P′ <0071.g1:P1>` to the :g:`X <0071.g1:X>`-axis meet the straight line :g:`l <0071.g1:l>` at :g:`P <0071.g1:P>` and cut off on the :g:`Y <0071.g1:Y>`-axis the segment :math:`y = OB` (endpoint :g:`B <0071.g1:B>`); further, let the parallels through :g:`P <0071.g1:P>` and :g:`P′ <0071.g1:P1>` to the :g:`Y <0071.g1:Y>`-axis cut off on the :g:`X <0071.g1:X>`-axis the segments :g:`x = <0070.g1:x>` :g:`OA <0071.g1:/ O A />` and :g:`x' = <0071.g1:x1>` :g:`OA′ <0071.g1:/ O A1 />`.
 
 We now wish to prove that the segment equation
 
@@ -69,13 +71,13 @@ Since in the triangles :g:`OCP <0071.g1:< O C P >>` and :g:`O′C′P′ <0071.g
 
    CP \;\text{must be parallel to}\; C'P';
 
-in the same way, consideration of the triangles :math:`ACP` and :math:`A'C'P'` teaches that
+in the same way, consideration of the triangles :g:`ACP <0071.g1:A; 0071.g1:C; 0071.g1:P>` and :g:`A'C'P' <0071.g1:A1; 0071.g1:C1; 0071.g1:P1>` teaches that
 
 .. math::
 
    AC \;\text{is parallel to}\; A'C'.
 
-Since thus in the triangles :g:`ACD <0071.g1:< A C D >>` and :g:`C′A′O′ <0071.g1:< O1 A1 C1 >>` the corresponding sides run parallel to one another, the straight lines :math:`AC'`, :math:`CA'`, :math:`DO'` meet in a single point, and consideration of the two triangles :math:`C'A'D` and :math:`ACO'` then shows that :g:`A′D <0071.g1:/ A1 D />` and :g:`CO′ <0071.g1:/ O1 C />` are parallel to one another.
+Since thus in the triangles :g:`ACD <0071.g1:< A C D >>` and :g:`C′A′O′ <0071.g1:< O1 A1 C1 >>` the corresponding sides run parallel to one another, the straight lines :g:`AC' <0071.g1:A; 0071.g1:C1>`, :g:`CA' <0071.g1:C; 0071.g1:A1>`, :g:`DO' <0071.g1:D; 0071.g1:O1>` meet in a single point, and consideration of the two triangles :g:`C'A'D <0071.g1:C1; 0071.g1:A1; 0071.g1:D>` and :g:`ACO' <0071.g1:A; 0071.g1:C; 0071.g1:O1>` then shows that :g:`A′D <0071.g1:/ A1 D />` and :g:`CO′ <0071.g1:/ O1 C />` are parallel to one another.
 
 From the two segment equations found thus far,
 
@@ -89,7 +91,7 @@ there follows immediately the further equation
 
    ex' = y + ec.
 
-Finally, if we denote by :math:`n` the segment which, added to the segment :math:`1`, yields the segment :math:`0`, then as one easily proves, there follows from the last equation
+Finally, if we denote by :math:`n` the segment which, added to the segment :g:`1 <0070.g1:1>`, yields the segment :math:`0`, then as one easily proves, there follows from the last equation
 
 .. math::
 
@@ -117,7 +119,7 @@ Let it also be expressly noted that under our assumptions a segment equation of 
 
    xa + yb + c = 0,
 
-in which the segments :math:`a, b` stand *on the right* of the coordinates :math:`x, y`, does *not* in general represent a straight line.
+in which the segments :math:`a, b` stand *on the right* of the coordinates :g:`x <0070.g1:x>`, :g:`y <0070.g1:y>`, does *not* in general represent a straight line.
 
 In § 30 we shall make an important application of Theorem 34.
 

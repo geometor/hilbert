@@ -22,7 +22,7 @@ Die im Kapitel III erörterte Lehre von den Proportionen und die daselbst eingef
 
 Da nach den Entwickelungen im Kapitel III die Lehre von den Proportionen wesentlich auf dem Pascalschen Satze (Satz 21) beruht, so gilt dies auch für die Lehre von den Flächeninhalten; diese Begründung der Lehre von den Flächeninhalten erscheint mir als eine der merkwürdigsten Anwendungen des Pascalschen Satzes in der Elementargeometrie.
 
-**Erklärung.** Verbindet man zwei Punkte eines Polygons :math:`P` durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone :math:`P_1` und :math:`P_2`, deren innere Punkte alle im Inneren von :math:`P` liegen; wir sagen: :math:`P` *zerfällt* in :math:`P_1` und :math:`P_2`, oder :math:`P_1` und :math:`P_2` *setzen* :math:`P` *zusammen*.
+**Erklärung.** Verbindet man zwei Punkte eines Polygons :g:`P` durch irgend einen Streckenzug, der ganz im Inneren des Polygons verläuft, so entstehen zwei neue Polygone :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>`, deren innere Punkte alle im Inneren von :g:`P` liegen; wir sagen: :g:`P` *zerfällt* in :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>`, oder :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>` *setzen* :g:`P` *zusammen*.
 
 **Definition.** Zwei Polygone heissen *flächengleich*, wenn sie in eine endliche Anzahl von Dreiecken zerlegt werden können, die paarweise einander congruent sind.
 
@@ -34,13 +34,13 @@ Ferner gelten folgende Sätze:
 
 .. _grundlagen-de-thm-24:
 
-**Satz 24.** Sind zwei Polygone :math:`P_1` und :math:`P_2` mit einem dritten Polygon :math:`P_3` flächengleich, so sind sie auch unter einander flächengleich. Sind zwei Polygone mit einem dritten inhaltsgleich, so sind sie unter einander inhaltsgleich.
+**Satz 24.** Sind zwei Polygone :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>` mit einem dritten Polygon :g:`P_3 <0047.g1:P3>` flächengleich, so sind sie auch unter einander flächengleich. Sind zwei Polygone mit einem dritten inhaltsgleich, so sind sie unter einander inhaltsgleich.
 
-**Beweis.** Nach Voraussetzung lässt sich sowohl für :math:`P_1` als auch für :math:`P_2` eine Zerlegung in Dreiecke angeben, so dass einer jeden dieser beiden Zerlegungen je eine Zerlegung des Polygons :math:`P_3` in congruente Dreiecke entspricht. Indem wir diese Zerlegungen von :math:`P_3` gleichzeitig in Betracht ziehen, wird im Allgemeinen jedes Dreieck der einen Zerlegung durch Strecken, welche der anderen Zerlegung angehören, in Polygone zerlegt. Wir fügen nun noch so viele Strecken hinzu, dass jedes dieser Polygone selbst wieder in Dreiecke zerfällt und bringen dann die zwei entsprechenden Zerlegungen in Dreiecke in :math:`P_1` und in :math:`P_2` an; dann zerfallen offenbar diese beiden Polygone :math:`P_1` und :math:`P_2` in gleich viele paarweise einander congruente Dreiecke und sind somit nach der Definition einander flächengleich.
+**Beweis.** Nach Voraussetzung lässt sich sowohl für :g:`P_1 <0047.g1:P1>` als auch für :g:`P_2 <0047.g1:P2>` eine Zerlegung in Dreiecke angeben, so dass einer jeden dieser beiden Zerlegungen je eine Zerlegung des Polygons :g:`P_3 <0047.g1:P3>` in congruente Dreiecke entspricht. Indem wir diese Zerlegungen von :g:`P_3 <0047.g1:P3>` gleichzeitig in Betracht ziehen, wird im Allgemeinen jedes Dreieck der einen Zerlegung durch Strecken, welche der anderen Zerlegung angehören, in Polygone zerlegt. Wir fügen nun noch so viele Strecken hinzu, dass jedes dieser Polygone selbst wieder in Dreiecke zerfällt und bringen dann die zwei entsprechenden Zerlegungen in Dreiecke in :g:`P_1 <0047.g1:P1>` und in :g:`P_2 <0047.g1:P2>` an; dann zerfallen offenbar diese beiden Polygone :g:`P_1 <0047.g1:P1>` und :g:`P_2 <0047.g1:P2>` in gleich viele paarweise einander congruente Dreiecke und sind somit nach der Definition einander flächengleich.
 
 .. picture:: 0047.g1.svg
-   :alt: Fig. 28 — Fig. 28
-   :caption: **Fig. 28.** Fig. 28
+   :alt: Fig. 28 — Zerlegung zweier Polygone in paarweise congruente Teildreiecke (Satz 24).
+   :caption: **Fig. 28.** Transitivität der Flächengleichheit von Polygonen (Satz 24).
 
 Der Beweis der zweiten Aussage des Satzes 24 ergiebt sich nunmehr ohne Schwierigkeit.
 

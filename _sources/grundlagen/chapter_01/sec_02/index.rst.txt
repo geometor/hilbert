@@ -6,9 +6,7 @@
 :folios: 0011, 0012
 :page: 5–6
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Axiom Group I comprises seven incidence axioms—two planar (I 1–2) and five spatial (I 3–7)—governing how points, straight lines, and planes determine one another and establishing Theorems 1 and 2 on linear and planar intersections.
-:card_image: ../sec_03/0013.g1.svg
-:media_style: vector
+:excerpt: Two planar and five spatial axioms governing the mutual incidence of points, straight lines, and planes, with Theorems 1 and 2.
 
 .. _grundlagen-en-s2:
 
@@ -17,23 +15,23 @@
 
 The axioms of this group establish an :term:`incidence <verknuepfung>` relation among the concepts explained above—points, straight lines, and planes—and read as follows:\ [#fn_en_s2_1]_
 
-**I 1.** Two mutually distinct points :math:`A, B` always determine a straight line :math:`a`; we write :math:`AB = a` or :math:`BA = a`.
+**I 1.** Two mutually distinct points :g:`A`, :g:`B` always determine a straight line :g:`a`; we write :math:`AB = a` or :math:`BA = a`.
 
-In place of “determine” we shall also employ other locutions—for instance, :math:`A` “lies upon” :math:`a`, :math:`A` “is a point of” :math:`a`, :math:`a` “passes through” :math:`A` “and through” :math:`B`, :math:`a` “joins” :math:`A` “and” or “with” :math:`B`, and so forth. When :math:`A` lies upon :math:`a` and also upon another straight line :math:`b`, we likewise use the expression: “the straight lines” :math:`a` “and” :math:`b` “have the point :math:`A` in common,” and the like.
+In place of “determine” we shall also employ other locutions—for instance, :g:`A` “lies upon” :g:`a`, :g:`A` “is a point of” :g:`a`, :g:`a` “passes through” :g:`A` “and through” :g:`B`, :g:`a` “joins” :g:`A` “and” or “with” :g:`B`, and so forth. When :g:`A` lies upon :g:`a` and also upon another straight line :g:`b`, we likewise use the expression: “the straight lines” :g:`a` “and” :g:`b` “have the point :g:`A` in common,” and the like.
 
 **I 2.** Any two mutually distinct points of a straight line determine that straight line; that is, if :math:`AB = a` and :math:`AC = a`, and :math:`B \neq C`, then :math:`BC = a` as well.
 
-**I 3.** Three points :math:`A, B, C` not lying upon one and the same straight line always determine a plane :math:`\alpha`; we write :math:`ABC = \alpha`.
+**I 3.** Three points :g:`A`, :g:`B`, :g:`C` not lying upon one and the same straight line always determine a plane :g:`α`; we write :math:`ABC = \alpha`.
 
-We also employ the locutions: :math:`A, B, C` “lie in” :math:`\alpha`; :math:`A, B, C` “are points of” :math:`\alpha`, and so forth.
+We also employ the locutions: :g:`A`, :g:`B`, :g:`C` “lie in” :g:`α`; :g:`A`, :g:`B`, :g:`C` “are points of” :g:`α`, and so forth.
 
-**I 4.** Any three points :math:`A, B, C` of a plane :math:`\alpha` that do not lie upon one and the same straight line determine that plane :math:`\alpha`.
+**I 4.** Any three points :g:`A`, :g:`B`, :g:`C` of a plane :g:`α` that do not lie upon one and the same straight line determine that plane :g:`α`.
 
-**I 5.** If two points :math:`A, B` of a straight line :math:`a` lie in a plane :math:`\alpha`, then every point of :math:`a` lies in :math:`\alpha`.
+**I 5.** If two points :g:`A`, :g:`B` of a straight line :g:`a` lie in a plane :g:`α`, then every point of :g:`a` lies in :g:`α`.
 
-In this case we say: the straight line :math:`a` lies in the plane :math:`\alpha`, and so forth.
+In this case we say: the straight line :g:`a` lies in the plane :g:`α`, and so forth.
 
-**I 6.** If two planes :math:`\alpha, \beta` have a point :math:`A` in common, then they have at least one further point :math:`B` in common.
+**I 6.** If two planes :g:`α`, :g:`β` have a point :g:`A` in common, then they have at least one further point :g:`B` in common.
 
 **I 7.** Upon every straight line there exist at least two points, in every plane at least three points not lying on one straight line, and in space there exist at least four points not lying in one plane.
 

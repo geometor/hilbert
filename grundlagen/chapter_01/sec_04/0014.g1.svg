@@ -111,10 +111,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 19px;
-      font-weight: 400;
-      font-style: italic;
+      font-weight: 700;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }

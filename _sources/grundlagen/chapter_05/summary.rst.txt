@@ -1,6 +1,6 @@
 :layout: book
 :type: summary
-:tracks: English: index | Summary: summary
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary
 :folios: 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 
 .. _grundlagen-chapter-5-summary:

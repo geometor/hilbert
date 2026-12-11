@@ -92,10 +92,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 16px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -187,8 +187,8 @@
   <g data-layer="points" id="points">
   </g>
   <g data-layer="labels" id="labels">
-    <text data-id="a" data-ref="a" x="171.08" y="47.00" text-anchor="middle" class="geom-label">a</text>
-    <text data-id="b" data-ref="b" x="451.58" y="47.00" text-anchor="middle" class="geom-label">b</text>
-    <text data-id="c" data-ref="c" x="294.50" y="125.00" text-anchor="middle" class="geom-label">c = a + b</text>
+    <text data-id="a" data-ref="a" x="176.00" y="42.00" text-anchor="middle" class="geom-label">a</text>
+    <text data-id="b" data-ref="b" x="448.00" y="42.00" text-anchor="middle" class="geom-label">b</text>
+    <text data-id="c" data-ref="c" x="312.00" y="125.00" text-anchor="middle" class="geom-label">c = a + b</text>
   </g>
 </svg>

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/" />
-  <meta name="description" content="Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving…" />
+  <meta name="description" content="Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 18 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving…" />
+  <meta property="og:description" content="Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24)." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_18/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 18 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Introduces Hilbert’s planar theory of areas without Archimedes’s Axiom, distinguishing equidecomposable polygons (flächengleich) from polygons of equal content (inhaltsgleich) and proving…" />
+  <meta name="twitter:description" content="Equidecomposability and equal content of polygons, and transitivity of both area relations without Archimedes’s axiom (Theorem 24)." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -127,7 +127,7 @@
         <p>We take as the foundation of the investigations of the present Chapter IV the same axioms as in Chapter III, namely the planar axioms of all groups with the exception of the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-1" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>, that is, the axioms I 1–2 and II–IV.</p>
         <p>The theory of proportion set forth in Chapter III and the <a class="term-ref glossary-term" id="occ-term-streckenrechnung-1" href="../../glossary.html#term-streckenrechnung" data-term="streckenrechnung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">calculus of segments</a> introduced there put us in a position to establish <a class="person-ref" id="occ-person-euclid-1" href="../../people/euclid.html" data-person="euclid" title="Euclid (fl. c. 300 BC): Euclid of Alexandria (fl. c. 300 BC) — Ancient Greek Geometer (Author of the Elements)">Euclid</a>’s <span class="xref std std-ref">theory of areas</span> by means of the axioms just named—that is, <em>in the plane and independently of the Axiom of Archimedes</em>.</p>
         <p>Since, by the developments in Chapter III, the theory of proportion rests essentially upon <a class="term-ref glossary-term" id="occ-term-pascalscher-satz-1" href="../../glossary.html#term-pascalscher-satz" data-term="pascalscher-satz" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Pascal's Theorem</a> (Theorem 21), the same holds also for the theory of areas; this foundation of the theory of areas appears to me as one of the most remarkable applications of Pascal’s Theorem in elementary geometry.</p>
-        <p><strong>Explanation.</strong> (<a class="term-ref glossary-term" id="occ-term-erklaerung-1" href="../../glossary.html#term-erklaerung" data-term="erklaerung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Erklärung</a>.) If one joins two points of a polygon <span class="math notranslate nohighlight">\(P\)</span> by any broken line that runs entirely in the interior of the polygon, two new polygons <span class="math notranslate nohighlight">\(P_1\)</span> and <span class="math notranslate nohighlight">\(P_2\)</span> arise whose interior points all lie in the interior of <span class="math notranslate nohighlight">\(P\)</span>; we say that <span class="math notranslate nohighlight">\(P\)</span> <em>decomposes</em> into <span class="math notranslate nohighlight">\(P_1\)</span> and <span class="math notranslate nohighlight">\(P_2\)</span>, or that <span class="math notranslate nohighlight">\(P_1\)</span> and <span class="math notranslate nohighlight">\(P_2\)</span> <em>compose</em> <span class="math notranslate nohighlight">\(P\)</span>.</p>
+        <p><strong>Explanation.</strong> (<a class="term-ref glossary-term" id="occ-term-erklaerung-1" href="../../glossary.html#term-erklaerung" data-term="erklaerung" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Erklärung</a>.) If one joins two points of a polygon <span class="geom-ref" data-ref="P" title="P">P</span> by any broken line that runs entirely in the interior of the polygon, two new polygons <span class="geom-ref" data-ref="0047.g1:P1" title="P1">P<sub>1</sub></span> and <span class="geom-ref" data-ref="0047.g1:P2" title="P2">P<sub>2</sub></span> arise whose interior points all lie in the interior of <span class="geom-ref" data-ref="P" title="P">P</span>; we say that <span class="geom-ref" data-ref="P" title="P">P</span> <em>decomposes</em> into <span class="geom-ref" data-ref="0047.g1:P1" title="P1">P<sub>1</sub></span> and <span class="geom-ref" data-ref="0047.g1:P2" title="P2">P<sub>2</sub></span>, or that <span class="geom-ref" data-ref="0047.g1:P1" title="P1">P<sub>1</sub></span> and <span class="geom-ref" data-ref="0047.g1:P2" title="P2">P<sub>2</sub></span> <em>compose</em> <span class="geom-ref" data-ref="P" title="P">P</span>.</p>
         <p><strong>Definition.</strong> Two polygons are called <a class="term-ref glossary-term" id="occ-term-flaechengleich-1" href="../../glossary.html#term-flaechengleich" data-term="flaechengleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">equidecomposable</a> (<em>flächengleich</em>) if they can be decomposed into a finite number of triangles that are pairwise congruent to one another.</p>
         <p><strong>Definition.</strong> Two polygons are called <a class="term-ref glossary-term" id="occ-term-inhaltsgleich-1" href="../../glossary.html#term-inhaltsgleich" data-term="inhaltsgleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">of equal content</a> (<em>inhaltsgleich</em> or <em>von gleichem Inhalte</em>) if it is possible to adjoin equidecomposable polygons to them such that the two composite polygons are equidecomposable with each other.</p>
         <p>From these definitions it follows immediately: by combining equidecomposable polygons, equidecomposable polygons arise again; and if one removes equidecomposable polygons from equidecomposable polygons, the remaining polygons are of equal content.</p>
@@ -147,7 +147,7 @@
             svg[data-svg-scope="s-c23afce4"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
             svg[data-svg-scope="s-c23afce4"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
             svg[data-svg-scope="s-c23afce4"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-c23afce4"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-c23afce4"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-c23afce4"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-c23afce4"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-c23afce4"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
@@ -570,9 +570,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
-  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
-  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../../_static/js/search_highlight.js"></script>
 
 </body>

@@ -2,12 +2,11 @@
 :canonical_id: Introduction
 :breadcrumb_title: Introduction
 :order: 1
+:subtitle: Spatial Intuition and the Axiomatic Method
 :folios: 0009
 :page: 3
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Hilbert opens his axiomatic reconstruction of geometry with Kant's epistemic triad and states his program: to establish a simple, complete, and mutually independent system of geometric axioms and trace the deductive reach of each axiom group.
-:card_image: chapter_01/sec_03/0013.g1.svg
-:media_style: vector
+:excerpt: Kantian epistemic foundations and the problem of establishing a simple, complete, and independent system of geometric axioms.
 
 .. _grundlagen-en-introduction:
 .. _grundlagen-en-s0:
@@ -29,7 +28,7 @@ The present investigation is a new attempt to set forth for geometry a *simple* 
 
 .. rubric:: Footnotes
 
-.. [#fn_en_intro_1] Compare the comprehensive and expository reports of :person:`G. Veronese <veronese>`, :cite:`*Grundzüge der Geometrie* <veronese:1894>`, translated into German by A. Schepp, Leipzig 1894 (Appendix), and :person:`F. Klein <klein>`, “Zur ersten Verteilung des :person:`Lobachevsky <lobachevsky>`-Preises,” *Mathematische Annalen*, Vol. 50. For the classical axiomatic starting point to which Hilbert responds, see :ref:`Euclid's Elements, Book I <euclid:book-i>` (:ref:`Definitions <euclid:i.def>`, :ref:`Postulates <euclid:i.post>`, and :ref:`Common Notions <euclid:i.cn>`).
+.. [#fn_en_intro_1] Compare the comprehensive and expository reports of :person:`G. Veronese <veronese>`, :cite:`*Grundzüge der Geometrie* <veronese:1894>`, translated into German by :person:`A. Schepp <schepp>`, Leipzig 1894 (Appendix), and :person:`F. Klein <klein>`, :cite:`“Zur ersten Verteilung des Lobachevsky-Preises,” *Mathematische Annalen*, Vol. 50 <klein:1897>` (cf. :person:`Lobachevsky <lobachevsky>`). For the classical axiomatic starting point to which Hilbert responds, see :ref:`Euclid's Elements, Book I <euclid:book-i>` (:ref:`Definitions <euclid:i.def>`, :ref:`Postulates <euclid:i.post>`, and :ref:`Common Notions <euclid:i.cn>`).
 
 .. toctree::
    :hidden:

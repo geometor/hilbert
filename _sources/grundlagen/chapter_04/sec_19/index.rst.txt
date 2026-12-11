@@ -6,7 +6,7 @@
 :folios: 0047, 0048, 0049
 :page: 41–43
 :tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary | Notes: notes
-:excerpt: Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and states Theorem 28 analyzing Euclid I.39 and Common Notion 5.
+:excerpt: Equal content of parallelograms and triangles on equal bases and altitudes, and a non-Archimedean failure of equidecomposability (Theorems 25–28).
 :card_image: 0048.g1.svg
 :media_style: vector
 
@@ -23,7 +23,9 @@ The well-known :ref:`line of reasoning of Euclid <euclid:i.35>` illustrated in t
 
 .. _grundlagen-en-thm-25:
 
-**Theorem 25.** *Two* :g:`parallelograms <0048.g1:P1>` *with equal* :g:`base <0048.g1:/ A B />` *and equal altitude are* :term:`of equal content <inhaltsgleich>` *with each other.*
+.. enunciation::
+
+   **Theorem 25.** *Two* :g:`parallelograms <0048.g1:P1>` *with equal* :g:`base <0048.g1:/ A B />` *and equal altitude are* :term:`of equal content <inhaltsgleich>` *with each other.* :just:`[Euclid I.35] <euclid:i.35>`
 
 Furthermore, the well-known fact holds:
 
@@ -33,17 +35,21 @@ Furthermore, the well-known fact holds:
 
 .. _grundlagen-en-thm-26:
 
-**Theorem 26.** *Every triangle* :g:`ABC <0048.g2:< A B C >>` *is always* :term:`equidecomposable <flaechengleich>` *with a certain parallelogram having equal* :g:`base <0048.g2:/ A B />` *and half the altitude.*
+.. enunciation::
 
-**Proof.** If one bisects :g:`AC <0048.g2:/ A C />` at :g:`D <0048.g2:D>` and :g:`BC <0048.g2:/ B C />` at :g:`E <0048.g2:E>` and then extends :g:`DE <0048.g2:/ D E />` by its own length :g:`EF <0048.g2:/ E F />` to :g:`F <0048.g2:F>`, the triangles :g:`DEC <0048.g2:< D E C >>` and :g:`FBE <0048.g2:< F B E >>` are congruent to each other, and consequently triangle :g:`ABC <0048.g2:< A B C >>` and parallelogram :g:`ABFD <0048.g2:< A B F D >>` are equidecomposable (and hence of equal content).
+   **Theorem 26.** *Every triangle* :g:`ABC <0048.g2:< A B C >>` *is always* :term:`equidecomposable <flaechengleich>` *with a certain parallelogram having equal* :g:`base <0048.g2:/ A B />` *and half the altitude.*
+
+**Proof.** If one bisects :g:`AC <0048.g2:/ A C />` at :g:`D <0048.g2:D>` and :g:`BC <0048.g2:/ B C />` at :g:`E <0048.g2:E>` and then extends :g:`DE <0048.g2:/ D E />` by its own length :g:`EF <0048.g2:/ E F />` to :g:`F <0048.g2:F>`, the triangles :g:`DEC <0048.g2:< D E C >>` and :g:`FBE <0048.g2:< F B E >>` are :eq:`congruent <0048.g2:< D E C > = 0048.g2:< F B E >>` to each other, and consequently triangle :g:`ABC <0048.g2:< A B C >>` and parallelogram :g:`ABFD <0048.g2:< A B F D >>` are equidecomposable (and hence of equal content).
 
 From Theorem 25 and Theorem 26, by invoking Theorem 24, there follows immediately:
 
 .. _grundlagen-en-thm-27:
 
-**Theorem 27.** *Two triangles with equal base and equal altitude are* :term:`of equal content <inhaltsgleich>` *with each other.*
+.. enunciation::
 
-As is well known, one customarily shows that two triangles with equal base and equal altitude are also always :term:`equidecomposable <flaechengleich>`. We observe, however, that *this proof is not possible without making use of the* :term:`Axiom of Archimedes <archimedisches-axiom>`; in fact, in our :term:`non-Archimedean geometry <nicht-archimedische-geometrie>` (cf. Chapter II, § 12) one can without difficulty specify two such triangles that possess equal base and equal altitude—and are consequently of equal content in accordance with Theorem 27—yet are nevertheless *not* equidecomposable. As an example, let two triangles :math:`ABC` and :math:`ABD` serve, with common base :math:`AB = 1` and equal altitude :math:`1`, when the vertex :math:`C` of the first triangle lies perpendicularly above :math:`A`, and in the second triangle the foot :math:`F` of the altitude dropped from the vertex :math:`D` is so situated that :math:`AF = t`.
+   **Theorem 27.** *Two triangles with equal base and equal altitude are* :term:`of equal content <inhaltsgleich>` *with each other.*
+
+As is well known, one customarily shows that two triangles with equal base and equal altitude are also always :term:`equidecomposable <flaechengleich>`. We observe, however, that *this proof is not possible without making use of the* :term:`Axiom of Archimedes <archimedisches-axiom>`; in fact, in our :term:`non-Archimedean geometry <nicht-archimedische-geometrie>` (cf. Chapter II, § 12) one can without difficulty specify two such triangles that possess equal base and equal altitude—and are consequently of equal content in accordance with Theorem 27—yet are nevertheless *not* equidecomposable. As an example, let two triangles :g:`ABC <0048.g2:< A B C >>` and :g:`ABD` serve, with common base :g:`AB = 1 <0048.g1:/ A B />` and equal altitude :math:`1`, when the vertex :g:`C <0048.g2:C>` of the first triangle lies perpendicularly above :g:`A <0048.g2:A>`, and in the second triangle the foot :g:`F <0048.g2:F>` of the altitude dropped from the vertex :g:`D <0048.g2:D>` is so situated that :math:`AF = t`.
 
 The remaining theorems of elementary geometry concerning equal content of polygons—in particular the :ref:`Pythagorean theorem <euclid:i.47>`—are easy consequences of the theorems just established. Nevertheless, in the further execution of the theory of areas we encounter an essential difficulty. In particular, our considerations thus far leave open whether all polygons might not always be of equal content with one another. In that case, all the theorems established above would be vacuous and devoid of significance. Furthermore, the more general question arises whether two rectangles of equal content sharing a common side must also necessarily agree in their other side—that is, whether a rectangle is uniquely determined by one side and its area.
 
@@ -51,7 +57,9 @@ As closer reflection shows, in order to answer the questions raised we require t
 
 .. _grundlagen-en-thm-28:
 
-**Theorem 28.** *If two triangles of equal content have equal bases, then they also have equal altitudes.*
+.. enunciation::
+
+   **Theorem 28.** *If two triangles of equal content have equal bases, then they also have equal altitudes.* :just:`[Euclid I.39] <euclid:i.39>`
 
 This fundamental Theorem 28 is found in the :ref:`first book of the Elements of Euclid as the 39th proposition <euclid:i.39>`; in its proof, however, :person:`Euclid <euclid>` appeals to the general proposition of magnitudes: :ref:`“Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν” <euclid:i.cn.5>` (“And the whole is greater than the part”)—a procedure that amounts to the introduction of a new geometric axiom concerning areas.
 

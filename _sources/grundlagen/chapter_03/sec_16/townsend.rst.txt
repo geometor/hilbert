@@ -17,7 +17,7 @@
 
 By aid of the preceding algebra of segments, we can establish :ref:`Euclid's theory of proportion <euclid:book-v>` in a manner free from objections and without making use of the axiom of Archimedes.
 
-If :math:`a,b,a',b'` are any four segments whatever, the proportion
+If :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>`, :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` are any four segments whatever, the proportion
 
 .. math::
 
@@ -33,17 +33,17 @@ expresses nothing else than the validity of equation
 
 .. _grundlagen-townsend-thm-22:
 
-**Theorem 22.** If :math:`a,b` and :math:`a',b'` are homologous sides of two similar triangles, we have the proportion
+**Theorem 22.** If :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>` and :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` are homologous sides of two similar triangles, we have the proportion
 
 .. math::
 
    a:b=a':b'
 
-**Proof.** We shall first consider the special case where the angle included between :math:`a` and :math:`b` and the one included between :math:`a'` and :math:`b'` are right angles.
+**Proof.** We shall first consider the special case where the angle included between :g:`a <0042.g1:a>` and :g:`b <0042.g1:b>` and the one included between :g:`a' <0042.g1:a1>` and :g:`b' <0042.g1:b1>` are right angles.
 
-Moreover, we shall assume that the two triangles are laid off in one and the same right angle. Upon one of the sides of this right angle, we lay off from the vertex :math:`0` the segment :math:`1`, and through the extremity of this segment, we draw a straight line parallel to the hypotenuses of the two triangles.
+Moreover, we shall assume that the two triangles are laid off in one and the same right angle. Upon one of the sides of this right angle, we lay off from the vertex :math:`0` the segment :g:`1 <0042.g1:1>`, and through the extremity of this segment, we draw a straight line parallel to the hypotenuses of the two triangles.
 
-This parallel determines upon the other side of the right angle a segment :math:`e`. Then, according to our definition of the product of two segments, we have
+This parallel determines upon the other side of the right angle :g:`a <0042.g1:a>` segment :g:`e <0042.g1:e>`. Then, according to our definition of the product of two segments, we have
 
 .. math::
 
@@ -65,7 +65,7 @@ that is to say,
    :alt: Fig. 25 — Special right-triangle case of Theorem 22
    :caption: **Fig. 25.**
 
-Let us now return to the general case. In each of the two similar triangles, find the point of intersection of the bisectors of the three angles. Denote these points by :math:`S` and :math:`S'`. From these points let fall upon the sides of the triangles the perpendiculars :math:`r` and :math:`r'`, respectively. Denote the segments thus determined upon the sides of the triangles by
+Let us now return to the general case. In each of the two similar triangles, find the point of intersection of the bisectors of the three angles. Denote these points by :g:`S <0042.g2:S>` and :g:`S'`. From these points let fall upon the sides of the triangles the perpendiculars :g:`r <0042.g2:ra>` and :math:`r'`, respectively. Denote the segments thus determined upon the sides of the triangles by
 
 .. math::
 
@@ -106,13 +106,13 @@ From the theorem just demonstrated, we can easily deduce the fundamental theorem
 
 .. _grundlagen-townsend-thm-23:
 
-**Theorem 23.** If two parallel lines cut from the sides of an arbitrary angle the segments :math:`a,b` and :math:`a',b'` respectively, then we have always the proportion
+**Theorem 23.** If two parallel lines cut from the sides of an arbitrary angle the segments :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>` and :g:`a' <0042.g1:a1>`, :g:`b' <0042.g1:b1>` respectively, then we have always the proportion
 
 .. math::
 
    a: b = a': b'.
 
-Conversely, if the four segments :math:`a,b,a',b` fulfill this proportion and if :math:`a,a'` and :math:`b,b'` are laid off upon the two sides respectively of an arbitrary angle, then the straight lines joining the extremities of :math:`a` and :math:`b` and of :math:`a'` and :math:`b'` are parallel to each other.
+Conversely, if the four segments :g:`a <0042.g1:a>`, :g:`b <0042.g1:b>`, :g:`a' <0042.g1:a1>`, :g:`b <0042.g1:b>` fulfill this proportion and if :g:`a <0042.g1:a>`, :g:`a' <0042.g1:a1>` and :g:`b <0042.g1:b>`, :g:`b' <0042.g1:b1>` are laid off upon the two sides respectively of an arbitrary angle, then the straight lines joining the extremities of :g:`a <0042.g1:a>` and :g:`b <0042.g1:b>` and of :g:`a' <0042.g1:a1>` and :g:`b' <0042.g1:b1>` are parallel to each other.
 
 .. toctree::
    :hidden:

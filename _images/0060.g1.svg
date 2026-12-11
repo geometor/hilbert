@@ -32,6 +32,12 @@
       fill: none;
       transition: stroke 0.15s, stroke-width 0.15s;
     }
+    .geom-ang-arc {
+      fill: none;
+      stroke: var(--geom-assert);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+    }
     .geom-ang-mark {
       stroke: var(--geom-fg);
       stroke-width: 1.2;
@@ -46,10 +52,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 16px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -107,7 +113,7 @@
   </g>
   <g data-layer="elements" id="elements">
     <!-- Fixed Ellipse -->
-    <ellipse id="el-ellipse" data-id="E" data-ref="E" data-type="ellipse" cx="183.25" cy="203.38" rx="169.25" ry="85.88" class="geom-ellipse" />
+    <ellipse id="el-ellipse" data-id="E" data-ref="E" data-type="ellipse" cx="183.50" cy="203.20" rx="169.80" ry="86.50" class="geom-ellipse" />
     <!-- Left refracted line ABC -->
     <path id="el-ray-BA" data-id="/ A B /" data-ref="/ A B /" data-type="line" class="geom-line" d="M 13.00 365.00 L 41.97 316.31 L 70.93 267.61" />
     <path id="el-arc-AB" data-id="/ A B /" data-ref="/ A B /" data-type="arc" class="geom-arc" d="M 70.93 267.61 A 191.47 191.47 0 0 1 90.52 195.40" />
@@ -121,28 +127,28 @@
     <path id="el-arc-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="arc" class="geom-arc" d="M 287.27 135.63 A 105.92 105.92 0 0 0 255.91 280.93" />
     <path id="el-ray-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="line" class="geom-line" d="M 255.91 280.93 L 246.70 323.47 L 237.50 366.00" />
     <!-- Right ray B'D' -->
-    <path id="el-ray-B1D1" data-id="/ B1 D1 /" data-ref="/ B1 D1 /" data-type="line" class="geom-line" d="M 255.91 280.93 L 311.45 327.47 L 367.00 374.00" />
+    <path id="el-ray-B1D1" data-id="/ B1 D1 /" data-ref="/ B1 D1 /" data-type="line" class="geom-line" d="M 255.91 280.93 L 311.45 325.47 L 367.00 370.00" />
     <!-- Angle congruence arcs at B: single arc ABD, double arc CBD -->
-    <path id="el-ang-ABD" data-id="&lt; A B D )" data-ref="&lt; A B D )" data-type="angle" class="geom-ang-mark" d="M 82.95 210.62 A 17.00 17.00 0 0 1 73.59 193.90 A 17.00 17.00 0 0 1 85.74 179.09" />
-    <path id="el-ang-CBD-1" data-id="&lt; C B D )" data-ref="&lt; C B D )" data-type="angle" class="geom-ang-mark" d="M 84.62 175.25 A 21.00 21.00 0 0 1 92.38 174.48 A 21.00 21.00 0 0 1 99.88 176.60" />
-    <path id="el-ang-CBD-2" data-id="&lt; C B D )" data-ref="&lt; C B D )" data-type="angle" class="geom-ang-mark" d="M 83.21 170.45 A 26.00 26.00 0 0 1 92.82 169.50 A 26.00 26.00 0 0 1 102.10 172.12" />
+    <path id="el-ang-ABD" data-id="&lt; A B D )" data-ref="&lt; A B D )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 82.95 210.62 A 17.00 17.00 0 0 1 73.59 193.90 A 17.00 17.00 0 0 1 85.74 179.09" />
+    <path id="el-ang-CBD-1" data-id="&lt; C B D )" data-ref="&lt; C B D )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 84.62 173.25 A 22.00 22.00 0 0 1 92.38 172.48 A 22.00 22.00 0 0 1 99.88 174.60" />
+    <path id="el-ang-CBD-2" data-id="&lt; C B D )" data-ref="&lt; C B D )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 83.21 168.45 A 27.00 27.00 0 0 1 92.82 167.50 A 27.00 27.00 0 0 1 102.10 170.12" />
     <!-- Angle congruence arcs at B': single arc A'B'D', double arc C'B'D' -->
-    <path id="el-ang-A1B1D1" data-id="&lt; A1 B1 D1 )" data-ref="&lt; A1 B1 D1 )" data-type="angle" class="geom-ang-mark" d="M 245.19 264.05 A 20.00 20.00 0 0 1 270.95 267.76 A 20.00 20.00 0 0 1 271.24 293.78" />
-    <path id="el-ang-C1B1D1-1" data-id="&lt; C1 B1 D1 )" data-ref="&lt; C1 B1 D1 )" data-type="angle" class="geom-ang-mark" d="M 272.00 294.42 A 21.00 21.00 0 0 1 262.72 300.80 A 21.00 21.00 0 0 1 251.47 301.46" />
-    <path id="el-ang-C1B1D1-2" data-id="&lt; C1 B1 D1 )" data-ref="&lt; C1 B1 D1 )" data-type="angle" class="geom-ang-mark" d="M 275.84 297.63 A 26.00 26.00 0 0 1 264.34 305.53 A 26.00 26.00 0 0 1 250.41 306.35" />
+    <path id="el-ang-A1B1D1" data-id="&lt; A1 B1 D1 )" data-ref="&lt; A1 B1 D1 )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 245.19 264.05 A 20.00 20.00 0 0 1 270.95 267.76 A 20.00 20.00 0 0 1 271.24 293.78" />
+    <path id="el-ang-C1B1D1-1" data-id="&lt; C1 B1 D1 )" data-ref="&lt; C1 B1 D1 )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 272.00 294.42 A 21.00 21.00 0 0 1 262.72 300.80 A 21.00 21.00 0 0 1 251.47 301.46" />
+    <path id="el-ang-C1B1D1-2" data-id="&lt; C1 B1 D1 )" data-ref="&lt; C1 B1 D1 )" data-type="angle" class="geom-ang-mark geom-ang-arc" d="M 275.84 297.63 A 26.00 26.00 0 0 1 264.34 305.53 A 26.00 26.00 0 0 1 250.41 306.35" />
   </g>
   <g data-layer="points" id="points">
     <circle id="el-pt-B" data-id="B" data-ref="B" data-type="point" cx="90.52" cy="195.40" r="2.5" class="geom-point" />
     <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="255.91" cy="280.93" r="2.5" class="geom-point" />
   </g>
   <g data-layer="labels" id="labels">
-    <text id="lbl-A" data-id="A" data-ref="A" x="21.00" y="347.00" text-anchor="middle" class="geom-label">A</text>
+    <text id="lbl-A" data-id="A" data-ref="A" x="28.00" y="340.00" text-anchor="middle" class="geom-label">A</text>
     <text id="lbl-B" data-id="B" data-ref="B" x="104.52" y="205.40" text-anchor="middle" class="geom-label">B</text>
     <text id="lbl-C" data-id="C" data-ref="C" x="239.50" y="26.00" text-anchor="middle" class="geom-label">C</text>
     <text id="lbl-D" data-id="D" data-ref="D" x="56.00" y="56.00" text-anchor="middle" class="geom-label">D</text>
     <text id="lbl-A1" data-id="A1" data-ref="A1" x="328.50" y="35.00" text-anchor="middle" class="geom-label">A&#x2032;</text>
     <text id="lbl-B1" data-id="B1" data-ref="B1" x="231.91" y="274.93" text-anchor="middle" class="geom-label">B&#x2032;</text>
     <text id="lbl-C1" data-id="C1" data-ref="C1" x="219.50" y="360.00" text-anchor="middle" class="geom-label">C&#x2032;</text>
-    <text id="lbl-D1" data-id="D1" data-ref="D1" x="331.00" y="366.00" text-anchor="middle" class="geom-label">D&#x2032;</text>
+    <text id="lbl-D1" data-id="D1" data-ref="D1" x="323.00" y="366.00" text-anchor="middle" class="geom-label">D&#x2032;</text>
   </g>
 </svg>

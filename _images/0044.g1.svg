@@ -92,10 +92,10 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
-      font-size: 16px;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
+      font-size: 24px;
       font-weight: 700;
-      font-style: italic;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -176,7 +176,7 @@
     <path data-id="OX" data-ref="OX" class="geom-line geom-overlay" d="M 14.00 420.00 L 403.50 420.00 L 793.00 420.00" />
     <path data-id="OY" data-ref="OY" class="geom-line geom-overlay" d="M 173.00 426.00 L 173.00 240.50 L 173.00 55.00" />
     <path data-id="l" data-ref="l" class="geom-line geom-overlay" d="M 44.00 508.17 L 361.00 291.51 L 678.00 74.86" />
-    <path data-id="l1" data-ref="l1" class="geom-line geom-overlay" d="M 350.06 587.00 L 622.53 400.78 L 895.00 214.56" />
+    <path data-id="M 324.08 584.66 L 603.04 394.00 L 882.00 203.34" data-ref="l1" class="geom-line geom-overlay" d="M 324.08 584.66 L 603.04 394.00 L 882.00 203.34" />
     <path data-id="/ C a /" data-ref="/ C a /" class="geom-line geom-overlay" d="M 312.00 325.00 L 312.00 372.50 L 312.00 420.00" />
     <path data-id="/ C b /" data-ref="/ C b /" class="geom-line geom-overlay" d="M 312.00 325.00 L 242.50 325.00 L 173.00 325.00" />
     <path data-id="/ P x /" data-ref="/ P x /" class="geom-line geom-overlay" d="M 394.00 268.96 L 394.00 344.48 L 394.00 420.00" />
@@ -188,13 +188,13 @@
     <path d="M 775.00 412.00 L 793.00 420.00 L 775.00 428.00" class="geom-bold" />
     <path d="M 165.00 73.00 L 173.00 55.00 L 181.00 73.00" class="geom-bold" />
     <path data-id="l" data-ref="l" data-type="line" class="geom-bold" d="M 44.00 508.17 L 361.00 291.51 L 678.00 74.86" />
-    <path data-id="l1" data-ref="l1" data-type="line" class="geom-bold" d="M 350.06 587.00 L 622.53 400.78 L 895.00 214.56" />
+    <path data-id="M 324.08 584.66 L 603.04 394.00 L 882.00 203.34" data-ref="l1" data-type="line" class="geom-bold" d="M 324.08 584.66 L 603.04 394.00 L 882.00 203.34" />
   </g>
   <g data-layer="points" id="points">
     <circle data-id="O" data-ref="O" data-type="point" cx="173.00" cy="420.00" r="3.2" class="geom-point" />
     <circle data-id="a" data-ref="a" data-type="point" cx="312.00" cy="420.00" r="3.2" class="geom-point" />
     <circle data-id="x" data-ref="x" data-type="point" cx="394.00" cy="420.00" r="3.2" class="geom-point" />
-    <circle data-id="c" data-ref="c" data-type="point" cx="594.41" cy="420.00" r="3.2" class="geom-point" />
+    <circle data-id="c" data-ref="c" data-type="point" cx="565.00" cy="420.00" r="3.2" class="geom-point" />
     <circle data-id="b" data-ref="b" data-type="point" cx="173.00" cy="325.00" r="3.2" class="geom-point" />
     <circle data-id="y" data-ref="y" data-type="point" cx="173.00" cy="268.96" r="3.2" class="geom-point" />
     <circle data-id="C" data-ref="C" data-type="point" cx="312.00" cy="325.00" r="3.2" class="geom-point" />
@@ -206,12 +206,12 @@
     <text data-id="O" data-ref="O" x="161.00" y="442.00" text-anchor="end" class="geom-label">O</text>
     <text data-id="a" data-ref="a" x="312.00" y="446.00" text-anchor="middle" class="geom-label">a</text>
     <text data-id="x" data-ref="x" x="394.00" y="446.00" text-anchor="middle" class="geom-label">x</text>
-    <text data-id="c" data-ref="c" x="602.41" y="446.00" text-anchor="middle" class="geom-label">c</text>
+    <text data-id="c" data-ref="c" x="573.00" y="448.00" text-anchor="middle" class="geom-label">c</text>
     <text data-id="b" data-ref="b" x="155.00" y="331.00" text-anchor="end" class="geom-label">b</text>
     <text data-id="y" data-ref="y" x="155.00" y="274.96" text-anchor="end" class="geom-label">y</text>
     <text data-id="C" data-ref="C" x="326.00" y="347.00" text-anchor="start" class="geom-label">C</text>
     <text data-id="P" data-ref="P" x="408.00" y="290.96" text-anchor="start" class="geom-label">P</text>
     <text data-id="l" data-ref="l" x="618.00" y="84.86" text-anchor="end" class="geom-label">l</text>
-    <text data-id="l1" data-ref="l1" x="847.00" y="272.56" text-anchor="start" class="geom-label">l′</text>
+    <text data-id="M 324.08 584.66 L 603.04 394.00 L 882.00 203.34" data-ref="l1" x="854.00" y="267.35" text-anchor="start" class="geom-label">l′</text>
   </g>
 </svg>

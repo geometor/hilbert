@@ -25,7 +25,7 @@ Preface & Introduction
 Translator's Preface (1902)
 ---------------------------
 
-The material contained in the following translation was given in substance by Professor Hilbert as a course of lectures on euclidean geometry at the University of Göttingen during the winter semester of 1898–1899. The results of his investigation were re-arranged and put into the form in which they appear here as a memorial address published in connection with the celebration at the unveiling of the Gauss-Weber monument at Göttingen, in June, 1899. In the French edition, which appeared soon after, Professor Hilbert made some additions, particularly in the concluding remarks, where he gave an account of the results of a recent investigation made by Dr. Dehn. These additions have been incorporated in the following translation.
+The material contained in the following translation was given in substance by Professor :person:`Hilbert <hilbert>` as a course of lectures on euclidean geometry at the University of Göttingen during the winter semester of 1898–1899. The results of his investigation were re-arranged and put into the form in which they appear here as a memorial address published in connection with the celebration at the unveiling of the :person:`Gauss <gauss>`-:person:`Weber <weber>` monument at Göttingen, in June, 1899. In the French edition, which appeared soon after, Professor Hilbert made some additions, particularly in the concluding remarks, where he gave an account of the results of a recent investigation made by Dr. Dehn. These additions have been incorporated in the following translation.
 
 As a basis for the analysis of our intuition of space, Professor Hilbert commences his discussion by considering three systems of things which he calls points, straight lines, and planes, and sets up a system of axioms connecting these elements in their mutual relations. The purpose of his investigations is to discuss systematically the relations of these axioms to one another and also the bearing of each upon the logical development of euclidean geometry. Among the important results obtained, the following are worthy of special mention:
 
@@ -39,7 +39,7 @@ As a basis for the analysis of our intuition of space, Professor Hilbert commenc
 
 5. A variety of algebras of segments are introduced in accordance with the laws of arithmetic.
 
-This development and discussion of the foundation principles of geometry is not only of mathematical but of pedagogical importance. Hoping that through an English edition these important results of Professor Hilbert's investigation may be made more accessible to English speaking students and teachers of geometry, I have undertaken, with his permission, this translation. In its preparation, I have had the assistance of many valuable suggestions from Professor Osgood of Harvard, Professor Moore of Chicago, and Professor Halsted of Texas. I am also under obligations to Mr. Henry Coar and Mr. Arthur Bell for reading the proof.
+This development and discussion of the foundation principles of geometry is not only of mathematical but of pedagogical importance. Hoping that through an English edition these important results of Professor Hilbert's investigation may be made more accessible to English speaking students and teachers of geometry, I have undertaken, with his permission, this translation. In its preparation, I have had the assistance of many valuable suggestions from Professor Osgood of Harvard, Professor :person:`Moore <moore>` of Chicago, and Professor Halsted of Texas. I am also under obligations to Mr. Henry Coar and Mr. Arthur Bell for reading the proof.
 
 | **E. J. Townsend**
 | *University of Illinois.*
@@ -65,7 +65,7 @@ The following investigation is a new attempt to choose for geometry a *simple* a
 
 .. rubric:: Footnotes
 
-.. [#fn1] Compare the comprehensive and explanatory report of G. Veronese, *Grundzüge der Geometrie*, German translation by A. Schepp, Leipzig, 1894 (Appendix). See also F. Klein, “Zur ersten Verteilung des Lobatschefskiy-Preises,” *Math. Ann.*, Vol. 50.
+.. [#fn1] Compare the comprehensive and explanatory report of :person:`G. Veronese <veronese>`, :cite:`*Grundzüge der Geometrie* <veronese:1894>`, German translation by :person:`A. Schepp <schepp>`, Leipzig, 1894 (Appendix). See also :person:`F. Klein <klein>`, :cite:`“Zur ersten Verteilung des Lobatschefskiy-Preises,” *Math. Ann.*, Vol. 50 <klein:1897>` (cf. :person:`Lobachevsky <lobachevsky>`).
 
 .. toctree::
    :hidden:

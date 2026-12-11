@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_24/" />
-  <meta name="description" content="Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality…" />
+  <meta name="description" content="Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 24 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality…" />
+  <meta property="og:description" content="Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_05/sec_24/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 24 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality…" />
+  <meta name="twitter:description" content="Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -128,13 +128,13 @@
         <p>We adopt in the plane two fixed straight lines <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span> intersecting at the point <span class="geom-ref" data-ref="0062.g1:O" title="O">O</span>, and henceforth we calculate only with such <a class="term-ref glossary-term" id="occ-term-strecke-1" href="../../glossary.html#term-strecke" data-term="strecke" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">segments</a> whose initial point is <span class="geom-ref" data-ref="0062.g1:O" title="O">O</span> and whose endpoints lie upon one of these two fixed straight lines. We also designate the point <span class="geom-ref" data-ref="0062.g1:O" title="O">O</span> alone as a segment and call it the segment <span class="math notranslate nohighlight">\(0\)</span>, in symbols</p>
         <div class="math notranslate nohighlight">
         \[OO = 0 \quad \text{or} \quad 0 = OO.\]</div>
-        <p>Let <span class="geom-ref" data-ref="0062.g1:E" title="E">E</span> and <span class="geom-ref" data-ref="0062.g1:E1" title="E1">E′</span> each be a definite point on the fixed straight lines through <span class="geom-ref" data-ref="0062.g1:O" title="O">O</span>; then we designate the two segments <span class="geom-ref" data-ref="0062.g1:/ O E /" title="/ O E /">OE</span> and <span class="math notranslate nohighlight">\(OE'\)</span> as the segments <span class="math notranslate nohighlight">\(1\)</span>, in symbols:</p>
+        <p>Let <span class="geom-ref" data-ref="0062.g1:E" title="E">E</span> and <span class="geom-ref" data-ref="0062.g1:E1" title="E1">E′</span> each be a definite point on the fixed straight lines through <span class="geom-ref" data-ref="0062.g1:O" title="O">O</span>; then we designate the two segments <span class="geom-ref" data-ref="0062.g1:/ O E /" title="/ O E /">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE'</span> as the segments <span class="math notranslate nohighlight">\(1\)</span>, in symbols:</p>
         <div class="math notranslate nohighlight">
         \[OE = OE' = 1 \quad \text{or} \quad 1 = OE = OE'.\]</div>
-        <p>We call the straight line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span> briefly the <em>unit line</em> (<em>Einheitsgerade</em>). Further, if <span class="geom-ref" data-ref="0062.g1:A" title="A">A</span> and <span class="geom-ref" data-ref="0062.g1:A1" title="A1">A′</span> are points on the straight lines <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span> respectively, and the joining line <span class="geom-ref" data-ref="0062.g1:/ A A1 /" title="/ A A1 /">AA′</span> runs parallel to <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>, we call the segments <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> and <span class="math notranslate nohighlight">\(OA'\)</span> equal to one another, in symbols:</p>
+        <p>We call the straight line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span> briefly the <em>unit line</em> (<em>Einheitsgerade</em>). Further, if <span class="geom-ref" data-ref="0062.g1:A" title="A">A</span> and <span class="geom-ref" data-ref="0062.g1:A1" title="A1">A′</span> are points on the straight lines <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span> respectively, and the joining line <span class="geom-ref" data-ref="0062.g1:/ A A1 /" title="/ A A1 /">AA′</span> runs parallel to <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>, we call the segments <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> and <span class="geom-ref" data-ref="0062.g1:O; 0062.g1:A1" title="O; A1">OA'</span> <span class="geom-eq-ref" data-assert-equal="0062.g1:/ O A / = 0062.g1:/ O E /" title="/ O A / = / O E /">equal</span> to one another, in symbols:</p>
         <div class="math notranslate nohighlight">
         \[OA = OA' \quad \text{or} \quad OA' = OA.\]</div>
-        <p>To define first the sum of the segments <span class="math notranslate nohighlight">\(a =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> and <span class="math notranslate nohighlight">\(b =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O B /" title="/ O B /">OB</span>, construct <span class="geom-ref" data-ref="0062.g1:/ A A1 /" title="/ A A1 /">AA′</span> parallel to the unit line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>, and draw through <span class="geom-ref" data-ref="0062.g1:A1" title="A1">A′</span> a <span class="geom-ref" data-ref="0062.g1:/ A1 A2 /" title="/ A1 A2 /">parallel</span> to <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and through <span class="geom-ref" data-ref="0062.g1:B" title="B">B</span> a <span class="geom-ref" data-ref="0062.g1:/ B A2 /" title="/ B A2 /">parallel</span> to <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span>. Let these two parallels intersect at <span class="geom-ref" data-ref="0062.g1:A2" title="A2">A″</span>. Finally, draw through <span class="geom-ref" data-ref="0062.g1:A2" title="A2">A″</span> a <span class="geom-ref" data-ref="0062.g1:/ C C1 /" title="/ C C1 /">parallel</span> to the unit line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>; let it meet the fixed straight lines <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span> at <span class="geom-ref" data-ref="0062.g1:C" title="C">C</span> and <span class="geom-ref" data-ref="0062.g1:C1" title="C1">C′</span>: then <span class="math notranslate nohighlight">\(c =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O C /" title="/ O C /">OC</span> <span class="math notranslate nohighlight">\(= OC'\)</span> is called the <em>sum</em> of the segment <span class="math notranslate nohighlight">\(a =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> with the segment <span class="math notranslate nohighlight">\(b =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O B /" title="/ O B /">OB</span>, in symbols:</p>
+        <p>To define first the sum of the segments <span class="math notranslate nohighlight">\(a =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> and <span class="math notranslate nohighlight">\(b =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O B /" title="/ O B /">OB</span>, construct <span class="geom-ref" data-ref="0062.g1:/ A A1 /" title="/ A A1 /">AA′</span> parallel to the unit line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>, and draw through <span class="geom-ref" data-ref="0062.g1:A1" title="A1">A′</span> a <span class="geom-ref" data-ref="0062.g1:/ A1 A2 /" title="/ A1 A2 /">parallel</span> to <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and through <span class="geom-ref" data-ref="0062.g1:B" title="B">B</span> a <span class="geom-ref" data-ref="0062.g1:/ B A2 /" title="/ B A2 /">parallel</span> to <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span>. Let these two parallels intersect at <span class="geom-ref" data-ref="0062.g1:A2" title="A2">A″</span>. Finally, draw through <span class="geom-ref" data-ref="0062.g1:A2" title="A2">A″</span> a <span class="geom-ref" data-ref="0062.g1:/ C C1 /" title="/ C C1 /">parallel</span> to the unit line <span class="geom-ref" data-ref="0062.g1:/ E E1 /" title="/ E E1 /">EE′</span>; let it meet the fixed straight lines <span class="geom-ref" data-ref="0062.g1:[ O E ]" title="[ O E ]">OE</span> and <span class="geom-ref" data-ref="0062.g1:[ O E1 ]" title="[ O E1 ]">OE′</span> at <span class="geom-ref" data-ref="0062.g1:C" title="C">C</span> and <span class="geom-ref" data-ref="0062.g1:C1" title="C1">C′</span>: then <span class="math notranslate nohighlight">\(c =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O C /" title="/ O C /">OC</span> <span class="geom-ref" data-ref="0063.g1:/ O C1 /" title="/ O C1 /">= OC'</span> is called the <em>sum</em> of the segment <span class="math notranslate nohighlight">\(a =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O A /" title="/ O A /">OA</span> with the segment <span class="math notranslate nohighlight">\(b =\)</span> <span class="geom-ref" data-ref="0062.g1:/ O B /" title="/ O B /">OB</span>, in symbols:</p>
         <div class="math notranslate nohighlight">
         \[c = a + b \quad \text{or} \quad a + b = c.\]</div>
         <figure class="photon-picture photon-svg">
@@ -143,7 +143,7 @@
             svg[data-svg-scope="s-2e59112d"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-2e59112d"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
             svg[data-svg-scope="s-2e59112d"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-2e59112d"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-2e59112d"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-2e59112d"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
             svg[data-svg-scope="s-2e59112d"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
             svg[data-svg-scope="s-2e59112d"] [data-ref]:hover, svg[data-svg-scope="s-2e59112d"] [data-id]:hover, svg[data-svg-scope="s-2e59112d"] .highlight, svg[data-svg-scope="s-2e59112d"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
@@ -202,16 +202,16 @@
           <g data-layer="labels" id="labels">
             <text id="lbl-O" data-id="O" data-ref="O" x="23.50" y="199.50" text-anchor="middle" class="geom-label">O</text>
             <text id="lbl-A" data-id="A" data-ref="A" x="99.50" y="199.50" text-anchor="middle" class="geom-label">A</text>
-            <text id="lbl-a" data-id="a" data-ref="/ O A /" x="99.50" y="215.50" text-anchor="middle" class="geom-label">a</text>
+            <text id="lbl-a" data-id="a" data-ref="/ O A /" x="99.50" y="219.00" text-anchor="middle" class="geom-label">a</text>
             <text id="lbl-E" data-id="E" data-ref="E" x="194.50" y="199.50" text-anchor="middle" class="geom-label">E</text>
-            <text id="lbl-1" data-id="1" data-ref="/ O E /" x="194.50" y="215.50" text-anchor="middle" class="geom-label">1</text>
+            <text id="lbl-1" data-id="1" data-ref="/ O E /" x="194.50" y="219.00" text-anchor="middle" class="geom-label">1</text>
             <text id="lbl-B" data-id="B" data-ref="B" x="242.50" y="199.50" text-anchor="middle" class="geom-label">B</text>
-            <text id="lbl-b" data-id="b" data-ref="/ O B /" x="242.50" y="215.50" text-anchor="middle" class="geom-label">b</text>
+            <text id="lbl-b" data-id="b" data-ref="/ O B /" x="242.50" y="219.00" text-anchor="middle" class="geom-label">b</text>
             <text id="lbl-C" data-id="C" data-ref="C" x="312.50" y="199.50" text-anchor="middle" class="geom-label">C</text>
-            <text id="lbl-ab" data-id="c" data-ref="/ O C /" x="312.50" y="215.50" text-anchor="middle" class="geom-label">a+b</text>
-            <text id="lbl-A1" data-id="A1" data-ref="A1" x="34.74" y="148.12" text-anchor="middle" class="geom-label">a, A&#x2032;</text>
-            <text id="lbl-E1" data-id="E1" data-ref="E1" x="67.00" y="100.10" text-anchor="middle" class="geom-label">1, E&#x2032;</text>
-            <text id="lbl-C1" data-id="C1" data-ref="C1" x="99.55" y="40.46" text-anchor="middle" class="geom-label">a+b, C&#x2032;</text>
+            <text id="lbl-ab" data-id="c" data-ref="/ O C /" x="312.50" y="219.00" text-anchor="middle" class="geom-label">a+b</text>
+            <text id="lbl-A1" data-id="A1" data-ref="A1" x="29.00" y="146.00" text-anchor="middle" class="geom-label">a, A&#x2032;</text>
+            <text id="lbl-E1" data-id="E1" data-ref="E1" x="60.00" y="98.00" text-anchor="middle" class="geom-label">1, E&#x2032;</text>
+            <text id="lbl-C1" data-id="C1" data-ref="C1" x="94.00" y="35.00" text-anchor="middle" class="geom-label">a+b, C&#x2032;</text>
             <text id="lbl-A2" data-id="A2" data-ref="A2" x="285.74" y="140.12" text-anchor="middle" class="geom-label">A&#x2033;</text>
           </g>
         </svg>
@@ -226,7 +226,7 @@
             svg[data-svg-scope="s-44f65bf7"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-44f65bf7"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
             svg[data-svg-scope="s-44f65bf7"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-44f65bf7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-44f65bf7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-44f65bf7"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
             svg[data-svg-scope="s-44f65bf7"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
             svg[data-svg-scope="s-44f65bf7"] [data-ref]:hover, svg[data-svg-scope="s-44f65bf7"] [data-id]:hover, svg[data-svg-scope="s-44f65bf7"] .highlight, svg[data-svg-scope="s-44f65bf7"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
@@ -408,7 +408,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

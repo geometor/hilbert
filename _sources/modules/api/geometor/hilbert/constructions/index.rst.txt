@@ -1,0 +1,127 @@
+geometor.hilbert.constructions
+==============================
+
+.. py:module:: geometor.hilbert.constructions
+
+.. autoapi-nested-parse::
+
+   Exact symbolic geometric constructions and independence proofs for *Grundlagen*.
+
+   Implements exact SymPy / ``geometor.model`` models (using targeted
+   ``auto_intersect=False`` DAGs) for foundational theorems and counterexamples in
+   David Hilbert's *Grundlagen der Geometrie* (1899):
+
+   - **Theorem 21 (§ 14)**: Affine Pascal's (Pappus's) Theorem over two lines.
+   - **Theorem 32 (§ 22)**: Affine Desargues's Theorem of perspective triangles.
+   - **Theorem 33 (§ 23)**: Hilbert's 1899 non-Desarguesian ellipse-refraction plane.
+   - **Theorem 40 (§ 36)**: Parallel and perpendicular constructions using
+     straightedge and segment-transporter alone (Problems 2 and 5).
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.hilbert.constructions.EllipseRefractionResult
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.hilbert.constructions.build_pascal_affine
+   geometor.hilbert.constructions.build_desargues_affine
+   geometor.hilbert.constructions.verify_non_desarguesian_ellipse
+   geometor.hilbert.constructions.build_parallel_without_compass
+   geometor.hilbert.constructions.build_perpendicular_without_compass
+
+
+Module Contents
+---------------
+
+.. py:function:: build_pascal_affine(model: geometor.model.Model | None = None, *, a: sympy.Rational | None = None, b: sympy.Rational | None = None, c: sympy.Rational | None = None, a1_t: sympy.Rational | None = None, slope: sympy.Rational | None = None) -> dict[str, Any]
+
+   Verify Hilbert's affine specialization of Pascal's Theorem (§ 14, Fig. 16).
+
+   Given points ``A, B, C`` on line ``l_1`` and ``A1`` on an intersecting
+   line ``l_2`` through ``O``, construct ``C1`` on ``l_2`` so ``AC1 || CA1``
+   and ``B1`` on ``l_2`` so ``CB1 || BC1``, then demonstrate ``BA1 || AB1``.
+
+
+.. py:function:: build_desargues_affine(model: geometor.model.Model | None = None, *, scale: sympy.Rational | None = None) -> dict[str, Any]
+
+   Verify Hilbert's affine Desargues's Theorem (§ 22, Unnumbered Fig.).
+
+   Construct perspective triangles ``ABC`` and ``A1 B1 C1`` from center ``O``
+   with ``AB || A1B1`` and ``BC || B1C1``, then demonstrate ``AC || A1C1``.
+
+
+.. py:class:: EllipseRefractionResult
+
+   Exact symbolic witnesses from Hilbert's § 23 ellipse-refraction plane.
+
+
+   .. py:attribute:: model
+      :type:  geometor.model.Model
+
+
+   .. py:attribute:: f_point
+      :type:  sympy.geometry.Point
+
+
+   .. py:attribute:: p_point
+      :type:  sympy.geometry.Point
+
+
+   .. py:attribute:: q_point
+      :type:  sympy.geometry.Point
+
+
+   .. py:attribute:: y_axis_x_intercept
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: diag_x_intercept
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: max_tangent_bound_sq
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: f_x_sq
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: x_intercepts_differ
+      :type:  bool
+
+
+.. py:function:: verify_non_desarguesian_ellipse() -> EllipseRefractionResult
+
+   Verify Hilbert's 1899 non-Desarguesian ellipse-refraction plane (§ 23, Figs. 36 & 38).
+
+   On ellipse ``x^2 + 4 y^2 = 1`` with focal-axis point ``F = (3/2, 0)``:
+
+   - Doubly tangent symmetric circles intercept ``+X`` at most at
+     ``sqrt(7)/2 < 3/2``.
+   - In Fig. 38, the refracted ``Y``-axis circle through ``(0, +-1/2), F``
+     and the refracted diagonal circle through ``(+-3/5, +-2/5), F`` meet
+     the ``X``-axis at strictly distinct exact rational coordinates inside
+     the ellipse, witnessing the failure of Desargues's Theorem without
+     Congruence Axiom IV 6.
+
+
+.. py:function:: build_parallel_without_compass(model: geometor.model.Model | None = None, *, a_x: sympy.Rational | None = None, b_x: sympy.Rational | None = None, p_coords: tuple[sympy.Rational, sympy.Rational] | None = None) -> dict[str, Any]
+
+   Construct a parallel through ``P`` to ``AB`` via line + segment-transporter (§ 36, Fig. 48).
+
+
+.. py:function:: build_perpendicular_without_compass(model: geometor.model.Model | None = None) -> dict[str, Any]
+
+   Construct a perpendicular to ``BC`` via orthocenter ``H`` of ``BCF`` (§ 36, Fig. 49).
+
+

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_19/" />
-  <meta name="description" content="Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and…" />
+  <meta name="description" content="The well-known line of reasoning of Euclid illustrated in the accompanying figures yields the theorem:" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="§ 19 — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and…" />
+  <meta property="og:description" content="The well-known line of reasoning of Euclid illustrated in the accompanying figures yields the theorem:" />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_04/sec_19/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="§ 19 — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Proves parallelograms and triangles of equal base and altitude are of equal content (Theorems 25-27), exhibits a non-Archimedean pair that is of equal content yet not equidecomposable, and…" />
+  <meta name="twitter:description" content="The well-known line of reasoning of Euclid illustrated in the accompanying figures yields the theorem:" />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -120,7 +120,7 @@
           </div>
         </div>
       </header>
-      <div class="content body book-content folio-book-page" role="main">
+      <div class="content body book-content folio-book-page has-margin-rail" role="main">
         <section class="level-1" id="grundlagen-en-s19">
         <span id="id1"></span><h1>§ 19<a class="headerlink" href="#grundlagen-en-s19" title="Link to this heading">¶</a></h1>
         <p class="book-page-subtitle">Parallelograms and Triangles with Equal Base and Altitude</p>
@@ -138,7 +138,7 @@
             svg[data-svg-scope="s-ea9b888b"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
             svg[data-svg-scope="s-ea9b888b"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
             svg[data-svg-scope="s-ea9b888b"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-ea9b888b"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-ea9b888b"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-ea9b888b"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-ea9b888b"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-ea9b888b"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
@@ -167,61 +167,73 @@
             </marker>
           </defs>
           <g data-layer="graphics" id="graphics">
-            <polygon data-id="P1" data-ref="P1" data-type="polygon" points="58.00,232.50 306.00,232.50 262.00,15.00 14.00,15.00" class="geom-polygon" />
-            <polygon data-id="P2" data-ref="P2" data-type="polygon" points="58.00,232.50 306.00,232.50 448.00,15.00 200.00,15.00" class="geom-polygon" />
-            <polygon data-id="T1" data-ref="T1" data-type="polygon" points="58.00,232.50 14.00,15.00 200.00,15.00" class="geom-polygon" />
-            <polygon data-id="T2" data-ref="T2" data-type="polygon" points="306.00,232.50 262.00,15.00 448.00,15.00" class="geom-polygon" />
-            <path data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 58.00 232.50 L 182.00 232.50 L 306.00 232.50" />
-            <path data-id="/ D F /" data-ref="/ D F /" data-type="segment" class="geom-bold" d="M 14.00 15.00 L 231.00 15.00 L 448.00 15.00" />
-            <path data-id="/ A D /" data-ref="/ A D /" data-type="segment" class="geom-bold" d="M 58.00 232.50 L 36.00 123.75 L 14.00 15.00" />
-            <path data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 306.00 232.50 L 284.00 123.75 L 262.00 15.00" />
-            <path data-id="/ A E /" data-ref="/ A E /" data-type="segment" class="geom-bold" d="M 58.00 232.50 L 129.00 123.75 L 200.00 15.00" />
-            <path data-id="/ B F /" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 306.00 232.50 L 377.00 123.75 L 448.00 15.00" />
-            <polygon data-id="P3" data-ref="P3" data-type="polygon" points="556.00,232.50 792.00,232.50 764.00,15.00 528.00,15.00" class="geom-polygon" />
-            <polygon data-id="P4" data-ref="P4" data-type="polygon" points="556.00,232.50 792.00,232.50 1282.00,15.00 1046.00,15.00" class="geom-polygon" />
-            <polygon data-id="T3" data-ref="T3" data-type="polygon" points="556.00,232.50 528.00,15.00 1046.00,15.00" class="geom-polygon" />
-            <polygon data-id="T4" data-ref="T4" data-type="polygon" points="792.00,232.50 764.00,15.00 1282.00,15.00" class="geom-polygon" />
-            <path data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="segment" class="geom-bold" d="M 556.00 232.50 L 674.00 232.50 L 792.00 232.50" />
-            <path data-id="/ D1 C1 /" data-ref="/ D1 C1 /" data-type="segment" class="geom-bold" d="M 528.00 15.00 L 646.00 15.00 L 764.00 15.00" />
-            <path data-id="/ E1 F1 /" data-ref="/ E1 F1 /" data-type="segment" class="geom-bold" d="M 1046.00 15.00 L 1164.00 15.00 L 1282.00 15.00" />
-            <path data-id="/ A1 D1 /" data-ref="/ A1 D1 /" data-type="segment" class="geom-bold" d="M 556.00 232.50 L 542.00 123.75 L 528.00 15.00" />
-            <path data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="segment" class="geom-bold" d="M 792.00 232.50 L 778.00 123.75 L 764.00 15.00" />
-            <path data-id="/ A1 E1 /" data-ref="/ A1 E1 /" data-type="segment" class="geom-bold" d="M 556.00 232.50 L 801.00 123.75 L 1046.00 15.00" />
-            <path data-id="/ B1 F1 /" data-ref="/ B1 F1 /" data-type="segment" class="geom-bold" d="M 792.00 232.50 L 1037.00 123.75 L 1282.00 15.00" />
+            <polygon data-id="P1" data-ref="P1" data-type="polygon" points="59.50,239.50 304.00,239.50 259.50,17.50 14.50,17.50" class="geom-polygon" />
+            <polygon data-id="P2" data-ref="P2" data-type="polygon" points="59.50,239.50 304.00,239.50 446.00,17.50 200.00,17.50" class="geom-polygon" />
+            <polygon data-id="T1" data-ref="T1" data-type="polygon" points="59.50,239.50 14.50,17.50 200.00,17.50" class="geom-polygon" />
+            <polygon data-id="T2" data-ref="T2" data-type="polygon" points="304.00,239.50 259.50,17.50 446.00,17.50" class="geom-polygon" />
+            <polygon data-id="P3" data-ref="P3" data-type="polygon" points="556.00,226.50 792.00,226.50 766.00,17.50 529.00,17.50" class="geom-polygon" />
+            <polygon data-id="P4" data-ref="P4" data-type="polygon" points="556.00,226.50 792.00,226.50 1281.00,17.50 1065.00,17.50" class="geom-polygon" />
+            <polygon data-id="T3" data-ref="T3" data-type="polygon" points="556.00,226.50 529.00,17.50 1065.00,17.50" class="geom-polygon" />
+            <polygon data-id="T4" data-ref="T4" data-type="polygon" points="792.00,226.50 766.00,17.50 1281.00,17.50" class="geom-polygon" />
           </g>
           <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-            <polygon data-id="P1" data-ref="P1" points="58.00,232.50 306.00,232.50 262.00,15.00 14.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="P2" data-ref="P2" points="58.00,232.50 306.00,232.50 448.00,15.00 200.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="T1" data-ref="T1" points="58.00,232.50 14.00,15.00 200.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="T2" data-ref="T2" points="306.00,232.50 262.00,15.00 448.00,15.00" class="geom-polygon geom-overlay" />
-            <path data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 58.00 232.50 L 182.00 232.50 L 306.00 232.50" />
-            <path data-id="/ D F /" data-ref="/ D F /" class="geom-line geom-overlay" d="M 14.00 15.00 L 231.00 15.00 L 448.00 15.00" />
-            <path data-id="/ A D /" data-ref="/ A D /" class="geom-line geom-overlay" d="M 58.00 232.50 L 36.00 123.75 L 14.00 15.00" />
-            <path data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 306.00 232.50 L 284.00 123.75 L 262.00 15.00" />
-            <path data-id="/ A E /" data-ref="/ A E /" class="geom-line geom-overlay" d="M 58.00 232.50 L 129.00 123.75 L 200.00 15.00" />
-            <path data-id="/ B F /" data-ref="/ B F /" class="geom-line geom-overlay" d="M 306.00 232.50 L 377.00 123.75 L 448.00 15.00" />
-            <polygon data-id="P3" data-ref="P3" points="556.00,232.50 792.00,232.50 764.00,15.00 528.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="P4" data-ref="P4" points="556.00,232.50 792.00,232.50 1282.00,15.00 1046.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="T3" data-ref="T3" points="556.00,232.50 528.00,15.00 1046.00,15.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="T4" data-ref="T4" points="792.00,232.50 764.00,15.00 1282.00,15.00" class="geom-polygon geom-overlay" />
-            <path data-id="/ A1 B1 /" data-ref="/ A1 B1 /" class="geom-line geom-overlay" d="M 556.00 232.50 L 674.00 232.50 L 792.00 232.50" />
-            <path data-id="/ D1 C1 /" data-ref="/ D1 C1 /" class="geom-line geom-overlay" d="M 528.00 15.00 L 646.00 15.00 L 764.00 15.00" />
-            <path data-id="/ E1 F1 /" data-ref="/ E1 F1 /" class="geom-line geom-overlay" d="M 1046.00 15.00 L 1164.00 15.00 L 1282.00 15.00" />
-            <path data-id="/ A1 D1 /" data-ref="/ A1 D1 /" class="geom-line geom-overlay" d="M 556.00 232.50 L 542.00 123.75 L 528.00 15.00" />
-            <path data-id="/ B1 C1 /" data-ref="/ B1 C1 /" class="geom-line geom-overlay" d="M 792.00 232.50 L 778.00 123.75 L 764.00 15.00" />
-            <path data-id="/ A1 E1 /" data-ref="/ A1 E1 /" class="geom-line geom-overlay" d="M 556.00 232.50 L 801.00 123.75 L 1046.00 15.00" />
-            <path data-id="/ B1 F1 /" data-ref="/ B1 F1 /" class="geom-line geom-overlay" d="M 792.00 232.50 L 1037.00 123.75 L 1282.00 15.00" />
+            <polygon data-id="P1" data-ref="P1" points="59.50,239.50 304.00,239.50 259.50,17.50 14.50,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="P2" data-ref="P2" points="59.50,239.50 304.00,239.50 446.00,17.50 200.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="T1" data-ref="T1" points="59.50,239.50 14.50,17.50 200.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="T2" data-ref="T2" points="304.00,239.50 259.50,17.50 446.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="P3" data-ref="P3" points="556.00,226.50 792.00,226.50 766.00,17.50 529.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="P4" data-ref="P4" points="556.00,226.50 792.00,226.50 1281.00,17.50 1065.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="T3" data-ref="T3" points="556.00,226.50 529.00,17.50 1065.00,17.50" class="geom-polygon geom-overlay" />
+            <polygon data-id="T4" data-ref="T4" points="792.00,226.50 766.00,17.50 1281.00,17.50" class="geom-polygon geom-overlay" />
+            <path id="hl-seg-AB" data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 59.50 239.50 L 181.75 239.50 L 304.00 239.50" />
+            <path id="hl-seg-DF" data-id="/ D F /" data-ref="/ D F /" class="geom-line geom-overlay" d="M 14.50 17.50 L 230.25 17.50 L 446.00 17.50" />
+            <path id="hl-seg-AD" data-id="/ A D /" data-ref="/ A D /" class="geom-line geom-overlay" d="M 59.50 239.50 L 37.00 128.50 L 14.50 17.50" />
+            <path id="hl-seg-BC" data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 304.00 239.50 L 281.75 128.50 L 259.50 17.50" />
+            <path id="hl-seg-AE" data-id="/ A E /" data-ref="/ A E /" class="geom-line geom-overlay" d="M 59.50 239.50 L 129.75 128.50 L 200.00 17.50" />
+            <path id="hl-seg-BF" data-id="/ B F /" data-ref="/ B F /" class="geom-line geom-overlay" d="M 304.00 239.50 L 375.00 128.50 L 446.00 17.50" />
+            <path id="hl-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" class="geom-line geom-overlay" d="M 556.00 226.50 L 674.00 226.50 L 792.00 226.50" />
+            <path id="hl-seg-D1C1" data-id="/ D1 C1 /" data-ref="/ D1 C1 /" class="geom-line geom-overlay" d="M 529.00 17.50 L 647.50 17.50 L 766.00 17.50" />
+            <path id="hl-seg-E1F1" data-id="/ E1 F1 /" data-ref="/ E1 F1 /" class="geom-line geom-overlay" d="M 1065.00 17.50 L 1173.00 17.50 L 1281.00 17.50" />
+            <path id="hl-seg-A1D1" data-id="/ A1 D1 /" data-ref="/ A1 D1 /" class="geom-line geom-overlay" d="M 556.00 226.50 L 542.50 122.00 L 529.00 17.50" />
+            <path id="hl-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" class="geom-line geom-overlay" d="M 792.00 226.50 L 779.00 122.00 L 766.00 17.50" />
+            <path id="hl-seg-A1E1" data-id="/ A1 E1 /" data-ref="/ A1 E1 /" class="geom-line geom-overlay" d="M 556.00 226.50 L 810.50 122.00 L 1065.00 17.50" />
+            <path id="hl-seg-B1F1" data-id="/ B1 F1 /" data-ref="/ B1 F1 /" class="geom-line geom-overlay" d="M 792.00 226.50 L 1036.50 122.00 L 1281.00 17.50" />
           </g>
           <g data-layer="elements" id="elements">
+            <path id="el-seg-AB" data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 59.50 239.50 L 181.75 239.50 L 304.00 239.50" />
+            <path id="el-seg-DF" data-id="/ D F /" data-ref="/ D F /" data-type="segment" class="geom-bold" d="M 14.50 17.50 L 230.25 17.50 L 446.00 17.50" />
+            <path id="el-seg-AD" data-id="/ A D /" data-ref="/ A D /" data-type="segment" class="geom-bold" d="M 59.50 239.50 L 37.00 128.50 L 14.50 17.50" />
+            <path id="el-seg-BC" data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 304.00 239.50 L 281.75 128.50 L 259.50 17.50" />
+            <path id="el-seg-AE" data-id="/ A E /" data-ref="/ A E /" data-type="segment" class="geom-bold" d="M 59.50 239.50 L 129.75 128.50 L 200.00 17.50" />
+            <path id="el-seg-BF" data-id="/ B F /" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 304.00 239.50 L 375.00 128.50 L 446.00 17.50" />
+            <path id="el-seg-A1B1" data-id="/ A1 B1 /" data-ref="/ A1 B1 /" data-type="segment" class="geom-bold" d="M 556.00 226.50 L 674.00 226.50 L 792.00 226.50" />
+            <path id="el-seg-D1C1" data-id="/ D1 C1 /" data-ref="/ D1 C1 /" data-type="segment" class="geom-bold" d="M 529.00 17.50 L 647.50 17.50 L 766.00 17.50" />
+            <path id="el-seg-E1F1" data-id="/ E1 F1 /" data-ref="/ E1 F1 /" data-type="segment" class="geom-bold" d="M 1065.00 17.50 L 1173.00 17.50 L 1281.00 17.50" />
+            <path id="el-seg-A1D1" data-id="/ A1 D1 /" data-ref="/ A1 D1 /" data-type="segment" class="geom-bold" d="M 556.00 226.50 L 542.50 122.00 L 529.00 17.50" />
+            <path id="el-seg-B1C1" data-id="/ B1 C1 /" data-ref="/ B1 C1 /" data-type="segment" class="geom-bold" d="M 792.00 226.50 L 779.00 122.00 L 766.00 17.50" />
+            <path id="el-seg-A1E1" data-id="/ A1 E1 /" data-ref="/ A1 E1 /" data-type="segment" class="geom-bold" d="M 556.00 226.50 L 810.50 122.00 L 1065.00 17.50" />
+            <path id="el-seg-B1F1" data-id="/ B1 F1 /" data-ref="/ B1 F1 /" data-type="segment" class="geom-bold" d="M 792.00 226.50 L 1036.50 122.00 L 1281.00 17.50" />
           </g>
           <g data-layer="points" id="points">
+            <circle id="el-pt-A" data-id="A" data-ref="A" data-type="point" cx="59.50" cy="239.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-B" data-id="B" data-ref="B" data-type="point" cx="304.00" cy="239.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-D" data-id="D" data-ref="D" data-type="point" cx="14.50" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-E" data-id="E" data-ref="E" data-type="point" cx="200.00" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-C" data-id="C" data-ref="C" data-type="point" cx="259.50" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-F" data-id="F" data-ref="F" data-type="point" cx="446.00" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-A1" data-id="A1" data-ref="A1" data-type="point" cx="556.00" cy="226.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-B1" data-id="B1" data-ref="B1" data-type="point" cx="792.00" cy="226.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-D1" data-id="D1" data-ref="D1" data-type="point" cx="529.00" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-C1" data-id="C1" data-ref="C1" data-type="point" cx="766.00" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-E1" data-id="E1" data-ref="E1" data-type="point" cx="1065.00" cy="17.50" r="3.5" class="geom-point" />
+            <circle id="el-pt-F1" data-id="F1" data-ref="F1" data-type="point" cx="1281.00" cy="17.50" r="3.5" class="geom-point" />
           </g>
           <g data-layer="labels" id="labels">
           </g>
         </svg>
         <figcaption><strong>Fig. 29.</strong> Pairs of parallelograms on a common base (<span class="geom-ref" data-ref="0048.g1:P1" title="P1">overlapping pair</span> and <span class="geom-ref" data-ref="0048.g1:P2" title="P2">sheared parallelogram</span> at left; <span class="geom-ref" data-ref="0048.g1:P3" title="P3">far-sheared pair</span> and <span class="geom-ref" data-ref="0048.g1:P4" title="P4">second parallelogram</span> at right) with pairwise congruent end triangles (<span class="geom-ref" data-ref="0048.g1:T1" title="T1">left triangle</span>, <span class="geom-ref" data-ref="0048.g1:T2" title="T2">congruent counterpart</span>; <span class="geom-ref" data-ref="0048.g1:T3" title="T3">right triangle</span>, <span class="geom-ref" data-ref="0048.g1:T4" title="T4">congruent counterpart</span>) illustrating Theorem 25.</figcaption>
         </figure>
-        <p id="grundlagen-en-thm-25"><strong>Theorem 25.</strong> <em>Two</em> <span class="geom-ref" data-ref="0048.g1:P1" title="P1">parallelograms</span> <em>with equal</em> <span class="geom-ref" data-ref="0048.g1:/ A B /" title="/ A B /">base</span> <em>and equal altitude are</em> <a class="term-ref glossary-term" id="occ-term-inhaltsgleich-1" href="../../glossary.html#term-inhaltsgleich" data-term="inhaltsgleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">of equal content</a> <em>with each other.</em></p>
+        <div class="enunciation" id="grundlagen-en-thm-25"><strong>Theorem 25.</strong> <em>Two</em> <span class="geom-ref" data-ref="0048.g1:P1" title="P1">parallelograms</span> <em>with equal</em> <span class="geom-ref" data-ref="0048.g1:/ A B /" title="/ A B /">base</span> <em>and equal altitude are</em> <a class="term-ref glossary-term" id="occ-term-inhaltsgleich-1" href="../../glossary.html#term-inhaltsgleich" data-term="inhaltsgleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">of equal content</a> <em>with each other.</em> <span class="justification margin-just" data-ref-target="euclid:i.35" title="euclid:i.35">[Euclid I.35]</span></div>
         <p>Furthermore, the well-known fact holds:</p>
         <figure class="photon-picture photon-svg">
             <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 438" width="519" height="438" data-coord-space="pixel" data-graphic-id="0048.g2" data-folio="0048" data-graphic="g2" data-svg-scope="s-4157b0a7">
@@ -236,7 +248,7 @@
             svg[data-svg-scope="s-4157b0a7"] .geom-ang-arc { fill: none; stroke: var(--geom-assert); stroke-width: 2.0; stroke-linecap: round }
             svg[data-svg-scope="s-4157b0a7"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
             svg[data-svg-scope="s-4157b0a7"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.1; transition: fill 0.15s, r 0.15s }
-            svg[data-svg-scope="s-4157b0a7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 16px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-4157b0a7"] .geom-label { font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif; font-size: 24px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-4157b0a7"] .geom-label-roman { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-size: 15px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
             svg[data-svg-scope="s-4157b0a7"] .geom-label-sub { font-size: 11px; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-4157b0a7"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 2; stroke-linecap: round; fill: none }
@@ -265,58 +277,58 @@
             </marker>
           </defs>
           <g data-layer="graphics" id="graphics">
-            <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-type="polygon" points="64.00,383.00 367.00,383.00 170.00,65.00" class="geom-polygon" />
-            <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" data-type="polygon" points="64.00,383.00 367.00,383.00 420.00,224.00 117.00,224.00" class="geom-polygon" />
-            <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" data-type="polygon" points="117.00,224.00 268.50,224.00 170.00,65.00" class="geom-polygon" />
-            <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" data-type="polygon" points="420.00,224.00 367.00,383.00 268.50,224.00" class="geom-polygon" />
-            <path data-id="/ A B /" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 64.00 383.00 L 215.50 383.00 L 367.00 383.00" />
-            <path data-id="/ A C /" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 64.00 383.00 L 117.00 224.00 L 170.00 65.00" />
-            <path data-id="/ B C /" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 367.00 383.00 L 268.50 224.00 L 170.00 65.00" />
-            <path data-id="/ D E /" data-ref="/ D E /" data-type="segment" class="geom-bold" d="M 117.00 224.00 L 192.75 224.00 L 268.50 224.00" />
-            <path data-id="/ E F /" data-ref="/ E F /" data-type="segment" class="geom-bold" d="M 268.50 224.00 L 344.25 224.00 L 420.00 224.00" />
-            <path data-id="/ B F /" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 367.00 383.00 L 393.50 303.50 L 420.00 224.00" />
+            <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" data-type="polygon" points="66.00,383.00 364.00,383.00 288.00,62.00" class="geom-polygon" />
+            <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" data-type="polygon" points="66.00,383.00 364.00,383.00 476.75,224.00 175.96,224.00" class="geom-polygon" />
+            <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" data-type="polygon" points="175.96,224.00 326.36,224.00 288.00,62.00" class="geom-polygon" />
+            <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" data-type="polygon" points="476.75,224.00 364.00,383.00 326.36,224.00" class="geom-polygon" />
+            <path data-id="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" data-ref="/ A B /" data-type="segment" class="geom-bold" d="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" />
+            <path data-id="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" data-ref="/ A C /" data-type="segment" class="geom-bold" d="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" />
+            <path data-id="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" data-ref="/ B C /" data-type="segment" class="geom-bold" d="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" />
+            <path data-id="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" data-ref="/ D E /" data-type="segment" class="geom-bold" d="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" />
+            <path data-id="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" data-ref="/ E F /" data-type="segment" class="geom-bold" d="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" />
+            <path data-id="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" data-ref="/ B F /" data-type="segment" class="geom-bold" d="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" />
           </g>
           <g data-layer="highlights" id="highlights" style="pointer-events: none;">
-            <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="64.00,383.00 367.00,383.00 170.00,65.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" points="64.00,383.00 367.00,383.00 420.00,224.00 117.00,224.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" points="117.00,224.00 268.50,224.00 170.00,65.00" class="geom-polygon geom-overlay" />
-            <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" points="420.00,224.00 367.00,383.00 268.50,224.00" class="geom-polygon geom-overlay" />
-            <path data-id="/ A B /" data-ref="/ A B /" class="geom-line geom-overlay" d="M 64.00 383.00 L 215.50 383.00 L 367.00 383.00" />
-            <path data-id="/ A C /" data-ref="/ A C /" class="geom-line geom-overlay" d="M 64.00 383.00 L 117.00 224.00 L 170.00 65.00" />
-            <path data-id="/ B C /" data-ref="/ B C /" class="geom-line geom-overlay" d="M 367.00 383.00 L 268.50 224.00 L 170.00 65.00" />
-            <path data-id="/ D E /" data-ref="/ D E /" class="geom-line geom-overlay" d="M 117.00 224.00 L 192.75 224.00 L 268.50 224.00" />
-            <path data-id="/ E F /" data-ref="/ E F /" class="geom-line geom-overlay" d="M 268.50 224.00 L 344.25 224.00 L 420.00 224.00" />
-            <path data-id="/ B F /" data-ref="/ B F /" class="geom-line geom-overlay" d="M 367.00 383.00 L 393.50 303.50 L 420.00 224.00" />
+            <polygon data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="66.00,383.00 364.00,383.00 288.00,62.00" class="geom-polygon geom-overlay" />
+            <polygon data-id="&lt; A B F D &gt;" data-ref="&lt; A B F D &gt;" points="66.00,383.00 364.00,383.00 476.75,224.00 175.96,224.00" class="geom-polygon geom-overlay" />
+            <polygon data-id="&lt; D E C &gt;" data-ref="&lt; D E C &gt;" points="175.96,224.00 326.36,224.00 288.00,62.00" class="geom-polygon geom-overlay" />
+            <polygon data-id="&lt; F B E &gt;" data-ref="&lt; F B E &gt;" points="476.75,224.00 364.00,383.00 326.36,224.00" class="geom-polygon geom-overlay" />
+            <path data-id="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" data-ref="/ A B /" class="geom-line geom-overlay" d="M 66.00 383.00 L 215.00 383.00 L 364.00 383.00" />
+            <path data-id="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" data-ref="/ A C /" class="geom-line geom-overlay" d="M 66.00 383.00 L 177.00 222.50 L 288.00 62.00" />
+            <path data-id="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" data-ref="/ B C /" class="geom-line geom-overlay" d="M 364.00 383.00 L 326.00 222.50 L 288.00 62.00" />
+            <path data-id="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" data-ref="/ D E /" class="geom-line geom-overlay" d="M 175.96 224.00 L 251.16 224.00 L 326.36 224.00" />
+            <path data-id="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" data-ref="/ E F /" class="geom-line geom-overlay" d="M 326.36 224.00 L 401.55 224.00 L 476.75 224.00" />
+            <path data-id="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" data-ref="/ B F /" class="geom-line geom-overlay" d="M 364.00 383.00 L 420.37 303.50 L 476.75 224.00" />
           </g>
           <g data-layer="elements" id="elements">
           </g>
           <g data-layer="points" id="points">
-            <circle data-id="A" data-ref="A" data-type="point" cx="64.00" cy="383.00" r="3.2" class="geom-point" />
-            <circle data-id="B" data-ref="B" data-type="point" cx="367.00" cy="383.00" r="3.2" class="geom-point" />
-            <circle data-id="C" data-ref="C" data-type="point" cx="170.00" cy="65.00" r="3.2" class="geom-point" />
-            <circle data-id="D" data-ref="D" data-type="point" cx="117.00" cy="224.00" r="3.2" class="geom-point" />
-            <circle data-id="E" data-ref="E" data-type="point" cx="268.50" cy="224.00" r="3.2" class="geom-point" />
-            <circle data-id="F" data-ref="F" data-type="point" cx="420.00" cy="224.00" r="3.2" class="geom-point" />
+            <circle data-id="A" data-ref="A" data-type="point" cx="66.00" cy="383.00" r="3.2" class="geom-point" />
+            <circle data-id="B" data-ref="B" data-type="point" cx="364.00" cy="383.00" r="3.2" class="geom-point" />
+            <circle data-id="C" data-ref="C" data-type="point" cx="288.00" cy="62.00" r="3.2" class="geom-point" />
+            <circle data-id="D" data-ref="D" data-type="point" cx="175.96" cy="224.00" r="3.2" class="geom-point" />
+            <circle data-id="E" data-ref="E" data-type="point" cx="326.36" cy="224.00" r="3.2" class="geom-point" />
+            <circle data-id="F" data-ref="F" data-type="point" cx="476.75" cy="224.00" r="3.2" class="geom-point" />
           </g>
           <g data-layer="labels" id="labels">
-            <text data-id="A" data-ref="A" x="46.00" y="407.00" text-anchor="end" class="geom-label">A</text>
-            <text data-id="B" data-ref="B" x="371.00" y="411.00" text-anchor="middle" class="geom-label">B</text>
-            <text data-id="C" data-ref="C" x="174.00" y="53.00" text-anchor="middle" class="geom-label">C</text>
-            <text data-id="D" data-ref="D" x="97.00" y="228.00" text-anchor="end" class="geom-label">D</text>
-            <text data-id="E" data-ref="E" x="284.50" y="214.00" text-anchor="start" class="geom-label">E</text>
-            <text data-id="F" data-ref="F" x="430.00" y="214.00" text-anchor="start" class="geom-label">F</text>
+            <text data-id="A" data-ref="A" x="48.00" y="403.00" text-anchor="end" class="geom-label">A</text>
+            <text data-id="B" data-ref="B" x="362.00" y="411.00" text-anchor="middle" class="geom-label">B</text>
+            <text data-id="C" data-ref="C" x="292.00" y="48.00" text-anchor="middle" class="geom-label">C</text>
+            <text data-id="D" data-ref="D" x="153.96" y="228.00" text-anchor="end" class="geom-label">D</text>
+            <text data-id="E" data-ref="E" x="340.36" y="214.00" text-anchor="start" class="geom-label">E</text>
+            <text data-id="F" data-ref="F" x="484.75" y="212.00" text-anchor="start" class="geom-label">F</text>
           </g>
         </svg>
         <figcaption><strong>Fig. 30.</strong> Midline dissection proving Theorem 26: <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">triangle ABC</span> and <span class="geom-ref" data-ref="0048.g2:&lt; A B F D &gt;" title="&lt; A B F D &gt;">parallelogram ABFD</span> share trapezoid <span class="math notranslate nohighlight">\(ABED\)</span> and congruent triangles <span class="geom-ref" data-ref="0048.g2:&lt; D E C &gt;" title="&lt; D E C &gt;">DEC</span> and <span class="geom-ref" data-ref="0048.g2:&lt; F B E &gt;" title="&lt; F B E &gt;">FBE</span>.</figcaption>
         </figure>
-        <p id="grundlagen-en-thm-26"><strong>Theorem 26.</strong> <em>Every triangle</em> <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> <em>is always</em> <a class="term-ref glossary-term" id="occ-term-flaechengleich-1" href="../../glossary.html#term-flaechengleich" data-term="flaechengleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">equidecomposable</a> <em>with a certain parallelogram having equal</em> <span class="geom-ref" data-ref="0048.g2:/ A B /" title="/ A B /">base</span> <em>and half the altitude.</em></p>
-        <p><strong>Proof.</strong> If one bisects <span class="geom-ref" data-ref="0048.g2:/ A C /" title="/ A C /">AC</span> at <span class="geom-ref" data-ref="0048.g2:D" title="D">D</span> and <span class="geom-ref" data-ref="0048.g2:/ B C /" title="/ B C /">BC</span> at <span class="geom-ref" data-ref="0048.g2:E" title="E">E</span> and then extends <span class="geom-ref" data-ref="0048.g2:/ D E /" title="/ D E /">DE</span> by its own length <span class="geom-ref" data-ref="0048.g2:/ E F /" title="/ E F /">EF</span> to <span class="geom-ref" data-ref="0048.g2:F" title="F">F</span>, the triangles <span class="geom-ref" data-ref="0048.g2:&lt; D E C &gt;" title="&lt; D E C &gt;">DEC</span> and <span class="geom-ref" data-ref="0048.g2:&lt; F B E &gt;" title="&lt; F B E &gt;">FBE</span> are congruent to each other, and consequently triangle <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> and parallelogram <span class="geom-ref" data-ref="0048.g2:&lt; A B F D &gt;" title="&lt; A B F D &gt;">ABFD</span> are equidecomposable (and hence of equal content).</p>
+        <div class="enunciation" id="grundlagen-en-thm-26"><strong>Theorem 26.</strong> <em>Every triangle</em> <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> <em>is always</em> <a class="term-ref glossary-term" id="occ-term-flaechengleich-1" href="../../glossary.html#term-flaechengleich" data-term="flaechengleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">equidecomposable</a> <em>with a certain parallelogram having equal</em> <span class="geom-ref" data-ref="0048.g2:/ A B /" title="/ A B /">base</span> <em>and half the altitude.</em></div>
+        <p><strong>Proof.</strong> If one bisects <span class="geom-ref" data-ref="0048.g2:/ A C /" title="/ A C /">AC</span> at <span class="geom-ref" data-ref="0048.g2:D" title="D">D</span> and <span class="geom-ref" data-ref="0048.g2:/ B C /" title="/ B C /">BC</span> at <span class="geom-ref" data-ref="0048.g2:E" title="E">E</span> and then extends <span class="geom-ref" data-ref="0048.g2:/ D E /" title="/ D E /">DE</span> by its own length <span class="geom-ref" data-ref="0048.g2:/ E F /" title="/ E F /">EF</span> to <span class="geom-ref" data-ref="0048.g2:F" title="F">F</span>, the triangles <span class="geom-ref" data-ref="0048.g2:&lt; D E C &gt;" title="&lt; D E C &gt;">DEC</span> and <span class="geom-ref" data-ref="0048.g2:&lt; F B E &gt;" title="&lt; F B E &gt;">FBE</span> are <span class="geom-eq-ref" data-assert-equal="0048.g2:&lt; D E C &gt; = 0048.g2:&lt; F B E &gt;" title="&lt; D E C &gt; = &lt; F B E &gt;">congruent</span> to each other, and consequently triangle <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> and parallelogram <span class="geom-ref" data-ref="0048.g2:&lt; A B F D &gt;" title="&lt; A B F D &gt;">ABFD</span> are equidecomposable (and hence of equal content).</p>
         <p>From Theorem 25 and Theorem 26, by invoking Theorem 24, there follows immediately:</p>
-        <p id="grundlagen-en-thm-27"><strong>Theorem 27.</strong> <em>Two triangles with equal base and equal altitude are</em> <a class="term-ref glossary-term" id="occ-term-inhaltsgleich-2" href="../../glossary.html#term-inhaltsgleich" data-term="inhaltsgleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">of equal content</a> <em>with each other.</em></p>
-        <p>As is well known, one customarily shows that two triangles with equal base and equal altitude are also always <a class="term-ref glossary-term" id="occ-term-flaechengleich-2" href="../../glossary.html#term-flaechengleich" data-term="flaechengleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">equidecomposable</a>. We observe, however, that <em>this proof is not possible without making use of the</em> <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-1" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>; in fact, in our <a class="term-ref glossary-term" id="occ-term-nicht-archimedische-geometrie-1" href="../../glossary.html#term-nicht-archimedische-geometrie" data-term="nicht-archimedische-geometrie" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">non-Archimedean geometry</a> (cf. Chapter II, § 12) one can without difficulty specify two such triangles that possess equal base and equal altitude—and are consequently of equal content in accordance with Theorem 27—yet are nevertheless <em>not</em> equidecomposable. As an example, let two triangles <span class="math notranslate nohighlight">\(ABC\)</span> and <span class="math notranslate nohighlight">\(ABD\)</span> serve, with common base <span class="math notranslate nohighlight">\(AB = 1\)</span> and equal altitude <span class="math notranslate nohighlight">\(1\)</span>, when the vertex <span class="math notranslate nohighlight">\(C\)</span> of the first triangle lies perpendicularly above <span class="math notranslate nohighlight">\(A\)</span>, and in the second triangle the foot <span class="math notranslate nohighlight">\(F\)</span> of the altitude dropped from the vertex <span class="math notranslate nohighlight">\(D\)</span> is so situated that <span class="math notranslate nohighlight">\(AF = t\)</span>.</p>
+        <div class="enunciation" id="grundlagen-en-thm-27"><strong>Theorem 27.</strong> <em>Two triangles with equal base and equal altitude are</em> <a class="term-ref glossary-term" id="occ-term-inhaltsgleich-2" href="../../glossary.html#term-inhaltsgleich" data-term="inhaltsgleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">of equal content</a> <em>with each other.</em></div>
+        <p>As is well known, one customarily shows that two triangles with equal base and equal altitude are also always <a class="term-ref glossary-term" id="occ-term-flaechengleich-2" href="../../glossary.html#term-flaechengleich" data-term="flaechengleich" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">equidecomposable</a>. We observe, however, that <em>this proof is not possible without making use of the</em> <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-1" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>; in fact, in our <a class="term-ref glossary-term" id="occ-term-nicht-archimedische-geometrie-1" href="../../glossary.html#term-nicht-archimedische-geometrie" data-term="nicht-archimedische-geometrie" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">non-Archimedean geometry</a> (cf. Chapter II, § 12) one can without difficulty specify two such triangles that possess equal base and equal altitude—and are consequently of equal content in accordance with Theorem 27—yet are nevertheless <em>not</em> equidecomposable. As an example, let two triangles <span class="geom-ref" data-ref="0048.g2:&lt; A B C &gt;" title="&lt; A B C &gt;">ABC</span> and <span class="geom-ref" data-ref="ABD" title="ABD">ABD</span> serve, with common base <span class="geom-ref" data-ref="0048.g1:/ A B /" title="/ A B /">AB = 1</span> and equal altitude <span class="math notranslate nohighlight">\(1\)</span>, when the vertex <span class="geom-ref" data-ref="0048.g2:C" title="C">C</span> of the first triangle lies perpendicularly above <span class="geom-ref" data-ref="0048.g2:A" title="A">A</span>, and in the second triangle the foot <span class="geom-ref" data-ref="0048.g2:F" title="F">F</span> of the altitude dropped from the vertex <span class="geom-ref" data-ref="0048.g2:D" title="D">D</span> is so situated that <span class="math notranslate nohighlight">\(AF = t\)</span>.</p>
         <p>The remaining theorems of elementary geometry concerning equal content of polygons—in particular the <span class="xref std std-ref">Pythagorean theorem</span>—are easy consequences of the theorems just established. Nevertheless, in the further execution of the theory of areas we encounter an essential difficulty. In particular, our considerations thus far leave open whether all polygons might not always be of equal content with one another. In that case, all the theorems established above would be vacuous and devoid of significance. Furthermore, the more general question arises whether two rectangles of equal content sharing a common side must also necessarily agree in their other side—that is, whether a rectangle is uniquely determined by one side and its area.</p>
         <p>As closer reflection shows, in order to answer the questions raised we require the converse of Theorem 27, which reads as follows:</p>
-        <p id="grundlagen-en-thm-28"><strong>Theorem 28.</strong> <em>If two triangles of equal content have equal bases, then they also have equal altitudes.</em></p>
+        <div class="enunciation" id="grundlagen-en-thm-28"><strong>Theorem 28.</strong> <em>If two triangles of equal content have equal bases, then they also have equal altitudes.</em> <span class="justification margin-just" data-ref-target="euclid:i.39" title="euclid:i.39">[Euclid I.39]</span></div>
         <p>This fundamental Theorem 28 is found in the <span class="xref std std-ref">first book of the Elements of Euclid as the 39th proposition</span>; in its proof, however, <a class="person-ref" id="occ-person-euclid-1" href="../../people/euclid.html" data-person="euclid" title="Euclid (fl. c. 300 BC): Euclid of Alexandria (fl. c. 300 BC) — Ancient Greek Geometer (Author of the Elements)">Euclid</a> appeals to the general proposition of magnitudes: <span class="xref std std-ref">“Καὶ τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν”</span> (“And the whole is greater than the part”)—a procedure that amounts to the introduction of a new geometric axiom concerning areas.</p>
         <p>We now succeed in establishing Theorem 28, and therewith the theory of areas, along the path projected here—that is, solely with the aid of the planar axioms without using the <a class="term-ref glossary-term" id="occ-term-archimedisches-axiom-2" href="../../glossary.html#term-archimedisches-axiom" data-term="archimedisches-axiom" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">Axiom of Archimedes</a>. To see this, we require the concept of the <a class="term-ref glossary-term" id="occ-term-flaechenmass-1" href="../../glossary.html#term-flaechenmass" data-term="flaechenmass" title="Glossary: Hilbert’s Group II axioms (II 1–5 in § 3), governing the ternary relation ‘between’ (zwischen) for collinear points together with Pasch’s…">measure of area</a>.</p>
         <div class="toctree-wrapper compound">
@@ -433,7 +445,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

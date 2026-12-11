@@ -1,0 +1,379 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kapitel VI — Foundations of Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_06/de.html" />
+  <meta name="description" content="Der Zusammenhang des Pascalschen Satzes mit dem commutativen Gesetz der Multiplikation in Archimedischen und nicht-Archimedischen Zahlensystemen." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kapitel VI — Foundations of Geometry • GEOMETOR" />
+  <meta property="og:description" content="Der Zusammenhang des Pascalschen Satzes mit dem commutativen Gesetz der Multiplikation in Archimedischen und nicht-Archimedischen Zahlensystemen." />
+  <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_06/de.html" />
+  <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kapitel VI — Foundations of Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Der Zusammenhang des Pascalschen Satzes mit dem commutativen Gesetz der Multiplikation in Archimedischen und nicht-Archimedischen Zahlensystemen." />
+  <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
+  <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0077">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR hilbert"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">hilbert</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Foundations of Geometry</a>
+        </li>
+        <li>
+          <a href="../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_06/de" data-folio="0077" data-canonical-id="Kapitel VI" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../title-de.html">Grundlagen der Geometrie (1899)</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="index.html">Kapitel VI</a>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../chapter_05/sec_30/de.html" title="§ 30">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">English</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">German (1899)</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_31/de.html" title="§ 31"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="kapitel-vi">
+        <h1>Kapitel VI<a class="headerlink" href="#kapitel-vi" title="Link to this heading">¶</a></h1>
+        <p class="book-page-subtitle">Der Pascalsche Satz</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_06/sec_31/de"
+                 data-card-type="de"
+                 data-title="§ 31"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 31 Der Desarguessche Satz (Satz 32) lässt sich bekanntlich aus den Axiomen I, II, III, d. h. unter wesentlicher Benutzung der räumlichen Axiome beweisen; in § 23 habe ich gezeigt, dass der Beweis desselben ohne die räumlichen Axiome der… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_31/de.html">§ 31</a></h2>
+                  <p class="card-subtitle"><em>Zwei Sätze über die Beweisbarkeit des Pascalschen Satzes</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Der Desarguessche Satz (Satz 32) lässt sich bekanntlich aus
+        den Axiomen I, II, III, d. h. unter wesentlicher Benutzung der
+        räumlichen Axiome beweisen; in § 23 habe ich gezeigt, dass der
+        Beweis desselben ohne die räumlichen Axiome der Gruppe I und
+        ohne die Congruenzaxiome IV nicht möglich ist, selbst wenn die
+        Benutzung des Archimedischen Axioms gestattet wird.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_06/sec_32/de"
+                 data-card-type="de"
+                 data-title="§ 32"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 32 Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen Beziehungen, welche für die Rechnungsregeln und Grundthatsachen der Arithmetik bestehen und deren Kenntnis auch an sich von Interesse erscheint. Wir stellen die… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_32/de.html">§ 32</a></h2>
+                  <p class="card-subtitle"><em>Das commutative Gesetz der Multiplikation im Archimedischen Zahlensystem</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Die Beweise der Sätze 36 und 37 beruhen wesentlich auf gewissen gegenseitigen Beziehungen, welche für die Rechnungsregeln und Grundthatsachen der Arithmetik bestehen und deren Kenntnis auch an sich von Interesse erscheint. Wir stellen die folgenden zwei Sätze auf:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_06/sec_33/de"
+                 data-card-type="de"
+                 data-title="§ 33"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 33 Satz 39. Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation nicht eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in § 13 aufgezählten Eigenschaften 1—11… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_33/de.html">§ 33</a></h2>
+                  <p class="card-subtitle"><em>Das commutative Gesetz der Multiplikation im Nicht-Archimedischen Zahlensystem</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source" id="grundlagen-de-thm-39">Satz 39. <em>Für ein Nicht-Archimedisches Zahlensystem ist das commutative Gesetz der Multiplikation</em> <strong>nicht</strong> <em>eine notwendige Folge der übrigen Rechnungsgesetze; d. h. es giebt ein Zahlensystem, das die in</em> § 13 <em>aufgezählten Eigenschaften</em> 1—11, 13—16 <em>besitzt — ein Desarguessches Zahlensystem nach</em> § 28 <em>—, in welchem</em> <strong>nicht</strong> <em>das commutative Gesetz</em> (12) <em>der Multiplikation besteht.</em></p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_06/sec_34/de"
+                 data-card-type="de"
+                 data-title="§ 34"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 34 Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, III erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32) und mithin ist nach Kapitel V § 24 bis § 26 in dieser Geometrie die Einführung einer Streckenrechnung möglich… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_34/de.html">§ 34</a></h2>
+                  <p class="card-subtitle"><em>Beweis der beiden Sätze über den Pascalschen Satz (Nicht-Pascalsche Geometrie)</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Wenn in einer räumlichen Geometrie die sämtlichen Axiome I, II, III erfüllt sind, so gilt auch der Desarguessche Satz (Satz 32) und mithin ist nach Kapitel V § 24 bis § 26 in dieser Geometrie die Einführung einer Streckenrechnung möglich, für welche die Vorschriften 1—11, 13—16 in § 13 gültig sind. Setzen wir nun das Archimedische Axiom V in unserer Geometrie voraus, so gilt offenbar für die Streckenrechnung der Archimedische Satz (Satz 17 in § 13) und mithin nach Satz 38 auch das commutative Gesetz der Multiplikation. Da aber die hier in Rede stehende in § 24 (Fig. 40) eingeführte Definition des Streckenproduktes mit der in § 15 (Fig. 21) angewandten Definition übereinstimmt, so bedeutet gemäss der in § 15 ausgeführten Construktion das commutative Gesetz der Multiplikation zweier Strecken auch hier nichts anderes als den Pascalschen Satz. Damit ist die Richtigkeit des Satzes 36 erkannt.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="grundlagen/chapter_06/sec_35/de"
+                 data-card-type="de"
+                 data-title="§ 35"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English|German"
+                 data-era=""
+                 data-search="§ 35 Ein jeder ebener Schnittpunktsatz hat notwendig diese Form: Man wähle zunächst ein System von Punkten und Geraden willkürlich, bez. mit der Bedingung, dass für gewisse von diesen Punkten und Geraden die vereinigte Lage vorgeschrieben ist… English|German">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sec_35/de.html">§ 35</a></h2>
+                  <p class="card-subtitle"><em>Beweis eines beliebigen Schnittpunktsatzes mittelst des Desarguesschen und des Pascalschen Satzes</em></p>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p class="german-source">Ein jeder ebener Schnittpunktsatz hat notwendig diese Form: Man wähle zunächst ein System von Punkten und Geraden willkürlich, bez. mit der Bedingung, dass für gewisse von diesen Punkten und Geraden die vereinigte Lage vorgeschrieben ist; wenn man dann in bekannter Weise Verbindungsgerade und Schnittpunkte construirt, so gelangt man schliesslich zu einem bestimmten System von drei Geraden, von denen der Satz aussagt, dass sie durch den nämlichen Punkt hindurchlaufen.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../chapter_05/sec_30/de.html" title="§ 30">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Foundations of Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="sec_31/de.html" title="§ 31"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0077.png" target="_blank" rel="noopener" title="View Folio 0077 PNG" data-folio="0077">0077</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0078.png" target="_blank" rel="noopener" title="View Folio 0078 PNG" data-folio="0078">0078</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0079.png" target="_blank" rel="noopener" title="View Folio 0079 PNG" data-folio="0079">0079</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0080.png" target="_blank" rel="noopener" title="View Folio 0080 PNG" data-folio="0080">0080</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0081.png" target="_blank" rel="noopener" title="View Folio 0081 PNG" data-folio="0081">0081</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0082.png" target="_blank" rel="noopener" title="View Folio 0082 PNG" data-folio="0082">0082</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/hilbert/main/resources/grundlagen/folios/0083.png" target="_blank" rel="noopener" title="View Folio 0083 PNG" data-folio="0083">0083</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Foundations of Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/chapter.html">chapter</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/de.html">de</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+        <li><a href="../../types/translation.html">translation</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/hilbert" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/hilbert/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1899 B. G. Teubner · 1902 Open Court · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=000c92bf"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

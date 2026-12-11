@@ -22,9 +22,9 @@ Auf Grund der Axiome der Gruppen I—III ist es bekanntlich leicht möglich, den
 
 .. _grundlagen-de-thm-32:
 
-Satz 32. (Desarguesscher Satz.) Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass je zwei entsprechende Seiten einander parallel sind, so laufen die Verbindungslinien der entsprechenden Ecken durch ein und denselben Punkt oder sind einander parallel, und umgekehrt:
+Satz 32. (Desarguesscher Satz.) Wenn :g:`zwei Dreiecke <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` in einer Ebene so gelegen sind, dass je zwei :g:`entsprechende Seiten <0056.g1:/ A B /; 0056.g1:/ A1 B1 /; 0056.g1:/ B C /; 0056.g1:/ B1 C1 /; 0056.g1:/ C A /; 0056.g1:/ C1 A1 />` einander parallel sind, so laufen die :g:`Verbindungslinien der entsprechenden Ecken <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` durch :g:`ein und denselben Punkt <0056.g1:O>` oder sind einander parallel, und umgekehrt:
 
-Wenn zwei Dreiecke in einer Ebene so gelegen sind, dass die Verbindungslinien der entsprechenden Ecken durch einen Punkt laufen oder einander parallel sind, und wenn ferner zwei Paare entsprechender Seiten in den Dreiecken einander parallel sind, so sind auch die dritten Seiten der beiden Dreiecke einander parallel.
+Wenn :g:`zwei Dreiecke <0056.g1:< A B C >; 0056.g1:< A1 B1 C1 >>` in einer Ebene so gelegen sind, dass die :g:`Verbindungslinien der entsprechenden Ecken <0056.g1:[ O A ]; 0056.g1:[ O B ]; 0056.g1:[ O C ]>` durch :g:`einen Punkt <0056.g1:O>` laufen oder einander parallel sind, und wenn ferner zwei Paare entsprechender Seiten in den Dreiecken einander parallel sind, so sind auch die :g:`dritten Seiten <0056.g1:/ C A /; 0056.g1:/ C1 A1 />` der beiden Dreiecke einander parallel.
 
 .. picture:: 0056.g1.svg
    :alt: Desarguessche Konfiguration — Zwei perspektive Dreiecke mit paarweise parallelen entsprechenden Seiten

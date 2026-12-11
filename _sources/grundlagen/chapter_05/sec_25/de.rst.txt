@@ -31,13 +31,13 @@ gilt. Es sei
    a &= OA = OA', \\
    b &= OB = OB',
 
-wobei unserer Festsetzung entsprechend :math:`AA'` und :math:`BB'` der Einheitsgeraden parallel sind. Nun construiren wir die Punkte :math:`A''` und :math:`B''`, indem wir :math:`A'A''` sowie :math:`B'B''` parallel :math:`OA` und ferner :math:`AB''` und :math:`BA''` parallel :math:`OA'` ziehen; wie man sofort sieht, sagt dann unsere Behauptung aus, dass die Verbindungslinie :math:`A''B''` parallel mit :math:`AA'` läuft. Die Richtigkeit dieser Behauptung erkennen wir auf Grund des Desarguesschen Satzes (Satz 32) wie folgt.
+wobei unserer Festsetzung entsprechend :g:`AA' <0064.g1:/ A A1 />` und :g:`BB' <0064.g1:/ B B1 />` der Einheitsgeraden parallel sind. Nun construiren wir die Punkte :g:`A'' <0064.g1:A2>` und :g:`B'' <0064.g1:B2>`, indem wir :g:`A'A'' <0064.g1:/ A1 A2 />` sowie :g:`B'B'' <0064.g1:/ B1 B2 />` parallel :g:`OA <0064.g1:[ O A ]>` und ferner :g:`AB'' <0064.g1:/ A B2 />` und :g:`BA'' <0064.g1:/ B A2 />` parallel :g:`OA' <0064.g1:[ O A1 ]>` ziehen; wie man sofort sieht, sagt dann unsere Behauptung aus, dass die Verbindungslinie :g:`A''B'' <0064.g1:/ B2 A2 />` parallel mit :g:`AA' <0064.g1:/ A A1 />` läuft. Die Richtigkeit dieser Behauptung erkennen wir auf Grund des Desarguesschen Satzes (Satz 32) wie folgt.
 
 .. picture:: 0064.g1.svg
    :alt: Fig. 41 — Beweis des commutativen Gesetzes der Addition a + b = b + a
    :caption: **Fig. 41.** :math:`a + b = b + a`.
 
-Wir bezeichnen den Schnittpunkt von :math:`AB''` und :math:`A'A''` mit :math:`F` und den Schnittpunkt von :math:`BA''` und :math:`B'B''` mit :math:`D`; dann sind in den Dreiecken :math:`AA'F` und :math:`BB'D` die entsprechenden Seiten einander parallel. Mittelst des Desarguesschen Satzes schliessen wir hieraus, dass die drei Punkte :math:`O, F, D` in einer Geraden liegen. In Folge dieses Umstandes liegen die beiden Dreiecke :math:`OAA'` und :math:`DB''A''` derart, dass die Verbindungslinien entsprechender Ecken durch den nämlichen Punkt :math:`F` laufen und da überdies zwei Paare entsprechender Seiten, nämlich :math:`OA` und :math:`DB''` sowie :math:`OA'` und :math:`DA''` einander parallel sind, so laufen nach der zweiten Aussage des Desarguesschen Satzes (Satz 32) auch die dritten Seiten :math:`AA'` und :math:`B''A''` einander parallel.
+Wir bezeichnen den Schnittpunkt von :g:`AB'' <0064.g1:/ A B2 />` und :g:`A'A'' <0064.g1:/ A1 A2 />` mit :g:`F <0064.g1:F>` und den Schnittpunkt von :g:`BA'' <0064.g1:/ B A2 />` und :g:`B'B'' <0064.g1:/ B1 B2 />` mit :g:`D <0064.g1:D>`; dann sind in den Dreiecken :g:`AA'F <0064.g1:< A A1 F >>` und :g:`BB'D <0064.g1:< B B1 D >>` die entsprechenden Seiten einander parallel. Mittelst des Desarguesschen Satzes schliessen wir hieraus, dass die drei Punkte :g:`O <0064.g1:O>`, :g:`F <0064.g1:F>`, :g:`D <0064.g1:D>` in einer Geraden liegen. In Folge dieses Umstandes liegen die beiden Dreiecke :g:`OAA' <0064.g1:< O A A1 >>` und :g:`DB''A'' <0064.g1:< D B2 A2 >>` derart, dass die Verbindungslinien entsprechender Ecken durch den nämlichen Punkt :g:`F <0064.g1:F>` laufen und da überdies zwei Paare entsprechender Seiten, nämlich :g:`OA <0064.g1:[ O A ]>` und :g:`DB'' <0064.g1:/ B2 D />` sowie :g:`OA' <0064.g1:[ O A1 ]>` und :g:`DA'' <0064.g1:/ A2 D />` einander parallel sind, so laufen nach der zweiten Aussage des Desarguesschen Satzes (Satz 32) auch die dritten Seiten :g:`AA' <0064.g1:/ A A1 />` und :g:`B''A'' <0064.g1:/ B2 A2 />` einander parallel.
 
 Zum Beweise des *associativen* Gesetzes der Addition
 
@@ -45,7 +45,7 @@ Zum Beweise des *associativen* Gesetzes der Addition
 
    a + (b + c) = (a + b) + c
 
-dient die Figur 42. Mit Berücksichtigung des eben bewiesenen commutativen Gesetzes der Addition spricht sich die obige Behauptung, wie man sieht, darin aus, dass die Gerade :math:`A''B''` parallel der Einheitsgeraden verlaufen muss. Die Richtigkeit dieser Behauptung ist offenbar, da der schraffirte Teil der Figur 42 mit der Figur 41 genau übereinstimmt.
+dient die Figur 42. Mit Berücksichtigung des eben bewiesenen commutativen Gesetzes der Addition spricht sich die obige Behauptung, wie man sieht, darin aus, dass die Gerade :g:`A''B'' <0064.g2:/ A2 B2 />` parallel der Einheitsgeraden verlaufen muss. Die Richtigkeit dieser Behauptung ist offenbar, da der schraffirte Teil der Figur 42 mit der Figur 41 genau übereinstimmt.
 
 .. picture:: 0064.g2.svg
    :alt: Fig. 42 — Beweis des associativen Gesetzes der Addition a + (b + c) = (a + b) + c

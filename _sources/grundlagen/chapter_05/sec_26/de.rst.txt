@@ -22,7 +22,7 @@ Bei unseren Annahmen gilt auch für die Multiplikation der Strecken das *associa
 
    a(bc) = (ab)c.
 
-Es seien auf der ersteren der beiden festen Geraden durch :math:`O` die Strecken
+Es seien auf der ersteren der beiden festen Geraden durch :g:`O <0065.g1:O>` die Strecken
 
 .. math::
 
@@ -42,13 +42,13 @@ gegeben. Um gemäss der Vorschrift in § 24 der Reihe nach die Strecken
    ab &= OD, \\
    (ab)c &= OD'
 
-zu construiren, ziehen wir :math:`A'B'` parallel :math:`AB`, :math:`B'C'` parallel :math:`BC`, :math:`CD` parallel :math:`AG` sowie :math:`A'D'` parallel :math:`AD`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :math:`CD` parallel :math:`C'D'` sein muss.
+zu construiren, ziehen wir :g:`A'B' <0065.g1:/ A1 B1 />` parallel :g:`AB <0065.g1:/ A B />`, :g:`B'C' <0065.g1:/ B1 C1 />` parallel :g:`BC <0065.g1:/ B C />`, :g:`CD <0065.g1:/ C D />` parallel :g:`AG <0065.g1:/ A G />` sowie :g:`A'D' <0065.g1:/ A1 D1 />` parallel :g:`AD <0065.g1:/ A D />`; wie wir sofort erkennen, läuft dann unsere Behauptung darauf hinaus, dass auch :g:`CD <0065.g1:/ C D />` parallel :g:`C'D' <0065.g1:/ C1 D1 />` sein muss.
 
 .. picture:: 0065.g1.svg
    :alt: Fig. 43 — Beweis des associativen Gesetzes der Multiplikation a(bc) = (ab)c
    :caption: **Fig. 43.** :math:`a(bc) = (ab)c`.
 
-Bezeichnen wir nun den Schnittpunkt der Geraden :math:`AD` und :math:`BC` mit :math:`F` und den Schnittpunkt der Geraden :math:`A'D'` und :math:`B'C'` mit :math:`F'`, so sind in den Dreiecken :math:`ABF` und :math:`A'B'F'` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :math:`O, F, F'` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :math:`CDF` und :math:`C'D'F'` anwenden und erkennen hieraus, dass in der That :math:`CD` parallel :math:`C'D'` ist.
+Bezeichnen wir nun den Schnittpunkt der Geraden :g:`AD <0065.g1:/ A D />` und :g:`BC <0065.g1:/ B C />` mit :g:`F <0065.g1:F>` und den Schnittpunkt der Geraden :g:`A'D' <0065.g1:/ A1 D1 />` und :g:`B'C' <0065.g1:/ B1 C1 />` mit :g:`F' <0065.g1:F1>`, so sind in den Dreiecken :g:`ABF <0065.g1:< A B F >>` und :g:`A'B'F' <0065.g1:< A1 B1 F1 >>` die entsprechenden Seiten einander parallel; nach dem Desarguesschen Satze liegen daher die drei Punkte :g:`O <0065.g1:O>`, :g:`F <0065.g1:F>`, :g:`F' <0065.g1:F1>` auf einer Geraden. Wegen dieses Umstandes können wir die zweite Aussage des Desarguesschen Satzes auf die beiden Dreiecke :g:`CDF <0065.g1:< C D F >>` und :g:`C'D'F' <0065.g1:< C1 D1 F1 >>` anwenden und erkennen hieraus, dass in der That :g:`CD <0065.g1:/ C D />` parallel :g:`C'D' <0065.g1:/ C1 D1 />` ist.
 
 Wir beweisen endlich in unserer Streckenrechnung auf Grund des Desarguesschen Satzes die beiden distributiven Gesetze:
 
@@ -74,8 +74,8 @@ Zum Beweise des *ersteren* Gesetzes dient die Figur 44 [#f0066-1]_. In derselben
 
 und es läuft
 
-| :math:`B''D_2` parallel :math:`C''D_1` parallel zur festen Geraden :math:`OA'`,
-| :math:`B'D_1` parallel :math:`C'D_2` parallel zur festen Geraden :math:`OA''`;
+| :g:`B''D_2 <0067.g1:/ B2 D2 />` parallel :g:`C''D_1 <0067.g1:/ C2 D1 />` parallel zur festen Geraden :g:`OA' <0067.g1:[ O A1 ]>`,
+| :g:`B'D_1 <0067.g1:/ B1 D1 />` parallel :g:`C'D_2 <0067.g1:/ C1 D2 />` parallel zur festen Geraden :g:`OA'' <0067.g1:[ O A2 ]>`;
 
 ferner ist
 
@@ -99,12 +99,12 @@ sein muss.
 
 Wir construiren folgende Hülfslinien:
 
-| :math:`F''J` parallel der festen Geraden :math:`OA'`,
-| :math:`F'J` parallel der festen Geraden :math:`OA''`;
+| :g:`F''J <0067.g1:/ F2 J />` parallel der festen Geraden :g:`OA' <0067.g1:[ O A1 ]>`,
+| :g:`F'J <0067.g1:/ F1 J />` parallel der festen Geraden :g:`OA'' <0067.g1:[ O A2 ]>`;
 
-die Schnittpunkte der Geraden :math:`C''D_1` und :math:`C'D_2`, :math:`C''D_1` und :math:`F'J`, :math:`C'D_2` und :math:`F''J` heissen :math:`G, H_1, H_2`; endlich erhalten wir noch die weiteren in der Figur 44 punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
+die Schnittpunkte der Geraden :g:`C''D_1 <0067.g1:/ C2 D1 />` und :g:`C'D_2 <0067.g1:/ C1 D2 />`, :g:`C''D_1 <0067.g1:/ C2 D1 />` und :g:`F'J <0067.g1:/ F1 J />`, :g:`C'D_2 <0067.g1:/ C1 D2 />` und :g:`F''J <0067.g1:/ F2 J />` heissen :g:`G <0067.g1:G>`, :g:`H_1 <0067.g1:H1>`, :g:`H_2 <0067.g1:H2>`; endlich erhalten wir noch die weiteren in der Figur 44 punktirten Hülfslinien durch Verbindung bereits construirter Punkte.
 
-In den beiden Dreiecken :math:`A'B''C''` und :math:`F'D_2G` laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach der zweiten Aussage des Desarguesschen Satzes folgt daher, dass
+In den beiden Dreiecken :g:`A'B''C''` und :g:`F'D_2G` laufen die Verbindungsgeraden entsprechender Ecken einander parallel; nach der zweiten Aussage des Desarguesschen Satzes folgt daher, dass
 
 .. math::
 
@@ -116,19 +116,19 @@ sein muss.
    :alt: Fig. 44 — Beweis des ersten distributiven Gesetzes a(b + c) = ab + ac nach Dr. von Schaper
    :caption: **Fig. 44.** :math:`a(b + c) = ab + ac`.
 
-In den beiden Dreiecken :math:`A'C''F''` und :math:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
+In den beiden Dreiecken :g:`A'C''F''` und :g:`F'GH_2` laufen ebenfalls die Verbindungsgeraden entsprechender Ecken einander parallel; wegen der vorhin gefundenen Thatsache folgt nach der zweiten Aussage des Desarguesschen Satzes, dass
 
 .. math::
 
    A'F'' \;\text{parallel}\; F'H_2
 
-sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :math:`OA'F''` und :math:`JH_2F'` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
+sein muss. Da somit in den beiden wagerecht schraffirten Dreiecken :g:`OA'F'' <0067.g1:< O A1 F2 >>` und :g:`JH_2F' <0067.g1:< J H2 F1 >>` die entsprechenden Seiten parallel sind, so lehrt der Desarguessche Satz, dass die drei Verbindungsgeraden
 
 .. math::
 
    OJ, \quad A'H_2, \quad F''F'
 
-sich in einem und demselben Punkte, etwa in :math:`P`, treffen.
+sich in einem und demselben Punkte, etwa in :g:`P`, treffen.
 
 Auf dieselbe Weise finden wir, dass auch
 
@@ -136,15 +136,15 @@ Auf dieselbe Weise finden wir, dass auch
 
    A''F' \;\text{parallel}\; F''H_1
 
-sein muss und da somit in den beiden schräg schraffierten Dreiecken :math:`OA''F'` und :math:`JH_1F''` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
+sein muss und da somit in den beiden schräg schraffierten Dreiecken :g:`OA''F' <0067.g1:< O A2 F1 >>` und :g:`JH_1F'' <0067.g1:< J H1 F2 >>` die entsprechenden Seiten parallel laufen, so treffen sich dem Desarguesschen Satze zufolge die drei Verbindungsgeraden
 
 .. math::
 
    OJ, \quad A''H_1, \quad F'F''
 
-ebenfalls in einem Punkte — dem Punkte :math:`P`.
+ebenfalls in einem Punkte — dem Punkte :g:`P`.
 
-Nunmehr laufen für die Dreiecke :math:`OA'A''` und :math:`JH_2H_1` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`P`, und mithin folgt, dass
+Nunmehr laufen für die Dreiecke :g:`OA'A''` und :g:`JH_2H_1` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`P`, und mithin folgt, dass
 
 .. math::
 
@@ -158,9 +158,9 @@ sein muss; mithin ist auch
 
 Endlich betrachten wir die Figur :math:`F''H_2C'C''H_1F'F''`. Da in derselben
 
-| :math:`F''H_2` parallel :math:`C'F'` parallel :math:`C''H_1`,
-| :math:`H_2C'` parallel :math:`F''C''` parallel :math:`H_1F'`,
-| :math:`C'C''` parallel :math:`H_1H_2`
+| :g:`F''H_2` parallel :g:`C'F'` parallel :g:`C''H_1`,
+| :g:`H_2C'` parallel :g:`F''C''` parallel :g:`H_1F'`,
+| :g:`C'C'' <0067.g1:/ C1 C2 />` parallel :g:`H_1H_2`
 
 ausfällt, so erkennen wir hierin die Figur 41 wieder, die wir in § 25 zum Beweise für das commutative Gesetz der Addition benutzt haben. Die entsprechenden Schlüsse wie dort zeigen dann, dass
 
@@ -188,15 +188,15 @@ Zum Beweise der *zweiten* Formel des distributiven Gesetzes dient die völlig ve
 
 und es läuft
 
-| :math:`GH` parallel :math:`G'H'` parallel zur festen Geraden :math:`OA`,
-| :math:`AH` parallel :math:`A'H'` parallel zur festen Geraden :math:`OB`
+| :g:`GH <0069.g1:/ G H />` parallel :g:`G'H' <0069.g1:/ G1 H1 />` parallel zur festen Geraden :g:`OA <0069.g1:[ O A ]>`,
+| :g:`AH <0069.g1:/ A H />` parallel :g:`A'H' <0069.g1:/ A1 H1 />` parallel zur festen Geraden :g:`OB <0069.g1:[ O B ]>`
 
 und ferner
 
-| :math:`AB` parallel :math:`A'B'`,
-| :math:`BD` parallel :math:`B'D'`,
-| :math:`DG` parallel :math:`D'G'`,
-| :math:`HJ` parallel :math:`H'J'`.
+| :g:`AB <0069.g1:/ A B />` parallel :g:`A'B' <0069.g1:/ A1 B1 />`,
+| :g:`BD <0069.g1:/ B D />` parallel :g:`B'D' <0069.g1:/ B1 D1 />`,
+| :g:`DG <0069.g1:/ G D />` parallel :g:`D'G' <0069.g1:/ G1 D1 />`,
+| :g:`HJ <0069.g1:/ H J />` parallel :g:`H'J' <0069.g1:/ H1 J1 />`.
 
 Die Behauptung läuft darauf hinaus, dass dann auch
 
@@ -206,14 +206,14 @@ Die Behauptung läuft darauf hinaus, dass dann auch
 
 sein muss.
 
-Wir bezeichnen die Punkte, in denen :math:`BD` und :math:`GD` die Gerade :math:`AH` treffen, bez. mit :math:`C` und :math:`F` und ferner die Punkte, in denen :math:`B'D'` und :math:`G'D'` die Gerade :math:`A'H'` treffen, bez. mit :math:`C'` und :math:`F'`; endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :math:`FJ` und :math:`F'J'`.
+Wir bezeichnen die Punkte, in denen :g:`BD <0069.g1:/ B D />` und :g:`GD <0069.g1:/ G D />` die Gerade :g:`AH <0069.g1:/ A H />` treffen, bez. mit :g:`C <0069.g1:C>` und :g:`F <0069.g1:F>` und ferner die Punkte, in denen :g:`B'D' <0069.g1:/ B1 D1 />` und :g:`G'D' <0069.g1:/ G1 D1 />` die Gerade :g:`A'H' <0069.g1:/ A1 H1 />` treffen, bez. mit :g:`C' <0069.g1:C1>` und :g:`F' <0069.g1:F1>`; endlich ziehen wir noch die in der Figur 45 punktirten Hülfslinien :g:`FJ <0069.g1:/ F J />` und :g:`F'J' <0069.g1:/ F1 J1 />`.
 
 .. picture:: 0069.g1.svg
    :alt: Fig. 45 — Beweis des zweiten distributiven Gesetzes (a + b)c = ac + bc nach Dr. von Schaper
    :caption: **Fig. 45.** :math:`(a + b)c = ac + bc`.
 
-In den Dreiecken :math:`ABC` und :math:`A'B'C'` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :math:`O, C, C'` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :math:`CDF` und :math:`C'D'F'`, dass :math:`O, F, F'` auf einer Geraden liegen, und die Betrachtung der Dreiecke :math:`FGH` und :math:`F'G'H'` lehrt, dass :math:`O, H, H'` Punkte einer Geraden sind. Nun laufen in den Dreiecken :math:`FHJ` und :math:`F'H'J'` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :math:`O`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :math:`FJ` und :math:`F'J'` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :math:`DFJ` und :math:`D'F'J'`, dass die Geraden :math:`DJ` und :math:`D'J'` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
+In den Dreiecken :g:`ABC <0069.g1:A; 0069.g1:B; 0069.g1:C>` und :g:`A'B'C' <0069.g1:A1; 0069.g1:B1; 0069.g1:C1>` laufen die entsprechenden Seiten parallel; mithin liegen nach dem Desarguesschen Satze die drei Punkte :g:`O <0069.g1:O>`, :g:`C <0069.g1:C>`, :g:`C' <0069.g1:C1>` auf einer Geraden. Ebenso folgt dann aus der Betrachtung der Dreiecke :g:`CDF <0069.g1:C; 0069.g1:D; 0069.g1:F>` und :g:`C'D'F' <0069.g1:C1; 0069.g1:D1; 0069.g1:F1>`, dass :g:`O <0069.g1:O>`, :g:`F <0069.g1:F>`, :g:`F' <0069.g1:F1>` auf einer Geraden liegen, und die Betrachtung der Dreiecke :g:`FGH <0069.g1:F; 0069.g1:G; 0069.g1:H>` und :g:`F'G'H' <0069.g1:F1; 0069.g1:G1; 0069.g1:H1>` lehrt, dass :g:`O <0069.g1:O>`, :g:`H <0069.g1:H>`, :g:`H' <0069.g1:H1>` Punkte einer Geraden sind. Nun laufen in den Dreiecken :g:`FHJ <0069.g1:F; 0069.g1:H; 0069.g1:J>` und :g:`F'H'J' <0069.g1:F1; 0069.g1:H1; 0069.g1:J1>` die Verbindungsgeraden entsprechender Ecken durch den nämlichen Punkt :g:`O <0069.g1:O>`, und mithin sind zufolge der zweiten Aussage des Desarguesschen Satzes die Geraden :g:`FJ <0069.g1:/ F J />` und :g:`F'J' <0069.g1:/ F1 J1 />` einander parallel. Endlich zeigt dann die Betrachtung der Dreiecke :g:`DFJ <0069.g1:< D F J >>` und :g:`D'F'J' <0069.g1:< D1 F1 J1 >>`, dass die Geraden :g:`DJ <0069.g1:/ D J />` und :g:`D'J' <0069.g1:/ D1 J1 />` einander parallel sind, und damit ist der Beweis unserer Behauptung vollständig erbracht.
 
 ----
 
-.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. *von Schaper* entworfen und auch die zugehörigen Beweise ausgeführt.
+.. [#f0066-1] Die Figuren 44, 45 und 47 hat Herr Dr. :person:`*von Schaper* <schaper>` entworfen und auch die zugehörigen Beweise ausgeführt.

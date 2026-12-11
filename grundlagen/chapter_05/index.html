@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hilbert/grundlagen/chapter_05/" />
-  <meta name="description" content="Proves the unprovability of Desargues’s theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across…" />
+  <meta name="description" content="Planar unprovability of Desargues’s theorem without congruence, skew-field segment arithmetic, and spatial embeddability." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Chapter V — Foundations of Geometry • GEOMETOR" />
-  <meta property="og:description" content="Proves the unprovability of Desargues’s theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across…" />
+  <meta property="og:description" content="Planar unprovability of Desargues’s theorem without congruence, skew-field segment arithmetic, and spatial embeddability." />
   <meta property="og:url" content="https://geometor.github.io/hilbert/grundlagen/chapter_05/" />
   <meta property="og:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="David Hilbert — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chapter V — Foundations of Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Proves the unprovability of Desargues’s theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across…" />
+  <meta name="twitter:description" content="Planar unprovability of Desargues’s theorem without congruence, skew-field segment arithmetic, and spatial embeddability." />
   <meta name="twitter:image" content="https://geometor.github.io/hilbert/_static/social/grundlagen.png" />
   <meta name="twitter:image:alt" content="David Hilbert — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -83,7 +83,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_05/index" data-folio="0055" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="grundlagen/chapter_05/index" data-folio="0055" data-canonical-id="Chapter V" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -101,6 +101,10 @@
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <strong class="book-track-item is-active" aria-current="page">English</strong>
                 <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German (1899)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="townsend.html">Townsend (1902)</a>
+                <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
               </nav>
               <span class="book-track-divider" aria-hidden="true">|</span>
@@ -115,7 +119,8 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="chapter-v">
         <span id="grundlagen-chapter-5-notes"></span><span id="grundlagen-chapter-5-de"></span><span id="grundlagen-chapter-5-en"></span><span id="grundlagen-chapter-5"></span><h1>Chapter V<a class="headerlink" href="#chapter-v" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Kapitel V: Der Desarguessche Satz</em> — §§ 22–30 (pp. 49–70 · Figs. 35a–47)</p>
+        <p class="book-page-subtitle">Desargues’s Theorem</p>
+        <p class="rubric"><em>Der Desarguessche Satz</em></p>
             <section class="collection  ">
         <article class="card excerpt"
                  data-card-id="grundlagen/chapter_05/sec_22/index"
@@ -128,7 +133,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 22 Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence. English|German">
+                 data-search="§ 22 Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us… English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_22/index.html" aria-label="Unnumbered Desargues configuration — Two homothetic triangles in perspective from a common point with all three pairs of corresponding sides parallel">
@@ -143,24 +148,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Formulates affine Desargues’s theorem (Theorem 32) and proves that it is a necessary condition for embedding a plane in 3-space, holding automatically in any plane satisfying incidence, order, parallels, and congruence.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_22/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Of the axioms laid down in Chapter I, those of Groups II–V are all partly linear and partly planar axioms; Axioms 3–7 of Group I are the only spatial axioms. In order to recognize clearly the significance of these spatial axioms, let us imagine some <em>planar</em> geometry laid before us and investigate in general the conditions under which this planar geometry can be conceived as part of a spatial geometry in which at least the axioms of Groups I–III are all fulfilled.</p>
               </div>
             </section>
           </div>
@@ -176,7 +164,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 23 Proves the unprovability of Desargues’s theorem in the plane without triangle congruence IV 6 (Theorem 33) by constructing Hilbert’s 1899 refracted-ellipse non-Desarguesian geometry. English|German">
+                 data-search="§ 23 We now investigate the question whether Desargues’s theorem can also be proved in planar geometry without the aid of the congruence axioms, and thereby arrive at the following result: English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_23/index.html" aria-label="Fig. 36 — Hilbert&#39;s 1899 non-Desarguesian ellipse-refraction plane with ellipse x² + 4y² = 1, point F = (3/2, 0), unrefracted tangent and exterior lines, and secants refracted inside the ellipse along circumcircles through F">
@@ -191,24 +179,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Proves the unprovability of Desargues’s theorem in the plane without triangle congruence IV 6 (Theorem 33) by constructing Hilbert’s 1899 refracted-ellipse non-Desarguesian geometry.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_23/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>We now investigate the question whether <span class="glossary-term" data-term="desarguesscher-satz" title="Desarguesscher Satz (Desargues&#x27;s Theorem): In Hilbert&#x27;s affine formulation (§ 22, Theorem 32): if two triangles lie in the same plane with corresponding sides parallel and two pairs of corresponding vertices joined by lines concurrent at O (or parallel), then the line joining the third pair of vertices passes through O (or is parallel to them). Characterizes planes coordinatizable over an associative division ring.">Desargues's theorem</span> can also be proved in planar geometry without the aid of the <span class="glossary-term" data-term="congruenz" title="Congruenz / Kongruenz (Axiome der Congruenz) (Congruence (Axioms of Congruence)): Hilbert&#x27;s Group IV axioms in 1899/1902 (IV 1–6 in § 6; renumbered Group III in later editions), axiomatizing equality of segments and angles without appealing to Euclidean superposition or rigid motion, culminating in the triangle bridge axiom IV 6.">congruence axioms</span>, and thereby arrive at the following result:</p>
               </div>
             </section>
           </div>
@@ -224,7 +195,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 24 Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality, addition, and multiplication by parallel projections. English|German">
+                 data-search="§ 24 Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms. English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_24/index.html" aria-label="Fig. 39 — Affine Desarguesian segment addition c = a + b along intersecting axes OE and OE′ using unit line EE′ and parallels AA′ ∥ EE′ ∥ CC′, A′A″ ∥ OE, BA″ ∥ OE′">
@@ -239,24 +210,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Introduces a congruence-free segment calculus on two intersecting axes and a unit line using only planar incidence, order, and parallel axioms (I 1–2, II–III), defining segment equality, addition, and multiplication by parallel projections.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_24/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_24/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_24/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_24/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_24/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Addition and multiplication of segments along two fixed axes using only planar incidence, order, and parallel axioms.</p>
               </div>
             </section>
           </div>
@@ -272,7 +226,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 25 Proves the commutative law a + b = b + a and the associative law a + (b + c) = (a + b) + c for the congruence-free segment calculus by applying Desargues’s theorem to parallel-sided triangle configurations. English|German">
+                 data-search="§ 25 Commutative and associative laws of addition in the congruence-free segment calculus via parallel-sided triangles. English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_25/index.html" aria-label="Fig. 41 — Desarguesian proof of commutativity of addition a + b = b + a via perspective triangles AA′F, BB′D and OAA′, DB″A″ along dashed line OFD">
@@ -287,24 +241,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Proves the commutative law a + b = b + a and the associative law a + (b + c) = (a + b) + c for the congruence-free segment calculus by applying Desargues’s theorem to parallel-sided triangle configurations.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_25/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_25/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_25/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_25/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_25/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Commutative and associative laws of addition in the congruence-free segment calculus via parallel-sided triangles.</p>
               </div>
             </section>
           </div>
@@ -320,7 +257,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 26 Proves the associative law of multiplication a(bc) = (ab)c and both the left and right distributive laws a(b + c) = ab + ac and (a + b)c = ac + bc in the Desarguesian segment calculus using Figures 43–45, with Dr. von Schaper’s… English|German">
+                 data-search="§ 26 Associative multiplication and both distributive laws in the Desarguesian segment calculus. English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_26/index.html" aria-label="Fig. 43 — Desarguesian proof of associative multiplication a(bc) = (ab)c with triangles ABF, A′B′F′ and CDF, C′D′F′ aligned along perspective ray OFF′">
@@ -335,24 +272,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Proves the associative law of multiplication a(bc) = (ab)c and both the left and right distributive laws a(b + c) = ab + ac and (a + b)c = ac + bc in the Desarguesian segment calculus using Figures 43–45, with Dr. von Schaper’s…</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_26/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_26/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_26/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_26/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_26/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Associative multiplication and both distributive laws in the Desarguesian segment calculus.</p>
               </div>
             </section>
           </div>
@@ -368,7 +288,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 27 Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines. English|German">
+                 data-search="§ 27 In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that Desargues’s theorem holds in the plane, we have introduced a segment calculus in which the commutative law of addition, the associative laws of addition… English|German">
           <div class="content card-inner">
             <figure class="card-media">
               <a href="sec_27/index.html" aria-label="Fig. 46 — Equation ex = y of a straight line l through O in affine coordinates (X, Y) with points C = (OA, OB), P = (x, y), and parallels h ∥ AB ∥ g">
@@ -383,24 +303,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Establishes affine coordinates in the Desarguesian plane and proves Theorem 34: straight lines are precisely the left-linear segment equations ax + by + c = 0, whereas right-linear equations xa + yb + c = 0 do not in general define lines.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_27/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_27/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_27/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_27/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_27/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>In §§ 24 to 26, by means of the axioms cited in § 24 and under the assumption that <span class="glossary-term" data-term="desarguesscher-satz" title="Desarguesscher Satz (Desargues&#x27;s Theorem): In Hilbert&#x27;s affine formulation (§ 22, Theorem 32): if two triangles lie in the same plane with corresponding sides parallel and two pairs of corresponding vertices joined by lines concurrent at O (or parallel), then the line joining the third pair of vertices passes through O (or is parallel to them). Characterizes planes coordinatizable over an associative division ring.">Desargues's theorem</span> holds in the plane, we have introduced a <span class="glossary-term" data-term="streckenrechnung" title="Streckenrechnung (Calculus / Arithmetic of Segments): Hilbert&#x27;s purely synthetic construction of addition (a + b) and multiplication (ab) on geometric segments—carried out first via planar Congruence and Pappus/Pascal in § 15 (yielding a commutative ordered field) and again without Congruence via Desargues&#x27;s Theorem in §§ 24–26 (yielding an ordered skew-field).">segment calculus</span> in which the commutative law of addition, the associative laws of addition and multiplication, and both distributive laws are valid. In the present section we shall show in what manner an analytic representation of the points and straight lines in the plane is possible on the basis of this segment calculus.</p>
               </div>
             </section>
           </div>
@@ -416,13 +319,8 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 28 Orders the congruence-free segment calculus by the six linear four-point orderings of Axiom II 4 and defines a Desarguesian number system satisfying all rules of § 13 except commutative multiplication and the Archimedean axiom. English|German">
+                 data-search="§ 28 Linear ordering of segments and properties of a non-commutative Desarguesian number system. English|German">
           <div class="content card-inner">
-            <figure class="card-media">
-              <a href="sec_28/index.html" aria-label="§ 28">
-                <img src="sec_23/0059.g1.svg" alt="§ 28" loading="lazy" decoding="async" />
-              </a>
-            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
@@ -431,24 +329,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Orders the congruence-free segment calculus by the six linear four-point orderings of Axiom II 4 and defines a Desarguesian number system satisfying all rules of § 13 except commutative multiplication and the Archimedean axiom.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_28/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_28/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_28/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_28/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_28/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Linear ordering of segments and properties of a non-commutative Desarguesian number system.</p>
               </div>
             </section>
           </div>
@@ -464,13 +345,8 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 29 Constructs a three-dimensional analytic geometry over any Desarguesian skew-field number system D and proves that all spatial incidence, order, and parallel axioms I, II, III are fulfilled. English|German">
+                 data-search="§ 29 Analytic construction of spatial geometry satisfying Axioms I, II, III over any Desarguesian number system. English|German">
           <div class="content card-inner">
-            <figure class="card-media">
-              <a href="sec_29/index.html" aria-label="§ 29">
-                <img src="sec_23/0059.g1.svg" alt="§ 29" loading="lazy" decoding="async" />
-              </a>
-            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
@@ -479,24 +355,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Constructs a three-dimensional analytic geometry over any Desarguesian skew-field number system D and proves that all spatial incidence, order, and parallel axioms I, II, III are fulfilled.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_29/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_29/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_29/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_29/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_29/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>Analytic construction of spatial geometry satisfying Axioms I, II, III over any Desarguesian number system.</p>
               </div>
             </section>
           </div>
@@ -512,13 +371,8 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="§ 30 Synthesizes Chapter V in Theorem 35: Desargues’s theorem is the exact necessary and sufficient condition for a planar geometry satisfying I 1–2, II, III to be embeddable in a spatial geometry satisfying I, II, III, and likewise unlocks… English|German">
+                 data-search="§ 30 If in a planar geometry Axioms I 1–2, II, III are fulfilled and, in addition, Desargues’s theorem holds, then by §§ 24–28 it is always possible to introduce into this geometry a segment calculus to which Rules 1–11, 13–16 of § 13 are… English|German">
           <div class="content card-inner">
-            <figure class="card-media">
-              <a href="sec_30/index.html" aria-label="§ 30">
-                <img src="sec_23/0059.g1.svg" alt="§ 30" loading="lazy" decoding="async" />
-              </a>
-            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
@@ -527,24 +381,7 @@
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>Synthesizes Chapter V in Theorem 35: Desargues’s theorem is the exact necessary and sufficient condition for a planar geometry satisfying I 1–2, II, III to be embeddable in a spatial geometry satisfying I, II, III, and likewise unlocks…</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_30/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_30/de.html">German (1899)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_30/townsend.html">Townsend (1902)</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_30/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_30/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
+                <p>If in a planar geometry Axioms I 1–2, II, III are fulfilled and, in addition, <span class="glossary-term" data-term="desarguesscher-satz" title="Desarguesscher Satz (Desargues&#x27;s Theorem): In Hilbert&#x27;s affine formulation (§ 22, Theorem 32): if two triangles lie in the same plane with corresponding sides parallel and two pairs of corresponding vertices joined by lines concurrent at O (or parallel), then the line joining the third pair of vertices passes through O (or is parallel to them). Characterizes planes coordinatizable over an associative division ring.">Desargues's theorem</span> holds, then by §§ 24–28 it is always possible to introduce into this geometry a <span class="glossary-term" data-term="streckenrechnung" title="Streckenrechnung (Calculus / Arithmetic of Segments): Hilbert&#x27;s purely synthetic construction of addition (a + b) and multiplication (ab) on geometric segments—carried out first via planar Congruence and Pappus/Pascal in § 15 (yielding a commutative ordered field) and again without Congruence via Desargues&#x27;s Theorem in §§ 24–26 (yielding an ordered skew-field).">segment calculus</span> to which Rules 1–11, 13–16 of § 13 are applicable. We next regard the totality of these segments as a complex number system and construct from it, according to the developments of § 29, a spatial geometry in which all Axioms I, II, III are valid.</p>
               </div>
             </section>
           </div>
@@ -682,7 +519,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

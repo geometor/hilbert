@@ -1,12 +1,14 @@
 :layout: book
 :type: chapter
+:canonical_id: Chapter V
 :order: 6
 :breadcrumb_title: Chapter V
 :title: Chapter V
-:tracks: English: index | Summary: summary
+:subtitle: Desargues's Theorem
+:tracks: English: index | German (1899): de | Townsend (1902): townsend | Summary: summary
 :folios: 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
-:excerpt: Proves the unprovability of Desargues's theorem in the plane without congruence via the refracted-ellipse model and builds a skew-field segment calculus governing spatial embeddability across §§ 22–30 with Figures 35a–47.
-:card_image: sec_23/0059.g1.svg
+:excerpt: Planar unprovability of Desargues's theorem without congruence, skew-field segment arithmetic, and spatial embeddability.
+:card_image: sec_22/0056.g1.svg
 :media_style: vector
 
 .. _grundlagen-chapter-5:
@@ -17,7 +19,7 @@
 Chapter V
 =========
 
-.. rubric:: *Kapitel V: Der Desarguessche Satz* — §§ 22–30 (pp. 49–70 · Figs. 35a–47)
+.. rubric:: *Der Desarguessche Satz*
 
 .. collection::
    :sort: order
